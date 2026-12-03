@@ -2,7 +2,12 @@
 
 Serve para não pagar de novo por uma notícia que já foi resumida: as fontes de um grupo
 resumido nas últimas 24 horas não são reenviadas ao Gemini, e o resumo guardado é reaproveitado
-enquanto alguma das fontes ainda estiver no feed das últimas 24 horas.
+enquanto alguma das fontes ainda estiver no feed das últimas 24 horas (ou, se o feed do nicho
+falhou nesta execução, enquanto o resumo tiver menos de 24 horas).
+
+Cada lote resumido com sucesso entra aqui assim que o site é publicado, inclusive em
+atualizações parciais: uma nova execução só manda ao Gemini o que ainda falta.
+Só resumos da IA são guardados; o que o modo local organizou não entra (será resumido depois).
 """
 from __future__ import annotations
 
@@ -37,8 +42,10 @@ class Entrada:
     relevancia: float
     titulo: str
     resumo: str
-    # [{"nome", "url" (original), "link" (do RSS, usado como chave), "imagem_url"}]
+    # [{"nome", "url" (original), "link" (do RSS, usado como chave), "imagem_url",
+    #   "titulo" e "publicado" (data real da matéria)}]
     fontes: list[dict] = field(default_factory=list)
+    modelo: str = ""
 
     def links(self) -> set[str]:
         return {normalizar_link(f["link"]) for f in self.fontes}
@@ -59,20 +66,23 @@ def entrada_de_grupo(grupo: Grupo, agora: datetime) -> Entrada:
         titulo=grupo.titulo,
         resumo=grupo.resumo,
         fontes=[
-            {"nome": a.fonte, "url": a.url or a.link, "link": a.link, "imagem_url": a.imagem_url}
+            {"nome": a.fonte, "url": a.url or a.link, "link": a.link, "imagem_url": a.imagem_url,
+             "titulo": a.titulo, "publicado": a.publicado}
             for a in grupo.artigos
         ],
+        modelo=grupo.modelo,
     )
 
 
 def grupo_de_entrada(e: Entrada) -> Grupo:
     """Recria o grupo a partir do cache (sem chamar o Gemini nem resolver links de novo)."""
     artigos = [
-        Artigo(titulo="", link=f["link"], fonte=f["nome"], fonte_url="", publicado=e.gerado_em,
-               nicho=e.nicho, url=f["url"], imagem_url=f.get("imagem_url", ""))
+        Artigo(titulo=f.get("titulo", ""), link=f["link"], fonte=f["nome"], fonte_url="",
+               publicado=f.get("publicado", ""), nicho=e.nicho, url=f["url"], imagem_url=f.get("imagem_url", ""))
         for f in e.fontes
     ]
-    return Grupo(nicho=e.nicho, relevancia=e.relevancia, artigos=artigos, titulo=e.titulo, resumo=e.resumo)
+    return Grupo(nicho=e.nicho, relevancia=e.relevancia, artigos=artigos, titulo=e.titulo, resumo=e.resumo,
+                 origem="ia", modelo=e.modelo, gerado_em=e.gerado_em)
 
 
 def _valida(e: Entrada, agora: datetime) -> bool:
@@ -120,12 +130,15 @@ def salvar(caminho: Path, entradas: list[Entrada], agora: datetime) -> None:
     tmp.replace(caminho)
 
 
-def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int) -> tuple[list[Entrada], list[Artigo]]:
+def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int,
+             nichos_sem_feed: list[str] | None = None) -> tuple[list[Entrada], list[Artigo]]:
     """Decide o que reaproveitar e o que ainda precisa ir ao Gemini.
 
     Devolve (reaproveitadas, novos_artigos):
     - reaproveitadas: até `total` entradas do cache que ainda têm alguma fonte no feed atual
       (as mais relevantes primeiro, com pelo menos uma de cada nicho presente no cache);
+      entradas de um nicho cujo feed FALHOU nesta execução também valem (ainda dentro das 24 h
+      de validade): os dados anteriores do nicho são preservados, com a data original;
     - novos_artigos: artigos do feed cujas fontes NÃO aparecem em nenhum resumo recente.
 
     Cada nicho que tem notícia nova mas nenhuma entrada reaproveitável fica com uma vaga livre,
@@ -133,7 +146,8 @@ def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int) -> tupl
     """
     no_feed = {normalizar_link(a.link) for a in artigos}
     ja_resumidos = set().union(*(e.links() for e in entradas)) if entradas else set()
-    vivas = [e for e in entradas if e.links() & no_feed]
+    sem_feed = {chave_nicho(n) for n in nichos_sem_feed or []}
+    vivas = [e for e in entradas if e.links() & no_feed or chave_nicho(e.nicho) in sem_feed]
     vivas.sort(key=lambda e: (len(e.fontes) < 2, -e.relevancia))
     novos = [a for a in artigos if normalizar_link(a.link) not in ja_resumidos]
 

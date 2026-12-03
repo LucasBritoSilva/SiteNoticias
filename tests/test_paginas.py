@@ -90,8 +90,9 @@ def test_obter_pagina_ok_bloqueada_e_com_erro():
     assert paginas.obter_pagina("https://ok.com/m", robots, s).imagem_url.endswith("capa.jpg")
     assert paginas.obter_pagina("https://nao.com/m", robots, s).imagem_url == ""
     assert "https://nao.com/m" not in s.pedidos          # nem tentou baixar
-    assert paginas.obter_pagina("https://proibido.com/m", robots, s) == paginas.Pagina()
-    assert paginas.obter_pagina("https://cai.com/m", robots, s) == paginas.Pagina()
+    for url in ("https://proibido.com/m", "https://cai.com/m"):
+        p = paginas.obter_pagina(url, robots, s)
+        assert (p.trecho, p.imagem_url, p.descricao) == ("", "", "") and p.motivo
 
 
 def test_baixar_imagem(tmp_path):
@@ -143,7 +144,7 @@ def test_enriquecer_usa_link_do_google_quando_nao_resolve():
 
 
 def test_enriquecer_junta_descricao_e_texto_e_le_varias_em_paralelo(monkeypatch):
-    monkeypatch.setattr(paginas, "resolver_url_google", lambda link, sessao=None: "https://ok.com/" + link[-1])
+    monkeypatch.setattr(paginas, "resolver_url_google", lambda link, sessao=None, limitador=None: "https://ok.com/" + link[-1])
     mapa = {"https://ok.com/robots.txt": Resp(404)}
     for n in "abcdef":
         mapa[f"https://ok.com/{n}"] = Resp(200, HTML)
@@ -154,3 +155,85 @@ def test_enriquecer_junta_descricao_e_texto_e_le_varias_em_paralelo(monkeypatch)
         assert a.url.startswith("https://ok.com/")
         assert a.trecho.startswith("Descrição da matéria Este é um parágrafo longo")
         assert a.imagem_url == "https://ok.com/fotos/capa.jpg"
+
+
+# ------------------------------------------------------------ limites, bloqueios e cache de URLs
+
+def test_17_robots_bloqueia_e_a_materia_fica_so_com_os_metadados(monkeypatch):
+    monkeypatch.setattr(paginas, "resolver_url_google", lambda link, sessao=None, limitador=None: "https://nao.com/m")
+    s = Sessao({"https://nao.com/robots.txt": Resp(200, "User-agent: *\nDisallow: /"), "https://nao.com/m": Resp(200, HTML)})
+    a = Artigo("t", "https://news.google.com/rss/articles/A", "A", "", "", "n", descricao="do feed")
+    est = paginas.enriquecer_artigos([a], Robots(s), s)
+    assert a.url == "https://nao.com/m" and a.trecho == "" and a.descricao == "do feed"
+    assert "https://nao.com/m" not in s.pedidos and est["sem_texto: bloqueado pelo robots.txt"] == 1
+
+
+@pytest.mark.parametrize("status,motivo", [(202, "HTTP 202"), (401, "restrito"), (402, "paywall"),
+                                           (403, "proibido"), (429, "limite do site")])
+def test_respostas_restritas_nao_sao_repetidas_nem_contornadas(status, motivo):
+    s = Sessao({"https://espn.com/robots.txt": Resp(404), "https://espn.com/m": Resp(status, HTML)})
+    p = paginas.obter_pagina("https://espn.com/m", Robots(s), s)
+    assert p.trecho == "" and motivo in p.motivo and s.pedidos.count("https://espn.com/m") == 1
+
+
+def test_links_de_redes_sociais_nao_sao_baixados():
+    s = Sessao({})
+    p = paginas.obter_pagina("https://www.instagram.com/p/abc", Robots(s), s)
+    assert p.motivo == "rede social ou vídeo" and s.pedidos == []
+
+
+def test_pagina_sem_conteudo_jornalistico_e_identificada():
+    p = paginas.extrair_pagina("<html><body><p>curto</p></body></html>", "https://x.com")
+    assert p.motivo == "sem conteúdo jornalístico"
+
+
+def test_18_falha_na_resolucao_de_url_usa_o_link_do_feed():
+    a = Artigo("t", "https://news.google.com/rss/articles/ZZZ", "A", "", "", "n")
+    est = paginas.enriquecer_artigos([a], Robots(Sessao({})), Sessao({}))
+    assert a.url == a.link and est["sem_url_original"] == 1 and est["url_nao_resolvida"] == 1
+
+
+def test_429_do_google_interrompe_a_resolucao_dos_demais_links():
+    s = Sessao({f"https://news.google.com/rss/articles/{n}": Resp(429) for n in "abc"})
+    r = paginas.Resolvedor(s)
+    est = __import__("collections").Counter()
+    assert [r.resolver(f"https://news.google.com/rss/articles/{n}", est) for n in "abc"] == ["", "", ""]
+    assert len(s.pedidos) == 1 and r.bloqueado and est["url_nao_resolvida_google_429"] == 3
+
+
+def test_20_cache_de_urls_evita_nova_resolucao_e_expira(tmp_path):
+    from datetime import datetime, timedelta, timezone
+    agora = datetime(2026, 11, 11, 12, tzinfo=timezone.utc)
+    caminho = tmp_path / "urls.json"
+    c = paginas.CacheUrls(caminho, agora)
+    c.guardar("https://news.google.com/rss/articles/A?oc=5", "https://g1.globo.com/a")
+    c.salvar()
+    texto = caminho.read_text(encoding="utf-8")
+    assert "g1.globo.com" in texto and "news.google.com" not in texto          # chave é hash; só URLs
+    s = Sessao({})
+    r = paginas.Resolvedor(s, paginas.CacheUrls(caminho, agora + timedelta(hours=1)))
+    assert r.resolver("https://news.google.com/rss/articles/A") == "https://g1.globo.com/a" and s.pedidos == []
+    assert paginas.CacheUrls(caminho, agora + timedelta(hours=73)).obter("https://news.google.com/rss/articles/A") == ""
+
+
+def test_limitador_espaca_requisicoes_ao_mesmo_dominio():
+    esperas, relogio = [], [0.0]
+    lim = paginas.LimitadorPorDominio(0.5, {"news.google.com": 1.0}, dormir=esperas.append, relogio=lambda: relogio[0])
+    for _ in range(3):
+        lim.aguardar("https://news.google.com/a")
+    lim.aguardar("https://g1.globo.com/a")
+    assert esperas == [1.0, 2.0]                                                # outro domínio não espera
+
+
+def test_erro_inesperado_em_uma_materia_nao_derruba_as_outras(monkeypatch):
+    def resolver(link, sessao=None, limitador=None):
+        if link.endswith("ruim"):
+            raise ZeroDivisionError("bug")
+        return "https://ok.com/a"
+    monkeypatch.setattr(paginas, "resolver_url_google", resolver)
+    s = Sessao({"https://ok.com/robots.txt": Resp(404), "https://ok.com/a": Resp(200, HTML)})
+    boa = Artigo("t", "https://news.google.com/rss/articles/boa", "A", "", "", "n")
+    ruim = Artigo("t", "https://news.google.com/rss/articles/ruim", "B", "", "", "n")
+    est = paginas.enriquecer_artigos([ruim, boa], Robots(s), s)
+    assert est["erro_inesperado"] == 1 and ruim.url == ruim.link
+    assert boa.trecho.startswith("Descrição da matéria")

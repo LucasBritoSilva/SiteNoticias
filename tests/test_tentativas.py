@@ -1,9 +1,9 @@
-"""A política de 2 tentativas, executando o script que está DENTRO do workflow.
+"""O passo "Gerar o site" executado de verdade, a partir do texto do workflow.
 
-O passo "Gerar o site" é extraído do YAML e roda no bash, como no GitHub Actions (bash -e), em um
-repositório git temporário. `sleep` e `timeout` são substituídos (a hora de espera não passa de
-verdade) e `python` chama tests/simular_tentativa.py, que usa o pipeline real com o Gemini
-SIMULADO. Quando o passo termina com sucesso, o passo de envio roda contra um remoto local.
+O passo é extraído do YAML e roda no bash, como no GitHub Actions (bash -e), em um repositório git
+temporário. `sleep` e `timeout` são substituídos e `python` chama tests/simular_tentativa.py, que
+usa o pipeline real (retentativas, fallback e modo local de verdade) com o Gemini SIMULADO e sem
+dormir. Quando o passo termina com sucesso, o passo de envio roda contra um remoto local.
 O que depende do próprio GitHub (cron, fila de concorrência, pular passos) não é coberto aqui.
 """
 import json
@@ -12,7 +12,6 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import datetime
 from pathlib import Path
 
 import pytest
@@ -49,9 +48,17 @@ def script_do_passo(nome: str) -> str:
 
 SUBSTITUTOS = """
 python()  { "$PY_REAL" "$SIMULADOR" "$@"; }
-sleep()   { echo "$1 $(cat "$REGISTRO/requisicoes" | wc -l)" >> "$REGISTRO/esperas"; }
+sleep()   { echo "$1" >> "$REGISTRO/esperas_shell"; }
 timeout() { echo "$1 $2" >> "$REGISTRO/limites"; shift 2; "$@"; }
 """
+
+
+def faixas(esperas: list[str]) -> list[str]:
+    """Espera com jitter de ±20%: '≈5' para 4–6 s, '≈15' para 12–18 s."""
+    def uma(s):
+        v = float(s)
+        return "≈5" if 4 <= v <= 6 else "≈15" if 12 <= v <= 18 else s
+    return [uma(s) for s in esperas]
 
 
 class Ambiente:
@@ -89,7 +96,8 @@ class Ambiente:
             os.environ, PY_REAL=Path(sys.executable).as_posix(), CENARIO=cenario,
             SIMULADOR=(RAIZ / "tests" / "simular_tentativa.py").as_posix(),
             REGISTRO=self.registro.as_posix(), GEMINI_API_KEY="chave-falsa-de-teste",
-            GEMINI_MODEL="", PYTHONUTF8="1",
+            GEMINI_MODEL="", GEMINI_MODELS="", PYTHONUTF8="1", GITHUB_ACTIONS="true", GEMINI_INTERVALO_MINIMO="0",
+            GITHUB_STEP_SUMMARY=(self.registro / "summary.md").as_posix(),
         )
         r = subprocess.run([BASH, "--noprofile", "--norc", "-e", arquivo.as_posix()], cwd=self.repo,
                            env=ambiente, capture_output=True, text=True, encoding="utf-8", timeout=120)
@@ -125,109 +133,99 @@ def amb(tmp_path):
     return Ambiente(tmp_path)
 
 
-def horario(saida: str, texto: str) -> datetime:
-    m = re.search(r"\[(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) UTC\] " + texto, saida)
-    assert m, f"sem a linha '{texto}' em:\n{saida}"
-    return datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S")
+# ------------------------------------------------------------ sucesso com IA
 
-
-# ------------------------------------------------------------ cenário A
-
-def test_a_sucesso_na_primeira_tentativa_publica_sem_esperar(amb):
+def test_sucesso_com_ia_publica_sem_nenhuma_espera_no_shell(amb):
     r = amb.ciclo("200")
     assert r.returncode == 0, r.saida
-    assert len(amb.execucoes()) == 1 and amb.ler("requisicoes") == ["200"]
-    assert amb.ler("esperas") == []
+    assert len(amb.execucoes()) == 1 and amb.execucoes()[0]["argumentos"] == ["-u", "scripts/main.py"]
+    assert amb.ler("esperas_shell") == [] and amb.ler("esperas") == []
+    assert amb.ler("limites") == ["--kill-after=30s 25m"]
+    assert set(amb.ler("requisicoes")) == {"200"}
     assert amb.commits_no_remoto() == 2
-    assert "Resumo simulado do grupo 0" in (amb.repo / "docs" / "index.html").read_text(encoding="utf-8")
-    assert "sucesso na tentativa 1/2" in r.saida and "Tentativa 2/2" not in r.saida
-    assert amb.ler("limites") == ["--kill-after=30s 15m"]
-    assert amb.execucoes()[0]["argumentos"] == ["-u", "scripts/main.py"]
+    index = (amb.repo / "docs" / "index.html").read_text(encoding="utf-8")
+    assert "Resumo simulado do grupo" in index and "Sem resumo por IA" not in index
+    assert "Estado final: SUCESSO_COMPLETO" in r.saida
+    assert (amb.repo / "dados" / "urls_resolvidas.json").exists()
 
 
-# ------------------------------------------------------------ cenário B
-
-def test_b_falha_e_depois_sucesso_espera_3600s_e_publica_uma_vez(amb):
+def test_503_seguido_de_sucesso_e_resolvido_dentro_do_python(amb):
     r = amb.ciclo("503,200")
     assert r.returncode == 0, r.saida
-    assert len(amb.execucoes()) == 2 and amb.ler("requisicoes") == ["503", "200"]
-    assert amb.ler("esperas") == ["3600 1"]      # uma espera, com 1 requisição feita até ali
-    assert amb.commits_no_remoto() == 2
-    assert "sucesso na tentativa 2/2" in r.saida
-    assert "Fim da espera: este é o horário efetivo da tentativa 2/2" in r.saida
-    inicio = horario(r.saida, "Início da espera de 3600 s")
-    previsto = re.search(r"Tentativa 2/2 prevista para (\S+ \S+) UTC", r.saida).group(1)
-    diferenca = datetime.strptime(previsto, "%Y-%m-%d %H:%M:%S") - inicio
-    assert 3590 <= diferenca.total_seconds() <= 3600
+    assert len(amb.execucoes()) == 1                                   # o script roda uma vez só
+    assert amb.ler("requisicoes")[:2] == ["503", "200"] and faixas(amb.ler("esperas")) == ["≈5"]
+    assert "Estado final: SUCESSO_COMPLETO" in r.saida and amb.commits_no_remoto() == 2
 
 
-@pytest.mark.parametrize("falha", ["429", "500", "timeout", "rede", "invalida", "400"])
-def test_qualquer_falha_de_geracao_ganha_uma_segunda_tentativa(amb, falha):
-    r = amb.ciclo(f"{falha},200")
+# ------------------------------------------------------------ critério principal: Gemini fora do ar
+
+@pytest.mark.parametrize("falha", ["503", "timeout", "429", "500", "rede", "invalida"])
+def test_gemini_indisponivel_publica_em_modo_de_contingencia(amb, falha):
+    r = amb.ciclo(falha)
     assert r.returncode == 0, r.saida
-    assert amb.ler("requisicoes") == [falha, "200"] and len(amb.ler("esperas")) == 1
+    assert len(amb.execucoes()) == 1 and amb.ler("esperas_shell") == []
+    assert len(amb.ler("requisicoes")) <= 16                           # limite total da execução
     assert amb.commits_no_remoto() == 2
+    index = (amb.repo / "docs" / "index.html").read_text(encoding="utf-8")
+    assert "VERSAO ANTERIOR" not in index and "Sem resumo por IA" in index
+    assert "Estado final: MODO_CONTINGENCIA" in r.saida and "::warning::MODO_CONTINGENCIA" in r.saida
+    assert "MODO_CONTINGENCIA" in (amb.registro / "summary.md").read_text(encoding="utf-8")
 
 
-def test_segunda_tentativa_comeca_de_estado_limpo_apos_falha_no_meio_da_publicacao(amb):
-    r = amb.ciclo("falha_apos_publicar,200")
-    assert r.returncode == 0, r.saida
-    assert [e["sujeira_no_inicio"] for e in amb.execucoes()] == ["", ""]
-    assert not (amb.repo / "dados" / "resumos_gerados.tmp").exists()
+def test_503_em_tudo_tenta_cada_modelo_e_depois_desliga(amb):
+    r = amb.ciclo("503")
+    modelos = amb.ler("modelos")
+    assert modelos == ["gemini-3.5-flash-lite"] * 3 + ["gemini-3.6-flash"] * 3 + ["gemini-3.1-flash-lite"] * 3
+    assert faixas(amb.ler("esperas")) == ["≈5", "≈15"] * 3
+    for esperado in ("FALLBACK", "Circuito ABERTO", "HTTP 503"):
+        assert esperado in r.saida
 
 
-def test_falha_no_meio_da_publicacao_nas_duas_vezes_nao_deixa_residuo(amb):
-    r = amb.ciclo("falha_apos_publicar,falha_apos_publicar")
+# ------------------------------------------------------------ falha crítica: nada publicado
+
+def test_falha_critica_sai_com_erro_e_preserva_o_site(amb):
+    r = amb.ciclo("feeds_falham")
     assert r.returncode == 1, r.saida
     amb.conferir_preservado()
-
-
-# ------------------------------------------------------------ cenários C e D
-
-@pytest.mark.parametrize("cenario", ["503,503", "429,429", "429,503", "503,429", "timeout,invalida"])
-def test_c_d_duas_falhas_encerram_com_erro_sem_terceira_tentativa(amb, cenario):
-    r = amb.ciclo(cenario + ",200")              # o "200" extra não pode chegar a ser usado
-    assert r.returncode == 1, r.saida
-    assert len(amb.execucoes()) == 2
-    assert amb.ler("requisicoes") == cenario.split(",")   # 1 requisição por tentativa, sem retry
-    assert amb.ler("esperas") == ["3600 1"]
-    amb.conferir_preservado()
-    assert "RESULTADO FINAL: as 2 tentativas falharam" in r.saida and "::error::" in r.saida
+    assert amb.ler("requisicoes") == []
+    assert "FALHA_CRITICA" in r.saida and "::error::" in r.saida
     assert "Dados anteriores preservados" in r.saida
 
 
-def test_logs_trazem_tentativa_modelo_requisicoes_codigo_e_motivo_em_utc(amb):
-    r = amb.ciclo("429,503")
-    for esperado in (
-        "Início da atualização.", "Tentativa 1/2: iniciando", "Tentativa 2/2: iniciando",
-        "Modelo Gemini: gemini-flash-latest", "Gemini respondeu HTTP 429", "Gemini respondeu HTTP 503",
-        "RPM (requisições por minuto)", "requisições ao Gemini: 1",
-        "LIMITE DE USO EXCEDIDO", "GEMINI INDISPONÍVEL",
-    ):
-        assert esperado in r.saida, (esperado, r.saida)
-    do_python = [l for l in r.saida.splitlines() if re.search(r" (INFO|ERROR|WARNING) ", l)]
-    assert do_python and all(re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d UTC ", l) for l in do_python)
-    assert "chave-falsa-de-teste" not in r.saida
+def test_falha_depois_de_trocar_docs_restaura_docs_e_dados(amb):
+    r = amb.ciclo("200,falha_apos_publicar")
+    assert r.returncode == 1, r.saida
+    amb.conferir_preservado()
+    assert not (amb.repo / ".staging").exists()
 
 
-def test_tempo_esgotado_conta_como_falha_da_tentativa(amb):
-    estouro = SUBSTITUTOS + """
-timeout() { if [ ! -e "$REGISTRO/estourou" ]; then : > "$REGISTRO/estourou"; return 124; fi; shift 2; "$@"; }
-"""
+def test_tempo_esgotado_e_falha_e_restaura(amb):
+    estouro = SUBSTITUTOS + 'timeout() { echo "$1 $2" >> "$REGISTRO/limites"; return 124; }\n'
     r = amb.rodar("Gerar o site", substitutos=estouro, cenario="200")
-    assert r.returncode == 0, r.saida
-    assert "Tentativa 1/2: FALHOU por tempo esgotado" in r.saida
-    assert len(amb.ler("esperas")) == 1 and amb.ler("requisicoes") == ["200"]
-
-
-def test_espera_interrompida_nao_dispara_a_segunda_tentativa(amb):
-    r = amb.rodar("Gerar o site", substitutos=SUBSTITUTOS + "sleep() { return 1; }\n", cenario="503,200")
-    assert r.returncode == 1 and len(amb.execucoes()) == 1, r.saida
+    assert r.returncode == 1 and "tempo esgotado" in r.saida, r.saida
     amb.conferir_preservado()
 
 
-def test_sem_conseguir_restaurar_nao_faz_a_segunda_tentativa(amb):
+def test_sem_conseguir_restaurar_avisa_e_falha(amb):
     quebra_git = SUBSTITUTOS + 'git() { if [ "$1" = clean ]; then return 1; fi; command git "$@"; }\n'
-    r = amb.rodar("Gerar o site", substitutos=quebra_git, cenario="503,200")
-    assert r.returncode == 1 and len(amb.execucoes()) == 1, r.saida
-    assert amb.ler("esperas") == []
+    r = amb.rodar("Gerar o site", substitutos=quebra_git, cenario="feeds_falham")
+    assert r.returncode == 1 and "Não foi possível restaurar" in r.saida, r.saida
+
+
+def test_logs_em_utc_sem_a_chave(amb):
+    r = amb.ciclo("429,503,200")
+    do_python = [l for l in r.saida.splitlines() if re.search(r" (INFO|ERROR|WARNING) ", l)]
+    assert do_python and all(re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d UTC ", l) for l in do_python)
+    assert "chave-falsa-de-teste" not in r.saida
+    assert "chave-falsa-de-teste" not in (amb.registro / "summary.md").read_text(encoding="utf-8")
+    for esperado in ("RPM (requisições por minuto)", "Gemini indisponível", "Estado final", "Duração"):
+        assert esperado in r.saida, esperado
+
+
+def test_segunda_execucao_no_mesmo_dia_reaproveita_o_cache(amb):
+    assert amb.ciclo("200").returncode == 0
+    antes = len(amb.ler("requisicoes"))
+    r = amb.ciclo("200")
+    assert r.returncode == 0, r.saida
+    assert len(amb.ler("requisicoes")) == antes                       # nada novo para o Gemini
+    assert "reaproveitado" in r.saida

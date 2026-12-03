@@ -4,15 +4,15 @@ on:
   schedule:
     # Uma atualização por dia. O GitHub Actions usa UTC:
     # 22:17 UTC = 18:17 em Mato Grosso do Sul (UTC-4) = 19:17 em Brasília (UTC-3).
-    # O horário é experimental: não garante que o Gemini esteja disponível.
     - cron: '17 22 * * *'
   workflow_dispatch:
 
+# Mínimo necessário: ler o repositório e enviar o commit com docs/ e dados/.
 permissions:
   contents: write
 
-# Uma execução por vez, inclusive durante a espera de 1 hora; a seguinte (agendada ou manual)
-# fica na fila até a atual terminar. Nada é cancelado no meio.
+# Uma execução por vez; a seguinte (agendada ou manual) espera na fila. Nada é cancelado no meio,
+# então duas execuções nunca publicam ao mesmo tempo.
 concurrency:
   group: atualizar-site
   cancel-in-progress: false
@@ -20,8 +20,8 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    # 2 tentativas de até 15 min + 60 min de espera + folga para preparar e publicar.
-    timeout-minutes: 100
+    # Geração (limite de 25 min) + preparação e envio.
+    timeout-minutes: 35
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
@@ -39,19 +39,22 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements.txt
 
-      # ÚNICO lugar do projeto com política de nova tentativa: no máximo 2 execuções do script,
-      # a segunda só se a primeira falhar, 3600 s depois da falha. O script faz no máximo uma
-      # requisição ao Gemini por execução e não repete nada por conta própria.
-      # Se as duas falharem, o passo falha, o envio abaixo não roda e o site anterior continua no ar.
-      - name: Gerar o site (no máximo 2 tentativas)
+      # O script roda UMA vez. As novas tentativas ao Gemini (espera exponencial com jitter,
+      # Retry-After, fallback entre modelos, circuit breaker e limites de chamadas, tempo e tokens)
+      # ficam todas no Python (scripts/gemini.py); aqui não há espera nem repetição.
+      # Código 0: publicação válida (com IA, parcial ou em modo de contingência, sem IA) ou nada
+      # de novo. Código diferente de 0: falha crítica; docs/ e dados/ voltam ao último commit, o
+      # envio abaixo não roda e o site anterior continua no ar.
+      - name: Gerar o site
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Opcionais (Settings > Secrets and variables > Actions > Variables):
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
-          set +e  # os códigos de saída são tratados abaixo, um a um
+          set +e  # o código de saída é tratado abaixo
           set -u
-          ESPERA_SEGUNDOS=3600
-          LIMITE_POR_TENTATIVA=15m
+          LIMITE_GERACAO=25m
 
           agora() { date -u +'%Y-%m-%d %H:%M:%S UTC'; }
           registrar() { echo "[$(agora)] $*"; }
@@ -71,53 +74,24 @@ jobs:
             [ -z "$sobras" ]
           }
 
-          # Executa o script uma vez; devolve o código de saída dele.
-          tentar() {
-            registrar "Tentativa $1/2: iniciando a geração."
-            timeout --kill-after=30s "$LIMITE_POR_TENTATIVA" python -u scripts/main.py
-            local codigo=$?
-            if [ "$codigo" -eq 0 ]; then
-              registrar "Tentativa $1/2: geração concluída."
-            elif [ "$codigo" -eq 124 ] || [ "$codigo" -eq 137 ]; then
-              registrar "Tentativa $1/2: FALHOU por tempo esgotado ($LIMITE_POR_TENTATIVA; código $codigo)."
-            else
-              registrar "Tentativa $1/2: FALHOU (código $codigo); o motivo está nas linhas acima."
-            fi
-            return "$codigo"
-          }
-
-          registrar "Início da atualização."
-          if tentar 1; then
-            registrar "RESULTADO FINAL: sucesso na tentativa 1/2; o site será publicado."
+          registrar "Início da atualização (limite de $LIMITE_GERACAO)."
+          timeout --kill-after=30s "$LIMITE_GERACAO" python -u scripts/main.py
+          codigo=$?
+          if [ "$codigo" -eq 0 ]; then
+            registrar "RESULTADO FINAL: geração concluída; o estado (completo, parcial, contingência ou sem novidades) está no resumo acima."
             exit 0
           fi
-          falha_em=$(date -u +%s)
-
-          if ! restaurar; then
-            echo "::error::[$(agora)] RESULTADO FINAL: falha. Não foi possível restaurar docs/ e dados/; a segunda tentativa não será feita e nada será publicado."
-            exit 1
+          if [ "$codigo" -eq 124 ] || [ "$codigo" -eq 137 ]; then
+            motivo="tempo esgotado ($LIMITE_GERACAO; código $codigo)"
+          else
+            motivo="falha crítica (código $codigo); o motivo está nas linhas acima"
           fi
-          registrar "docs/ e dados/ restaurados ao último commit."
-
-          registrar "Início da espera de $ESPERA_SEGUNDOS s; nenhuma chamada ao Gemini até lá."
-          registrar "Tentativa 2/2 prevista para $(date -u -d "@$((falha_em + ESPERA_SEGUNDOS))" +'%Y-%m-%d %H:%M:%S UTC')."
-          if ! sleep "$ESPERA_SEGUNDOS"; then
-            echo "::error::[$(agora)] RESULTADO FINAL: falha. A espera foi interrompida; nada será publicado."
-            exit 1
-          fi
-          registrar "Fim da espera: este é o horário efetivo da tentativa 2/2."
-
-          if tentar 2; then
-            registrar "RESULTADO FINAL: sucesso na tentativa 2/2; o site será publicado."
-            exit 0
-          fi
-
           if restaurar; then
             registrar "Dados anteriores preservados: docs/ e dados/ sem diferença do último commit."
           else
             echo "::warning::[$(agora)] Não foi possível restaurar docs/ e dados/ neste runner; nada será enviado."
           fi
-          echo "::error::[$(agora)] RESULTADO FINAL: as 2 tentativas falharam. Nada será publicado, o site anterior continua no ar e a próxima atualização automática é a do próximo agendamento."
+          echo "::error::[$(agora)] RESULTADO FINAL: $motivo. Nada será publicado; o site anterior continua no ar."
           exit 1
 
       # Só roda se o passo anterior terminar com sucesso.
@@ -127,7 +101,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A docs
-          if [ -d dados ]; then git add -A dados; fi  # cache dos resumos (sem segredos)
+          if [ -d dados ]; then git add -A dados; fi  # caches de resumos e de URLs (sem segredos)
           if git diff --cached --quiet; then
             echo "Nada mudou em docs/ nem em dados/; nada a enviar."
             exit 0

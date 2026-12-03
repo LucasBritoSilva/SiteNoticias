@@ -90,6 +90,7 @@ img { max-width: 100%; height: auto; display: block; }
 .botao:hover, .botao:focus-visible { filter: brightness(1.1); }
 
 .aviso { grid-column: 1 / -1; text-align: center; color: var(--suave); }
+.selo { margin: 0; font-size: 0.75rem; color: var(--suave); }
 
 .resumo {
   max-width: 760px;
@@ -101,6 +102,13 @@ img { max-width: 100%; height: auto; display: block; }
 .resumo > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: var(--borda); }
 .resumo .texto { margin-top: 18px; font-size: 1.05rem; }
 .resumo .texto p { margin: 0 0 14px; }
+
+.aviso-local { color: var(--suave); font-size: 0.9rem; }
+.trecho { margin: 0 0 20px; }
+.trecho h2 { margin: 0 0 2px; font-size: 1.1rem; line-height: 1.35; }
+.trecho blockquote { margin: 8px 0; padding-left: 12px; border-left: 3px solid var(--borda); }
+.meta { color: var(--suave); font-size: 0.9rem; }
+.resumo .texto .meta { margin: 0; }
 
 .fontes {
   margin-top: 24px;

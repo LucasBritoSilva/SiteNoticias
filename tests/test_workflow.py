@@ -38,13 +38,22 @@ def test_push_so_depois_de_gerar_e_com_nova_tentativa():
     assert "git pull --rebase" in TEXTO and "--force" not in TEXTO
 
 
-def test_a_politica_de_tentativas_fica_em_um_unico_passo():
-    # o comportamento do passo é testado de verdade em test_tentativas.py
+def test_sem_espera_fixa_e_sem_repetir_o_script_no_shell():
+    # as retentativas do Gemini ficam no Python (scripts/gemini.py); testado em test_tentativas.py
     assert TEXTO.count("python -u scripts/main.py") == 1
-    assert "ESPERA_SEGUNDOS=3600" in TEXTO and "tentar 2" in TEXTO and "tentar 3" not in TEXTO
-    # nada de segundo job, redisparo do workflow ou entrada de retentativa
-    for antigo in ("reagendar", "gh workflow run", "retry", "actions: write"):
+    for antigo in ("3600", "ESPERA_SEGUNDOS", "tentar 2", "sleep \"$ESPERA", "reagendar", "gh workflow run",
+                   "actions: write"):
         assert antigo not in TEXTO, antigo
+
+
+def test_permissoes_minimas():
+    bloco = TEXTO[TEXTO.index("permissions:"):TEXTO.index("concurrency:")]
+    linhas = [l.strip() for l in bloco.splitlines()[1:] if l.strip() and not l.strip().startswith("#")]
+    assert linhas == ["contents: write"]
+
+
+def test_modelos_configuraveis_por_variavel_do_repositorio():
+    assert "GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}" in TEXTO
 
 
 def test_falha_definitiva_nao_e_escondida():
@@ -52,11 +61,16 @@ def test_falha_definitiva_nao_e_escondida():
     assert "if:" not in TEXTO                  # o envio usa o padrão: só roda se a geração deu certo
 
 
-def test_timeout_do_job_comporta_a_espera_e_as_duas_tentativas():
+def test_timeout_do_job_comporta_a_geracao_e_o_envio():
     import re
     minutos = int(re.search(r"timeout-minutes: (\d+)", TEXTO).group(1))
-    limite = int(re.search(r"LIMITE_POR_TENTATIVA=(\d+)m", TEXTO).group(1))
-    assert minutos >= 60 + 2 * limite + 5
+    limite = int(re.search(r"LIMITE_GERACAO=(\d+)m", TEXTO).group(1))
+    assert limite + 5 <= minutos <= 60
+    # o orçamento do Gemini (600 s) cabe com folga no limite da geração
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
+    from configuracao import Config
+    assert Config().orcamento_segundos + 300 <= limite * 60
 
 
 def test_execucao_na_fila_usa_a_ponta_atual_da_branch():

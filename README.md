@@ -8,11 +8,14 @@ A proposta é reunir notícias recentes em um único ambiente, facilitando o ace
 
 O projeto possui um processo automatizado de atualização das notícias:
 
-1. **Coleta de notícias:** o sistema busca notícias recentes no Google Notícias, considerando os temas definidos.
-2. **Processamento com IA:** a inteligência artificial **Google Gemini** analisa as notícias coletadas.
+1. **Coleta de notícias:** o sistema busca no Google Notícias as notícias das últimas 24 horas de cada tema definido.
+2. **Processamento com IA:** a inteligência artificial **Google Gemini** analisa as notícias de cada tema em lotes pequenos.
 3. **Organização do conteúdo:** notícias relacionadas ao mesmo acontecimento são agrupadas, evitando conteúdos repetidos.
 4. **Geração de resumos:** a IA produz resumos das notícias com base nas fontes encontradas.
 5. **Atualização automática:** o GitHub Actions executa o processo uma vez ao dia, mantendo o portal atualizado sem intervenção manual.
+
+Se o Gemini estiver indisponível, o site é atualizado mesmo assim, em **modo de contingência**: as
+notícias são organizadas sem IA, com as manchetes, os veículos, as datas e os links originais.
 
 ## Tecnologias utilizadas
 
@@ -39,20 +42,163 @@ O site é atualizado automaticamente uma vez por dia. O GitHub Actions usa UTC.
 |---|---|---|---|
 | 22:17 | 18:17 | 19:17 | `17 22 * * *` |
 
-O horário foi escolhido de forma experimental e não garante que o Gemini esteja disponível.
+Se o Gemini estiver indisponível nesse horário, o site é atualizado em modo de contingência (sem IA).
 O GitHub pode atrasar (ou, sob muita carga, descartar) execuções agendadas.
 Também dá para rodar na hora pelo gatilho manual (`workflow_dispatch`); se já houver uma
 atualização em andamento, a manual espera na fila.
 
+## Arquitetura da atualização
+
+```text
+nichos.json -> Google Notícias (RSS, frase exata + últimas 24 h; falha isolada por nicho)
+            -> remoção de duplicadas e de vídeos/redes sociais
+            -> cache de resumos (24 h): o que já foi resumido não volta ao Gemini
+            -> lotes por nicho (até 6 notícias cada)
+            -> leitura das matérias (URL original, trecho, imagem; respeita robots.txt)
+            -> para cada lote:
+                 Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
+                   └── continua falhando ──> próximo modelo da lista
+                         └── todos falharam ──> modo local (sem IA) só para aquele lote
+            -> escolha final (9 notícias, sem fatos repetidos, todos os nichos)
+            -> site em pasta temporária -> validação -> troca de docs/ e dados/
+```
+
+| Arquivo | Papel |
+|---|---|
+| `scripts/main.py` | Orquestra o fluxo, decide o estado final e o código de saída |
+| `scripts/coleta.py` | Feeds RSS, consulta por nicho, retentativas do feed, filtros e deduplicação |
+| `scripts/paginas.py` | URL original, robots.txt, leitura das matérias, limite por domínio, cache de URLs |
+| `scripts/gemini.py` | Cliente REST, classificação de erros, retentativas, fallback, circuit breaker, prompt e validação |
+| `scripts/resumos.py` | Regras dos grupos, divisão em lotes, escolha final e deduplicação entre lotes |
+| `scripts/contingencia.py` | Modo local, sem IA |
+| `scripts/cache.py` | Cache dos resumos da IA (`dados/resumos_gerados.json`) |
+| `scripts/site_builder.py` | Páginas HTML, validação e publicação segura em `docs/` |
+| `scripts/relatorio.py` | Estados da execução, métricas, resumo no log e no Job Summary |
+| `scripts/configuracao.py` | Configuração por variáveis de ambiente |
+
+### Modelos do Gemini e fallback
+
+O projeto não depende mais do alias `gemini-flash-latest`. A ordem padrão é:
+
+1. `gemini-3.5-flash-lite` (leve, estável)
+2. `gemini-3.6-flash` (estável)
+3. `gemini-3.1-flash-lite` (estável)
+
+Os três aparecem como estáveis, com nível gratuito e saída estruturada na documentação oficial
+consultada em 03/12/2026. A disponibilidade para a chave do projeto não foi confirmada pela API,
+porque a chave não estava disponível durante a correção. Para trocar a ordem, crie a variável do
+repositório `GEMINI_MODELS` (ex.: `gemini-3.6-flash,gemini-3.5-flash-lite`).
+
+Regras de nova tentativa, todas em `scripts/gemini.py` (o workflow não repete nada):
+
+| Situação | O que acontece |
+|---|---|
+| HTTP 500, 502, 503, 504, falha de rede, timeout | Repete no mesmo modelo após ≈5 s e ≈15 s (com jitter ±20% e respeitando `Retry-After`); depois passa ao próximo modelo |
+| HTTP 429 por minuto | Espera o tempo pedido pela API (até 60 s) e repete; se pedir mais, passa ao próximo modelo |
+| HTTP 429 de cota diária ou limite zero | Não repete aquele modelo; passa ao próximo |
+| HTTP 404 (modelo inexistente) | Desliga o modelo na execução e passa ao próximo |
+| HTTP 400 | Não repete igual; se a recusa for sobre o nível de raciocínio, repete uma vez sem ele; senão, próximo modelo |
+| HTTP 401 / 403 | Para de chamar o Gemini na execução inteira (chave ou permissão); tudo vai para o modo local |
+| JSON inválido, resposta vazia ou cortada | Próximo modelo |
+| Resposta bloqueada pelo filtro de segurança | Aquele lote vai para o modo local |
+
+Um modelo com 3 falhas temporárias seguidas é desligado até o fim da execução (circuit breaker).
+Há limites por execução: 16 chamadas, 600 s gastos com o Gemini e 300 mil tokens. Ao atingir
+qualquer um, o restante vai para o modo local.
+
+### Modo de contingência (sem IA)
+
+Usado para um lote quando nenhum modelo o atende, ou para tudo quando não há chave ou o Gemini
+está fora do ar. Ele:
+
+- agrupa só manchetes muito parecidas, de veículos diferentes;
+- mantém as manchetes, os veículos, os links e as datas de publicação originais;
+- mostra, no máximo, um trecho curto publicado pelo próprio veículo, entre aspas e atribuído, e
+  só quando o `robots.txt` permite ler a página;
+- marca o cartão com "Sem resumo por IA" e explica isso na página da notícia.
+
+Nada é inventado nem apresentado como resumo de IA. O que o modo local publica não entra no cache
+de resumos: na próxima execução com o Gemini disponível, essas notícias podem ganhar resumo.
+
+### Estados da execução
+
+| Estado | Significado | Código de saída |
+|---|---|---|
+| `SUCESSO_COMPLETO` | Tudo publicado com resumos da IA | 0 |
+| `SUCESSO_PARCIAL` | Parte dos lotes em modo local, ou feed de algum nicho com falha | 0 (com aviso) |
+| `MODO_CONTINGENCIA` | Publicado sem nenhum resumo da IA | 0 (com aviso) |
+| `SEM_NOVIDADES` | Nenhuma notícia nas últimas 24 h; o site anterior foi mantido | 0 |
+| `FALHA_CRITICA` | Sem dados confiáveis (ex.: todos os feeds falharam); nada publicado | 1 |
+
+O resumo de cada execução aparece no fim do log e no **Job Summary** da execução no GitHub Actions:
+duração, notícias coletadas, duplicadas e descartadas, lotes, chamadas e códigos HTTP por modelo,
+retentativas, fallbacks, tokens e notícias publicadas. Chaves e tokens nunca são registrados.
+
+### Proteção do site publicado
+
+- Tudo é gerado e validado numa pasta temporária (`.staging`): nenhuma página vazia, truncada, sem
+  cartão correspondente ou com link interno quebrado chega a `docs/`.
+- A troca de `docs/` desfaz a operação se algo falhar no meio.
+- Em falha crítica ou tempo esgotado, o workflow devolve `docs/` e `dados/` ao último commit e não
+  envia nada; o site anterior continua no ar.
+- Se o feed de um nicho falhar, os resumos da IA desse nicho com menos de 24 horas são mantidos,
+  com a data em que foram gerados.
+
+### Configuração (opcional)
+
+Variáveis de ambiente lidas pelo script; no GitHub, `GEMINI_MODELS` já é repassada a partir das
+variáveis do repositório. Valores inválidos são ignorados e o padrão vale.
+
+| Variável | Padrão | Descrição |
+|---|---|---|
+| `GEMINI_API_KEY` | (secret) | Chave do Gemini; sem ela, o site é atualizado em modo de contingência |
+| `GEMINI_MODELS` | `gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.1-flash-lite` | Ordem dos modelos |
+| `GEMINI_MODEL` | — | Compatibilidade: sem `GEMINI_MODELS`, vira o primeiro da lista padrão |
+| `GEMINI_TIMEOUT_CONEXAO` / `GEMINI_TIMEOUT_LEITURA` | 10 / 120 | Segundos por requisição |
+| `GEMINI_TENTATIVAS_POR_MODELO` | 3 | Inclui a primeira |
+| `GEMINI_BACKOFF_BASE` / `GEMINI_BACKOFF_FATOR` | 5 / 3 | Esperas ≈5 s, ≈15 s |
+| `GEMINI_ESPERA_MAXIMA` | 60 | Espera maior que isso: próximo modelo |
+| `GEMINI_FALHAS_PARA_ABRIR_CIRCUITO` | 3 | Falhas seguidas que desligam um modelo |
+| `GEMINI_MAX_CHAMADAS` | 16 | Por execução |
+| `GEMINI_ORCAMENTO_SEGUNDOS` | 600 | Tempo total com o Gemini por execução |
+| `GEMINI_MAX_TOKENS_EXECUCAO` | 300000 | Tokens por execução (conforme informado pela API) |
+| `GEMINI_INTERVALO_MINIMO` | 4 | Segundos entre duas chamadas |
+| `GEMINI_MAX_TOKENS_SAIDA` | 8192 | Por resposta |
+| `GEMINI_NIVEL_RACIOCINIO` | `minimal` | `off` para não enviar `thinkingConfig` |
+| `LOTE_MAX_NOTICIAS` | 6 | Notícias por lote |
+| `MAX_CARACTERES_POR_NOTICIA` / `MAX_CARACTERES_PROMPT` | 1800 / 20000 | Tamanho do texto enviado |
+
+### Caches
+
+- `dados/resumos_gerados.json`: resumos da IA das últimas 24 horas (com modelo e datas reais das
+  matérias). É gravado só depois de uma publicação válida; uma nova execução manda ao Gemini apenas
+  o que ainda falta. Notícias antigas não viram recentes: o cache vence em 24 horas e só é usado
+  enquanto a notícia continua no feed das últimas 24 horas.
+- `dados/urls_resolvidas.json`: link do Google Notícias → endereço original da matéria (72 horas).
+  Guarda só endereços, nenhum texto das matérias. Evita repetir a resolução e os HTTP 429 do Google.
+
+## Executar manualmente
+
+No GitHub: **Actions → Atualizar notícias → Run workflow** (branch `main`). Se houver uma
+atualização em andamento, a manual espera na fila. O estado final aparece no Job Summary.
+
+No computador:
+
+```bash
+pip install -r requirements-dev.txt
+GEMINI_API_KEY=... python scripts/main.py   # sem a chave, roda em modo de contingência
+python -m pytest                            # testes (Gemini e rede sempre simulados)
+```
+
+Rodar `scripts/main.py` localmente altera `docs/` e `dados/` da sua cópia; descarte com
+`git checkout -- docs dados` se não quiser publicar.
+
 ## Quando a atualização falha
 
-- Cada tentativa faz **no máximo uma requisição** ao Gemini, sem nenhuma repetição interna
-  (nenhuma requisição, se o cache das últimas 24 horas já bastar).
-- Se a tentativa 1 falhar por qualquer motivo (HTTP 429, 503 ou outro, timeout, rede, resposta
-  inválida), o workflow espera **3600 segundos** e executa a tentativa 2. Não existe terceira.
-- Só uma geração bem-sucedida é publicada. Se as duas falharem, o site anterior continua no ar.
-- A regra está em um único lugar: o passo "Gerar o site" de
-  [`.github/workflows/atualizar-site.yml`](.github/workflows/atualizar-site.yml).
-- A espera mantém o runner ocupado: um ciclo com falha usa pouco mais de 1 hora de GitHub Actions.
-  Em repositório público, os runners padrão não são cobrados; em repositório privado, esses
-  minutos contam na franquia. Para desistir da segunda tentativa, cancele a execução.
+- Falhas do Gemini não impedem a atualização: o lote afetado (ou o site todo) é publicado em modo
+  de contingência e a execução termina com sucesso, com aviso no log.
+- Só uma falha crítica (por exemplo, nenhum feed pôde ser lido) termina com erro. Nesse caso nada é
+  publicado e o site anterior continua no ar até o próximo agendamento.
+- Não há mais espera fixa de 1 hora nem segunda execução do script: as retentativas acontecem em
+  segundos, dentro da mesma execução. Uma execução com o Gemini totalmente fora do ar leva poucos
+  minutos.

@@ -1,4 +1,4 @@
-"""Estruturas e regras dos grupos de notícias.
+"""Estruturas e regras dos grupos de notícias, dos lotes e da escolha final.
 
 Nada aqui depende de um provedor de texto específico: o pipeline conversa com qualquer
 objeto que cumpra o protocolo `Resumidor` (hoje, `gemini.GeminiResumidor`).
@@ -10,11 +10,10 @@ from typing import Callable, Protocol
 
 from coleta import Artigo, normalizar_titulo
 
-MAX_ARTIGOS_NO_PROMPT = 150
 MAX_FONTES_POR_GRUPO = 3
 MIN_FONTES_POR_GRUPO = 2
 TOTAL_GRUPOS = 9
-TAMANHO_POOL = 36  # máximo de matérias cujo texto é lido antes da chamada
+TAMANHO_POOL = 6  # padrão de matérias por lote (o pipeline usa Config.lote_max_noticias)
 LIMIAR_SIMILARIDADE = 0.3
 MAX_POR_ASSUNTO_NO_POOL = 3
 
@@ -26,27 +25,31 @@ class Grupo:
     artigos: list[Artigo] = field(default_factory=list)
     titulo: str = ""
     resumo: str = ""
+    origem: str = "ia"  # "ia" (resumo do Gemini) ou "local" (modo de contingência, sem IA)
+    modelo: str = ""    # modelo que gerou o resumo (só para o log e o cache)
+    gerado_em: str = ""  # ISO 8601 UTC de quando o resumo foi gerado (vazio = nesta execução)
 
 
 @dataclass
 class Resumo:
     titulo: str
     resumo: str
-    fontes: list[dict]  # [{"nome": ..., "url": ...}]
+    # [{"nome", "url"} + opcionais "titulo", "publicado" (ISO) e "trecho" (modo local)]
+    fontes: list[dict]
+    origem: str = "ia"
 
 
 class Resumidor(Protocol):
     """Contrato entre o pipeline e o provedor de texto.
 
-    Recebe as notícias coletadas e devolve, em UMA chamada, até `total` grupos já resumidos
-    (com `titulo` e `resumo` preenchidos), seguindo as regras de `montar_grupos`.
-    `garantir`: nichos que devem ter pelo menos um grupo, se houver notícia deles (padrão: todos).
-    Para trocar de provedor basta implementar este método.
+    `resumir_lote` recebe as notícias de UM lote (um nicho) e devolve até `quantidade` grupos já
+    resumidos, seguindo as regras de `montar_grupos`. Em falha, levanta exceção: o pipeline
+    trata o lote sozinho (modo local) sem afetar os outros.
     """
 
-    def resumir_grupos(
-        self, artigos: list[Artigo], nichos: list[str], total: int, garantir: list[str] | None = None
-    ) -> list[Grupo]: ...
+    def disponivel(self) -> bool: ...
+
+    def resumir_lote(self, artigos: list[Artigo], nicho: str, quantidade: int) -> list[Grupo]: ...
 
 
 def chave_nicho(nicho: str) -> str:
@@ -73,23 +76,6 @@ def escolher_com_cobertura(itens: list, total: int, nicho_de: Callable[[object],
             break
         escolhidos.add(i)
     return [it for i, it in enumerate(itens) if i in escolhidos]
-
-
-def limitar_artigos(artigos: list[Artigo], limite: int = MAX_ARTIGOS_NO_PROMPT) -> list[Artigo]:
-    """Limita o prompt alternando entre os nichos (mais recentes de cada um primeiro)."""
-    por_nicho: dict[str, list[Artigo]] = {}
-    for a in sorted(artigos, key=lambda x: x.publicado, reverse=True):
-        por_nicho.setdefault(a.nicho, []).append(a)
-    escolhidos: list[Artigo] = []
-    filas = list(por_nicho.values())
-    while filas and len(escolhidos) < limite:
-        for fila in list(filas):
-            escolhidos.append(fila.pop(0))
-            if not fila:
-                filas.remove(fila)
-            if len(escolhidos) >= limite:
-                break
-    return escolhidos
 
 
 def _palavras(titulo: str) -> set[str]:
@@ -190,3 +176,118 @@ def montar_grupos(
 
     obrigatorios = list(conhecidos.values()) if garantir is None else garantir
     return escolher_com_cobertura(grupos, total, lambda g: g.nicho, obrigatorios)
+
+
+# ---------------------------------------------------------------- lotes
+
+
+@dataclass
+class Lote:
+    nicho: str
+    vagas: int
+    artigos: list[Artigo] = field(default_factory=list)
+
+
+def distribuir_vagas(artigos: list[Artigo], nichos: list[str], total: int, ja_cobertos: set[str] | None = None
+                     ) -> dict[str, int]:
+    """Reparte `total` vagas entre os nichos que têm notícia nova.
+
+    Primeiro uma vaga para cada nicho ainda sem grupo (na ordem de nichos.json), depois em
+    rodízio, sem passar do número de notícias disponíveis do nicho.
+    """
+    disponiveis = {n: sum(1 for a in artigos if chave_nicho(a.nicho) == chave_nicho(n)) for n in nichos}
+    cobertos = ja_cobertos or set()
+    ordem = [n for n in nichos if disponiveis[n] and chave_nicho(n) not in cobertos]
+    ordem += [n for n in nichos if disponiveis[n] and chave_nicho(n) in cobertos]
+    vagas = {n: 0 for n in ordem}
+    restante = total
+    while restante > 0 and ordem:
+        avancou = False
+        for n in ordem:
+            if restante and vagas[n] < disponiveis[n]:
+                vagas[n] += 1
+                restante -= 1
+                avancou = True
+        if not avancou:
+            break
+    return {n: v for n, v in vagas.items() if v}
+
+
+MAX_LOTES_POR_NICHO = 3
+
+
+def montar_lotes(artigos: list[Artigo], vagas: dict[str, int], tamanho_max: int) -> list[Lote]:
+    """Lotes por nicho com até `tamanho_max` notícias cada.
+
+    Cada nicho lê cerca de 2 notícias por vaga (para formar grupos de 2+ fontes), escolhidas por
+    `selecionar_pool` (assuntos com vários veículos primeiro, mais recentes, poucas por assunto).
+    Se precisar de mais de um lote, as manchetes parecidas ficam juntas no mesmo lote, para o
+    agrupamento não se perder; as vagas são repartidas entre os lotes do nicho.
+    """
+    tamanho_max = max(2, tamanho_max)
+    lotes: list[Lote] = []
+    for nicho, n in vagas.items():
+        do_nicho = [a for a in artigos if chave_nicho(a.nicho) == chave_nicho(nicho)]
+        alvo = min(len(do_nicho), max(tamanho_max, 2 * n), tamanho_max * MAX_LOTES_POR_NICHO)
+        pool = selecionar_pool(do_nicho, alvo)
+        partes = _dividir_sem_separar_assuntos(pool, tamanho_max)
+        base, sobra = divmod(n, len(partes))
+        for i, parte in enumerate(partes):
+            lotes.append(Lote(nicho, max(1, base + (1 if i < sobra else 0)), parte))
+    return lotes
+
+
+def _dividir_sem_separar_assuntos(pool: list[Artigo], tamanho_max: int) -> list[list[Artigo]]:
+    if len(pool) <= tamanho_max:
+        return [pool]
+    palavras = [_palavras(a.titulo) for a in pool]
+    assuntos: list[list[int]] = []
+    for i in range(len(pool)):
+        for assunto in assuntos:
+            if len(assunto) < tamanho_max and _parecidos(palavras[i], palavras[assunto[0]]):
+                assunto.append(i)
+                break
+        else:
+            assuntos.append([i])
+    partes: list[list[Artigo]] = []
+    atual: list[Artigo] = []
+    for assunto in sorted(assuntos, key=len, reverse=True):
+        if atual and len(atual) + len(assunto) > tamanho_max:
+            partes.append(atual)
+            atual = []
+        atual += [pool[i] for i in assunto]
+    if atual:
+        partes.append(atual)
+    return partes
+
+
+def remover_duplicados(grupos: list[Grupo]) -> list[Grupo]:
+    """Entre lotes diferentes, mantém só o primeiro grupo de cada fato.
+
+    Dois grupos são o mesmo fato se compartilham uma fonte (link) ou se as manchetes ORIGINAIS de
+    suas matérias são muito parecidas (critério conservador; os títulos escritos pela IA não são
+    comparados). A ordem de `grupos` define a preferência.
+    """
+    from coleta import normalizar_link
+
+    mantidos: list[Grupo] = []
+    links_vistos: set[str] = set()
+    palavras_vistas: list[set[str]] = []
+    for g in grupos:
+        links = {normalizar_link(a.link) for a in g.artigos if a.link}
+        palavras = [_palavras(a.titulo) for a in g.artigos if a.titulo]
+        if links & links_vistos:
+            continue
+        if any(_muito_parecidos(p, q) for p in palavras for q in palavras_vistas):
+            continue
+        mantidos.append(g)
+        links_vistos |= links
+        palavras_vistas.extend(palavras)
+    return mantidos
+
+
+LIMIAR_DUPLICADO = 0.6
+
+
+def _muito_parecidos(a: set[str], b: set[str]) -> bool:
+    return len(a & b) >= 3 and len(a & b) / len(a | b) >= LIMIAR_DUPLICADO

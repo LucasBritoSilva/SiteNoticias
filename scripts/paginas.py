@@ -1,15 +1,21 @@
 """Acesso às páginas originais das matérias: URL real, trecho de texto e imagem (og:image).
 
 Respeita o robots.txt: se o site proíbe a coleta (ou responde 401/403), não pegamos nada dele
-e o cartão usa a imagem genérica.
+e o cartão usa a imagem genérica. Nenhum bloqueio, paywall ou limite é contornado: uma página
+que não pode ser lida fica só com os metadados do feed.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import re
+import threading
+import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
+from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
@@ -17,13 +23,13 @@ from urllib.robotparser import RobotFileParser
 import requests
 from bs4 import BeautifulSoup
 
-from coleta import Artigo
+from coleta import Artigo, fonte_nao_jornalistica, normalizar_link
 
 log = logging.getLogger(__name__)
 
 AGENTE = "SiteNoticiasBot"
 USER_AGENT = f"{AGENTE}/1.0"
-TIMEOUT = 15
+TIMEOUT = (5, 15)  # (conexão, leitura)
 MAX_HTML = 2_000_000
 MAX_IMAGEM = 5_000_000
 MAX_TRECHO = 2500
@@ -34,20 +40,160 @@ NAVEGADOR = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 )
+INTERVALO_POR_DOMINIO = 0.5  # segundos entre requisições ao mesmo site
+INTERVALO_GOOGLE = 1.0       # news.google.com é mais sensível (HTTP 429)
+VALIDADE_URLS_HORAS = 72
+MAX_URLS_NO_CACHE = 800
+
+
+# ---------------------------------------------------------------- limite por domínio
+
+class LimitadorPorDominio:
+    """Garante um intervalo mínimo entre requisições ao mesmo domínio (seguro entre threads)."""
+
+    def __init__(self, intervalo: float = INTERVALO_POR_DOMINIO, especiais: dict[str, float] | None = None,
+                 dormir=time.sleep, relogio=time.monotonic):
+        self.intervalo = intervalo
+        self.especiais = {"news.google.com": INTERVALO_GOOGLE} if especiais is None else especiais
+        self.dormir, self.relogio = dormir, relogio
+        self._proximo: dict[str, float] = {}
+        self._trava = threading.Lock()
+
+    def aguardar(self, url: str) -> None:
+        host = urlsplit(url).netloc.lower()
+        if not host:
+            return
+        intervalo = self.especiais.get(host, self.intervalo)
+        with self._trava:
+            agora = self.relogio()
+            inicio = max(agora, self._proximo.get(host, 0.0))
+            self._proximo[host] = inicio + intervalo
+        if inicio > agora:
+            self.dormir(inicio - agora)
+
+
+SEM_LIMITE = LimitadorPorDominio(0.0, {})
+
+
+# ---------------------------------------------------------------- cache de URLs resolvidas
+
+class CacheUrls:
+    """Link do Google Notícias -> URL original. Guarda só URLs (nenhum texto das matérias).
+
+    Persistido em dados/urls_resolvidas.json para evitar repetir a resolução (e os 429 do Google)
+    entre execuções; entradas vencem em 72 h.
+    """
+
+    def __init__(self, caminho: Path | None = None, agora: datetime | None = None):
+        self.caminho, self.agora = caminho, agora
+        self._dados: dict[str, dict] = {}
+        self._trava = threading.Lock()
+        self.acertos = 0
+        if caminho and agora:
+            self._carregar()
+
+    @staticmethod
+    def chave(link: str) -> str:
+        return hashlib.sha1(normalizar_link(link).encode("utf-8")).hexdigest()[:16]
+
+    def _carregar(self) -> None:
+        try:
+            brutos = json.loads(Path(self.caminho).read_text(encoding="utf-8")).get("urls", {})
+        except (OSError, ValueError, AttributeError):
+            return
+        for k, v in brutos.items() if isinstance(brutos, dict) else []:
+            try:
+                idade = self.agora - datetime.fromisoformat(v["em"])
+                url = v["url"]
+            except (KeyError, TypeError, ValueError):
+                continue
+            if isinstance(url, str) and url.startswith(("http://", "https://")) and \
+                    timedelta(0) <= idade <= timedelta(hours=VALIDADE_URLS_HORAS):
+                self._dados[k] = {"url": url, "em": v["em"]}
+
+    def obter(self, link: str) -> str:
+        with self._trava:
+            item = self._dados.get(self.chave(link))
+            if item:
+                self.acertos += 1
+            return item["url"] if item else ""
+
+    def guardar(self, link: str, url: str) -> None:
+        if self.agora and url:
+            with self._trava:
+                self._dados[self.chave(link)] = {"url": url, "em": self.agora.isoformat()}
+
+    def salvar(self) -> None:
+        if not self.caminho:
+            return
+        itens = sorted(self._dados.items(), key=lambda kv: kv[1]["em"], reverse=True)[:MAX_URLS_NO_CACHE]
+        texto = json.dumps({"versao": 1, "urls": dict(itens)}, ensure_ascii=False, indent=1) + "\n"
+        caminho = Path(self.caminho)
+        caminho.parent.mkdir(parents=True, exist_ok=True)
+        tmp = caminho.with_suffix(".tmp")
+        tmp.write_text(texto, encoding="utf-8")
+        tmp.replace(caminho)
 
 
 # ---------------------------------------------------------------- URL original
 
-def resolver_url_google(link: str, sessao: requests.Session | None = None) -> str:
+class GoogleLimitou(RuntimeError):
+    """O Google Notícias respondeu 429: paramos de resolver links nesta execução."""
+
+
+class Resolvedor:
+    """Resolve links do Google Notícias com cache, limite por domínio e parada no primeiro 429."""
+
+    def __init__(self, sessao=None, cache: CacheUrls | None = None, limitador: LimitadorPorDominio | None = None):
+        self.http = sessao or requests
+        self.cache = cache or CacheUrls()
+        self.limitador = limitador or SEM_LIMITE
+        self.bloqueado = False
+        self._trava = threading.Lock()
+
+    def resolver(self, link: str, estatisticas: Counter | None = None) -> str:
+        est = estatisticas if estatisticas is not None else Counter()
+        if "news.google.com" not in urlsplit(link).netloc:
+            return link
+        guardado = self.cache.obter(link)
+        if guardado:
+            est["url_do_cache"] += 1
+            return guardado
+        if self.bloqueado:
+            est["url_nao_resolvida_google_429"] += 1
+            return ""
+        try:
+            url = resolver_url_google(link, self.http, self.limitador)
+        except GoogleLimitou as exc:
+            with self._trava:
+                if not self.bloqueado:
+                    log.warning("Google Notícias respondeu 429 (%s); os links restantes ficam sem "
+                                "resolver nesta execução.", exc)
+                self.bloqueado = True
+            est["url_nao_resolvida_google_429"] += 1
+            return ""
+        if url:
+            self.cache.guardar(link, url)
+            est["url_resolvida"] += 1
+        else:
+            est["url_nao_resolvida"] += 1
+        return url
+
+
+def resolver_url_google(link: str, sessao=None, limitador: LimitadorPorDominio | None = None) -> str:
     """Descobre a URL original de um link news.google.com/rss/articles/....
 
     O Google não devolve um redirecionamento HTTP simples: é preciso ler a página do artigo
-    e perguntar ao endpoint interno `batchexecute`. Em qualquer falha devolve "" (o chamador
-    usa o próprio link do Google como alternativa).
+    e perguntar ao endpoint interno `batchexecute`. Em falha comum devolve "" (o chamador
+    usa o próprio link do Google como alternativa). HTTP 429 levanta GoogleLimitou.
     """
     http = sessao or requests
+    limitador = limitador or SEM_LIMITE
     try:
+        limitador.aguardar(link)
         pagina = http.get(link, headers={"User-Agent": NAVEGADOR}, timeout=TIMEOUT)
+        if pagina.status_code == 429:
+            raise GoogleLimitou("página do artigo")
         pagina.raise_for_status()
         valores = {}
         for chave in ("data-n-a-id", "data-n-a-ts", "data-n-a-sg"):
@@ -66,18 +212,25 @@ def resolver_url_google(link: str, sessao: requests.Session | None = None) -> st
             ]
         )
         corpo = "f.req=" + quote(json.dumps([[["Fbv4je", interno, None, "generic"]]]))
+        limitador.aguardar(BATCHEXECUTE)
         resp = http.post(
             BATCHEXECUTE,
             data=corpo,
             headers={"User-Agent": NAVEGADOR, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
             timeout=TIMEOUT,
         )
+        if resp.status_code == 429:
+            raise GoogleLimitou("batchexecute")
         resp.raise_for_status()
         analisado = json.loads(resp.text.split("\n\n")[1])
         url = json.loads(analisado[0][2])[1]
         if not (isinstance(url, str) and url.startswith(("http://", "https://"))):
             raise ValueError("URL inesperada na resposta")
+        if "news.google.com" in urlsplit(url).netloc:
+            raise ValueError("a resposta aponta de volta para o Google")
         return url
+    except GoogleLimitou:
+        raise
     except Exception as exc:  # noqa: BLE001 - qualquer falha cai na alternativa
         log.warning("Não consegui resolver %s...: %s", link[:70], exc)
         return ""
@@ -88,18 +241,22 @@ def resolver_url_google(link: str, sessao: requests.Session | None = None) -> st
 class Robots:
     """Consulta (com cache por site) se o nosso agente pode acessar uma URL."""
 
-    def __init__(self, sessao: requests.Session | None = None):
+    def __init__(self, sessao=None):
         self.http = sessao or requests
         self._cache: dict[str, RobotFileParser | bool] = {}
+        self._trava = threading.Lock()
 
     def permitido(self, url: str) -> bool:
         partes = urlsplit(url)
         if partes.scheme not in ("http", "https") or not partes.netloc:
             return False
         origem = f"{partes.scheme}://{partes.netloc}"
-        if origem not in self._cache:
-            self._cache[origem] = self._carregar(origem)
-        regra = self._cache[origem]
+        with self._trava:
+            regra = self._cache.get(origem)
+        if regra is None:
+            regra = self._carregar(origem)
+            with self._trava:
+                self._cache[origem] = regra
         return regra if isinstance(regra, bool) else regra.can_fetch(AGENTE, url)
 
     def _carregar(self, origem: str) -> RobotFileParser | bool:
@@ -107,7 +264,7 @@ class Robots:
             resp = self.http.get(origem + "/robots.txt", headers={"User-Agent": USER_AGENT}, timeout=10)
         except requests.RequestException:
             return False  # sem conseguir ler as regras, não arrisca
-        if resp.status_code in (401, 403) or resp.status_code >= 500:
+        if resp.status_code in (401, 403, 429) or resp.status_code >= 500:
             return False
         if resp.status_code >= 400:
             return True  # 404 etc.: o site não publica regras
@@ -123,6 +280,7 @@ class Pagina:
     imagem_url: str = ""
     descricao: str = ""
     trecho: str = ""
+    motivo: str = ""  # por que não há conteúdo (para o log), vazio quando deu certo
 
 
 def _ler_limitado(resp, limite: int) -> bytes:
@@ -157,29 +315,47 @@ def extrair_pagina(html: bytes | str, url_base: str) -> Pagina:
         if sum(len(x) for x in paragrafos) >= MAX_TRECHO:
             break
     trecho = " ".join(paragrafos)[:MAX_TRECHO]
-    return Pagina(imagem_url=imagem, descricao=descricao, trecho=trecho)
+    return Pagina(imagem_url=imagem, descricao=descricao, trecho=trecho,
+                  motivo="" if (trecho or descricao) else "sem conteúdo jornalístico")
 
 
-def obter_pagina(url: str, robots: Robots, sessao: requests.Session | None = None) -> Pagina:
-    """Baixa a matéria (se o robots.txt permitir) e extrai imagem e trecho. Nunca levanta erro."""
+MOTIVOS_HTTP = {
+    202: "HTTP 202 (conteúdo não entregue)", 401: "acesso restrito (HTTP 401)", 402: "paywall (HTTP 402)",
+    403: "acesso proibido (HTTP 403)", 429: "limite do site (HTTP 429)", 451: "indisponível por lei (HTTP 451)",
+}
+
+
+def obter_pagina(url: str, robots: Robots, sessao=None, limitador: LimitadorPorDominio | None = None) -> Pagina:
+    """Baixa a matéria (se o robots.txt permitir) e extrai imagem e trecho. Nunca levanta erro.
+
+    Não repete nem contorna respostas como 202, 401, 403, 429 ou paywall: a matéria fica só com
+    os metadados do feed.
+    """
     http = sessao or requests
+    if fonte_nao_jornalistica("", url):
+        return Pagina(motivo="rede social ou vídeo")
     if not robots.permitido(url):
         log.info("robots.txt não permite coletar %s", url)
-        return Pagina()
+        return Pagina(motivo="bloqueado pelo robots.txt")
     try:
+        (limitador or SEM_LIMITE).aguardar(url)
         resp = http.get(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"}, timeout=TIMEOUT, stream=True)
         if resp.status_code != 200:
-            log.info("Página %s respondeu %s", url, resp.status_code)
-            return Pagina()
+            motivo = MOTIVOS_HTTP.get(resp.status_code, f"HTTP {resp.status_code}")
+            log.info("Página %s: %s", url, motivo)
+            return Pagina(motivo=motivo)
+        tipo = str(getattr(resp, "headers", {}).get("Content-Type", "text/html")).lower()
+        if tipo and "html" not in tipo:
+            return Pagina(motivo=f"não é HTML ({tipo.split(';')[0]})")
         pagina = extrair_pagina(_ler_limitado(resp, MAX_HTML), resp.url or url)
     except Exception as exc:  # noqa: BLE001
         log.info("Falha ao ler %s: %s", url, exc)
-        return Pagina()
+        return Pagina(motivo="erro de rede ou timeout")
     return pagina
 
 
 def baixar_imagem(
-    imagem_url: str, pasta: Path, nome: str, robots: Robots, sessao: requests.Session | None = None
+    imagem_url: str, pasta: Path, nome: str, robots: Robots, sessao=None
 ) -> str | None:
     """Salva a imagem em `pasta` e devolve o nome do arquivo, ou None se não for possível."""
     if not imagem_url or not robots.permitido(imagem_url):
@@ -206,26 +382,52 @@ def baixar_imagem(
 
 # ---------------------------------------------------------------- por grupo
 
-def enriquecer_artigos(artigos: list[Artigo], robots: Robots, sessao: requests.Session | None = None) -> None:
-    """Preenche url, trecho e imagem_url de cada artigo (altera os objetos). Lê em paralelo."""
+def enriquecer_artigos(artigos: list[Artigo], robots: Robots, sessao=None,
+                       resolvedor: Resolvedor | None = None, limitador: LimitadorPorDominio | None = None,
+                       estatisticas: Counter | None = None) -> Counter:
+    """Preenche url, trecho, descricao e imagem_url de cada artigo (altera os objetos).
+
+    Lê em paralelo; a falha de uma matéria não afeta as outras. Devolve contadores para o log.
+    """
+    est = estatisticas if estatisticas is not None else Counter()
+    resolvedor = resolvedor or Resolvedor(sessao)
+    limitador = limitador or SEM_LIMITE
+    trava = threading.Lock()
 
     def um(a: Artigo) -> None:
-        a.url = resolver_url_google(a.link, sessao) or a.link
-        if "news.google.com" in urlsplit(a.url).netloc:
-            return  # não conseguimos chegar à matéria original
-        pagina = obter_pagina(a.url, robots, sessao)
-        texto = pagina.trecho
-        if pagina.descricao and pagina.descricao not in texto:
-            texto = f"{pagina.descricao} {texto}"
-        a.trecho = texto.strip()[:MAX_TRECHO]
-        a.imagem_url = pagina.imagem_url
+        local: Counter = Counter()
+        try:
+            a.url = resolvedor.resolver(a.link, local) or a.link
+            if "news.google.com" in urlsplit(a.url).netloc:
+                local["sem_url_original"] += 1
+                return  # não conseguimos chegar à matéria original: fica com os metadados do feed
+            pagina = obter_pagina(a.url, robots, sessao, limitador)
+            if pagina.motivo and not (pagina.trecho or pagina.descricao):
+                local[f"sem_texto: {pagina.motivo}"] += 1
+            texto = pagina.trecho
+            if pagina.descricao and pagina.descricao not in texto:
+                texto = f"{pagina.descricao} {texto}"
+            a.trecho = texto.strip()[:MAX_TRECHO]
+            if pagina.descricao:
+                a.descricao = pagina.descricao
+            a.imagem_url = pagina.imagem_url
+            if a.trecho:
+                local["texto_extraido"] += 1
+        except Exception as exc:  # noqa: BLE001 - isolamento: uma matéria não derruba as outras
+            log.warning("Erro inesperado ao enriquecer '%s': %s", a.titulo[:60], exc)
+            local["erro_inesperado"] += 1
+            a.url = a.url or a.link  # fica com os metadados do feed
+        finally:
+            with trava:
+                est.update(local)
 
     with ThreadPoolExecutor(max_workers=TRABALHADORES) as pool:
         list(pool.map(um, artigos))
+    return est
 
 
 def imagem_do_grupo(
-    artigos: list[Artigo], pasta: Path, nome: str, robots: Robots, sessao: requests.Session | None = None
+    artigos: list[Artigo], pasta: Path, nome: str, robots: Robots, sessao=None
 ) -> str | None:
     """Tenta a imagem de cada fonte, na ordem; devolve o nome do arquivo salvo ou None."""
     for a in artigos:

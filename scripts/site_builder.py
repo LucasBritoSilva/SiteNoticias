@@ -38,6 +38,11 @@ class Item:
     nicho: str
     resumo: Resumo
     imagem: str | None  # nome do arquivo em img/, ou None para usar a genérica
+    data: datetime | None = None  # quando o resumo foi gerado (None = nesta atualização)
+
+    @property
+    def local(self) -> bool:
+        return self.resumo.origem == "local"
 
 
 # ---------------------------------------------------------------- utilitários
@@ -60,6 +65,17 @@ def url_segura(url: str) -> str:
 
 def data_legivel(quando: datetime) -> str:
     return quando.astimezone(BRASILIA).strftime("%d/%m/%Y às %H:%M") + " (horário de Brasília)"
+
+
+def data_da_fonte(publicado: str) -> str:
+    """Data real de publicação da matéria, se conhecida; vazio caso contrário."""
+    try:
+        quando = datetime.fromisoformat(publicado)
+    except (TypeError, ValueError):
+        return ""
+    if quando.tzinfo is None:
+        quando = quando.replace(tzinfo=timezone.utc)
+    return "publicada em " + quando.astimezone(BRASILIA).strftime("%d/%m/%Y às %H:%M")
 
 
 def _pagina(titulo: str, corpo: str, prefixo: str, descricao: str) -> str:
@@ -88,18 +104,25 @@ def _caminho_imagem(item: Item, prefixo: str) -> str:
 def pagina_index(itens: list[Item], nichos: list[str], atualizado: datetime) -> str:
     cartoes = []
     for it in itens:
+        selo = '\n    <p class="selo">Sem resumo por IA</p>' if it.local else ""
+        botao = "Ver fontes" if it.local else "Ler resumo"
         cartoes.append(
             f"""<article class="cartao">
   <img src="{_caminho_imagem(it, '')}" alt="" loading="lazy" width="640" height="360">
   <div class="cartao-corpo">
     <p class="nicho">{esc(it.nicho)}</p>
-    <h2>{esc(it.resumo.titulo)}</h2>
-    <a class="botao" href="resumos/{esc(it.slug)}.html">Ler resumo</a>
+    <h2>{esc(it.resumo.titulo)}</h2>{selo}
+    <a class="botao" href="resumos/{esc(it.slug)}.html">{botao}</a>
   </div>
 </article>"""
         )
     lista_nichos = ", ".join(esc(n) for n in nichos)
     vazio = "" if itens else '<p class="aviso">Nenhuma notícia disponível no momento.</p>'
+    aviso_local = (
+        "\n  <p>As notícias marcadas com “Sem resumo por IA” foram organizadas automaticamente, sem "
+        "resumo por inteligência artificial: mostram as manchetes e os trechos publicados pelos próprios veículos.</p>"
+        if any(it.local for it in itens) else ""
+    )
     corpo = f"""<header class="topo">
   <h1>{esc(TITULO_SITE)}</h1>
   <p>Atualizado em {esc(data_legivel(atualizado))}</p>
@@ -110,29 +133,59 @@ def pagina_index(itens: list[Item], nichos: list[str], atualizado: datetime) -> 
 </main>
 <footer class="rodape">
   <p>Resumos gerados automaticamente a partir de notícias do Google Notícias. Confira sempre as fontes originais.</p>
-  <p>O site é atualizado todos os dias às {_lista_horarios(HORARIOS_ATUALIZACAO)} (horário de Brasília).</p>
+  <p>O site é atualizado todos os dias às {_lista_horarios(HORARIOS_ATUALIZACAO)} (horário de Brasília).</p>{aviso_local}
 </footer>"""
     return _pagina(TITULO_SITE, corpo, "", f"Notícias dos nichos: {', '.join(nichos)}")
 
 
+def _fonte_li(f: dict) -> str:
+    detalhes = [x for x in (esc(f.get("titulo") or ""), esc(data_da_fonte(f.get("publicado") or ""))) if x]
+    extra = f' <span class="meta">— {" · ".join(detalhes)}</span>' if detalhes else ""
+    return (f'<li><a href="{url_segura(f["url"])}" target="_blank" rel="noopener noreferrer">'
+            f'{esc(f["nome"])}</a>{extra}</li>')
+
+
+def _texto_local(item: Item) -> str:
+    """Modo local: trechos dos próprios veículos, entre aspas e atribuídos; nada gerado por IA."""
+    blocos = ['<p class="aviso-local">Notícia organizada automaticamente, sem resumo por inteligência '
+              "artificial. Abaixo, as manchetes e os trechos publicados pelos próprios veículos.</p>"]
+    for f in item.resumo.fontes:
+        trecho = f.get("trecho") or ""
+        citacao = f"\n  <blockquote>“{esc(trecho)}”</blockquote>" if trecho else ""
+        data = esc(data_da_fonte(f.get("publicado") or ""))
+        blocos.append(
+            f'<div class="trecho">\n  <h2>{esc(f.get("titulo") or item.resumo.titulo)}</h2>\n'
+            f'  <p class="meta">{esc(f["nome"])}{" · " + data if data else ""}</p>{citacao}\n'
+            f'  <p><a href="{url_segura(f["url"])}" target="_blank" rel="noopener noreferrer">'
+            f'Ler a matéria completa em {esc(f["nome"])}</a></p>\n</div>'
+        )
+    return "\n".join(blocos)
+
+
 def pagina_resumo(item: Item, atualizado: datetime) -> str:
-    paragrafos = "\n".join(
-        f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", item.resumo.resumo) if p.strip()
-    )
-    fontes = "\n".join(
-        f'<li><a href="{url_segura(f["url"])}" target="_blank" rel="noopener noreferrer">{esc(f["nome"])}</a></li>'
-        for f in item.resumo.fontes
-    )
+    if item.local:
+        texto = _texto_local(item)
+        data = f"Organizado automaticamente em {data_legivel(atualizado)}"
+        rodape = "Manchetes e trechos reproduzidos das fontes acima, sem resumo por IA. Confira sempre as matérias originais."
+        descricao = item.resumo.titulo
+    else:
+        texto = "\n".join(
+            f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", item.resumo.resumo) if p.strip()
+        )
+        data = f"Resumo gerado em {data_legivel(item.data or atualizado)}"
+        rodape = "Resumo gerado automaticamente a partir das fontes acima. Confira sempre as matérias originais."
+        descricao = item.resumo.resumo[:150]
+    fontes = "\n".join(_fonte_li(f) for f in item.resumo.fontes)
     corpo = f"""<header class="topo topo-interno">
   <a class="voltar" href="../index.html">&larr; Voltar às notícias</a>
 </header>
 <main class="resumo">
   <p class="nicho">{esc(item.nicho)}</p>
   <h1>{esc(item.resumo.titulo)}</h1>
-  <p class="data">{esc(data_legivel(atualizado))}</p>
+  <p class="data">{esc(data)}</p>
   <img src="{_caminho_imagem(item, '../')}" alt="" width="640" height="360">
   <div class="texto">
-{paragrafos}
+{texto}
   </div>
   <section class="fontes">
     <h2>Fontes</h2>
@@ -142,9 +195,9 @@ def pagina_resumo(item: Item, atualizado: datetime) -> str:
   </section>
 </main>
 <footer class="rodape">
-  <p>Resumo gerado automaticamente a partir das fontes acima. Confira sempre as matérias originais.</p>
+  <p>{rodape}</p>
 </footer>"""
-    return _pagina(item.resumo.titulo, corpo, "../", item.resumo.resumo[:150])
+    return _pagina(item.resumo.titulo, corpo, "../", descricao)
 
 
 def gerar_site(itens: list[Item], nichos: list[str], destino: Path, atualizado: datetime) -> None:
@@ -158,15 +211,23 @@ def gerar_site(itens: list[Item], nichos: list[str], destino: Path, atualizado: 
 # ---------------------------------------------------------------- publicação
 
 def verificar_site(staging: Path, docs: Path) -> None:
-    """Confere o site gerado: arquivos existem e os links internos apontam para algo real."""
+    """Confere o site gerado antes de publicar: nada vazio, truncado ou com link quebrado.
+
+    Qualquer problema levanta RuntimeError e docs/ não é tocado.
+    """
     index = staging / "index.html"
     if not index.exists():
         raise RuntimeError("index.html não foi gerado")
     paginas = [index, *sorted((staging / "resumos").glob("*.html"))]
     if len(paginas) < 2:
         raise RuntimeError("Nenhuma página de resumo foi gerada")
+    cartoes = index.read_text(encoding="utf-8").count('class="cartao"')
+    if cartoes != len(paginas) - 1:
+        raise RuntimeError(f"index.html tem {cartoes} cartões, mas há {len(paginas) - 1} páginas de resumo")
     for pagina in paginas:
         texto = pagina.read_text(encoding="utf-8")
+        if len(texto) < 200 or not texto.rstrip().endswith("</html>") or "<h1>" not in texto:
+            raise RuntimeError(f"Página incompleta ou corrompida: {pagina.name}")
         for alvo in re.findall(r'(?:href|src)="([^"#:]+)"', texto):
             if alvo.startswith(("http", "//")):
                 continue
