@@ -103,6 +103,117 @@
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "7e6bd464d690",
+      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Kim Kataguiri apresenta projeto para revogar lei de 1958 sobre pensões de filhas de servidores",
+      "resumo": "O deputado federal Kim Kataguiri (Missão-SP) apresentou na Câmara dos Deputados, em 1 de dezembro de 2026, o Projeto de Lei nº 6.036/2026 com o objetivo de revogar a legislação de 1958 que serve de base para o pagamento de pensões a filhas solteiras de antigos servidores públicos civis da União.\n\nNa justificativa da proposta, o parlamentar mencionou especificamente o recebimento de benefícios por filhas de ministros do Supremo Tribunal Federal (STF). A iniciativa retoma um debate que já passou pelo Tribunal de Contas da União e pelo próprio Supremo sobre a interrupção de pagamentos concedidos sob regras previdenciárias que deixaram de valer para novos beneficiários há mais de trinta anos.\n\nO projeto é composto por dois artigos: o primeiro determina a revogação integral da Lei nº 3.373, de 12 de março de 1958, enquanto o segundo estabelece a entrada em vigor da medida na data de publicação, caso aprovada. O texto não inclui regras de transição nem determina de forma expressa o cancelamento retroativo dos benefícios já concedidos com base na norma.",
+      "fontes": [
+        {
+          "nome": "Portal N10",
+          "url": "https://portaln10.com.br/politica/kim-kataguiri-projeto-pensoes-filhas-servidores-federais-stf-358599/",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0duZkRqTjluNVlDQnZXMVh5Rlp2cU90ekozbWFwaXRkck82Y29NbXVXNWw1NHZKNjF6bUJWb1JWRUc4amNIeXlwMko5ci1NWWhxcnExS0RJMWlLbHNLOXpMZzg3eHFyNC0xcm5GOHJ0eHIwb0tGR3NhLUFRS09teWc4aDMzNFZ1VmpCZGdlZnhLM2RNdjNWTnU5S09adVliWC1GcA?oc=5",
+          "imagem_url": "https://portaln10.com.br/wp-content/uploads/2026/12/n10-kim-165137039-scaled.jpg",
+          "titulo": "Kim Kataguiri apresenta projeto contra pensões de filhas de servidores federais e cita ministros do STF",
+          "publicado": "2026-12-03T23:26:19+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "751257a869c6",
+      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 8.0,
+      "titulo": "Bahia sediará Centro Nacional de Inteligência Artificial para a Indústria com R$ 195 milhões",
+      "resumo": "A Bahia foi escolhida para sediar o novo Centro Nacional de Inteligência Artificial para a Indústria, que contará com um investimento de R$ 195 milhões voltado ao desenvolvimento de soluções tecnológicas e à modernização do setor produtivo. A formalização da iniciativa ocorreu nesta quinta-feira (3), em Salvador, durante uma cerimônia que reuniu o governador Jerônimo Rodrigues, a ministra da Ciência, Tecnologia e Inovação, Luciana Santos, além de representantes do setor empresarial e de instituições de pesquisa.\n\nO novo centro será instalado no Senai Cimatec e disponibilizará infraestrutura computacional, ambientes de experimentação e uma plataforma segura para o processamento e compartilhamento de dados industriais. O projeto tem como foco a formação de profissionais e a aproximação entre empresas e centros de pesquisa científica.\n\nA implantação da unidade faz parte de um montante maior de R$ 616,59 milhões destinados a um conjunto de 24 projetos de pesquisa, desenvolvimento e inovação. Essas iniciativas abrangem diversas áreas estratégicas, como saúde, biotecnologia, transição energética, automação industrial e segurança da informação, visando impulsionar a competitividade das cadeias produtivas no estado e no país.",
+      "fontes": [
+        {
+          "nome": "Panorama da Bahia",
+          "url": "https://panoramadabahia.com.br/bahia-tera-centro-nacional-de-inteligencia-artificial-para-a-industria-com-investimento-de-r-195-milhoes/",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaG9NeDNkNGdlUGlsU1UtaEs4WF9VaEFkSWtmMWdBWmdFcVlZMFMwN2ZUdUVVM0hGNm9QWmJjdWprc1J1Mm4zcVUyY3NJamo5QWJqS1piQ3NjSWQySlc2eXgtUnJNY3VuMHAwSzNsdUxZZDRDaWZRcnRQeUJTVlF4aDFwaWNoLVJWbzV6MkxlaFpVZWU0VVRBWTV4TkZMTmg2TnFBb1JrNEhwUWE2MWthbTdwWktsajVob0FKdWlSYVVYdGNSSlpwY01nYW5TXy1FWXc?oc=5",
+          "imagem_url": "https://panoramadabahia.com.br/wp-content/uploads/2026/12/Jeronimo-Senai-Cimatec-Tecnologia-.jpeg",
+          "titulo": "Bahia terá Centro Nacional de Inteligência Artificial para a Indústria com investimento de R$ 195 milhões",
+          "publicado": "2026-12-04T10:20:00+00:00"
+        },
+        {
+          "nome": "Agência Sertão",
+          "url": "https://agenciasertao.com/2026/12/04/centro-nacional-inteligencia-artificial-industria-senai-cimatec-bahia/",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUZIS1o4UHplOFNCQzIwYTFRR2RrT1ZBTzVzc1B4bGVzMHA3SnZreTVWLVNfajJlXy1BNmpibXVNODM5VEVST3pJNHU3ZU5pakJwX1JmdDR4VlNxSi1SZTktMWR5MjUzbDJFbDFMRlBiSmpfNFRpcUZzOTZsRXdReEhqanBSem82SmpBWFAwM21fdmNSUk9Ga2NQdVREOFhERnZlVE9uU2Z2ZEnSAasBQVVfeXFMTy1GSEtaOFB6ZThTQkMyMGExUUdka09WQU81c3NQeGxlczBwN0p2a3k1Vi1TX2oyZV8tQTZqYm11TTgzOVRFUk96STR1N2VOaWpCcF9SZnQ0eFZTcUotUmU5LTFkeTI1M2wyRWwxTEZQYkpqXzRUaXFGczk2bEV3UXhIampwUnpvNkpqQVhQMDNtX3ZjUlJPRmtjUHVURDhYREZ2ZVRPblNmdmRJ?oc=5",
+          "imagem_url": "https://agenciasertao.com/wp-content/uploads/2026/12/8424-ia-bahia.webp",
+          "titulo": "Bahia terá Centro Nacional de Inteligência Artificial para a Indústria com R$ 195 milhões",
+          "publicado": "2026-12-04T07:55:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "bea09ef8c1a6",
+      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 8.0,
+      "titulo": "Palworld recebe desconto na Steam e anuncia atualização 1.1 para o dia 15 de dezembro",
+      "resumo": "O jogo Palworld teve novidades divulgadas recentemente, chamando a atenção dos jogadores da plataforma Steam. A principal informação é a confirmação de que o título receberá a sua atualização 1.1 no dia 15 de dezembro.\n\nAlém da expectativa em torno do novo pacote de conteúdo que chegará em breve para o jogo, os fãs também podem aproveitar uma vantagem comercial atualmente disponível na plataforma da Valve. O título foi colocado à venda com desconto na Steam.",
+      "fontes": [
+        {
+          "nome": "Critical Hits",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0NjOHBPalZrZHRyaWlQMllCZUJwckFJRUdKR3NtMllweUVLd1N1TF8yclpnX1l1VjY5YlFQSTY0ZWFJSlk5S1ZiTUJfOFlTUWpzU2pfeTRybG5PbW1JaWlmNzJ1MTFVc3YwX3BDNUR4eWpVMzJnS3pjR3lhYXZsM3ZZeG5hS2tYMVhIWkYwUl9wM2Y5TkszZm45SnhIWEp1a08zUlZwWjZrV3p0RmZqLTRB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0NjOHBPalZrZHRyaWlQMllCZUJwckFJRUdKR3NtMllweUVLd1N1TF8yclpnX1l1VjY5YlFQSTY0ZWFJSlk5S1ZiTUJfOFlTUWpzU2pfeTRybG5PbW1JaWlmNzJ1MTFVc3YwX3BDNUR4eWpVMzJnS3pjR3lhYXZsM3ZZeG5hS2tYMVhIWkYwUl9wM2Y5TkszZm45SnhIWEp1a08zUlZwWjZrV3p0RmZqLTRB?oc=5",
+          "imagem_url": "",
+          "titulo": "Palworld marca atualização 1.1 para 15 de dezembro e recebe desconto na Steam",
+          "publicado": "2026-12-04T10:16:15+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "cc26a4a007dc",
+      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 7.0,
+      "titulo": "My Hero Academia: All’s Justice lança personagem Spinner de forma gratuita e anuncia Nezu via DLC",
+      "resumo": "Novidades importantes foram anunciadas para o universo de My Hero Academia: All’s Justice, trazendo adições para o elenco de personagens jogáveis. Os jogadores já podem contar com a chegada de Spinner, que foi disponibilizado de maneira totalmente gratuita.\n\nEm complemento à novidade envolvendo Spinner, a obra também confirmou a chegada de Nezu. O personagem integrará o jogo na condição de conteúdo adicional pago, conhecido como DLC.",
+      "fontes": [
+        {
+          "nome": "jwave.com.br",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFlaM1gtSWRqakFOQi1KQTczRUV6aFB2TWhPWFQ4U1N6bHktU1ZGVkdBLU5WbEZMNE1XQ0NlWWxBX1BEUmhFajE4ZC1nWTFEY3lrWWhFZWJCRm5CYmU4UFI0MHBFZEs4bTM2SUd3U3M1aWVGYUxUZ1N3Zjdwb25XWkdRQVIyRDluU3JaN1BkNTJLbkozcEpLcUdDWFF0bWwtc3pYNnR5eXFpZlhqbGJwTmFRSF9sSEc4TDJ5RHYwYXg5ZFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFlaM1gtSWRqakFOQi1KQTczRUV6aFB2TWhPWFQ4U1N6bHktU1ZGVkdBLU5WbEZMNE1XQ0NlWWxBX1BEUmhFajE4ZC1nWTFEY3lrWWhFZWJCRm5CYmU4UFI0MHBFZEs4bTM2SUd3U3M1aWVGYUxUZ1N3Zjdwb25XWkdRQVIyRDluU3JaN1BkNTJLbkozcEpLcUdDWFF0bWwtc3pYNnR5eXFpZlhqbGJwTmFRSF9sSEc4TDJ5RHYwYXg5ZFk?oc=5",
+          "imagem_url": "",
+          "titulo": "My Hero Academia: All’s Justice | Nezu chega como DLC e Spinner é disponibilizado gratuitamente",
+          "publicado": "2026-12-04T10:45:17+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "b86d18125a16",
+      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
+      "nicho": "Esportes",
+      "relevancia": 8.0,
+      "titulo": "Corinthians admite falha em situação com Yuri Alberto enquanto outro clube brasileiro demonstra interesse",
+      "resumo": "O Corinthians reconheceu publicamente ter cometido uma falha em relação à situação do atacante Yuri Alberto e sinalizou que adotará medidas para resolver o problema. O posicionamento do clube ocorre em meio à repercussão sobre o futuro do atleta no elenco alvinegro.\n\nParalelamente aos problemas internos admitidos pela diretoria corintiana, um grande clube do futebol brasileiro demonstrou interesse na contratação do jogador. A movimentação no mercado de transferências acendeu um sinal de alerta nos bastidores do Parque São Jorge.\n\nA diretoria do Corinthians agora busca contornar a falha admitida para evitar desdobramentos negativos e gerenciar o assédio de rivais nacionais sobre o seu atacante.",
+      "fontes": [
+        {
+          "nome": "1News Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXY1Vm9RLWx4RGVpdmpDb0tDTWJmWWNfUnBLd3hRTm1kb2pucDJHUkN1T19Hd2pla3l4M1U2NUI4X2JsRzM2Vm1mWFVUU2RoOGl4U3lsUDZQNnRWX3k0NGM3UUZWRFdlTDg2bnB0ZUduSGMyVU5UcmI4ZEc3QmV0dUhMSWRpM3BmTExsSWxVdE43R1hsVDhkTi1ub1R6SklWZm4wRUFYLURhLVpsLVRWTkduajFHR0Ewa1l0T3FzUG4tWUxjWnI4N1JncURmSVJIZUhlZ1hvaUU5XzM3enVqZzY5T01wUFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXY1Vm9RLWx4RGVpdmpDb0tDTWJmWWNfUnBLd3hRTm1kb2pucDJHUkN1T19Hd2pla3l4M1U2NUI4X2JsRzM2Vm1mWFVUU2RoOGl4U3lsUDZQNnRWX3k0NGM3UUZWRFdlTDg2bnB0ZUduSGMyVU5UcmI4ZEc3QmV0dUhMSWRpM3BmTExsSWxVdE43R1hsVDhkTi1ub1R6SklWZm4wRUFYLURhLVpsLVRWTkduajFHR0Ewa1l0T3FzUG4tWUxjWnI4N1JncURmSVJIZUhlZ1hvaUU5XzM3enVqZzY5T01wUFk?oc=5",
+          "imagem_url": "",
+          "titulo": "Gigante brasileiro se anima para contratar Yuri Alberto; Corinthians ‘liga alarme’",
+          "publicado": "2026-12-04T10:38:19+00:00"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFJJTmdSNDRHaXNXRTNWdGZaYVJkajZtc1hkeHFBWE5lZkZLOWNRbGRleUwyZGo4MF9YTFB6NERwbkVzRXRwMlFjdDlmUDBQQVllVm1YLUFjZE1NOXc2UUVOYXNvQ25ZT01RSnZwN0JMczk2dEF1Qmx3VFRPUDg4SmpMNkhWUEZidVp6bDRjMk5zVnV1UGF3bk81RDlqSjVnQ0gzYlRnVmxfczJSaEdoY3hJWQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFJJTmdSNDRHaXNXRTNWdGZaYVJkajZtc1hkeHFBWE5lZkZLOWNRbGRleUwyZGo4MF9YTFB6NERwbkVzRXRwMlFjdDlmUDBQQVllVm1YLUFjZE1NOXc2UUVOYXNvQ25ZT01RSnZwN0JMczk2dEF1Qmx3VFRPUDg4SmpMNkhWUEZidVp6bDRjMk5zVnV1UGF3bk81RDlqSjVnQ0gzYlRnVmxfczJSaEdoY3hJWQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Corinthians reconhece 'falha' com Yuri Alberto e diz o que fará a respeito",
+          "publicado": "2026-12-04T10:56:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.6-flash"
     }
   ]
 }
