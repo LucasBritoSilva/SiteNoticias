@@ -96,7 +96,7 @@ def coletar(nichos, agora=None, buscar=None):
     if "feeds_falham" in especiais:
         raise RuntimeError("Nenhum feed RSS pôde ser lido.")
     arts = [Artigo(**a) for a in ARTIGOS]
-    return coleta.ResultadoColeta(arts, [], len(arts), 0, {n: len(arts) for n in nichos})
+    return coleta.ResultadoColeta(arts, [], len(arts), 0, {n.nome: len(arts) for n in nichos})
 
 
 def enriquecer(artigos, *a, **k):

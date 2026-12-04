@@ -22,6 +22,21 @@ RSS_URL = "https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-41
 USER_AGENT = "Mozilla/5.0 (compatible; SiteNoticias/1.0)"
 JANELA_HORAS = 24
 LIMITE_POR_NICHO = 10  # só as mais recentes de cada nicho seguem para a leitura e o Gemini
+LIMITE_MAXIMO_POR_NICHO = 20  # nichos com várias consultas guardam até 3 por consulta, sem passar disto
+# Limites de nichos.json (os mesmos de docs/editar.js).
+MAX_NICHOS = 10
+MAX_CONSULTAS_POR_NICHO = 5
+MAX_CONSULTAS_TOTAL = 30
+MAX_CARACTERES_NOME = 100
+MAX_CARACTERES_CONSULTA = 300
+MAX_CARACTERES_CRITERIOS = 2000
+MAX_TERMOS_EXCLUIR = 20
+MAX_JANELA_DIAS = 7
+# O Google Notícias responde 429 depois de umas 30 buscas seguidas com 1 s de intervalo
+# (teste de 03/12/2026): as consultas são espaçadas e a coleta para se o limite persistir.
+INTERVALO_FEEDS = 2.0
+MAX_429_SEGUIDOS = 3
+PRAZO_COLETA = 240.0  # segundos para todas as consultas; o que faltar é registrado como falha
 TIMEOUT_FEED = (5, 20)  # (conexão, leitura) em segundos
 TENTATIVAS_FEED = 3
 ESPERAS_FEED = (2.0, 6.0)  # antes da 2ª e da 3ª tentativa
@@ -41,6 +56,7 @@ class Artigo:
     fonte_url: str
     publicado: str  # ISO 8601 em UTC
     nicho: str
+    consulta: str = ""  # consulta de nichos.json que trouxe a matéria
     # Preenchidos depois, só para os artigos escolhidos (ver paginas.py):
     url: str = ""  # URL original da matéria (o link do RSS é um redirecionador do Google)
     trecho: str = ""  # descrição/primeiros parágrafos da matéria, usados no resumo
@@ -58,19 +74,121 @@ def id_artigo(a: Artigo) -> str:
 
 # ---------------------------------------------------------------- nichos
 
-def carregar_nichos(caminho: Path) -> list[str]:
-    """Lê nichos.json. Aceita {"nichos": [...]} ou uma lista simples."""
+@dataclass(frozen=True)
+class Nicho:
+    """Um nicho de nichos.json.
+
+    - `nome`: o que aparece no site;
+    - `consultas`: buscas enviadas ao Google Notícias como estão escritas (aceitam OR, aspas e
+      parênteses); o filtro de data é acrescentado aqui;
+    - `criterios`: orientações editoriais para o Gemini selecionar e priorizar (não são termos
+      de busca);
+    - `excluir`: assuntos descartados antes do Gemini (título ou descrição que os contenha);
+    - `janela_dias`: quantos dias para trás buscar (padrão: 24 h);
+    - `legado`: veio como texto simples (formato antigo): o nome é a própria busca, entre aspas.
+    """
+    nome: str
+    consultas: tuple[str, ...]
+    criterios: str = ""
+    excluir: tuple[str, ...] = ()
+    janela_dias: int | None = None
+    legado: bool = False
+
+    @property
+    def horas(self) -> int:
+        return self.janela_dias * 24 if self.janela_dias else JANELA_HORAS
+
+    @property
+    def limite(self) -> int:
+        """Quantas notícias do nicho seguem para a leitura: 3 por consulta, entre 10 e 20."""
+        return min(LIMITE_MAXIMO_POR_NICHO, max(LIMITE_POR_NICHO, 3 * len(self.consultas)))
+
+
+def _texto(valor) -> str:
+    return " ".join(valor.split()) if isinstance(valor, str) else ""
+
+
+def interpretar_nicho(item) -> Nicho:
+    """Converte uma entrada de nichos.json em Nicho; levanta ValueError dizendo o que está errado."""
+    if isinstance(item, str):
+        nome = _texto(item)
+        if not nome:
+            raise ValueError("nicho vazio")
+        if len(nome) > MAX_CARACTERES_NOME:
+            raise ValueError(f"nome com mais de {MAX_CARACTERES_NOME} caracteres")
+        return Nicho(nome, (nome,), legado=True)
+    if not isinstance(item, dict):
+        raise ValueError("cada nicho deve ser um texto ou um objeto com 'nome' e 'consultas'")
+    nome = _texto(item.get("nome"))
+    if not nome or len(nome) > MAX_CARACTERES_NOME:
+        raise ValueError(f"'nome' obrigatório, com até {MAX_CARACTERES_NOME} caracteres")
+    brutas = item.get("consultas")
+    if not isinstance(brutas, list) or not brutas:
+        raise ValueError(f"'{nome}': 'consultas' deve ser uma lista com pelo menos uma busca")
+    consultas: list[str] = []
+    for c in brutas:
+        texto = _texto(c)
+        if not texto or len(texto) > MAX_CARACTERES_CONSULTA:
+            raise ValueError(f"'{nome}': cada consulta deve ter de 1 a {MAX_CARACTERES_CONSULTA} caracteres")
+        if re.search(r"(^|\s)when:\S+", texto, re.I):
+            raise ValueError(f"'{nome}': não use 'when:' na consulta; use 'janela_dias'")
+        if texto.count('"') % 2 or texto.count("(") != texto.count(")"):
+            raise ValueError(f"'{nome}': aspas ou parênteses sem par em: {texto}")
+        if texto not in consultas:
+            consultas.append(texto)
+    if len(consultas) > MAX_CONSULTAS_POR_NICHO:
+        raise ValueError(f"'{nome}': no máximo {MAX_CONSULTAS_POR_NICHO} consultas por nicho")
+    criterios = item.get("criterios", "")
+    if not isinstance(criterios, str) or len(criterios.strip()) > MAX_CARACTERES_CRITERIOS:
+        raise ValueError(f"'{nome}': 'criterios' deve ser um texto de até {MAX_CARACTERES_CRITERIOS} caracteres")
+    excluir = item.get("excluir", [])
+    if not isinstance(excluir, list) or len(excluir) > MAX_TERMOS_EXCLUIR or not all(
+            isinstance(t, str) and 0 < len(t.strip()) <= MAX_CARACTERES_NOME for t in excluir):
+        raise ValueError(f"'{nome}': 'excluir' deve ser uma lista de até {MAX_TERMOS_EXCLUIR} textos curtos")
+    janela = item.get("janela_dias")
+    if janela is not None and (isinstance(janela, bool) or not isinstance(janela, int)
+                               or not 1 <= janela <= MAX_JANELA_DIAS):
+        raise ValueError(f"'{nome}': 'janela_dias' deve ser um número inteiro de 1 a {MAX_JANELA_DIAS}")
+    return Nicho(nome, tuple(consultas), criterios.strip(), tuple(dict.fromkeys(_texto(t) for t in excluir)),
+                 janela)
+
+
+def carregar_nichos(caminho: Path) -> list[Nicho]:
+    """Lê nichos.json: {"nichos": [...]} ou uma lista simples.
+
+    Cada entrada é um objeto {"nome", "consultas", "criterios"?, "excluir"?, "janela_dias"?} ou um
+    texto simples (formato antigo). Entradas inválidas são ignoradas com aviso; só é erro se não
+    sobrar nenhuma.
+    """
     dados = json.loads(Path(caminho).read_text(encoding="utf-8"))
-    termos = dados.get("nichos") if isinstance(dados, dict) else dados
-    if not isinstance(termos, list):
-        raise ValueError("nichos.json deve conter uma lista de termos em 'nichos'.")
-    limpos: list[str] = []
-    for t in termos:
-        if isinstance(t, str) and t.strip() and t.strip() not in limpos:
-            limpos.append(t.strip())
-    if not limpos:
-        raise ValueError("nichos.json não tem nenhum termo válido.")
-    return limpos
+    itens = dados.get("nichos") if isinstance(dados, dict) else dados
+    if not isinstance(itens, list):
+        raise ValueError("nichos.json deve conter uma lista de nichos em 'nichos'.")
+    nichos: list[Nicho] = []
+    total_consultas = 0
+    for posicao, item in enumerate(itens, 1):
+        try:
+            nicho = interpretar_nicho(item)
+        except ValueError as exc:
+            log.warning("nichos.json: nicho %d ignorado (%s).", posicao, exc)
+            continue
+        if any(normalizar_titulo(n.nome) == normalizar_titulo(nicho.nome) for n in nichos):
+            log.warning("nichos.json: nicho '%s' repetido; ficou só o primeiro.", nicho.nome)
+            continue
+        if len(nichos) >= MAX_NICHOS or total_consultas + len(nicho.consultas) > MAX_CONSULTAS_TOTAL:
+            log.warning("nichos.json: nicho '%s' ignorado (limite de %d nichos e %d consultas no total).",
+                        nicho.nome, MAX_NICHOS, MAX_CONSULTAS_TOTAL)
+            continue
+        nichos.append(nicho)
+        total_consultas += len(nicho.consultas)
+    if not nichos:
+        raise ValueError("nichos.json não tem nenhum nicho válido.")
+    return nichos
+
+
+def como_nicho(n) -> Nicho:
+    """Aceita Nicho ou o texto simples do formato antigo."""
+    return n if isinstance(n, Nicho) else interpretar_nicho(n)
 
 
 def consulta(termo: str, horas: int = JANELA_HORAS) -> str:
@@ -86,8 +204,19 @@ def consulta(termo: str, horas: int = JANELA_HORAS) -> str:
     return f'"{frase}" when:{dias}d'
 
 
+def consulta_explicita(texto: str, horas: int = JANELA_HORAS) -> str:
+    """Consulta de nichos.json como foi escrita (OR, aspas e parênteses valem no Google Notícias)
+    mais o filtro de data. Parênteses importam: `A "x" OR "y"` não é o mesmo que `A ("x" OR "y")`."""
+    dias = max(1, -(-horas // 24))
+    return f"{texto} when:{dias}d"
+
+
 def url_do_feed(termo: str, recente: bool = False) -> str:
     return RSS_URL.format(q=quote_plus(consulta(termo) if recente else termo))
+
+
+def url_da_consulta(texto: str, horas: int = JANELA_HORAS) -> str:
+    return RSS_URL.format(q=quote_plus(consulta_explicita(texto, horas)))
 
 
 # ---------------------------------------------------------------- normalização
@@ -147,6 +276,36 @@ def descricao_do_feed(entrada, titulo: str, fonte: str) -> str:
     return texto[:400] if len(resto.strip()) >= 60 else ""
 
 
+# Idioma: o feed já é pedido em pt-BR, mas às vezes traz páginas em inglês (ex.: blogs de
+# empresas). Só é descartada a manchete com 2+ palavras típicas do inglês e nenhuma do português,
+# para não perder títulos como "The Last of Us ganha data de estreia".
+PALAVRAS_INGLES = {
+    "the", "of", "and", "to", "in", "with", "is", "on", "by", "from", "how", "what", "your", "are",
+    "at", "its", "this", "that", "will", "after", "new", "why", "we", "our", "you", "has", "have",
+}
+PALAVRAS_PORTUGUES = {
+    "de", "da", "do", "das", "dos", "em", "no", "na", "nos", "nas", "para", "com", "que", "um", "uma",
+    "ao", "aos", "por", "pelo", "pela", "mais", "como", "sobre", "apos", "e", "o", "os", "sao", "nao",
+    "seu", "sua", "ate", "entre", "contra", "diz", "ser", "tem", "vai", "sem",
+}
+
+
+def provavelmente_ingles(titulo: str) -> bool:
+    palavras = normalizar_titulo(titulo).split()
+    ingles = sum(1 for p in palavras if p in PALAVRAS_INGLES)
+    return ingles >= 2 and not any(p in PALAVRAS_PORTUGUES for p in palavras)
+
+
+def termo_excluido(artigo: Artigo, excluir) -> str:
+    """O primeiro termo de `excluir` presente no título ou na descrição (sem acentos/maiúsculas)."""
+    texto = f" {normalizar_titulo(artigo.titulo)} {normalizar_titulo(artigo.descricao)} "
+    for termo in excluir:
+        chave = normalizar_titulo(termo)
+        if chave and f" {chave} " in texto:
+            return termo
+    return ""
+
+
 # ---------------------------------------------------------------- coleta
 
 def _data_da_entrada(entrada) -> datetime | None:
@@ -157,8 +316,9 @@ def _data_da_entrada(entrada) -> datetime | None:
 
 
 def converter_feed(feed, nicho: str, agora: datetime, horas: int = JANELA_HORAS,
-                   estatisticas: dict | None = None) -> list[Artigo]:
-    """Converte um feed já lido em artigos das últimas `horas` horas."""
+                   estatisticas: dict | None = None, consulta: str = "", excluir=()) -> list[Artigo]:
+    """Converte um feed já lido em artigos das últimas `horas` horas, em português e sem os
+    assuntos de `excluir`."""
     est = estatisticas if estatisticas is not None else {}
     limite = agora - timedelta(hours=horas)
     artigos: list[Artigo] = []
@@ -178,22 +338,34 @@ def converter_feed(feed, nicho: str, agora: datetime, horas: int = JANELA_HORAS,
             est["rede_social_ou_video"] = est.get("rede_social_ou_video", 0) + 1
             continue
         titulo_limpo = limpar_titulo(titulo, fonte)
-        artigos.append(
-            Artigo(
-                titulo=titulo_limpo,
-                link=link,
-                fonte=fonte,
-                fonte_url=origem.get("href", ""),
-                publicado=data.isoformat(),
-                nicho=nicho,
-                descricao=descricao_do_feed(e, titulo_limpo, fonte),
-            )
+        if provavelmente_ingles(titulo_limpo):
+            est["idioma"] = est.get("idioma", 0) + 1
+            continue
+        artigo = Artigo(
+            titulo=titulo_limpo,
+            link=link,
+            fonte=fonte,
+            fonte_url=origem.get("href", ""),
+            publicado=data.isoformat(),
+            nicho=nicho,
+            consulta=consulta,
+            descricao=descricao_do_feed(e, titulo_limpo, fonte),
         )
+        if termo_excluido(artigo, excluir):
+            est["excluido"] = est.get("excluido", 0) + 1
+            continue
+        artigos.append(artigo)
     return artigos
 
 
 class FeedErro(RuntimeError):
-    """O feed não pôde ser lido (rede, HTTP de erro ou XML malformado sem itens)."""
+    """O feed não pôde ser lido (rede, HTTP de erro ou XML malformado sem itens).
+
+    `limitado`: o último erro foi HTTP 429 (o Google pediu para diminuir o ritmo)."""
+
+    def __init__(self, mensagem: str, limitado: bool = False):
+        super().__init__(mensagem)
+        self.limitado = limitado
 
 
 def _espera_retry_after(resp) -> float | None:
@@ -230,7 +402,7 @@ def baixar_feed(url: str, sessao=None, dormir=time.sleep, tentativas: int = TENT
             dormir(espera)
         elif tentativa < tentativas:
             break
-    raise FeedErro(f"falhou após {tentativas} tentativa(s): {ultimo}")
+    raise FeedErro(f"falhou após {tentativas} tentativa(s): {ultimo}", limitado=ultimo == "HTTP 429")
 
 
 def buscar_feed(termo: str, sessao=None, dormir=time.sleep):
@@ -241,6 +413,12 @@ def buscar_feed(termo: str, sessao=None, dormir=time.sleep):
         return feed
     log.info("Busca filtrada de '%s' veio vazia; tentando a busca simples.", termo)
     return baixar_feed(url_do_feed(termo), sessao, dormir)
+
+
+def buscar_consulta(texto: str, horas: int = JANELA_HORAS, sessao=None, dormir=time.sleep):
+    """Busca uma consulta explícita de nichos.json. Sem a busca simples de reserva: sem o filtro de
+    data, uma consulta com OR traria resultados antigos e pouco ligados ao nicho."""
+    return baixar_feed(url_da_consulta(texto, horas), sessao, dormir)
 
 
 def deduplicar(artigos: list[Artigo]) -> list[Artigo]:
@@ -259,16 +437,31 @@ def deduplicar(artigos: list[Artigo]) -> list[Artigo]:
     return unicos
 
 
-def limitar_por_nicho(artigos: list[Artigo], limite: int = LIMITE_POR_NICHO) -> list[Artigo]:
-    """Mantém as `limite` mais recentes de cada nicho; sem data conta como a mais antiga."""
+def limitar_por_nicho(artigos: list[Artigo], limite: int = LIMITE_POR_NICHO,
+                      limites: dict[str, int] | None = None) -> list[Artigo]:
+    """Mantém até `limite` (ou `limites[nicho]`) notícias por nicho.
+
+    Dentro do nicho, as consultas se revezam (a mais recente de cada uma, depois a seguinte...),
+    para uma consulta muito movimentada não ocupar todas as vagas. Sem data conta como a mais antiga.
+    """
     ordenados = sorted(artigos, key=lambda a: (bool(a.publicado), a.publicado), reverse=True)
-    contagem: dict[str, int] = {}
-    mantidos: list[Artigo] = []
+    filas: dict[str, dict[str, list[Artigo]]] = {}
     for a in ordenados:
-        if contagem.get(a.nicho, 0) < limite:
-            contagem[a.nicho] = contagem.get(a.nicho, 0) + 1
-            mantidos.append(a)
-    return mantidos
+        filas.setdefault(a.nicho, {}).setdefault(a.consulta, []).append(a)
+    mantidos: list[Artigo] = []
+    for nicho, por_consulta in filas.items():
+        maximo = (limites or {}).get(nicho, limite)
+        abertas = list(por_consulta.values())  # na ordem da notícia mais recente de cada consulta
+        escolhidos = 0
+        while abertas and escolhidos < maximo:
+            for fila in list(abertas):
+                mantidos.append(fila.pop(0))
+                escolhidos += 1
+                if not fila:
+                    abertas.remove(fila)
+                if escolhidos >= maximo:
+                    break
+    return sorted(mantidos, key=lambda a: (bool(a.publicado), a.publicado), reverse=True)
 
 
 @dataclass
@@ -279,47 +472,93 @@ class ResultadoColeta:
     duplicadas: int = 0
     por_nicho: dict[str, int] = field(default_factory=dict)
     descartes: dict[str, int] = field(default_factory=dict)
+    # Uma linha por consulta: {"nicho", "consulta", "itens", "aproveitadas", "erro"}.
+    consultas: list[dict] = field(default_factory=list)
+
+    @property
+    def consultas_com_falha(self) -> list[dict]:
+        return [c for c in self.consultas if c["erro"]]
 
 
-def coletar_detalhado(nichos: list[str], agora: datetime | None = None, buscar=None) -> ResultadoColeta:
-    """Busca todos os feeds, filtra as últimas 24 h e remove duplicadas.
+def coletar_detalhado(nichos, agora: datetime | None = None, buscar=None, dormir=time.sleep,
+                      relogio=time.monotonic, intervalo: float | None = None) -> ResultadoColeta:
+    """Busca todas as consultas de todos os nichos, filtra a janela de cada nicho e remove duplicadas.
 
-    Um feed com erro é registrado e ignorado (falha isolada por nicho); se TODOS falharem,
-    levanta RuntimeError. `buscar(termo)` devolve o feed já interpretado.
+    `nichos`: lista de Nicho (ou de textos, o formato antigo). Uma consulta com erro é registrada e
+    ignorada; o nicho só conta como falho se TODAS as consultas dele falharem; se todos os nichos
+    falharem, levanta RuntimeError. `buscar(consulta)` devolve o feed já interpretado (testes);
+    sem ele, as buscas vão ao Google Notícias espaçadas de `INTERVALO_FEEDS` segundos, param depois
+    de `MAX_429_SEGUIDOS` respostas 429 seguidas e respeitam o prazo `PRAZO_COLETA`.
     """
     agora = agora or datetime.now(timezone.utc)
+    nichos = [como_nicho(n) for n in nichos]
     if buscar is None:
-        sessao = requests.Session()
-        buscar = lambda termo: buscar_feed(termo, sessao)  # noqa: E731 - reaproveita a conexão
+        sessao = requests.Session()  # reaproveita a conexão
+        espaco = INTERVALO_FEEDS if intervalo is None else intervalo
+
+        def buscar_rede(nicho: Nicho, texto: str):
+            if nicho.legado:
+                return buscar_feed(texto, sessao, dormir)
+            return buscar_consulta(texto, nicho.horas, sessao, dormir)
+    else:
+        espaco = intervalo or 0.0
+        buscar_rede = None
+    inicio = relogio()
+    ultima: float | None = None
+    limitados_seguidos = 0
+    interrompida = ""
     todos: list[Artigo] = []
-    falhas: list[str] = []
     descartes: dict[str, int] = {}
-    for termo in nichos:
-        try:
-            feed = buscar(termo)
-        except Exception as exc:  # noqa: BLE001 - qualquer erro de rede/parse conta como falha do nicho
-            falhas.append(termo)
-            log.warning("Falha ao buscar o feed '%s': %s", termo, exc)
-            continue
-        est: dict[str, int] = {}
-        novos = converter_feed(feed, termo, agora, estatisticas=est)
-        for motivo, n in est.items():
-            descartes[motivo] = descartes.get(motivo, 0) + n
-        log.info("Feed '%s': %d itens no feed, %d nas últimas %dh, descartes: %s",
-                 termo, len(feed.entries), len(novos), JANELA_HORAS, est or "nenhum")
-        todos.extend(novos)
-    if falhas and len(falhas) == len(nichos):
+    linhas: list[dict] = []
+    for nicho in nichos:
+        for texto in nicho.consultas:
+            linha = {"nicho": nicho.nome, "consulta": texto, "itens": 0, "aproveitadas": 0, "erro": ""}
+            linhas.append(linha)
+            if not interrompida and relogio() - inicio > PRAZO_COLETA:
+                interrompida = f"prazo de {PRAZO_COLETA:.0f}s da coleta esgotado"
+            if interrompida:
+                linha["erro"] = f"não buscada ({interrompida})"
+                continue
+            if ultima is not None and espaco > 0:
+                falta = espaco - (relogio() - ultima)
+                if falta > 0:
+                    dormir(falta)
+            ultima = relogio()
+            try:
+                feed = buscar_rede(nicho, texto) if buscar_rede else buscar(texto)
+            except Exception as exc:  # noqa: BLE001 - erro de rede/parse conta só para esta consulta
+                linha["erro"] = str(exc) or type(exc).__name__
+                log.warning("Falha na consulta '%s' (nicho '%s'): %s", texto, nicho.nome, exc)
+                limitados_seguidos = limitados_seguidos + 1 if getattr(exc, "limitado", False) else 0
+                if limitados_seguidos >= MAX_429_SEGUIDOS:
+                    interrompida = f"{MAX_429_SEGUIDOS} respostas HTTP 429 seguidas do Google Notícias"
+                    log.warning("Coleta interrompida: %s. As consultas restantes ficam para a próxima execução.",
+                                interrompida)
+                continue
+            limitados_seguidos = 0
+            est: dict[str, int] = {}
+            novos = converter_feed(feed, nicho.nome, agora, nicho.horas, est, texto, nicho.excluir)
+            for motivo, n in est.items():
+                descartes[motivo] = descartes.get(motivo, 0) + n
+            linha["itens"], linha["aproveitadas"] = len(feed.entries), len(novos)
+            log.info("Consulta '%s' (nicho '%s'): %d itens no feed, %d aproveitados (janela %dh), descartes: %s",
+                     texto, nicho.nome, len(feed.entries), len(novos), nicho.horas, est or "nenhum")
+            todos.extend(novos)
+    falhas = [n.nome for n in nichos if all(l["erro"] for l in linhas if l["nicho"] == n.nome)]
+    if len(falhas) == len(nichos):
         raise RuntimeError("Nenhum feed RSS pôde ser lido.")
     unicos = deduplicar(todos)
     log.info("Total: %d coletadas, %d após remover duplicadas", len(todos), len(unicos))
-    mantidos = limitar_por_nicho(unicos)
-    por_nicho = {termo: sum(1 for a in mantidos if a.nicho == termo) for termo in nichos}
-    for termo, n in por_nicho.items():
-        log.info("Nicho '%s': %d notícias mantidas (limite %d)%s", termo, n, LIMITE_POR_NICHO,
-                 " — FEED COM FALHA" if termo in falhas else "")
-    return ResultadoColeta(mantidos, falhas, len(todos), len(todos) - len(unicos), por_nicho, descartes)
+    mantidos = limitar_por_nicho(unicos, limites={n.nome: n.limite for n in nichos})
+    por_nicho = {n.nome: sum(1 for a in mantidos if a.nicho == n.nome) for n in nichos}
+    for n in nichos:
+        falhas_consulta = sum(1 for l in linhas if l["nicho"] == n.nome and l["erro"])
+        log.info("Nicho '%s': %d notícias mantidas (limite %d)%s", n.nome, por_nicho[n.nome], n.limite,
+                 " — TODAS AS CONSULTAS FALHARAM" if n.nome in falhas
+                 else f" — {falhas_consulta} consulta(s) com falha" if falhas_consulta else "")
+    return ResultadoColeta(mantidos, falhas, len(todos), len(todos) - len(unicos), por_nicho, descartes, linhas)
 
 
-def coletar(nichos: list[str], agora: datetime | None = None, buscar=None) -> list[Artigo]:
+def coletar(nichos, agora: datetime | None = None, buscar=None) -> list[Artigo]:
     """Atalho que devolve só a lista de artigos (ver `coletar_detalhado`)."""
     return coletar_detalhado(nichos, agora, buscar).artigos

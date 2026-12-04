@@ -27,6 +27,15 @@
   .estado.erro { color: #cf222e; }
   @media (prefers-color-scheme: dark) { .estado.ok { color: #56d364; } .estado.erro { color: #ff7b72; } }
   .botao[disabled] { opacity: 0.5; cursor: not-allowed; }
+  .nicho-cartao { margin-top: 18px; padding: 4px 14px 14px; border: 1px solid var(--borda); border-radius: 10px; }
+  .nicho-cartao input, .nicho-cartao textarea { font-weight: 400; margin-top: 6px; }
+  .nicho-cartao textarea { min-height: 90px; }
+  .nicho-cartao .criterios { min-height: 130px; }
+  .nicho-cartao input[type="number"] { width: 8em; }
+  .nicho-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .nicho-topo h2 { margin: 0; font-size: 1.05rem; }
+  .nicho-topo .acoes { margin: 0; gap: 6px; }
+  .nicho-topo .botao { padding: 4px 10px; font-size: 0.85rem; }
 </style>
 </head>
 <body>
@@ -35,7 +44,8 @@
 </header>
 <main class="editor">
   <h1>Editar nichos</h1>
-  <p>Um termo de interesse por linha. A próxima atualização do site (19:17, horário de Brasília)
+  <p>Cada nicho tem um nome (o que aparece no site), as buscas feitas no Google Notícias e, se quiser,
+     critérios editoriais para a IA. A próxima atualização do site (19:17, horário de Brasília)
      já usa a lista nova.</p>
 
   <div class="caixa caixa-aviso">
@@ -53,9 +63,45 @@
     <input id="token" name="token" type="password" placeholder="github_pat_..." spellcheck="false" autocomplete="off" required>
     <p class="dica">Fica salvo neste navegador depois de um envio bem-sucedido.</p>
 
-    <label for="nichos">Nichos (um por linha)</label>
-    <textarea id="nichos" name="nichos" placeholder="inteligência artificial&#10;economia"></textarea>
-    <p class="dica">Até 10 termos. Cada termo vira uma busca no Google Notícias.</p>
+    <div id="nichos"></div>
+    <p class="dica">Até 10 nichos, 5 consultas por nicho e 30 consultas no total.</p>
+    <div class="acoes">
+      <button class="botao botao-sec" type="button" id="adicionar">Adicionar nicho</button>
+    </div>
+
+    <template id="modelo-nicho">
+      <section class="nicho-cartao">
+        <div class="nicho-topo">
+          <h2>Nicho</h2>
+          <div class="acoes">
+            <button class="botao botao-sec" type="button" data-acao="subir" title="Mover para cima">&uarr;</button>
+            <button class="botao botao-sec" type="button" data-acao="descer" title="Mover para baixo">&darr;</button>
+            <button class="botao botao-sec" type="button" data-acao="remover">Remover</button>
+          </div>
+        </div>
+        <label>Nome
+          <input type="text" data-campo="nome" maxlength="100" placeholder="Tecnologia">
+        </label>
+        <label>Consultas no Google Notícias (uma por linha)
+          <textarea data-campo="consultas" spellcheck="false" placeholder="OpenAI OR ChatGPT&#10;&quot;inteligência artificial&quot;"></textarea>
+        </label>
+        <p class="dica">Cada linha é uma busca, enviada como está escrita: use aspas para frases exatas,
+          <code>OR</code> para alternativas e parênteses para agrupar, como em
+          <code>Corinthians ("sub-17" OR "sub-20")</code>. O filtro de data é colocado automaticamente.</p>
+        <label>Critérios editoriais (opcional)
+          <textarea class="criterios" data-campo="criterios" maxlength="2000"
+            placeholder="O que priorizar, o que evitar e como equilibrar os assuntos."></textarea>
+        </label>
+        <p class="dica">Orientam a IA na escolha das notícias; não são termos de busca. Proporções são metas, não cotas.</p>
+        <label>Excluir notícias sobre (um termo por linha, opcional)
+          <textarea data-campo="excluir" placeholder="palpites de apostas"></textarea>
+        </label>
+        <label>Dias de busca (opcional, 1 a 7)
+          <input type="number" data-campo="janela_dias" min="1" max="7" step="1" placeholder="1">
+        </label>
+        <p class="dica">Em branco: últimas 24 horas.</p>
+      </section>
+    </template>
 
     <div class="acoes">
       <button class="botao" type="submit" id="salvar" disabled>Salvar</button>
@@ -94,6 +140,75 @@
     $("recarregar").disabled = sim;
   }
 
+  function campo(cartao, nome) { return cartao.querySelector('[data-campo="' + nome + '"]'); }
+
+  function renumerar() {
+    Array.prototype.forEach.call($("nichos").children, function (c, i) {
+      var nome = campo(c, "nome").value.trim();
+      c.querySelector("h2").textContent = "Nicho " + (i + 1) + (nome ? " — " + nome : "");
+    });
+  }
+
+  function novoCartao(n) {
+    var c = $("modelo-nicho").content.firstElementChild.cloneNode(true);
+    campo(c, "nome").value = n.nome;
+    campo(c, "consultas").value = n.consultas.join("\n");
+    campo(c, "criterios").value = n.criterios;
+    campo(c, "excluir").value = n.excluir.join("\n");
+    campo(c, "janela_dias").value = n.janela_dias == null ? "" : n.janela_dias;
+    campo(c, "nome").addEventListener("input", renumerar);
+    return c;
+  }
+
+  function mostrarLista(lista) {
+    var caixa = $("nichos");
+    caixa.textContent = "";
+    lista.forEach(function (n) { caixa.appendChild(novoCartao(n)); });
+    renumerar();
+  }
+
+  /* Lê os cartões na ordem da tela. */
+  function lerLista() {
+    return Array.prototype.map.call($("nichos").children, function (c) {
+      var dias = campo(c, "janela_dias").value.trim();
+      return {
+        nome: campo(c, "nome").value,
+        consultas: Nichos.analisarLinhas(campo(c, "consultas").value),
+        criterios: campo(c, "criterios").value,
+        excluir: Nichos.analisarLinhas(campo(c, "excluir").value),
+        janela_dias: dias === "" ? null : Number(dias),
+      };
+    });
+  }
+
+  $("nichos").addEventListener("click", function (ev) {
+    var botao = ev.target.closest("[data-acao]");
+    if (!botao) return;
+    var c = botao.closest(".nicho-cartao");
+    var acao = botao.getAttribute("data-acao");
+    if (acao === "remover") {
+      var nome = campo(c, "nome").value.trim() || "este nicho";
+      if (!confirm("Remover " + nome + "? A mudança só vale depois de Salvar.")) return;
+      c.remove();
+    } else if (acao === "subir" && c.previousElementSibling) {
+      c.parentNode.insertBefore(c, c.previousElementSibling);
+    } else if (acao === "descer" && c.nextElementSibling) {
+      c.parentNode.insertBefore(c.nextElementSibling, c);
+    }
+    renumerar();
+  });
+
+  $("adicionar").addEventListener("click", function () {
+    if ($("nichos").children.length >= Nichos.MAX_NICHOS) {
+      mostrar("Use no máximo " + Nichos.MAX_NICHOS + " nichos.", "erro");
+      return;
+    }
+    var c = novoCartao(Nichos.paraNicho({}));
+    $("nichos").appendChild(c);
+    renumerar();
+    campo(c, "nome").focus();
+  });
+
   async function carregar() {
     var repo = $("repo").value.trim();
     if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { mostrar("Informe o repositório no formato dono/nome.", "erro"); return; }
@@ -102,7 +217,7 @@
     try {
       var atual = await Nichos.lerArquivo(fetch.bind(window), repo, $("token").value.trim());
       base = atual.raw;
-      $("nichos").value = atual.lista.join("\n");
+      mostrarLista(atual.lista);
       mostrar("Lista carregada do GitHub.", "ok");
     } catch (e) {
       base = null;
@@ -119,10 +234,10 @@
     ocupado(true);
     mostrar("Salvando...");
     try {
-      var lista = Nichos.analisarLinhas($("nichos").value);
+      var lista = lerLista();
       var r = await Nichos.salvar({ fetch: fetch.bind(window), repo: repo, token: token, lista: lista, baseRaw: base });
       base = r.raw;
-      $("nichos").value = lista.join("\n");
+      mostrarLista(Nichos.extrairLista(r.raw));
       guardado("gravar", token);
       mostrar(r.alterado ? "Nichos salvos. A próxima atualização do site usará a lista nova." : "Nada mudou: a lista já era essa.", "ok");
     } catch (e) {

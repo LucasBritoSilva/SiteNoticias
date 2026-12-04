@@ -1,8 +1,76 @@
 {
   "nichos": [
-    "Movimento Brasil Livre",
-    "Universo Geek",
-    "Futebol Brasileiro",
-    "Mercado de Transferências"
+    {
+      "nome": "Política",
+      "consultas": [
+        "\"Movimento Brasil Livre\" OR MBL OR \"Partido Missão\"",
+        "\"Renan Santos\" OR \"Kim Kataguiri\"",
+        "política brasileira (Congresso OR governo)",
+        "política brasileira (eleições OR reformas OR investigações)"
+      ],
+      "criterios": "Priorizar MBL, Partido Missão, Renan Santos e Kim Kataguiri, incluindo também acontecimentos importantes da política nacional, eleições, campanhas, projetos de lei, reformas políticas e econômicas, investigações, denúncias fundamentadas, entrevistas, pronunciamentos, críticas, controvérsias e decisões do Congresso e do Governo Federal. Aceitar fontes jornalísticas, oficiais e canais dos próprios políticos e movimentos, identificando a origem. Manter imparcialidade e distinguir fatos, declarações, acusações e opiniões.",
+      "excluir": []
+    },
+    {
+      "nome": "Tecnologia",
+      "consultas": [
+        "OpenAI OR ChatGPT OR Codex",
+        "Anthropic OR \"Claude Code\" OR (Claude IA)",
+        "\"GitHub Copilot\" OR (GitHub IA) OR \"agentes de programação\" OR \"agentes de codificação\"",
+        "\"inteligência artificial\" OR \"modelos de IA\""
+      ],
+      "criterios": "Acompanhar inteligência artificial em geral, com destaque para OpenAI, ChatGPT, Codex, Anthropic, Claude, Claude Code e GitHub. Priorizar lançamentos de modelos, agentes de IA, ferramentas de programação, novas funcionalidades, alterações nos limites de uso, atualizações importantes, pesquisas científicas, tutoriais e aplicações práticas. Permitir vazamentos relevantes, identificando informações não confirmadas.",
+      "excluir": []
+    },
+    {
+      "nome": "Entretenimento",
+      "consultas": [
+        "Steam OR \"Epic Games\" OR \"jogos gratuitos\"",
+        "\"jogos de PC\" OR \"jogos indie\" OR games",
+        "anime OR animes OR mangás",
+        "\"One Piece\""
+      ],
+      "criterios": "Manter equilíbrio aproximado entre games e animes ou mangás. Priorizar jogos de PC, Steam, Epic Games, jogos gratuitos, promoções relevantes, jogos independentes, anúncios de jogos e notícias da indústria. Considerar RPG, estratégia, ação e aventura, sobrevivência, soulslike, multiplayer competitivo, futebol, FPS, simulação e mundo aberto. Em animes e mangás, destacar One Piece, novos capítulos, anúncios de temporadas, recomendações, autores, estúdios e cultura geek. Considerar shonen, seinen, isekai, ação, mistério e suspense. Permitir spoilers com aviso explícito antes da revelação, sem spoilers nos títulos.",
+      "excluir": []
+    },
+    {
+      "nome": "Esportes",
+      "consultas": [
+        "Corinthians",
+        "Corinthians (\"sub-17\" OR \"sub-20\" OR base)",
+        "\"mercado da bola\" OR \"mercado de transferências\"",
+        "Brasileirão OR Libertadores OR Paulistão OR \"Champions League\" OR \"Seleção Brasileira\" OR \"Copa do Brasil\" OR \"Sul-Americana\" OR \"Mundial de Clubes\" OR \"Copa do Mundo\""
+      ],
+      "criterios": "Priorizar o Corinthians, buscando aproximadamente 50% da cobertura esportiva, sem cotas rígidas. Acompanhar o profissional masculino, Sub-17 e Sub-20, contratações, negociações, táticas, desempenho, finanças, dívidas, diretoria, bastidores e próximos confrontos. Para outros clubes, priorizar contratações e acontecimentos importantes. Acompanhar Seleção Brasileira e as principais competições nacionais e internacionais. Aceitar rumores de transferências somente de fontes confiáveis. Descartar apostas, palpites, provocações entre torcidas, pré-jogos repetitivos, especulações sem fontes, polêmicas de arbitragem e notícias sobre a vida pessoal dos jogadores.",
+      "excluir": [
+        "palpites de apostas",
+        "odds de apostas",
+        "cupom de aposta",
+        "bônus de apostas"
+      ]
+    },
+    {
+      "nome": "Concursos públicos",
+      "consultas": [
+        "concurso \"Campo Grande\" (TI OR informática OR tecnologia)",
+        "concurso \"tecnologia da informação\"",
+        "concurso (\"analista de sistemas\" OR \"analista de TI\")",
+        "concurso (\"técnico de informática\" OR \"técnico de TI\" OR \"ciência de dados\" OR \"segurança da informação\")"
+      ],
+      "criterios": "Selecionar exclusivamente concursos de TI, incluindo desenvolvimento de software, análise de sistemas, infraestrutura, redes, segurança da informação, suporte técnico, bancos de dados e ciência de dados. Aceitar níveis médio, técnico e superior em TI. Incluir somente oportunidades com lotação em Campo Grande, MS, ou concursos nacionais que contemplem a cidade. Quando as localidades ainda não estiverem definidas, aceitar concursos com possibilidade fundamentada de vagas em Campo Grande, indicando a incerteza. Excluir concursos exclusivos de outras cidades. Não confundir local de prova com local de lotação. Priorizar previsões fundamentadas, publicação de editais e abertura de inscrições.",
+      "excluir": [],
+      "janela_dias": 3
+    },
+    {
+      "nome": "Notícias regionais",
+      "consultas": [
+        "\"Campo Grande\" \"Mato Grosso do Sul\"",
+        "Ivinhema",
+        "\"Mato Grosso do Sul\"",
+        "(\"Campo Grande\" OR \"Mato Grosso do Sul\") (hackathon OR meetup OR \"evento de tecnologia\" OR \"inteligência artificial\" OR startup OR programadores OR inovação)"
+      ],
+      "criterios": "Priorizar Campo Grande, seguido de Ivinhema e demais municípios de Mato Grosso do Sul. Acompanhar decisões políticas estaduais e municipais relevantes, eventos culturais, alertas meteorológicos, eventos climáticos extremos, acidentes e crimes de grande repercussão. Acompanhar eventos de TI em todo o estado, incluindo hackathons, meetups de programação, eventos de inteligência artificial, palestras, workshops, congressos, feiras de inovação, cursos gratuitos de TI, eventos universitários e competições de programação. Informar data, localização e forma de participação quando disponíveis.",
+      "excluir": []
+    }
   ]
 }

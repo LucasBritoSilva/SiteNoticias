@@ -107,6 +107,8 @@ def amb(tmp_path, monkeypatch):
         (tmp_path / "nichos.json").write_text(json.dumps({"nichos": estado.nichos}), encoding="utf-8")
 
     def coletar(nichos, agora=None, buscar=None):
+        estado.nichos_recebidos = nichos
+        nichos = [getattr(n, "nome", n) for n in nichos]
         if estado.falhas and set(estado.falhas) >= set(nichos):
             raise RuntimeError("Nenhum feed RSS pôde ser lido.")
         arts = [copy.deepcopy(a) for a in estado.artigos if a.nicho not in estado.falhas]

@@ -34,7 +34,9 @@ def test_url_do_feed_codifica_termo():
 def test_carregar_nichos(tmp_path):
     p = tmp_path / "n.json"
     p.write_text(json.dumps({"nichos": [" ia ", "ia", "", "economia"]}), encoding="utf-8")
-    assert coleta.carregar_nichos(p) == ["ia", "economia"]
+    nichos = coleta.carregar_nichos(p)
+    assert [n.nome for n in nichos] == ["ia", "economia"]
+    assert all(n.legado and n.consultas == (n.nome,) for n in nichos)  # formato antigo continua valendo
     p.write_text("[]", encoding="utf-8")
     with pytest.raises(ValueError):
         coleta.carregar_nichos(p)

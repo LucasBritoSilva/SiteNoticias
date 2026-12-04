@@ -120,8 +120,10 @@ def test_estrutura_invalida_em_todos_os_modelos_levanta_erro():
 def test_validar_resposta_converte_ids_em_indices():
     assert validar_resposta({"grupos": [{"ids": ["b", "a"], "titulo": "Título longo o bastante",
                                          "resumo": "x" * 80}]}, ["a", "b"], 60)[0]["ids"] == [1, 0]
+    assert validar_resposta({"grupos": []}, ["a"], 60) == []     # a IA não achou nada relevante
     with pytest.raises(RespostaInvalida):
-        validar_resposta({"grupos": []}, ["a"], 60)
+        validar_resposta({"grupos": [{"ids": ["z"], "titulo": "Título longo o bastante", "resumo": "x" * 80}]},
+                         ["a"], 60)
 
 
 def test_aceita_cerca_markdown_e_limpa_espacos():

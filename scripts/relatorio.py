@@ -42,6 +42,8 @@ class Metricas:
     lotes_ia: int = 0
     lotes_locais: int = 0
     lotes_falhas: list[str] = field(default_factory=list)
+    lotes_sem_relevantes: list[str] = field(default_factory=list)  # a IA não achou nada relevante
+    consultas: list[dict] = field(default_factory=list)  # coleta.ResultadoColeta.consultas
     publicados_ia: int = 0
     publicados_local: int = 0
     gemini: dict = field(default_factory=dict)  # OrquestradorModelos.relatorio()
@@ -65,12 +67,15 @@ class Metricas:
             f"Duração: {(fim - self.inicio).total_seconds():.0f}s",
             f"Nichos: {len(self.nichos)} ({', '.join(self.nichos)})"
             + (f" | feeds com falha: {', '.join(self.nichos_com_falha)}" if self.nichos_com_falha else ""),
+            f"Consultas: {len(self.consultas)}"
+            + (f" | com falha: {sum(1 for c in self.consultas if c['erro'])}" if any(c["erro"] for c in self.consultas) else ""),
             f"Notícias: {self.coletadas} coletadas, {self.duplicadas} duplicadas, {self.mantidas} mantidas"
             + (f" | descartes: {dict(self.descartes)}" if self.descartes else ""),
             f"Matérias (URL/texto): {dict(self.paginas) or 'nenhuma lida'}",
             f"Cache: {self.reaproveitados_cache} resumo(s) reaproveitado(s)",
             f"Lotes: {self.lotes_total} | com IA: {self.lotes_ia} | modo local: {self.lotes_locais}"
-            + (f" | falhas: {'; '.join(self.lotes_falhas)}" if self.lotes_falhas else ""),
+            + (f" | falhas: {'; '.join(self.lotes_falhas)}" if self.lotes_falhas else "")
+            + (f" | sem notícia relevante: {', '.join(self.lotes_sem_relevantes)}" if self.lotes_sem_relevantes else ""),
             f"Gemini: {g.get('chamadas', 0)} chamada(s), {g.get('tokens', 0)} tokens, "
             f"{g.get('fallbacks', 0)} fallback(s), esperas {g.get('esperas', [])}"
             + (f" | sem IA: {self.gemini_motivo_sem_ia}" if self.gemini_motivo_sem_ia else ""),
@@ -81,6 +86,11 @@ class Metricas:
                 f"{m['retentativas']} retentativa(s), {m['segundos']:.1f}s, {m['tokens']} tokens, "
                 f"códigos {m['codigos'] or {}}" + (f", circuito aberto: {m['circuito_aberto']}" if m['circuito_aberto'] else "")
             )
+        posicao = 4  # logo abaixo da linha "Consultas"
+        for c in self.consultas:
+            linhas.insert(posicao, f"  - [{c['nicho']}] {c['consulta']}: " + (
+                f"FALHA ({c['erro']})" if c["erro"] else f"{c['itens']} no feed, {c['aproveitadas']} aproveitadas"))
+            posicao += 1
         linhas.append(f"Publicadas: {self.publicados} (IA: {self.publicados_ia}, modo local: {self.publicados_local})")
         return linhas
 

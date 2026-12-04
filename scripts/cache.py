@@ -131,7 +131,8 @@ def salvar(caminho: Path, entradas: list[Entrada], agora: datetime) -> None:
 
 
 def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int,
-             nichos_sem_feed: list[str] | None = None) -> tuple[list[Entrada], list[Artigo]]:
+             nichos_sem_feed: list[str] | None = None, nichos: list[str] | None = None
+             ) -> tuple[list[Entrada], list[Artigo]]:
     """Decide o que reaproveitar e o que ainda precisa ir ao Gemini.
 
     Devolve (reaproveitadas, novos_artigos):
@@ -143,7 +144,13 @@ def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int,
 
     Cada nicho que tem notícia nova mas nenhuma entrada reaproveitável fica com uma vaga livre,
     para que a chamada ao Gemini possa cobri-lo (pelo menos uma notícia de cada nicho).
+
+    Com `nichos` (os de nichos.json), entradas de nichos removidos ou renomeados são ignoradas e
+    suas matérias podem ser resumidas de novo no nicho atual.
     """
+    if nichos is not None:
+        atuais = {chave_nicho(n) for n in nichos}
+        entradas = [e for e in entradas if chave_nicho(e.nicho) in atuais]
     no_feed = {normalizar_link(a.link) for a in artigos}
     ja_resumidos = set().union(*(e.links() for e in entradas)) if entradas else set()
     sem_feed = {chave_nicho(n) for n in nichos_sem_feed or []}

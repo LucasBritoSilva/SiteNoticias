@@ -69,13 +69,16 @@ def processar_lotes(lotes: list[resumos.Lote], resumidor, met: Metricas) -> tupl
         grupos: list[Grupo] = []
         if resumidor is not None and resumidor.disponivel():
             try:
-                grupos = resumidor.resumir_lote(validos, lote.nicho, lote.vagas)
+                grupos = resumidor.resumir_lote(validos, lote.nicho, lote.vagas, lote.criterios, lote.excluir)
             except (GeminiErro, RespostaInvalida) as exc:
                 met.lotes_falhas.append(f"{lote.nicho}: {tipo_do_erro(exc)}")
                 log.warning("Lote '%s' sem IA (%s: %s). Este lote usa o modo local.", lote.nicho, tipo_do_erro(exc), exc)
             else:
                 if not grupos:
-                    met.lotes_falhas.append(f"{lote.nicho}: nenhum grupo aproveitável")
+                    # A IA leu o lote e, pelos critérios do nicho, nada é relevante: o modo local
+                    # publicaria justamente o que ela descartou.
+                    met.lotes_sem_relevantes.append(lote.nicho)
+                    continue
         if grupos:
             met.lotes_ia += 1
             novos_ia += grupos
@@ -109,17 +112,20 @@ def executar(raiz: Path, resumidor, sessao=None, agora: datetime | None = None,
 
 
 def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_cache, arquivo_urls) -> Metricas:
-    nichos = coleta.carregar_nichos(raiz / "nichos.json")
+    config_nichos = coleta.carregar_nichos(raiz / "nichos.json")
+    nichos = [n.nome for n in config_nichos]
     met.nichos = nichos
-    resultado = coleta.coletar_detalhado(nichos, agora)  # levanta erro só se TODOS os feeds falharem
+    resultado = coleta.coletar_detalhado(config_nichos, agora)  # levanta erro só se TODOS os feeds falharem
     artigos = resultado.artigos
     met.nichos_com_falha = list(resultado.nichos_com_falha)
+    met.consultas = list(resultado.consultas)
     met.coletadas, met.duplicadas, met.mantidas = resultado.coletadas, resultado.duplicadas, len(artigos)
     met.descartes.update(resultado.descartes)
 
     # 1) Resumos da IA das últimas 24 h não vão de novo ao Gemini.
     entradas = cache.carregar(arquivo_cache, agora)
-    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.TOTAL_GRUPOS, met.nichos_com_falha)
+    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.TOTAL_GRUPOS, met.nichos_com_falha,
+                                                   nichos)
     met.reaproveitados_cache = len(reaproveitadas)
     if not artigos and not reaproveitadas:
         met.encerrar(Estado.SEM_NOVIDADES, "nenhuma notícia nas últimas 24 h; o site anterior foi mantido")
@@ -138,6 +144,10 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
         cobertos = {resumos.chave_nicho(g.nicho) for g in grupos_cache}
         vagas = resumos.distribuir_vagas(novos_artigos, nichos, faltam, cobertos)
         lotes = resumos.montar_lotes(novos_artigos, vagas, cfg.lote_max_noticias)
+        por_nome = {resumos.chave_nicho(n.nome): n for n in config_nichos}
+        for lote in lotes:
+            if (n := por_nome.get(resumos.chave_nicho(lote.nicho))) is not None:
+                lote.criterios, lote.excluir = n.criterios, n.excluir
         log.info("Lotes: %s", "; ".join(f"'{l.nicho}': {len(l.artigos)} notícias, {l.vagas} vaga(s)" for l in lotes))
         paginas.enriquecer_artigos([a for l in lotes for a in l.artigos], robots, sessao, resolvedor,
                                    limitador, met.paginas)
@@ -146,6 +156,10 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     # 3) Escolha final: sem fatos repetidos entre lotes e com pelo menos um grupo de cada nicho.
     unicos = resumos.remover_duplicados(_ordenar(grupos_cache) + _ordenar(novos_ia) + _ordenar(locais))
     grupos = _ordenar(resumos.escolher_com_cobertura(unicos, resumos.TOTAL_GRUPOS, lambda g: g.nicho, nichos))
+    if not grupos and met.lotes_sem_relevantes and not met.lotes_falhas:
+        met.encerrar(Estado.SEM_NOVIDADES, "a IA não achou notícias relevantes pelos critérios dos nichos; "
+                                           "o site anterior foi mantido")
+        return met
     if not grupos:
         raise RuntimeError("Nenhuma notícia utilizável para publicar.")
 

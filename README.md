@@ -8,7 +8,7 @@ A proposta é reunir notícias recentes em um único ambiente, facilitando o ace
 
 O projeto possui um processo automatizado de atualização das notícias:
 
-1. **Coleta de notícias:** o sistema busca no Google Notícias as notícias das últimas 24 horas de cada tema definido.
+1. **Coleta de notícias:** o sistema faz as buscas de cada tema no Google Notícias e fica com as notícias das últimas 24 horas (ou da janela definida para o tema).
 2. **Processamento com IA:** a inteligência artificial **Google Gemini** analisa as notícias de cada tema em lotes pequenos.
 3. **Organização do conteúdo:** notícias relacionadas ao mesmo acontecimento são agrupadas, evitando conteúdos repetidos.
 4. **Geração de resumos:** a IA produz resumos das notícias com base nas fontes encontradas.
@@ -50,12 +50,13 @@ atualização em andamento, a manual espera na fila.
 ## Arquitetura da atualização
 
 ```text
-nichos.json -> Google Notícias (RSS, frase exata + últimas 24 h; falha isolada por nicho)
-            -> remoção de duplicadas e de vídeos/redes sociais
+nichos.json -> Google Notícias (RSS, várias consultas por nicho, espaçadas; falha isolada por consulta)
+            -> filtros: janela do nicho, termos excluídos, só português, sem vídeos/redes sociais
+            -> remoção de duplicadas; até 3 notícias por consulta (rodízio entre as consultas)
             -> cache de resumos (24 h): o que já foi resumido não volta ao Gemini
             -> lotes por nicho (até 6 notícias cada)
             -> leitura das matérias (URL original, trecho, imagem; respeita robots.txt)
-            -> para cada lote:
+            -> para cada lote (com os critérios editoriais do nicho):
                  Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
                    └── continua falhando ──> próximo modelo da lista
                          └── todos falharam ──> modo local (sem IA) só para aquele lote
@@ -75,6 +76,47 @@ nichos.json -> Google Notícias (RSS, frase exata + últimas 24 h; falha isolada
 | `scripts/site_builder.py` | Páginas HTML, validação e publicação segura em `docs/` |
 | `scripts/relatorio.py` | Estados da execução, métricas, resumo no log e no Job Summary |
 | `scripts/configuracao.py` | Configuração por variáveis de ambiente |
+
+### Nichos (`nichos.json`)
+
+Cada nicho separa o que aparece no site (`nome`) das buscas feitas no Google Notícias (`consultas`).
+Dá para editar pelo arquivo ou pela página `editar.html` do site.
+
+```json
+{
+  "nichos": [
+    {
+      "nome": "Esportes",
+      "consultas": ["Corinthians", "Corinthians (\"sub-17\" OR \"sub-20\" OR base)"],
+      "criterios": "Priorizar o Corinthians, buscando aproximadamente 50% da cobertura...",
+      "excluir": ["palpites de apostas"],
+      "janela_dias": 1
+    }
+  ]
+}
+```
+
+| Campo | Obrigatório | O que faz |
+|---|---|---|
+| `nome` | sim | Nome do nicho no site (até 100 caracteres, sem repetir). |
+| `consultas` | sim | Buscas enviadas ao Google Notícias como estão escritas: aspas para frase exata, `OR` para alternativas e parênteses para agrupar (`A ("x" OR "y")` não é o mesmo que `A "x" OR "y"`). O filtro de data (`when:`) é colocado automaticamente; não o escreva. |
+| `criterios` | não | Orientações editoriais para o Gemini selecionar, filtrar e priorizar. **Não** são termos de busca. Proporções citadas são metas flexíveis, não cotas. |
+| `excluir` | não | Assuntos descartados antes do Gemini: a notícia sai se o título ou a descrição contiver o termo (sem diferenciar maiúsculas e acentos). |
+| `janela_dias` | não | Quantos dias para trás buscar (1 a 7). Sem o campo: últimas 24 horas. |
+
+Limites: 10 nichos, 5 consultas por nicho e 30 consultas no total (as buscas são espaçadas de
+2 s; o Google Notícias passa a recusar com HTTP 429 depois de umas 30 buscas seguidas). Uma entrada
+inválida é ignorada com aviso no log; as outras continuam valendo.
+
+- Cada nicho guarda até 3 notícias por consulta (entre 10 e 20 no total), em rodízio entre as
+  consultas, para uma busca muito movimentada não ocupar todas as vagas.
+- Manchetes em inglês são descartadas (o feed já é pedido em português do Brasil).
+- Se o Gemini concluir, pelos critérios, que nada de um lote é relevante, o lote fica sem notícia
+  (não vai para o modo local, que publicaria justamente o que a IA descartou).
+- Uma consulta com erro não derruba o nicho; o nicho só conta como falho se todas as consultas
+  falharem. A coleta para depois de 3 respostas 429 seguidas ou de 4 minutos.
+- O formato antigo (lista de textos, ex.: `"nichos": ["Economia"]`) continua aceito: o texto é o
+  nome e a busca é a frase exata. Ao salvar pela página, ele é gravado no formato novo.
 
 ### Modelos do Gemini e fallback
 
@@ -127,7 +169,7 @@ de resumos: na próxima execução com o Gemini disponível, essas notícias pod
 | `SUCESSO_COMPLETO` | Tudo publicado com resumos da IA | 0 |
 | `SUCESSO_PARCIAL` | Parte dos lotes em modo local, ou feed de algum nicho com falha | 0 (com aviso) |
 | `MODO_CONTINGENCIA` | Publicado sem nenhum resumo da IA | 0 (com aviso) |
-| `SEM_NOVIDADES` | Nenhuma notícia nas últimas 24 h; o site anterior foi mantido | 0 |
+| `SEM_NOVIDADES` | Nenhuma notícia nova (ou a IA não achou nada relevante pelos critérios); o site anterior foi mantido | 0 |
 | `FALHA_CRITICA` | Sem dados confiáveis (ex.: todos os feeds falharam); nada publicado | 1 |
 
 O resumo de cada execução aparece no fim do log e no **Job Summary** da execução no GitHub Actions:
@@ -141,7 +183,7 @@ retentativas, fallbacks, tokens e notícias publicadas. Chaves e tokens nunca s�
 - A troca de `docs/` desfaz a operação se algo falhar no meio.
 - Em falha crítica ou tempo esgotado, o workflow devolve `docs/` e `dados/` ao último commit e não
   envia nada; o site anterior continua no ar.
-- Se o feed de um nicho falhar, os resumos da IA desse nicho com menos de 24 horas são mantidos,
+- Se todas as consultas de um nicho falharem, os resumos da IA desse nicho com menos de 24 horas são mantidos,
   com a data em que foram gerados.
 
 ### Configuração (opcional)

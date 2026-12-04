@@ -43,13 +43,15 @@ class Resumidor(Protocol):
     """Contrato entre o pipeline e o provedor de texto.
 
     `resumir_lote` recebe as notícias de UM lote (um nicho) e devolve até `quantidade` grupos já
-    resumidos, seguindo as regras de `montar_grupos`. Em falha, levanta exceção: o pipeline
-    trata o lote sozinho (modo local) sem afetar os outros.
+    resumidos, seguindo as regras de `montar_grupos`, orientados pelos `criterios` e `excluir` do
+    nicho. Lista vazia: nada do lote é relevante para o nicho. Em falha, levanta exceção: o
+    pipeline trata o lote sozinho (modo local) sem afetar os outros.
     """
 
     def disponivel(self) -> bool: ...
 
-    def resumir_lote(self, artigos: list[Artigo], nicho: str, quantidade: int) -> list[Grupo]: ...
+    def resumir_lote(self, artigos: list[Artigo], nicho: str, quantidade: int, criterios: str = "",
+                     excluir=()) -> list[Grupo]: ...
 
 
 def chave_nicho(nicho: str) -> str:
@@ -90,7 +92,7 @@ def selecionar_pool(artigos: list[Artigo], tamanho: int = TAMANHO_POOL) -> list[
     """Escolhe quais matérias terão o texto lido e enviado ao Gemini.
 
     Ler o texto de todas seria lento, então priorizamos as que têm títulos parecidos com os de
-    outros veículos (provável mesmo fato, ou seja, bons grupos), alternando entre os nichos e
+    outros veículos (provável mesmo fato, ou seja, bons grupos), alternando entre os nichos e as consultas e
     limitando a poucas matérias por assunto. Não decide nada sobre os grupos: o Gemini continua
     sendo quem agrupa.
     """
@@ -100,10 +102,10 @@ def selecionar_pool(artigos: list[Artigo], tamanho: int = TAMANHO_POOL) -> list[
             if j != i and b.fonte != a.fonte and _parecidos(palavras[i], palavras[j]))
         for i, a in enumerate(artigos)
     ]
-    por_nicho: dict[str, list[int]] = {}
+    por_fila: dict[tuple[str, str], list[int]] = {}  # uma fila por nicho e consulta, em rodízio
     for i in sorted(range(len(artigos)), key=lambda i: artigos[i].publicado, reverse=True):
-        por_nicho.setdefault(artigos[i].nicho, []).append(i)
-    filas = [sorted(f, key=lambda i: -pontos[i]) for f in por_nicho.values()]  # estável: recentes primeiro
+        por_fila.setdefault((artigos[i].nicho, artigos[i].consulta), []).append(i)
+    filas = [sorted(f, key=lambda i: -pontos[i]) for f in por_fila.values()]  # estável: recentes primeiro
 
     escolhidos: list[int] = []
     while filas and len(escolhidos) < tamanho:
@@ -186,6 +188,8 @@ class Lote:
     nicho: str
     vagas: int
     artigos: list[Artigo] = field(default_factory=list)
+    criterios: str = ""  # de nichos.json; só orientam o Gemini
+    excluir: tuple[str, ...] = ()
 
 
 def distribuir_vagas(artigos: list[Artigo], nichos: list[str], total: int, ja_cobertos: set[str] | None = None

@@ -166,7 +166,7 @@ def test_22_falha_critica_preserva_docs_e_dados(amb):
 
 
 def test_24_cache_suspeito_impede_a_publicacao_sem_tocar_em_docs(amb, monkeypatch):
-    r, _, _, _ = resumidor_falso(lambda m, n: json.dumps({"grupos": []}))
+    r, _, _, _ = resumidor_falso(lambda m, n: "isto não é json")   # lotes vão ao modo local
     def salvar_falha(*a, **k):
         raise ValueError("O cache contém algo que parece uma chave/token; não será gravado.")
     monkeypatch.setattr(main.cache, "salvar", salvar_falha)
