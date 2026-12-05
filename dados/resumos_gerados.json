@@ -2,109 +2,6 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "509a0307f596",
-      "gerado_em": "2026-12-03T23:31:09.631081+00:00",
-      "nicho": "Movimento Brasil Livre",
-      "relevancia": 8.0,
-      "titulo": "Partido Missão, ligado ao MBL, inicia articulações e organização regional em São Paulo",
-      "resumo": "A recém-criada legenda Missão, vinculada ao Movimento Brasil Livre (MBL) e oficializada pelo Tribunal Superior Eleitoral em novembro, começou a se estruturar em São José do Rio Preto e região. O partido posiciona-se como uma opção de direita, mas não bolsonarista, atraindo atençção de figuras políticas locais.\n\nSegundo o presidente estadual da sigla, Oliver Delgado, o partido filiou sua primeira representante com mandato na região, a vice-prefeita de Meridiano, Juliana Miranda, que antes integrava o Partido Novo. Delgado destacou que a criação de diretórios e comissões será rigorosa e ideologicamente alinhada, evitando que a legenda se torne um balcão de negócios eleitorais.\n\nPara o pleito nacional, o partido já testa o nome de Renan Santos, um dos fundadores, para a disputa presidencial. Já o deputado federal Kim Kataguiri desponta como o principal puxador de votos da legenda para a Câmara Federal.",
-      "fontes": [
-        {
-          "nome": "Diário da Região",
-          "url": "https://www.diariodaregiao.com.br/m/alvo-de-cobica-missao-partido-do-mbl-comeca-a-se-organizar-em-rio-preto.1766017026296",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkl4ZkVqOW5DaWxaNUdlV0lhVmlyVU5XSEhGdkZrcVBPNndJWllSZFBGNV96cDlIVXV6c296SUlWaGlVaVpFS0N5eHFxQXBVeWhQQnhNX1ByTWlsNE1JV21OdkpyREFBSFVBbnl6aFczYndzWmpvSWpsamF5VVl6Yks1c1RLdUlYd3FPYmRXQVFjYW0tN3pCQVgya0t4Q19yMjBldUo0bTNoUG9iLUVDcmp1SVFnbzFpVzhqSFNB?oc=5",
-          "imagem_url": "https://www.diariodaregiao.com.br/_image?href=https%3A%2F%2Fs3.diario.one%2Flinus%2Fimages%2F1e53a6f5-22aa-417b-9f6f-48f93e1c481b.webp&w=1200&h=675&f=jpg&fit=cover",
-          "titulo": "Alvo de cobiça, Missão, partido do MBL, começa a se organizar em Rio Preto",
-          "publicado": "2026-12-03T03:36:18+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "d88ace6384d6",
-      "gerado_em": "2026-12-03T23:31:09.631081+00:00",
-      "nicho": "Universo Geek",
-      "relevancia": 8.0,
-      "titulo": "Sesc Doca realiza a primeira edição do Sesc Geek em Belém com atrações variadas",
-      "resumo": "O Sesc Doca promove a primeira edição do Sesc Geek na cidade de Belém, no Pará, marcada para acontecer no dia 5 de dezembro. O evento foi planejado para ocupar os turnos da manhã, tarde e noite com uma programação voltada para fãs da cultura geek e pop, além de famílias, jovens e crianças de todas as idades.\n\nA programação do evento inclui diversas atividades imersivas, como concursos de cosplay e K-pop, apresentações musicais, shows de bandas cover, performances de dança e espaços dedicados a jogos eletrônicos, jogos de tabuleiro e de cartas. Os participantes também encontram experiências temáticas, atividades recreativas, praça de alimentação e debates sobre audiovisual.\n\nA iniciativa busca incentivar a interação social, a criatividade e a convivência entre diferentes gerações por meio do entretenimento e de manifestações culturais contemporâneas, funcionando como um ponto de encontro para admiradores de séries, filmes, games, quadrinhos e animações.",
-      "fontes": [
-        {
-          "nome": "Cultura Rede de Comunicação",
-          "url": "https://www.portalcultura.com.br/pt-br/primeira-edicao-do-sesc-geek-chega-ao-sesc-doca-com-programacao-para-todas-idades",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUJPMDBpcy1OLW50c2gxMTZ1VEUxTno3emdjcjNCQ3p0bEZ0ZXlWM2luZVdEanlYNXFkSVM3Y2huYWUwSFRBWnJUeDEzUmJCNENmZTkzbDVrRC0zTUJfZXpqdmkybl9URWdQMkFHTDUtanRHamt6Zmw3bXEwTFRFY1VmWllJdTU2a2Uxc0dLeGh2RnBMS1FKUkxpWU52M21aYXNnNTRtX3U4OE9wQTZLZ3gtRnVyRFZ6bE15VQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Primeira edição do Sesc Geek chega ao Sesc Doca com programação para todas as idades",
-          "publicado": "2026-12-03T13:44:54+00:00"
-        },
-        {
-          "nome": "Coluna Olavo Dutra",
-          "url": "https://www.portalolavodutra.com.br/materias/sesc_doca_promove_a_primeira_edicao_do_sesc_geek_para_todas_as_idades",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVRSaXpQUnN2TVdvUTY0alBHRFJ6Z1MzYnFnaGF5WDVvV0t3TW94Z1Z6R2dJdXE2Q0c5d3hWdjNsNlFuOE40Q1lDZ1NKTWxFXzBISExLVDNPdFhBWHJMV1c4NHdTS2MwbEdROW1COEpybG5Vc0dhZEw0d2pQMktKbkVkOHE2WEhKWl9CcklwRzRlUUY5NjZKOHZJZEZJWHgxYWl2c1FWclFhQUIxQnBQT2c4eDk?oc=5",
-          "imagem_url": "https://www.portalolavodutra.com.br/uploads/6b10e0dc490e0.webp",
-          "titulo": "Sesc Doca promove a primeira edição do Sesc Geek para todas as idades",
-          "publicado": "2026-12-03T04:43:34+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "a7600f6a6355",
-      "gerado_em": "2026-12-03T23:31:09.631081+00:00",
-      "nicho": "Futebol Brasileiro",
-      "relevancia": 8.0,
-      "titulo": "Prêmio Bola de Prata divulga a seleção e os premiados do Campeonato Brasileiro de 2026",
-      "resumo": "A edição de 2026 do tradicional prêmio Bola de Prata revelou oficialmente a seleção dos melhores jogadores e os demais premiados do Campeonato Brasileiro daquele ano.\n\nA divulgação dos nomes coroa os principais destaques individuais da competição nacional ao longo da temporada, reconhecendo o desempenho dos atletas que se destacaram nos gramados brasileiros.\n\nO evento consolida a premiação como uma das mais importantes do calendário do futebol nacional, destacando os craques que conduziram suas equipes no Brasileirão de 2026.",
-      "fontes": [
-        {
-          "nome": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUlMT0VuWTBCOHlWbk9URWtxTGhzV1VLdkREbk1rM1JwUmVfamxza1VYTkF0T3lVRlNtVzZHY3g5OXA0NXBHZGEycUxQeWRJbFRkWkZ3ZVozT1JtcG10UVBMa3g5anhsMGw4dGZTRlFkVTJ1cm1peEZJTTFuM0NQV3FDcG96dHYyS2V2bllkVm1VN2JtOW9jU1ZmT2pRUlJfa2NqU09DZ3hyNGhadkE?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUlMT0VuWTBCOHlWbk9URWtxTGhzV1VLdkREbk1rM1JwUmVfamxza1VYTkF0T3lVRlNtVzZHY3g5OXA0NXBHZGEycUxQeWRJbFRkWkZ3ZVozT1JtcG10UVBMa3g5anhsMGw4dGZTRlFkVTJ1cm1peEZJTTFuM0NQV3FDcG96dHYyS2V2bllkVm1VN2JtOW9jU1ZmT2pRUlJfa2NqU09DZ3hyNGhadkE?oc=5",
-          "imagem_url": "",
-          "titulo": "Bola de Prata: veja seleção e premiados do Brasileirão 2026",
-          "publicado": "2026-12-03T22:26:30+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "d9cbc4d70a84",
-      "gerado_em": "2026-12-03T23:31:09.631081+00:00",
-      "nicho": "Futebol Brasileiro",
-      "relevancia": 8.0,
-      "titulo": "Partida entre Grêmio e Mirassol pelo Brasileirão pode vir a ser julgada pelo STJD",
-      "resumo": "A última rodada do Campeonato Brasileiro de 2026 contou com um confronto entre Grêmio e Mirassol que gerou discussões nos bastidores e pode acabar sendo pauta de julgamento no Superior Tribunal de Justiça Deportiva (STJD).\n\nA partida ficou marcada por questionamentos sobre a conduta das equipes em campo, levantando debates acerca de um possível cenário de jogo de compadres durante o encerramento da competição nacional.\n\nNovos desdobramentos sobre o caso dependem da movimentação oficial do STJD para avaliar se houve infração às regras esportivas ou antijurídicas na referida disputa da última rodada do torneio.",
-      "fontes": [
-        {
-          "nome": "O GLOBO",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaFNMNTFHLWdYWm05X3VKR0ZHRTBUZFp5cDRFNnNMOW1mTmo0TTFvNHRvYXkteG5Pc3FBREpreDJkZjJ4NUlvLUN0MmgwSGZ5REx2dmtsaTU1bFJSbGtPQnoyczJsLVoxVDVnMjBZeUU5a2VXY0hMTjg3NlpaRnJCZnQxYTFOdS1zZTFXeGpQUFpEZFNhSWlMN3JYVEpvWlo5VkdINlUzMURub0RsdU1saGttMWZmNmNjd09pa1ZVNmk1WW9lR3lvNnI0dFp3c202cDBUZkhqVkFKek9oMEpVUkhZUG9obHJ3XzhHTVR1SU5ERVl6Z2c2RktPSWnSAYsCQVVfeXFMTlQ4bzAwbmxpVHNvay03aEVrQXVsWmltMlJlajZJcXloMW5JNXVIZDg0SW1xNV8tRkptcVMzdHphVkdtQy1VUkp5ZFdtRlJWSGVZTUhQb05icXNEa1BoRWNTeUFlUEJ6YU5qLWNjU3VOLWhueGgzUXY5TGx4V0RhTFhjd2RuWlgwNXNLV2VLZG44Z1gtQWc2RVVNUjNXT2pUenBVRTNnc3FGbXJCdnF5SkZxLUJvY1FXb1ZxbmhQNXZGN2I2T0FZN3JwcGJxRkJoOTh0UUhIUlVrWEZNbGhHc2hKVElBMnN5WkZnZ1pqcUUtalV3c0hLLWJuc08zcUxjbzdkRlhhMTU3SEFB?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaFNMNTFHLWdYWm05X3VKR0ZHRTBUZFp5cDRFNnNMOW1mTmo0TTFvNHRvYXkteG5Pc3FBREpreDJkZjJ4NUlvLUN0MmgwSGZ5REx2dmtsaTU1bFJSbGtPQnoyczJsLVoxVDVnMjBZeUU5a2VXY0hMTjg3NlpaRnJCZnQxYTFOdS1zZTFXeGpQUFpEZFNhSWlMN3JYVEpvWlo5VkdINlUzMURub0RsdU1saGttMWZmNmNjd09pa1ZVNmk1WW9lR3lvNnI0dFp3c202cDBUZkhqVkFKek9oMEpVUkhZUG9obHJ3XzhHTVR1SU5ERVl6Z2c2RktPSWnSAYsCQVVfeXFMTlQ4bzAwbmxpVHNvay03aEVrQXVsWmltMlJlajZJcXloMW5JNXVIZDg0SW1xNV8tRkptcVMzdHphVkdtQy1VUkp5ZFdtRlJWSGVZTUhQb05icXNEa1BoRWNTeUFlUEJ6YU5qLWNjU3VOLWhueGgzUXY5TGx4V0RhTFhjd2RuWlgwNXNLV2VLZG44Z1gtQWc2RVVNUjNXT2pUenBVRTNnc3FGbXJCdnF5SkZxLUJvY1FXb1ZxbmhQNXZGN2I2T0FZN3JwcGJxRkJoOTh0UUhIUlVrWEZNbGhHc2hKVElBMnN5WkZnZ1pqcUUtalV3c0hLLWJuc08zcUxjbzdkRlhhMTU3SEFB?oc=5",
-          "imagem_url": "",
-          "titulo": "'Jogo de compadres' entre Grêmio e Mirassol pela última rodada do Brasileiro pode ser julgado pelo STJD; entenda",
-          "publicado": "2026-12-03T22:39:49+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "5a822a89dbee",
-      "gerado_em": "2026-12-03T23:31:09.631081+00:00",
-      "nicho": "Mercado de Transferências",
-      "relevancia": 6.0,
-      "titulo": "Milan define dois alvos prioritários para reforçar o plantel sob o comando de Ruben Amorim",
-      "resumo": "A direção do clube italiano Milan estabeleceu oficialmente dois nomes como reforços prioritários para a sequência da temporada, atendendo ao planejamento esportivo traçado sob a gestão do treinador Ruben Amorim.\n\nA definição dessas metas evidencia a estratégia da equipa no mercado de transferências para corrigir carências no elenco e dar suporte ao trabalho técnico liderado por Amorim nas competições em curso.",
-      "fontes": [
-        {
-          "nome": "Adeptos de Bancada",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rb2tZWXc0b1VrS1BBd1BSVEpLZ0ZTUW5CQm15ZnA1b3FNVFlXQnpsRmtLWWc3RkVBeFRwUVZ3WHUyb1F6Q3puTFl1V3FBZENQNkpFbW1nLXJkTnZ1b1N6MVdZbkFNNTg1YkQ1TTJXNVdyMW04LXBlcHZjMVZFQQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rb2tZWXc0b1VrS1BBd1BSVEpLZ0ZTUW5CQm15ZnA1b3FNVFlXQnpsRmtLWWc3RkVBeFRwUVZ3WHUyb1F6Q3puTFl1V3FBZENQNkpFbW1nLXJkTnZ1b1N6MVdZbkFNNTg1YkQ1TTJXNVdyMW04LXBlcHZjMVZFQQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Milan define dois reforços prioritários para Ruben Amorim",
-          "publicado": "2026-12-03T19:57:40+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "7e6bd464d690",
       "gerado_em": "2026-12-04T11:05:54.548440+00:00",
       "nicho": "Política",
@@ -214,6 +111,79 @@
         }
       ],
       "modelo": "gemini-3.6-flash"
+    },
+    {
+      "id": "15300db1dec4",
+      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Rafaell Milas afasta cargo no governo estadual, mas elogia gestão de Pivetta",
+      "resumo": "O presidente estadual do Partido Missão, Rafaell Milas, descartou a possibilidade de assumir um cargo no Executivo na administração do governador Otaviano Pivetta (Republicanos). Embora tenham sido adversários nas eleições de outubro, Milas declarou que pode contribuir de forma mais efetiva mantendo a independência política.\n\nDurante o encontro realizado na quinta-feira (3), Milas entregou a Pivetta o Livro Amarelo, documento que reúne propostas do Partido Missão. O dirigente elogiou a condução do governo, apontando semelhanças entre medidas adotadas pela gestão e propostas defendidas por ele durante sua campanha eleitoral, como restrições ao financiamento de shows em municípios com indicadores insatisfatórios de saúde, educação e saneamento, e a modernização do atendimento na saúde pública por meio de aplicativos.\n\nApesar da aproximação e da disposição para colaborar com um Estado mais eficiente e enxuto, Milas reforçou que aceitar um cargo limitaria sua atuação e que preservar a independência é a melhor escolha para o seu trabalho político.",
+      "fontes": [
+        {
+          "nome": "O Livre",
+          "url": "https://olivre.com.br/rafaell-milas-se-aproxima-de-pivetta-mas-descarta-assumir-cargo-no-governo/",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkszN0otcEhCbFhSVmpaOG5lM2xSUzJnTUpPUzAzcmxQS2dhYjhVZ21TM19FV2ktRW1TTnhhWHd3OFJLU0plaTBrVUNQVkhxdU53NnBHcG90SURuWTlvNnNadnF2TkdzS0J6cjlzcXJiQ3dUZmh4MlVRU1VOdGNyOU5BZ09pSE1qNkZzRzRfaUI0WnBhZVdMVUVEM2NRZw?oc=5",
+          "imagem_url": "https://olivre.com.br/wp-content/uploads/2026/12/cropped-Pivetta-e-Milas.webp",
+          "titulo": "Rafaell Milas se aproxima de Pivetta, mas descarta assumir cargo no governo",
+          "publicado": "2026-12-04T20:18:16+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "b0772b712ddb",
+      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
+      "nicho": "Esportes",
+      "relevancia": 8.0,
+      "titulo": "Atlético-MG vence o Palmeiras nos pênaltis e conquista a Copa do Brasil Sub-20",
+      "resumo": "O Atlético-MG conquistou o título da Copa do Brasil Sub-20 após superar o Palmeiras na decisão por pênaltis. Com o resultado da final, a equipe alvinegra garantiu a classificação para a disputa da Supercopa Sub-20.\n\nNa próxima fase da competição nacional da categoria, o Atlético-MG terá como adversário a equipe do Vasco, em confronto que definirá os rumos do torneio de base.\n\nEnquanto o Galo comemora o troféu e a vaga na Supercopa, o Palmeiras encerra a campanha da Copa do Brasil Sub-20 com o vice-campeonato após a derrota na marca da cal.",
+      "fontes": [
+        {
+          "nome": "CBF",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczZlaEpfeGMyS1VXVS11dlBkbE5VdWM1U2NENFRqWjFtQ0xOMUUtM092UzdYV2FkVHVnR0pkQktueUFRbDB1akd4cTAzMk16RkhCcW5WNk40U2tleGhkc29ZTHJJWkkwU0dGWXlCWnRmX1A3REFyaml3UUIyS1hlZFNTTE1sMXVrMHktRGlrd0QtZ2h3ZmNlcGwwbjNSQ3lIU2xvVFBLNkxMSXp3T0pUbm9iV3ExVlItZFE4QjZZTnk1ekhSOENndVU3bGRJeFZnNVdZ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczZlaEpfeGMyS1VXVS11dlBkbE5VdWM1U2NENFRqWjFtQ0xOMUUtM092UzdYV2FkVHVnR0pkQktueUFRbDB1akd4cTAzMk16RkhCcW5WNk40U2tleGhkc29ZTHJJWkkwU0dGWXlCWnRmX1A3REFyaml3UUIyS1hlZFNTTE1sMXVrMHktRGlrd0QtZ2h3ZmNlcGwwbjNSQ3lIU2xvVFBLNkxMSXp3T0pUbm9iV3ExVlItZFE4QjZZTnk1ekhSOENndVU3bGRJeFZnNVdZ?oc=5",
+          "imagem_url": "",
+          "titulo": "Atlético-MG se classifica para Supercopa-Sub-20 e enfrentará o Vasco",
+          "publicado": "2026-12-05T03:19:00+00:00"
+        },
+        {
+          "nome": "Gazeta Esportiva",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm85azZVcEFDUEJ4QjBvLWMtSTNhQ19JcWZ1bFIySi1aRm1IcG9GaFF2cnhtcWFwWXVZRjU5cmtMbUJ5WlB1NHlLSVhQVFRIQUJHck1td09jNG9mWWZlWUpJVGR0SkZUZHhFNnZtaU9DOXFPVVNfVXJmbklzRlluMXBkelQ0bkhrZ0owdE1JY01oM3FqMVBkcG40WkhJY19QdDFwZHFKYUVMN1U5RUJ3MDVwRVduMzgyTHlOVG1zclBaZlV1aGo2VDJONnZKNXFqMzdBb2VB0gHbAUFVX3lxTFBnT05WS1dtaFRBVk80SmdQaTJ2a09KZ2l5MnhmY3FrNFFDbDViYWdGOE5RdHRnSzBrbTM3Z1BzajVIRUQyUUYzSnJkbXJiTkF5N2Nqb1VwUG52dzV5bkFCTnZsYXpJUXM2Z0lLakNxdVdHRnBMbk10bDRHaXBjQ2htcWViY1AtQk14UVFHOW95Mkl1V3ZmUWlKVzYzdWlWV3lBWG10b0t2UkpERUcwclhzaWgtTEF1dlBrZjllUC1YdzZYNTdvMXk2WGhrQnZTWEticUNLLUJBMFJQNA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm85azZVcEFDUEJ4QjBvLWMtSTNhQ19JcWZ1bFIySi1aRm1IcG9GaFF2cnhtcWFwWXVZRjU5cmtMbUJ5WlB1NHlLSVhQVFRIQUJHck1td09jNG9mWWZlWUpJVGR0SkZUZHhFNnZtaU9DOXFPVVNfVXJmbklzRlluMXBkelQ0bkhrZ0owdE1JY01oM3FqMVBkcG40WkhJY19QdDFwZHFKYUVMN1U5RUJ3MDVwRVduMzgyTHlOVG1zclBaZlV1aGo2VDJONnZKNXFqMzdBb2VB0gHbAUFVX3lxTFBnT05WS1dtaFRBVk80SmdQaTJ2a09KZ2l5MnhmY3FrNFFDbDViYWdGOE5RdHRnSzBrbTM3Z1BzajVIRUQyUUYzSnJkbXJiTkF5N2Nqb1VwUG52dzV5bkFCTnZsYXpJUXM2Z0lLakNxdVdHRnBMbk10bDRHaXBjQ2htcWViY1AtQk14UVFHOW95Mkl1V3ZmUWlKVzYzdWlWV3lBWG10b0t2UkpERUcwclhzaWgtTEF1dlBrZjllUC1YdzZYNTdvMXk2WGhrQnZTWEticUNLLUJBMFJQNA?oc=5",
+          "imagem_url": "",
+          "titulo": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
+          "publicado": "2026-12-05T01:22:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "5105e543a164",
+      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 8.0,
+      "titulo": "Mato Grosso do Sul tem alerta de tempestade e tempo chuvoso em todas as regiões",
+      "resumo": "O estado de Mato Grosso do Sul enfrenta condições climáticas adversas com tempo chuvoso que abrange todas as regiões neste sábado, conforme divulgado por veículos de comunicação locais.\n\nAlém da abrangência das chuvas no território sul-mato-grossense, há um alerta oficial de tempestade válido até segunda-feira. A previsão meteorológica indica riscos associados ao fenômeno, com destaque para a possibilidade de rajadas de vento intensas que podem alcançar até 100 km/h.\n\nAs autoridades e os órgãos de proteção monitoram a situação diante do potencial de transtornos provocados pelo temporal e pelos ventos fortes previstos para o período em municípios do estado.",
+      "fontes": [
+        {
+          "nome": "Campo Grande News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG9Wa2FjaU9pd1NQZ3lubXVkS3J0Y2hJTXhJajZmeTdvWkE4TE9XMVJVLXdtdmZuRXJ3aVd1eWhxQjhIelRKT0h6VXhKaDJYdThwamZfRmRpOHRyZlZQSVFLQVdSeFZ6cjVKalpXWm1BbmdKV3ZjdERzdnNUc0c1SDQ2dGlIYVY1U1NvenZZN1EydkpySXh1RnhremdfdmJ3eDNKV3NsbXgxam02UnhWVA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG9Wa2FjaU9pd1NQZ3lubXVkS3J0Y2hJTXhJajZmeTdvWkE4TE9XMVJVLXdtdmZuRXJ3aVd1eWhxQjhIelRKT0h6VXhKaDJYdThwamZfRmRpOHRyZlZQSVFLQVdSeFZ6cjVKalpXWm1BbmdKV3ZjdERzdnNUc0c1SDQ2dGlIYVY1U1NvenZZN1EydkpySXh1RnhremdfdmJ3eDNKV3NsbXgxam02UnhWVA?oc=5",
+          "imagem_url": "",
+          "titulo": "MS tem alerta de tempestade até segunda, com ventos de 100 km/h",
+          "publicado": "2026-12-05T03:15:00+00:00"
+        },
+        {
+          "nome": "viamorena",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGxpT3ZSSlBlYkQyOHFwZ1hZTG1FM2FpUkxRbTR0WTJ4TndzOUdDSV9DLWkyclBZLUMybnVYMEE2bE1FRE03Z0V3amdMTHZUeTJYUHhrRU8xSE9WU3JmckN0dzI4RGZ6RWI1XzdQdjRvVHMzMnMyam9xdXhTa3dhQkw0YzV2VTA0T0VQT3VpTVFVQTVqRkZnNjRoSU5zaWRDQnBtQzVQa1N6RU9YMmVv?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGxpT3ZSSlBlYkQyOHFwZ1hZTG1FM2FpUkxRbTR0WTJ4TndzOUdDSV9DLWkyclBZLUMybnVYMEE2bE1FRE03Z0V3amdMTHZUeTJYUHhrRU8xSE9WU3JmckN0dzI4RGZ6RWI1XzdQdjRvVHMzMnMyam9xdXhTa3dhQkw0YzV2VTA0T0VQT3VpTVFVQTVqRkZnNjRoSU5zaWRDQnBtQzVQa1N6RU9YMmVv?oc=5",
+          "imagem_url": "",
+          "titulo": "Tempo chuvoso abrange todas as regiões de Mato Grosso do Sul neste sábado",
+          "publicado": "2026-12-05T03:12:24+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
     }
   ]
 }
