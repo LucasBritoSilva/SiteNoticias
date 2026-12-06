@@ -2,117 +2,6 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "7e6bd464d690",
-      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Kim Kataguiri apresenta projeto para revogar lei de 1958 sobre pensões de filhas de servidores",
-      "resumo": "O deputado federal Kim Kataguiri (Missão-SP) apresentou na Câmara dos Deputados, em 1 de dezembro de 2026, o Projeto de Lei nº 6.036/2026 com o objetivo de revogar a legislação de 1958 que serve de base para o pagamento de pensões a filhas solteiras de antigos servidores públicos civis da União.\n\nNa justificativa da proposta, o parlamentar mencionou especificamente o recebimento de benefícios por filhas de ministros do Supremo Tribunal Federal (STF). A iniciativa retoma um debate que já passou pelo Tribunal de Contas da União e pelo próprio Supremo sobre a interrupção de pagamentos concedidos sob regras previdenciárias que deixaram de valer para novos beneficiários há mais de trinta anos.\n\nO projeto é composto por dois artigos: o primeiro determina a revogação integral da Lei nº 3.373, de 12 de março de 1958, enquanto o segundo estabelece a entrada em vigor da medida na data de publicação, caso aprovada. O texto não inclui regras de transição nem determina de forma expressa o cancelamento retroativo dos benefícios já concedidos com base na norma.",
-      "fontes": [
-        {
-          "nome": "Portal N10",
-          "url": "https://portaln10.com.br/politica/kim-kataguiri-projeto-pensoes-filhas-servidores-federais-stf-358599/",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0duZkRqTjluNVlDQnZXMVh5Rlp2cU90ekozbWFwaXRkck82Y29NbXVXNWw1NHZKNjF6bUJWb1JWRUc4amNIeXlwMko5ci1NWWhxcnExS0RJMWlLbHNLOXpMZzg3eHFyNC0xcm5GOHJ0eHIwb0tGR3NhLUFRS09teWc4aDMzNFZ1VmpCZGdlZnhLM2RNdjNWTnU5S09adVliWC1GcA?oc=5",
-          "imagem_url": "https://portaln10.com.br/wp-content/uploads/2026/12/n10-kim-165137039-scaled.jpg",
-          "titulo": "Kim Kataguiri apresenta projeto contra pensões de filhas de servidores federais e cita ministros do STF",
-          "publicado": "2026-12-03T23:26:19+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "751257a869c6",
-      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 8.0,
-      "titulo": "Bahia sediará Centro Nacional de Inteligência Artificial para a Indústria com R$ 195 milhões",
-      "resumo": "A Bahia foi escolhida para sediar o novo Centro Nacional de Inteligência Artificial para a Indústria, que contará com um investimento de R$ 195 milhões voltado ao desenvolvimento de soluções tecnológicas e à modernização do setor produtivo. A formalização da iniciativa ocorreu nesta quinta-feira (3), em Salvador, durante uma cerimônia que reuniu o governador Jerônimo Rodrigues, a ministra da Ciência, Tecnologia e Inovação, Luciana Santos, além de representantes do setor empresarial e de instituições de pesquisa.\n\nO novo centro será instalado no Senai Cimatec e disponibilizará infraestrutura computacional, ambientes de experimentação e uma plataforma segura para o processamento e compartilhamento de dados industriais. O projeto tem como foco a formação de profissionais e a aproximação entre empresas e centros de pesquisa científica.\n\nA implantação da unidade faz parte de um montante maior de R$ 616,59 milhões destinados a um conjunto de 24 projetos de pesquisa, desenvolvimento e inovação. Essas iniciativas abrangem diversas áreas estratégicas, como saúde, biotecnologia, transição energética, automação industrial e segurança da informação, visando impulsionar a competitividade das cadeias produtivas no estado e no país.",
-      "fontes": [
-        {
-          "nome": "Panorama da Bahia",
-          "url": "https://panoramadabahia.com.br/bahia-tera-centro-nacional-de-inteligencia-artificial-para-a-industria-com-investimento-de-r-195-milhoes/",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaG9NeDNkNGdlUGlsU1UtaEs4WF9VaEFkSWtmMWdBWmdFcVlZMFMwN2ZUdUVVM0hGNm9QWmJjdWprc1J1Mm4zcVUyY3NJamo5QWJqS1piQ3NjSWQySlc2eXgtUnJNY3VuMHAwSzNsdUxZZDRDaWZRcnRQeUJTVlF4aDFwaWNoLVJWbzV6MkxlaFpVZWU0VVRBWTV4TkZMTmg2TnFBb1JrNEhwUWE2MWthbTdwWktsajVob0FKdWlSYVVYdGNSSlpwY01nYW5TXy1FWXc?oc=5",
-          "imagem_url": "https://panoramadabahia.com.br/wp-content/uploads/2026/12/Jeronimo-Senai-Cimatec-Tecnologia-.jpeg",
-          "titulo": "Bahia terá Centro Nacional de Inteligência Artificial para a Indústria com investimento de R$ 195 milhões",
-          "publicado": "2026-12-04T10:20:00+00:00"
-        },
-        {
-          "nome": "Agência Sertão",
-          "url": "https://agenciasertao.com/2026/12/04/centro-nacional-inteligencia-artificial-industria-senai-cimatec-bahia/",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUZIS1o4UHplOFNCQzIwYTFRR2RrT1ZBTzVzc1B4bGVzMHA3SnZreTVWLVNfajJlXy1BNmpibXVNODM5VEVST3pJNHU3ZU5pakJwX1JmdDR4VlNxSi1SZTktMWR5MjUzbDJFbDFMRlBiSmpfNFRpcUZzOTZsRXdReEhqanBSem82SmpBWFAwM21fdmNSUk9Ga2NQdVREOFhERnZlVE9uU2Z2ZEnSAasBQVVfeXFMTy1GSEtaOFB6ZThTQkMyMGExUUdka09WQU81c3NQeGxlczBwN0p2a3k1Vi1TX2oyZV8tQTZqYm11TTgzOVRFUk96STR1N2VOaWpCcF9SZnQ0eFZTcUotUmU5LTFkeTI1M2wyRWwxTEZQYkpqXzRUaXFGczk2bEV3UXhIampwUnpvNkpqQVhQMDNtX3ZjUlJPRmtjUHVURDhYREZ2ZVRPblNmdmRJ?oc=5",
-          "imagem_url": "https://agenciasertao.com/wp-content/uploads/2026/12/8424-ia-bahia.webp",
-          "titulo": "Bahia terá Centro Nacional de Inteligência Artificial para a Indústria com R$ 195 milhões",
-          "publicado": "2026-12-04T07:55:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "bea09ef8c1a6",
-      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 8.0,
-      "titulo": "Palworld recebe desconto na Steam e anuncia atualização 1.1 para o dia 15 de dezembro",
-      "resumo": "O jogo Palworld teve novidades divulgadas recentemente, chamando a atenção dos jogadores da plataforma Steam. A principal informação é a confirmação de que o título receberá a sua atualização 1.1 no dia 15 de dezembro.\n\nAlém da expectativa em torno do novo pacote de conteúdo que chegará em breve para o jogo, os fãs também podem aproveitar uma vantagem comercial atualmente disponível na plataforma da Valve. O título foi colocado à venda com desconto na Steam.",
-      "fontes": [
-        {
-          "nome": "Critical Hits",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0NjOHBPalZrZHRyaWlQMllCZUJwckFJRUdKR3NtMllweUVLd1N1TF8yclpnX1l1VjY5YlFQSTY0ZWFJSlk5S1ZiTUJfOFlTUWpzU2pfeTRybG5PbW1JaWlmNzJ1MTFVc3YwX3BDNUR4eWpVMzJnS3pjR3lhYXZsM3ZZeG5hS2tYMVhIWkYwUl9wM2Y5TkszZm45SnhIWEp1a08zUlZwWjZrV3p0RmZqLTRB?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0NjOHBPalZrZHRyaWlQMllCZUJwckFJRUdKR3NtMllweUVLd1N1TF8yclpnX1l1VjY5YlFQSTY0ZWFJSlk5S1ZiTUJfOFlTUWpzU2pfeTRybG5PbW1JaWlmNzJ1MTFVc3YwX3BDNUR4eWpVMzJnS3pjR3lhYXZsM3ZZeG5hS2tYMVhIWkYwUl9wM2Y5TkszZm45SnhIWEp1a08zUlZwWjZrV3p0RmZqLTRB?oc=5",
-          "imagem_url": "",
-          "titulo": "Palworld marca atualização 1.1 para 15 de dezembro e recebe desconto na Steam",
-          "publicado": "2026-12-04T10:16:15+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "cc26a4a007dc",
-      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 7.0,
-      "titulo": "My Hero Academia: All’s Justice lança personagem Spinner de forma gratuita e anuncia Nezu via DLC",
-      "resumo": "Novidades importantes foram anunciadas para o universo de My Hero Academia: All’s Justice, trazendo adições para o elenco de personagens jogáveis. Os jogadores já podem contar com a chegada de Spinner, que foi disponibilizado de maneira totalmente gratuita.\n\nEm complemento à novidade envolvendo Spinner, a obra também confirmou a chegada de Nezu. O personagem integrará o jogo na condição de conteúdo adicional pago, conhecido como DLC.",
-      "fontes": [
-        {
-          "nome": "jwave.com.br",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFlaM1gtSWRqakFOQi1KQTczRUV6aFB2TWhPWFQ4U1N6bHktU1ZGVkdBLU5WbEZMNE1XQ0NlWWxBX1BEUmhFajE4ZC1nWTFEY3lrWWhFZWJCRm5CYmU4UFI0MHBFZEs4bTM2SUd3U3M1aWVGYUxUZ1N3Zjdwb25XWkdRQVIyRDluU3JaN1BkNTJLbkozcEpLcUdDWFF0bWwtc3pYNnR5eXFpZlhqbGJwTmFRSF9sSEc4TDJ5RHYwYXg5ZFk?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFlaM1gtSWRqakFOQi1KQTczRUV6aFB2TWhPWFQ4U1N6bHktU1ZGVkdBLU5WbEZMNE1XQ0NlWWxBX1BEUmhFajE4ZC1nWTFEY3lrWWhFZWJCRm5CYmU4UFI0MHBFZEs4bTM2SUd3U3M1aWVGYUxUZ1N3Zjdwb25XWkdRQVIyRDluU3JaN1BkNTJLbkozcEpLcUdDWFF0bWwtc3pYNnR5eXFpZlhqbGJwTmFRSF9sSEc4TDJ5RHYwYXg5ZFk?oc=5",
-          "imagem_url": "",
-          "titulo": "My Hero Academia: All’s Justice | Nezu chega como DLC e Spinner é disponibilizado gratuitamente",
-          "publicado": "2026-12-04T10:45:17+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "b86d18125a16",
-      "gerado_em": "2026-12-04T11:05:54.548440+00:00",
-      "nicho": "Esportes",
-      "relevancia": 8.0,
-      "titulo": "Corinthians admite falha em situação com Yuri Alberto enquanto outro clube brasileiro demonstra interesse",
-      "resumo": "O Corinthians reconheceu publicamente ter cometido uma falha em relação à situação do atacante Yuri Alberto e sinalizou que adotará medidas para resolver o problema. O posicionamento do clube ocorre em meio à repercussão sobre o futuro do atleta no elenco alvinegro.\n\nParalelamente aos problemas internos admitidos pela diretoria corintiana, um grande clube do futebol brasileiro demonstrou interesse na contratação do jogador. A movimentação no mercado de transferências acendeu um sinal de alerta nos bastidores do Parque São Jorge.\n\nA diretoria do Corinthians agora busca contornar a falha admitida para evitar desdobramentos negativos e gerenciar o assédio de rivais nacionais sobre o seu atacante.",
-      "fontes": [
-        {
-          "nome": "1News Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXY1Vm9RLWx4RGVpdmpDb0tDTWJmWWNfUnBLd3hRTm1kb2pucDJHUkN1T19Hd2pla3l4M1U2NUI4X2JsRzM2Vm1mWFVUU2RoOGl4U3lsUDZQNnRWX3k0NGM3UUZWRFdlTDg2bnB0ZUduSGMyVU5UcmI4ZEc3QmV0dUhMSWRpM3BmTExsSWxVdE43R1hsVDhkTi1ub1R6SklWZm4wRUFYLURhLVpsLVRWTkduajFHR0Ewa1l0T3FzUG4tWUxjWnI4N1JncURmSVJIZUhlZ1hvaUU5XzM3enVqZzY5T01wUFk?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXY1Vm9RLWx4RGVpdmpDb0tDTWJmWWNfUnBLd3hRTm1kb2pucDJHUkN1T19Hd2pla3l4M1U2NUI4X2JsRzM2Vm1mWFVUU2RoOGl4U3lsUDZQNnRWX3k0NGM3UUZWRFdlTDg2bnB0ZUduSGMyVU5UcmI4ZEc3QmV0dUhMSWRpM3BmTExsSWxVdE43R1hsVDhkTi1ub1R6SklWZm4wRUFYLURhLVpsLVRWTkduajFHR0Ewa1l0T3FzUG4tWUxjWnI4N1JncURmSVJIZUhlZ1hvaUU5XzM3enVqZzY5T01wUFk?oc=5",
-          "imagem_url": "",
-          "titulo": "Gigante brasileiro se anima para contratar Yuri Alberto; Corinthians ‘liga alarme’",
-          "publicado": "2026-12-04T10:38:19+00:00"
-        },
-        {
-          "nome": "Diário do Grande ABC",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFJJTmdSNDRHaXNXRTNWdGZaYVJkajZtc1hkeHFBWE5lZkZLOWNRbGRleUwyZGo4MF9YTFB6NERwbkVzRXRwMlFjdDlmUDBQQVllVm1YLUFjZE1NOXc2UUVOYXNvQ25ZT01RSnZwN0JMczk2dEF1Qmx3VFRPUDg4SmpMNkhWUEZidVp6bDRjMk5zVnV1UGF3bk81RDlqSjVnQ0gzYlRnVmxfczJSaEdoY3hJWQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFJJTmdSNDRHaXNXRTNWdGZaYVJkajZtc1hkeHFBWE5lZkZLOWNRbGRleUwyZGo4MF9YTFB6NERwbkVzRXRwMlFjdDlmUDBQQVllVm1YLUFjZE1NOXc2UUVOYXNvQ25ZT01RSnZwN0JMczk2dEF1Qmx3VFRPUDg4SmpMNkhWUEZidVp6bDRjMk5zVnV1UGF3bk81RDlqSjVnQ0gzYlRnVmxfczJSaEdoY3hJWQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians reconhece 'falha' com Yuri Alberto e diz o que fará a respeito",
-          "publicado": "2026-12-04T10:56:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.6-flash"
-    },
-    {
       "id": "15300db1dec4",
       "gerado_em": "2026-12-05T03:40:24.952586+00:00",
       "nicho": "Política",
@@ -181,6 +70,160 @@
           "imagem_url": "",
           "titulo": "Tempo chuvoso abrange todas as regiões de Mato Grosso do Sul neste sábado",
           "publicado": "2026-12-05T03:12:24+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "1382b6af8f24",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Nikolas Ferreira deixa de seguir filhos de Bolsonaro no Instagram após atritos na oposição",
+      "resumo": "O deputado federal Nikolas Ferreira (PL-MG) deixou de seguir Carlos, Eduardo e Jair Renan Bolsonaro no Instagram, conforme divulgado em reportagens desta sexta-feira (4). O gesto ocorre em meio a divergências públicas e trocas de indiretas entre o parlamentar mineiro e integrantes da família do ex-presidente Jair Bolsonaro.\n\nO atrito teve início após Nikolas desejar sucesso a Luiz Carlos Trabuco, anunciado para o comando do Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Em publicações no final de novembro, o deputado afirmou torcer para que o Brasil dê certo, independentemente de quem governe, e defendeu seu posicionamento em vídeo divulgado em 1º de dezembro.\n\nA postura conciliatória gerou reações na oposição. Eduardo Bolsonaro compartilhou um vídeo criticando o tom moderado e o perfil \"deixa disso\" dentro do campo oposicionista. Carlos Bolsonaro também publicou críticas a quem priorizaria a economia em detrimento da liberdade e dos direitos constitucionais, embora os irmãos não tenham citado nominalmente o parlamentar mineiro.\n\nApesar de remover Carlos, Eduardo e Jair Renan de sua lista de acompanhados, Nikolas Ferreira continua seguindo o ex-presidente Jair Bolsonaro, a ex-primeira-dama Michelle Bolsonaro e o senador Flávio Bolsonaro.",
+      "fontes": [
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/nikolas-deixa-de-seguir-carlos-e-eduardo-bolsonaro-apos-criticas",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGtwT1pYYjVxaHB2SU9MbHRrU0c2V1ZOSlltZFA2T3BWbkdubmEtM0ZlVjIxTHNpUWVMbXdsM2Y3VV9SZGVRaVFRcEV5Ry0zWUMxZXY1WXBZelM0bHMtR1l2Ql9scU1vZjN4M3AxWEhiNUxsbzZpWFZSTEhUWXJJR2xJeC1Oemw4WGZuR2R5Y3pKWjZnSVJmcldWeVc1M0dFd0M1Y1R5YnFlVkRy?oc=5",
+          "imagem_url": "https://sbtnews.sbt.com.br/imagens/flavio_nikolas_8f0aa696f9.png",
+          "titulo": "Nikolas deixa de seguir Carlos e Eduardo Bolsonaro após críticas",
+          "publicado": "2026-12-05T22:41:07+00:00"
+        },
+        {
+          "nome": "TV KZ",
+          "url": "https://www.tvkz.com.br/brasil/politica/nikolas-deixa-de-seguir-tres-filhos-de-bolsonaro-apos-troca-de-indiretas/84194",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVFzazVxRUstSnd0XzZoRnd2WXE0UGd0R2gtZGtaa3otZG1ZcHRWakQtUTJ1QWJQTFJwOFlWcGVXZHlnd1N2Tlp0ZDhnMm5zMjBpMnRfOXhyZ3B6ZTVtUURfMjVHU0dEdUVNUXE3SXctbjI4Z2JCR3IxdkR3TGJzMGdoUmNTdkhKS3JWVEpzRHNSWnR2Q25jRWw0ek9tcmVxZVFGWVJRZVlKZTFCeEVEV2Z3Vy1feFFiTEE?oc=5",
+          "imagem_url": "https://www.tvkz.com.br/api/media/65bec13f-d8db-43ef-bfd9-0ba71bf65d2b",
+          "titulo": "Nikolas deixa de seguir três filhos de Bolsonaro após troca de indiretas",
+          "publicado": "2026-12-05T12:30:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "1d01c113a8c9",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 9.0,
+      "titulo": "OpenAI e Anthropic encontram falhas na criptografia da internet e antecipam migração pós-quântica",
+      "resumo": "As empresas de inteligência artificial OpenAI e Anthropic divulgaram um comunicado conjunto no sábado, 5 de dezembro, informando que pesquisadores de ambas as companhias descobriram fragilidades em parte dos sistemas criptográficos que protegem a internet. Cada equipe chegou às falhas de forma independente durante testes realizados nos últimos meses com modelos de IA ainda não lançados. Segundo as companhias, os problemas estão na matemática desses sistemas e sempre existiram, embora tenham ressaltado que não há ameaça imediata ao público.\n\nComo desdobramento, as criadoras do ChatGPT e do Claude decidiram acelerar a migração de seus próprios sistemas para padrões de criptografia pós-quântica até 2027. O movimento ocorre após um alerta emitido no início de dezembro pela Agência de Segurança Nacional dos Estados Unidos (NSA), que apontou que descobertas recentes em empresas líderes de IA representavam riscos significativos para informações confidenciais em serviços digitais. Uma coalizão reunindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare também pediu a adoção mais rápida de criptografia resistente a futuros computadores quânticos.\n\nDiante do risco, as empresas restringiram o acesso aos detalhes das pesquisas, reforçaram a segurança de seus modelos mais avançados e optaram por não divulgar os métodos específicos nem o calendário exato do trabalho. As companhias prometeram implementar travas adicionais para evitar que seus sistemas sejam utilizados na criação de novos ataques. O comunicado esclarece que os problemas identificados não afetam os padrões pós-quânticos do NIST, o instituto de padrões dos Estados Unidos, por se apoiarem em bases matemáticas distintas.",
+      "fontes": [
+        {
+          "nome": "Ubiratã Online Notícias",
+          "url": "https://ubirataonline.com.br/openai-e-anthropic-antecipam-migracao-para-criptografia-pos-quantica/",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVlBQMDNPSFN1QVd0ZjZZZ1F3R203ZXBkNXVtbTdSN3ZmYnAtNkMzYVRST3FKeGZsaWNhem5ZcEh5OGtnbHU5QXJpcm5XclFwTXdBaUIwSEszcVExNlFFRXhhNEhwcUt6M25KSUQtRWhJRE90SzNLblFqNEdKbU9LN0JuN0taS01ST0dnU1lPdFpwclZmc05BMS1zT0JQeVU?oc=5",
+          "imagem_url": "https://ubirataonline.com.br/wp-content/uploads/2026/12/maaimg-post-194447-20261206-014851.webp",
+          "titulo": "OpenAI e Anthropic antecipam migração para criptografia pós-quântica",
+          "publicado": "2026-12-06T01:48:35+00:00"
+        },
+        {
+          "nome": "Live MKT News",
+          "url": "https://livemarketing.com.br/anthropic-e-openai-falhas-criptografia-internet",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONFJ1MUotTWJnUmZydHYwOW9OUUdSbWo5dmdNZEtkTjdPSU1CdVVxd2lYZmpvSm8wRjMxNzRxUXMtSnd2Wko5b3B6X0JVQ1gzcGxyaHNwVW51Y2N4Wl9LYnFYWGY1Mm9ERi05YlZvWFBSY2dIUjFMSWRGSlJjVEtaTU1B?oc=5",
+          "imagem_url": "https://livemarketing.com.br/wp-content/uploads/2026/12/anthropic-openai-criptografia-comunicado-conjunto.jpg",
+          "titulo": "Anthropic e OpenAI acham falhas na criptografia da internet",
+          "publicado": "2026-12-06T00:50:22+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "f6eec5e96c60",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 9.0,
+      "titulo": "Drake realiza show virtual histórico em evento de encerramento do Fortnite",
+      "resumo": "O rapper canadense Drake realizou um show virtual inédito dentro do Fortnite no sábado (5), marcando o encerramento do Capítulo 7 do jogo da Epic Games. A apresentação integrou o evento chamado \"Sem Tempo\" (ou \"Out of Time\"), que teve início às 16h no horário de Brasília e serviu para fazer a transição do game para a nova fase, batizada de Fortnite Infinito.\n\nO espetáculo reuniu mais de 18 milhões de jogadores simultâneos, estabelecendo um recorde histórico para eventos virtuais na plataforma. A apresentação utilizou a tecnologia MetaHuman da Epic Games para reproduzir os movimentos e expressões do artista em tempo real, contando também com vocais gravados exclusivamente para a experiência digital.\n\nAntes do evento, a participação foi confirmada pelo próprio artista em seu perfil no Instagram. A Epic Games também utilizou a ocasião para revelar a identidade por trás da máscara do personagem Capitão X e anunciou uma mecânica inédita para a fase Fortnite Infinito, permitindo que vencedores do Battle Royale emendem outra partida.",
+      "fontes": [
+        {
+          "nome": "Alternativa Nerd",
+          "url": "https://alternativanerd.com.br/games/drake-bate-recorde-historico-com-show-de-fortnite/",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0htcEdIT0JpZUpfdGVpLUNzeHQzQ2t6TjRxU3lEX2M5a251ZHlOR2JTajRGRkVBRXBQdkN4cVpvN2J5clA4THJjMWp0V1NQeVZ6QThnOGtReGVzcl9yb3VBU2Z2czJfYVg4dV94VFNQMnhPS1NHSG9EbG1vNXZNQjlJSXVFNDIwYS1xWjFCYlQ?oc=5",
+          "imagem_url": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/AN_Drake-bate-recorde-historico-com-show-de-Fortnite.webp",
+          "titulo": "Drake bate recorde histórico com show de Fortnite",
+          "publicado": "2026-12-06T02:50:22+00:00"
+        },
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/cultura-pop/2026/12/05/1038010-drake-faz-show-virtual-no-encerramento-do-capitulo-7-de-fortnite",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVVJpT2VTdWUwU252S3JyV21ta0NnMnIwTkVsWlozY29hZmFHWWZwdlNYVGtfUW9CYkY4MVpLMW1wc05GT0pwZGgwMmZHRXowOFJ6SkNxNk1qV3I5eUZrRFZLbElnc3VaVVhNdU5CczFCZ3BzSUY2YmFaQ28zbTJxUjdneng0Z1NpWm5oV3ZQcTVndzZTenBLaVpyU1BCcXNsYlNTbld6RHBDWnMwUVBEdjVMYnR0bnNPZllXcm1IWGIwdjc4dTVxd1Jn?oc=5",
+          "imagem_url": "https://img.dhost.cloud/TFT_4grHtnt3Ym8Sb58j-XGB5FQ=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/f504a/9d5b18c528019622bfe38ba5208ad885d9c.webp?name=drake-no-palco-do-madison-square-garden-em-nova-york-em-25-de-agosto-de-2018-foto-de-arquivo.webp",
+          "titulo": "Drake faz show virtual no encerramento do Capítulo 7 de Fortnite",
+          "publicado": "2026-12-06T01:02:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "c1fc96a9eb63",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 8.0,
+      "titulo": "HarperCollins confirma a chegada do selo Kazé ao Brasil com 25 títulos em 2027",
+      "resumo": "O grupo HarperCollins Brasil confirmou oficialmente o lançamento do selo de mangás Kazé no país, com a chegada de 25 títulos licenciados a partir do segundo semestre de 2027. O anúncio foi feito durante o painel \"O Futuro Geek na HarperCollins Brasil\" na CCXP26, que contou com a participação da criadora de conteúdo Mikannn, do publisher Samuel Coto e da editora Brunna Prado.\n\nO catálogo inicial poderá incluir obras de grandes criadores, publicações originais da HarperCollins Japão, além de manhwas, manhuas e mangás produzidos em inglês. Enquanto as contas oficiais da Kazé não são criadas, os leitores podem enviar sugestões de títulos por meio dos perfis da HarperCollins Brasil nas redes sociais. Os primeiros títulos e a ordem de publicação ainda serão divulgados.\n\nA marca Kazé foi fundada na França em 1994, adquirida em 2009 pela Shogakukan e Shueisha, e passou para o controle da Crunchyroll em 2022, quando foi renomeada como Crunchyroll Manga. Após ser comprada pela HarperCollins em 2025, o nome original foi retomado e sua expansão internacional para Brasil, Estados Unidos e Espanha foi anunciada na New York Comic Con. No Brasil, a editora já havia publicado neste ano o mangá \"As grandes desventuras amorosas de Yumeko\" pelo selo Harlequin.",
+      "fontes": [
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/anime/harpercollins-traz-o-selo-kaze-ao-brasil-com-25-titulos-em-2027/",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzFHR212eTFvYkV0Rm9ZVTFWbmlya1h4amNGVXZIRkdCZjFkN2ctTmFiekplVG5VOXlaRnowMUZCMUktV0RBaGZ1MmFmaGF2enBqWS04TGswWkk4UGNmQzZyeF9FOGtnV1ZnaEhvNkpYM2x4bjM4TElsZGRRQkJJT2VJN3NWRW1laU5kQnlnc21vMGpxazNEU2UwWkNlb2c?oc=5",
+          "imagem_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/harpercollins-traz-o-selo-kaze-ao-brasil-com-25-titulos-em-2027-featured.webp",
+          "titulo": "HarperCollins traz o selo Kazé ao Brasil com 25 títulos em 2027",
+          "publicado": "2026-12-05T23:52:21+00:00"
+        },
+        {
+          "nome": "O Vício",
+          "url": "https://ovicio.com.br/harpercollins-confirma-lancamento-da-kaze-manga-no-brasil-com-25-titulos/",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWgxSXFnek5TYWYybG5pazBQR081U2ZSWVJxSk1zdVZ4WWc4aEs1dXJXLWNvbkZlTFV3aHctODBVc2FMVzBLZUg2cThreHJ0LXc5RXdpdzlkc2hmeHNscWI5TkN5aVBVUHV4cW80dXg0RWJTOUJzMF9HWGFXSTJ2YlZzdXNiUkd4RVhyNmhDREdBdl9tYzRXR0FFc9IBoAFBVV95cUxNenFLMUQ2UEppdjNsQnctSlFaNmFzOWpteVJDZ1Bkb1dVaGpmSzdjQ3c0cGpfZTVCZU1feW1nUThqQnJWbkZPRC1FdEt3WExNcXpCcTBJZWFjb2U5MVppbnBPNV9MTkxpVlZKM3FvcHJhOGl6akpFWHJpbUhza3NQMmlkSVVRMk5QYzVCZWNjNXhXcUpwUnpaMXRmd0dxZjUx?oc=5",
+          "imagem_url": "https://ovicio.com.br/wp-content/uploads/2026/11/20261128-kaze-mangas-ovicio.webp",
+          "titulo": "HarperCollins confirma lançamento da Kazé Mangá no Brasil com 25 títulos",
+          "publicado": "2026-12-05T23:49:16+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "20261bf5f0d2",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Esportes",
+      "relevancia": 9.0,
+      "titulo": "Fluminense elimina o Corinthians nos pênaltis na Copinha Feminina, com incidente médico com atacante",
+      "resumo": "Fluminense e Corinthians se enfrentaram neste sábado (5), no CERET, pelas quartas de final da Copinha Feminina. No tempo regulamentar, a partida terminou empatada em 2 a 2, com gols de Bia Colares e Carioca para o time carioca, enquanto o Fluminense saiu atrás após um gol contra de Kaylane no primeiro tempo. A vaga na semifinal foi decidida nos pênaltis, com vitória tricolor por 7 a 6 nas cobranças alternadas, com destaque para a goleira Thainá, que defendeu duas penalidades.\n\nDurante a disputa de pênaltis, a atacante Letícia Mara, do Corinthians, protagonizou um momento de apreensão ao desmaiar no gramado. A atleta, que havia começado como titular e sido substituída no segundo tempo, apresentou mal-estar e precisou ser retirada de maca e ambulância para atendimento hospitalar. Segundo nota oficial divulgada pelo clube paulista, ela foi atingida no rosto durante a primeira etapa, estava consciente e passou por exames complementares por precaução.\n\nCom o resultado, o Fluminense avançou para a semifinal da competição para enfrentar o Internacional em jogo único. Já a eliminação marcou o encerramento da temporada de 2026 para a categoria Sub-20 do Corinthians, cujas atletas devem retornar aos trabalhos apenas no próximo ano para a pré-temporada visando as competições de 2027.",
+      "fontes": [
+        {
+          "nome": "Fluminense Football Club",
+          "url": "https://www.fluminense.com.br/noticia/fluminense-vence-o-corinthians-nos-penaltis-e-vai-a-semifinal-da-copinha-feminina",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGIzZEZUdHMyQ21DX1JOX21JaTdtbFQ1VzVzci0zRW5wVkRFczhEdDBiN25zWjV3ZldURktOSmlrNlFZa00yMkhBczU4Z21YMnpWejUtQTlhY3FLU1ZJSThSSFlCUHBIcU1CYmdBLVBsT0c3ekQ5dWF5VTc0Q0lsM0JiY1ZGa1BLeFJzWXhHQWhXb1VhTEwwMEJSQTVvclItS21OeENZZ3JiZjJWaUdScUJmSjNJcTBOYzdJ?oc=5",
+          "imagem_url": "https://s3.amazonaws.com/assets-fluminense/posts/15446/3W6A0484.jpg_%281%29_banner.jpg?1796521166",
+          "titulo": "Fluminense vence o Corinthians nos pênaltis e vai à semifinal da Copinha Feminina",
+          "publicado": "2026-12-06T01:41:32+00:00"
+        },
+        {
+          "nome": "Meu Timão",
+          "url": "https://www.meutimao.com.br/noticias-do-corinthians/545565/corinthians-atualiza-o-estado-de-saude-de-atacante-que-desmaiou-durante-penaltis-da-copinha-feminina",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWm5sYXJkVHl6X1NCQmpUTG9tek9lZkRWWTZsNTktVlptUXpiMV9jZlpDbGRLc04td1hlSXEzNVFZTF84cTZGMThXb0w0YXFOaC1yaUdHQTdibGExSF9PUUE1OUNLZDk3WmdNaExSek91eFNIOS1nT0E0WDJ5TWVpNUNxNGxNU21xT0wtM05zaUkydXVfTEpNMjg1QTg5MTlwZWhkdFktNUdPWnpIYWtFdHZYV2hmN09uZXBOcUJpRHhybndkbnZTTVhCNDlER3hDQkZvZ20wOTdPVnRWM2lxeWhSWHZMUHhEMlE5YTJOa1A?oc=5",
+          "imagem_url": "https://cdn.meutimao.com.br/_upload/noticia/2026/12/05/leticia-foi-retirada-do-gramado-de-ambulancia-gq941w.jpg",
+          "titulo": "Corinthians atualiza o estado de saúde de atacante que desmaiou durante pênaltis da Copinha Feminina",
+          "publicado": "2026-12-06T01:18:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "725f7debb86c",
+      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 8.0,
+      "titulo": "Juíza participa de formatura em escola de Campo Grande após projeto da Amamsul",
+      "resumo": "A juíza Joseliza Alessandra Vanzela Turine, auxiliar da Presidência do Tribunal de Justiça de Mato Grosso do Sul, participou da cerimônia de formatura dos alunos da Escola Estadual José Ferreira Barbosa, situada no Bairro Vila Bordon, em Campo Grande. A magistrada esteve presente para a entrega de diplomas aos formandos do Ensino Médio, do 9º ano e do 5º ano.\n\nA aproximação entre a representante do judiciário e a comunidade escolar ocorreu por meio do projeto \"Magistratura Vai à Escola\", desenvolvido pela Associação dos Magistrados de Mato Grosso do Sul (Amamsul). Na ocasião em que conheceu a instituição, a juíza recebeu um convite direto do diretor Edson Gauto Rios para retornar e prestigiar a conclusão desta etapa letiva dos estudantes.\n\nDurante o evento, Joseliza discursou para os estudantes, familiares e professores, além de ter sido surpreendida com uma homenagem preparada pela escola. Em sua fala, a magistrada destacou a educação como ferramenta fundamental para a transformação de sonhos em realidade, compartilhando que também veio de escola pública para incentivar os formandos a alcançarem seus objetivos por meio do esforço.",
+      "fontes": [
+        {
+          "nome": "viamorena",
+          "url": "https://www.viamorena.com/geral/magistratura-vai-a-escola-leva-juiza-a-formatura-de-alunos-em-campo-grande/",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnl0cGpoeGlnRlNNSjA0U2toUUc0QmRhLUhrOTlqdjc4NFN2LUh1QVNsN2oydUE1dDFYN1U3bkNaU0h4Qy00WjJLWkN3bkZVREU0UHVSek8xM0h0RVVhUGlQOEZGTXpZYmhaU2tCZnZzWE1RZGZSaEVfYVFJemgtbmNOSWpUQi1hR1UzaGlvZTk4ejVHX1RqUUFSWTJFenZkbWozaWhnOXFtUFk?oc=5",
+          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/Formatura-Principal-WhatsApp-Image-2026-12-05-at-13.20.46.jpeg",
+          "titulo": "Magistratura Vai à Escola leva juíza à formatura de alunos em Campo Grande",
+          "publicado": "2026-12-06T01:57:37+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
