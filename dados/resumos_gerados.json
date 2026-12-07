@@ -2,228 +2,136 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "15300db1dec4",
-      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
+      "id": "ac4f4c77833e",
+      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
       "nicho": "Política",
       "relevancia": 8.0,
-      "titulo": "Rafaell Milas afasta cargo no governo estadual, mas elogia gestão de Pivetta",
-      "resumo": "O presidente estadual do Partido Missão, Rafaell Milas, descartou a possibilidade de assumir um cargo no Executivo na administração do governador Otaviano Pivetta (Republicanos). Embora tenham sido adversários nas eleições de outubro, Milas declarou que pode contribuir de forma mais efetiva mantendo a independência política.\n\nDurante o encontro realizado na quinta-feira (3), Milas entregou a Pivetta o Livro Amarelo, documento que reúne propostas do Partido Missão. O dirigente elogiou a condução do governo, apontando semelhanças entre medidas adotadas pela gestão e propostas defendidas por ele durante sua campanha eleitoral, como restrições ao financiamento de shows em municípios com indicadores insatisfatórios de saúde, educação e saneamento, e a modernização do atendimento na saúde pública por meio de aplicativos.\n\nApesar da aproximação e da disposição para colaborar com um Estado mais eficiente e enxuto, Milas reforçou que aceitar um cargo limitaria sua atuação e que preservar a independência é a melhor escolha para o seu trabalho político.",
+      "titulo": "Paulo Dantas renuncia ao governo de Alagoas e articula indicação ao Tribunal de Contas",
+      "resumo": "O governador de Alagoas, Paulo Dantas (MDB), oficializou sua renúncia ao cargo neste domingo (6), comunicando a decisão à Assembleia Legislativa e publicando-a em edição extra do Diário Oficial. Com a saída que encerra um ciclo de quase cinco anos no Palácio República dos Palmares, e considerando que o vice-governador Ronaldo Lessa (PDT) havia renunciado em outubro, a sucessão estadual deve ser conduzida pelo presidente da Assembleia, Marcelo Victor (MDB).\n\nA movimentação política é apontada como um passo estratégico para a nomeação de Dantas como conselheiro do Tribunal de Contas de Alagoas (TCE-AL). A articulação envolve a transferência do atual conselheiro Otávio Lessa para a presidência da Agência Reguladora de Serviços Públicos do estado. No entanto, o plano enfrenta resistência jurídica e política.\n\nO PSDB recorreu ao Supremo Tribunal Federal (STF) para tentar barrar a indicação, com o processo sob relatoria do ministro Nunes Marques. Além da investida judicial, o governador eleito JHC (PSDB) expressou críticas públicas à manobra que viabiliza o assento no tribunal de contas.",
       "fontes": [
         {
-          "nome": "O Livre",
-          "url": "https://olivre.com.br/rafaell-milas-se-aproxima-de-pivetta-mas-descarta-assumir-cargo-no-governo/",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkszN0otcEhCbFhSVmpaOG5lM2xSUzJnTUpPUzAzcmxQS2dhYjhVZ21TM19FV2ktRW1TTnhhWHd3OFJLU0plaTBrVUNQVkhxdU53NnBHcG90SURuWTlvNnNadnF2TkdzS0J6cjlzcXJiQ3dUZmh4MlVRU1VOdGNyOU5BZ09pSE1qNkZzRzRfaUI0WnBhZVdMVUVEM2NRZw?oc=5",
-          "imagem_url": "https://olivre.com.br/wp-content/uploads/2026/12/cropped-Pivetta-e-Milas.webp",
-          "titulo": "Rafaell Milas se aproxima de Pivetta, mas descarta assumir cargo no governo",
-          "publicado": "2026-12-04T20:18:16+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "b0772b712ddb",
-      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
-      "nicho": "Esportes",
-      "relevancia": 8.0,
-      "titulo": "Atlético-MG vence o Palmeiras nos pênaltis e conquista a Copa do Brasil Sub-20",
-      "resumo": "O Atlético-MG conquistou o título da Copa do Brasil Sub-20 após superar o Palmeiras na decisão por pênaltis. Com o resultado da final, a equipe alvinegra garantiu a classificação para a disputa da Supercopa Sub-20.\n\nNa próxima fase da competição nacional da categoria, o Atlético-MG terá como adversário a equipe do Vasco, em confronto que definirá os rumos do torneio de base.\n\nEnquanto o Galo comemora o troféu e a vaga na Supercopa, o Palmeiras encerra a campanha da Copa do Brasil Sub-20 com o vice-campeonato após a derrota na marca da cal.",
-      "fontes": [
-        {
-          "nome": "CBF",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczZlaEpfeGMyS1VXVS11dlBkbE5VdWM1U2NENFRqWjFtQ0xOMUUtM092UzdYV2FkVHVnR0pkQktueUFRbDB1akd4cTAzMk16RkhCcW5WNk40U2tleGhkc29ZTHJJWkkwU0dGWXlCWnRmX1A3REFyaml3UUIyS1hlZFNTTE1sMXVrMHktRGlrd0QtZ2h3ZmNlcGwwbjNSQ3lIU2xvVFBLNkxMSXp3T0pUbm9iV3ExVlItZFE4QjZZTnk1ekhSOENndVU3bGRJeFZnNVdZ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczZlaEpfeGMyS1VXVS11dlBkbE5VdWM1U2NENFRqWjFtQ0xOMUUtM092UzdYV2FkVHVnR0pkQktueUFRbDB1akd4cTAzMk16RkhCcW5WNk40U2tleGhkc29ZTHJJWkkwU0dGWXlCWnRmX1A3REFyaml3UUIyS1hlZFNTTE1sMXVrMHktRGlrd0QtZ2h3ZmNlcGwwbjNSQ3lIU2xvVFBLNkxMSXp3T0pUbm9iV3ExVlItZFE4QjZZTnk1ekhSOENndVU3bGRJeFZnNVdZ?oc=5",
-          "imagem_url": "",
-          "titulo": "Atlético-MG se classifica para Supercopa-Sub-20 e enfrentará o Vasco",
-          "publicado": "2026-12-05T03:19:00+00:00"
+          "nome": "www.plantaobrasil.net",
+          "url": "https://www.plantaobrasil.net/noticias/167516-paulo-dantas-deixa-governo-de-alagoas-e-articula-assento-no-tribunal-de-contas",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk5MUlBxZnoyclpfcWVRUV9zNFdSVjBKYjI5cXFIYzVFd2xlQWhFTG5ZT0JRc2hubEF4Y0YtWnk1alB0al9qRHRwU0NOb292V25mYUIwODAxdGRLNDNHYzVOQ3V4U3R4dTBPd0tKVWdaMjVhc2tpWnRsUml0cENNM1RyeGxBS0pjaG1zYnNNM3YwWFBaYWNoaE5kM3dWSlJBREVDemZnQ1Q3REZMT21icGVVZEZBZ0dwMUxuUTBUOFdxdw?oc=5",
+          "imagem_url": "https://www.plantaobrasil.net/social-photo/167516/fb3baf49d5825be59e41e9af21c915b2f89168f1d07ba21982060d907ac55a96.jpg",
+          "titulo": "Paulo Dantas deixa governo de Alagoas e articula assento no Tribunal de Contas",
+          "publicado": "2026-12-07T02:28:00+00:00"
         },
         {
-          "nome": "Gazeta Esportiva",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm85azZVcEFDUEJ4QjBvLWMtSTNhQ19JcWZ1bFIySi1aRm1IcG9GaFF2cnhtcWFwWXVZRjU5cmtMbUJ5WlB1NHlLSVhQVFRIQUJHck1td09jNG9mWWZlWUpJVGR0SkZUZHhFNnZtaU9DOXFPVVNfVXJmbklzRlluMXBkelQ0bkhrZ0owdE1JY01oM3FqMVBkcG40WkhJY19QdDFwZHFKYUVMN1U5RUJ3MDVwRVduMzgyTHlOVG1zclBaZlV1aGo2VDJONnZKNXFqMzdBb2VB0gHbAUFVX3lxTFBnT05WS1dtaFRBVk80SmdQaTJ2a09KZ2l5MnhmY3FrNFFDbDViYWdGOE5RdHRnSzBrbTM3Z1BzajVIRUQyUUYzSnJkbXJiTkF5N2Nqb1VwUG52dzV5bkFCTnZsYXpJUXM2Z0lLakNxdVdHRnBMbk10bDRHaXBjQ2htcWViY1AtQk14UVFHOW95Mkl1V3ZmUWlKVzYzdWlWV3lBWG10b0t2UkpERUcwclhzaWgtTEF1dlBrZjllUC1YdzZYNTdvMXk2WGhrQnZTWEticUNLLUJBMFJQNA?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm85azZVcEFDUEJ4QjBvLWMtSTNhQ19JcWZ1bFIySi1aRm1IcG9GaFF2cnhtcWFwWXVZRjU5cmtMbUJ5WlB1NHlLSVhQVFRIQUJHck1td09jNG9mWWZlWUpJVGR0SkZUZHhFNnZtaU9DOXFPVVNfVXJmbklzRlluMXBkelQ0bkhrZ0owdE1JY01oM3FqMVBkcG40WkhJY19QdDFwZHFKYUVMN1U5RUJ3MDVwRVduMzgyTHlOVG1zclBaZlV1aGo2VDJONnZKNXFqMzdBb2VB0gHbAUFVX3lxTFBnT05WS1dtaFRBVk80SmdQaTJ2a09KZ2l5MnhmY3FrNFFDbDViYWdGOE5RdHRnSzBrbTM3Z1BzajVIRUQyUUYzSnJkbXJiTkF5N2Nqb1VwUG52dzV5bkFCTnZsYXpJUXM2Z0lLakNxdVdHRnBMbk10bDRHaXBjQ2htcWViY1AtQk14UVFHOW95Mkl1V3ZmUWlKVzYzdWlWV3lBWG10b0t2UkpERUcwclhzaWgtTEF1dlBrZjllUC1YdzZYNTdvMXk2WGhrQnZTWEticUNLLUJBMFJQNA?oc=5",
+          "nome": "Plantão Brasil",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpRc3F2QjFsQ3hPelRTazAxaHR1ajVpSVg3M1dSR3NvdGxqMWdDaERKbEMwZnFacC1QTU5sWEZiS3ctbHhKZ1ItNVlqNU5zbk9XU1NHaWlYUWNWU0xvSFhaTXExVWlXTlkxTnZtSktxNHJaeXY4TW10dHBHQjIyalRBYWxlWjJEVWtKc01GMi1pVUpncEpBM0gwLTZ2WGJMU0M3REZ5alQtdDg4NURIdVhjVnJMSElvNWVSd3VLTQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpRc3F2QjFsQ3hPelRTazAxaHR1ajVpSVg3M1dSR3NvdGxqMWdDaERKbEMwZnFacC1QTU5sWEZiS3ctbHhKZ1ItNVlqNU5zbk9XU1NHaWlYUWNWU0xvSFhaTXExVWlXTlkxTnZtSktxNHJaeXY4TW10dHBHQjIyalRBYWxlWjJEVWtKc01GMi1pVUpncEpBM0gwLTZ2WGJMU0M3REZ5alQtdDg4NURIdVhjVnJMSElvNWVSd3VLTQ?oc=5",
           "imagem_url": "",
-          "titulo": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
-          "publicado": "2026-12-05T01:22:00+00:00"
+          "titulo": "Paulo Dantas renuncia ao governo de Alagoas em meio a articulação para o TCE",
+          "publicado": "2026-12-07T01:54:17+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "5105e543a164",
-      "gerado_em": "2026-12-05T03:40:24.952586+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 8.0,
-      "titulo": "Mato Grosso do Sul tem alerta de tempestade e tempo chuvoso em todas as regiões",
-      "resumo": "O estado de Mato Grosso do Sul enfrenta condições climáticas adversas com tempo chuvoso que abrange todas as regiões neste sábado, conforme divulgado por veículos de comunicação locais.\n\nAlém da abrangência das chuvas no território sul-mato-grossense, há um alerta oficial de tempestade válido até segunda-feira. A previsão meteorológica indica riscos associados ao fenômeno, com destaque para a possibilidade de rajadas de vento intensas que podem alcançar até 100 km/h.\n\nAs autoridades e os órgãos de proteção monitoram a situação diante do potencial de transtornos provocados pelo temporal e pelos ventos fortes previstos para o período em municípios do estado.",
-      "fontes": [
-        {
-          "nome": "Campo Grande News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG9Wa2FjaU9pd1NQZ3lubXVkS3J0Y2hJTXhJajZmeTdvWkE4TE9XMVJVLXdtdmZuRXJ3aVd1eWhxQjhIelRKT0h6VXhKaDJYdThwamZfRmRpOHRyZlZQSVFLQVdSeFZ6cjVKalpXWm1BbmdKV3ZjdERzdnNUc0c1SDQ2dGlIYVY1U1NvenZZN1EydkpySXh1RnhremdfdmJ3eDNKV3NsbXgxam02UnhWVA?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG9Wa2FjaU9pd1NQZ3lubXVkS3J0Y2hJTXhJajZmeTdvWkE4TE9XMVJVLXdtdmZuRXJ3aVd1eWhxQjhIelRKT0h6VXhKaDJYdThwamZfRmRpOHRyZlZQSVFLQVdSeFZ6cjVKalpXWm1BbmdKV3ZjdERzdnNUc0c1SDQ2dGlIYVY1U1NvenZZN1EydkpySXh1RnhremdfdmJ3eDNKV3NsbXgxam02UnhWVA?oc=5",
-          "imagem_url": "",
-          "titulo": "MS tem alerta de tempestade até segunda, com ventos de 100 km/h",
-          "publicado": "2026-12-05T03:15:00+00:00"
-        },
-        {
-          "nome": "viamorena",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGxpT3ZSSlBlYkQyOHFwZ1hZTG1FM2FpUkxRbTR0WTJ4TndzOUdDSV9DLWkyclBZLUMybnVYMEE2bE1FRE03Z0V3amdMTHZUeTJYUHhrRU8xSE9WU3JmckN0dzI4RGZ6RWI1XzdQdjRvVHMzMnMyam9xdXhTa3dhQkw0YzV2VTA0T0VQT3VpTVFVQTVqRkZnNjRoSU5zaWRDQnBtQzVQa1N6RU9YMmVv?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGxpT3ZSSlBlYkQyOHFwZ1hZTG1FM2FpUkxRbTR0WTJ4TndzOUdDSV9DLWkyclBZLUMybnVYMEE2bE1FRE03Z0V3amdMTHZUeTJYUHhrRU8xSE9WU3JmckN0dzI4RGZ6RWI1XzdQdjRvVHMzMnMyam9xdXhTa3dhQkw0YzV2VTA0T0VQT3VpTVFVQTVqRkZnNjRoSU5zaWRDQnBtQzVQa1N6RU9YMmVv?oc=5",
-          "imagem_url": "",
-          "titulo": "Tempo chuvoso abrange todas as regiões de Mato Grosso do Sul neste sábado",
-          "publicado": "2026-12-05T03:12:24+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "1382b6af8f24",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "id": "23f4f97ce1a8",
+      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
       "nicho": "Política",
       "relevancia": 8.0,
-      "titulo": "Nikolas Ferreira deixa de seguir filhos de Bolsonaro no Instagram após atritos na oposição",
-      "resumo": "O deputado federal Nikolas Ferreira (PL-MG) deixou de seguir Carlos, Eduardo e Jair Renan Bolsonaro no Instagram, conforme divulgado em reportagens desta sexta-feira (4). O gesto ocorre em meio a divergências públicas e trocas de indiretas entre o parlamentar mineiro e integrantes da família do ex-presidente Jair Bolsonaro.\n\nO atrito teve início após Nikolas desejar sucesso a Luiz Carlos Trabuco, anunciado para o comando do Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Em publicações no final de novembro, o deputado afirmou torcer para que o Brasil dê certo, independentemente de quem governe, e defendeu seu posicionamento em vídeo divulgado em 1º de dezembro.\n\nA postura conciliatória gerou reações na oposição. Eduardo Bolsonaro compartilhou um vídeo criticando o tom moderado e o perfil \"deixa disso\" dentro do campo oposicionista. Carlos Bolsonaro também publicou críticas a quem priorizaria a economia em detrimento da liberdade e dos direitos constitucionais, embora os irmãos não tenham citado nominalmente o parlamentar mineiro.\n\nApesar de remover Carlos, Eduardo e Jair Renan de sua lista de acompanhados, Nikolas Ferreira continua seguindo o ex-presidente Jair Bolsonaro, a ex-primeira-dama Michelle Bolsonaro e o senador Flávio Bolsonaro.",
+      "titulo": "Filhos de Bolsonaro criticam aliados nas redes sociais após distanciamento político",
+      "resumo": "Os filhos do ex-presidente Jair Bolsonaro utilizaram as redes sociais neste fim de semana para criticar aliados que tentam se distanciar do bolsonarismo. Carlos, Eduardo e Flávio Bolsonaro fizeram publicações apontando o que consideram uma tentativa de sepultar o legado do pai e classificaram antigos parceiros políticos como traíras, destacando que momentos difíceis revelam amizades verdadeiras.\n\nAs manifestações ocorreram poucos dias após o deputado federal Nikolas Ferreira (PL-MG) deixar de seguir Carlos, Eduardo e Jair Renan no Instagram, embora continue seguindo Flávio, Michelle e Jair. Entre as reações, Carlos compartilhou um post da deputada estadual Ana Campagnolo (PL-SC) que abordava o conceito de uma direita independente e citava dados da pesquisa Quaest apontando que 32% dos brasileiros se dizem independentes e 21% de direita não bolsonarista. Carlos voltou a criticar a chamada \"direita permitida\" e os ataques coordenados.\n\nPor sua vez, Eduardo Bolsonaro compartilhou um vídeo com críticas ao jornalista Marcelo Rennó, que rompeu com o grupo, e relembrou figuras que se afastaram de Jair Bolsonaro ao longo do tempo, mencionando nomes como Kim Kataguiri (Missão-SP) e Joice Hasselmann (Podemos-SP). Para sustentar as críticas sobre lealdade e caráter, Eduardo recorreu a ensinamentos do escritor Olavo de Carvalho.",
       "fontes": [
         {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/nikolas-deixa-de-seguir-carlos-e-eduardo-bolsonaro-apos-criticas",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGtwT1pYYjVxaHB2SU9MbHRrU0c2V1ZOSlltZFA2T3BWbkdubmEtM0ZlVjIxTHNpUWVMbXdsM2Y3VV9SZGVRaVFRcEV5Ry0zWUMxZXY1WXBZelM0bHMtR1l2Ql9scU1vZjN4M3AxWEhiNUxsbzZpWFZSTEhUWXJJR2xJeC1Oemw4WGZuR2R5Y3pKWjZnSVJmcldWeVc1M0dFd0M1Y1R5YnFlVkRy?oc=5",
-          "imagem_url": "https://sbtnews.sbt.com.br/imagens/flavio_nikolas_8f0aa696f9.png",
-          "titulo": "Nikolas deixa de seguir Carlos e Eduardo Bolsonaro após críticas",
-          "publicado": "2026-12-05T22:41:07+00:00"
+          "nome": "Bahia Notícias",
+          "url": "https://www.bahianoticias.com.br/noticia/324390-filhos-de-bolsonaro-criticam-aliados-que-se-afastam-do-ex-presidente",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZTZhOGpGX0FmdUlEOUxaYVZkX1ZRa0JoT055SUViZEJ2Q09oQTFINVM1TDlPM1J0a3lMYTQwZ0haV0s1LUVNekpiRlhfYkE0eW1TdFowbWppT2hYY0xmQzFHYWt2UXYydGlWdDJBdC0xaWIzNEd3ZTFoUTN0cWVUdjFKdUlKcjJQalFEUndib3B3Mi1xekZRenhuOHAzbGtoRk1iM0o1akZ6MUFVU1RINzNEa01NQm8?oc=5",
+          "imagem_url": "https://www.bahianoticias.com.br/fotos/principal_noticias/324390/IMAGEM_NOTICIA_9.jpg?checksum=1796591116",
+          "titulo": "Filhos de Bolsonaro criticam aliados que se afastam do ex-presidente",
+          "publicado": "2026-12-07T00:20:00+00:00"
         },
         {
-          "nome": "TV KZ",
-          "url": "https://www.tvkz.com.br/brasil/politica/nikolas-deixa-de-seguir-tres-filhos-de-bolsonaro-apos-troca-de-indiretas/84194",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVFzazVxRUstSnd0XzZoRnd2WXE0UGd0R2gtZGtaa3otZG1ZcHRWakQtUTJ1QWJQTFJwOFlWcGVXZHlnd1N2Tlp0ZDhnMm5zMjBpMnRfOXhyZ3B6ZTVtUURfMjVHU0dEdUVNUXE3SXctbjI4Z2JCR3IxdkR3TGJzMGdoUmNTdkhKS3JWVEpzRHNSWnR2Q25jRWw0ek9tcmVxZVFGWVJRZVlKZTFCeEVEV2Z3Vy1feFFiTEE?oc=5",
-          "imagem_url": "https://www.tvkz.com.br/api/media/65bec13f-d8db-43ef-bfd9-0ba71bf65d2b",
-          "titulo": "Nikolas deixa de seguir três filhos de Bolsonaro após troca de indiretas",
-          "publicado": "2026-12-05T12:30:00+00:00"
+          "nome": "Folha PE",
+          "url": "https://www.folhape.com.br/noticia/amp/528172/apos-unfollow-de-nikolas-filhos-de-bolsonaro-criticam-aliados-por/",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE9YaklORjVhVmxHdk5NcWFIcjE4d3ZTaFQyaTN1c1FEbXBSZ2JBSHdXdk1uUjZlaFBBTFdMb3JkS1BkaTh0RVVENDltQ0JiaGFoRWNQbGNCWVpjbXV2NUZYaF9lZ1dIM0Zma3NDblJ5WTBncXVSRzFIYjNURk8xVHpGLXJkNjQ3dWs1dkhvLTloaW0xNllxNXJkcFN3Y0pEekRyN011ZjEzUVVoNmlvWG130gGyAUFVX3lxTE9UT1hqSU5GNWFWbEd2Tk1xYUhyMTh3dlNoVDJpM3VzUURtcFJnYkFId1d2TW5SNmVoUEFMV0xvcmRLUGRpOHRFVUQ0OW1DQmJoYWhFY1BsY0JZWmNtdXY1RlhoX2VnV0gzRmZrc0NuUnlZMGdxdVJHMUhiM1RGTzFUekYtcmQ2NDd1azV2SG8tOWhpbTE2WXE1cmRwU3djSkR6RHI3TXVmMTNRVWg2aW9YbXc?oc=5",
+          "imagem_url": "",
+          "titulo": "Após unfollow de Nikolas, filhos de Bolsonaro criticam aliados por afastar direita do bolsonarismo",
+          "publicado": "2026-12-06T20:32:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "1d01c113a8c9",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "id": "71777ca16325",
+      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
       "nicho": "Tecnologia",
-      "relevancia": 9.0,
-      "titulo": "OpenAI e Anthropic encontram falhas na criptografia da internet e antecipam migração pós-quântica",
-      "resumo": "As empresas de inteligência artificial OpenAI e Anthropic divulgaram um comunicado conjunto no sábado, 5 de dezembro, informando que pesquisadores de ambas as companhias descobriram fragilidades em parte dos sistemas criptográficos que protegem a internet. Cada equipe chegou às falhas de forma independente durante testes realizados nos últimos meses com modelos de IA ainda não lançados. Segundo as companhias, os problemas estão na matemática desses sistemas e sempre existiram, embora tenham ressaltado que não há ameaça imediata ao público.\n\nComo desdobramento, as criadoras do ChatGPT e do Claude decidiram acelerar a migração de seus próprios sistemas para padrões de criptografia pós-quântica até 2027. O movimento ocorre após um alerta emitido no início de dezembro pela Agência de Segurança Nacional dos Estados Unidos (NSA), que apontou que descobertas recentes em empresas líderes de IA representavam riscos significativos para informações confidenciais em serviços digitais. Uma coalizão reunindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare também pediu a adoção mais rápida de criptografia resistente a futuros computadores quânticos.\n\nDiante do risco, as empresas restringiram o acesso aos detalhes das pesquisas, reforçaram a segurança de seus modelos mais avançados e optaram por não divulgar os métodos específicos nem o calendário exato do trabalho. As companhias prometeram implementar travas adicionais para evitar que seus sistemas sejam utilizados na criação de novos ataques. O comunicado esclarece que os problemas identificados não afetam os padrões pós-quânticos do NIST, o instituto de padrões dos Estados Unidos, por se apoiarem em bases matemáticas distintas.",
+      "relevancia": 8.0,
+      "titulo": "Governo dos EUA quer supervisionar e restringir pesquisas de IA em criptografia",
+      "resumo": "A OpenAI relatou que o governo dos Estados Unidos tem o objetivo de supervisionar a criptografia utilizada por empresas de inteligência artificial. A agência responsável indicou que o governo quer restringir pesquisas conduzidas com IA nessa área específica.\n\nEnquanto veículos apontam a intenção de supervisão e restrição sobre as pesquisas com criptografia, declarações atribuídas a Altman indicam que o próprio governo dos EUA deveria supervisionar tais pesquisas de IA no setor.\n\nAs informações divulgadas pelos veículos trazem diferentes perspectivas sobre o envolvimento governamental e o controle de investigações e tecnologias de criptografia voltadas para a inteligência artificial.",
       "fontes": [
         {
-          "nome": "Ubiratã Online Notícias",
-          "url": "https://ubirataonline.com.br/openai-e-anthropic-antecipam-migracao-para-criptografia-pos-quantica/",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVlBQMDNPSFN1QVd0ZjZZZ1F3R203ZXBkNXVtbTdSN3ZmYnAtNkMzYVRST3FKeGZsaWNhem5ZcEh5OGtnbHU5QXJpcm5XclFwTXdBaUIwSEszcVExNlFFRXhhNEhwcUt6M25KSUQtRWhJRE90SzNLblFqNEdKbU9LN0JuN0taS01ST0dnU1lPdFpwclZmc05BMS1zT0JQeVU?oc=5",
-          "imagem_url": "https://ubirataonline.com.br/wp-content/uploads/2026/12/maaimg-post-194447-20261206-014851.webp",
-          "titulo": "OpenAI e Anthropic antecipam migração para criptografia pós-quântica",
-          "publicado": "2026-12-06T01:48:35+00:00"
+          "nome": "O GLOBO",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1VmVGNJa1FSUncxNWF0NTlDcGFQQzlPQ01XcVpNQjhjd0p0MmZQZXctVGtiMFcybi1PY3o1TWpUVG5IeElfLWtobURGUk55RWQ5YmIzVzE5dlhJOXJvZ1FTU2pCZk9FTHlHczQ1R01USmpvbmtQckh6NTVKazF3MENEQjJLX0ZQMFVmVnRmX1JMekNmZWFxem5CMlNlLTVPamxqNTV0NW5XZVY5ZzRoZ3FxMDlJSnlLUXhfMkliTmlYSlBuWGdqeFNFekRkRkd6Ump0V1FNckQzNGxyV1M3LURkLTk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1VmVGNJa1FSUncxNWF0NTlDcGFQQzlPQ01XcVpNQjhjd0p0MmZQZXctVGtiMFcybi1PY3o1TWpUVG5IeElfLWtobURGUk55RWQ5YmIzVzE5dlhJOXJvZ1FTU2pCZk9FTHlHczQ1R01USmpvbmtQckh6NTVKazF3MENEQjJLX0ZQMFVmVnRmX1JMekNmZWFxem5CMlNlLTVPamxqNTV0NW5XZVY5ZzRoZ3FxMDlJSnlLUXhfMkliTmlYSlBuWGdqeFNFekRkRkd6Ump0V1FNckQzNGxyV1M3LURkLTk?oc=5",
+          "imagem_url": "",
+          "titulo": "OpenAI diz que governo dos EUA quer supervisionar criptografia de empresas de IA",
+          "publicado": "2026-12-07T02:38:36+00:00"
         },
         {
-          "nome": "Live MKT News",
-          "url": "https://livemarketing.com.br/anthropic-e-openai-falhas-criptografia-internet",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONFJ1MUotTWJnUmZydHYwOW9OUUdSbWo5dmdNZEtkTjdPSU1CdVVxd2lYZmpvSm8wRjMxNzRxUXMtSnd2Wko5b3B6X0JVQ1gzcGxyaHNwVW51Y2N4Wl9LYnFYWGY1Mm9ERi05YlZvWFBSY2dIUjFMSWRGSlJjVEtaTU1B?oc=5",
-          "imagem_url": "https://livemarketing.com.br/wp-content/uploads/2026/12/anthropic-openai-criptografia-comunicado-conjunto.jpg",
-          "titulo": "Anthropic e OpenAI acham falhas na criptografia da internet",
-          "publicado": "2026-12-06T00:50:22+00:00"
+          "nome": "Folha PE",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkVpX2drdm1zZHZrY2YtMlVnUkpmT05PQm5meDRya2xsaHpWa2lIcjJPZzJBNThsUG5HejZvekhtT1JLcm14UF9jMVdCX1FHSlpUQVlld25GSUt4c2FUMlpTZmgxM2wxN0pETkNNOEQ5MXh0TGMyZE5aa2ttcVAtc1ZmNFZSLUp0QjRpSExnbXpWTmk5T3VoUktMSkd1TXdwLTh4dTg0NHlwNE5Qd3VuSmFoSC3SAbQBQVVfeXFMT2JFaV9na3Ztc2R2a2NmLTJVZ1JKZk9OT0JuZng0cmtsbGh6VmtpSHIyT2cyQTU4bFBuR3o2b3pIbU9SS3JteFBfYzFXQl9RR0paVEFZZXduRklLeHNhVDJaU2ZoMTNsMTdKRE5DTThEOTF4dExjMmROWmtrbXFQLXNWZjRWUi1KdEI0aUhMZ216Vk5pOU91aFJLTEpHdU13cC04eHU4NDR5cDROUHd1bkphaEgt?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkVpX2drdm1zZHZrY2YtMlVnUkpmT05PQm5meDRya2xsaHpWa2lIcjJPZzJBNThsUG5HejZvekhtT1JLcm14UF9jMVdCX1FHSlpUQVlld25GSUt4c2FUMlpTZmgxM2wxN0pETkNNOEQ5MXh0TGMyZE5aa2ttcVAtc1ZmNFZSLUp0QjRpSExnbXpWTmk5T3VoUktMSkd1TXdwLTh4dTg0NHlwNE5Qd3VuSmFoSC3SAbQBQVVfeXFMT2JFaV9na3Ztc2R2a2NmLTJVZ1JKZk9OT0JuZng0cmtsbGh6VmtpSHIyT2cyQTU4bFBuR3o2b3pIbU9SS3JteFBfYzFXQl9RR0paVEFZZXduRklLeHNhVDJaU2ZoMTNsMTdKRE5DTThEOTF4dExjMmROWmtrbXFQLXNWZjRWUi1KdEI0aUhMZ216Vk5pOU91aFJLTEpHdU13cC04eHU4NDR5cDROUHd1bkphaEgt?oc=5",
+          "imagem_url": "",
+          "titulo": "Governo dos EUA quer restringir pesquisas com IA sobre criptografia, diz agência",
+          "publicado": "2026-12-06T22:24:00+00:00"
+        },
+        {
+          "nome": "Times Brasil | CNBC",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ081T1pmV3huanhlU08zRmUwcC1GdGpkcDFGMFJ6MHN0M0wzaEc2ZlQ3bFRvenRFVGpLLTdIQ3ZuSnJydnVPaGtERUNjVkNmY2JkbHFLM0NocnBKM3hXYi1tbW5yWms5UElyd1QteF9wTGswbE82aVdtWlNaS0FpOG9ZVTFMNXRlZ3poamZtWU1uSDA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ081T1pmV3huanhlU08zRmUwcC1GdGpkcDFGMFJ6MHN0M0wzaEc2ZlQ3bFRvenRFVGpLLTdIQ3ZuSnJydnVPaGtERUNjVkNmY2JkbHFLM0NocnBKM3hXYi1tbW5yWms5UElyd1QteF9wTGswbE82aVdtWlNaS0FpOG9ZVTFMNXRlZ3poamZtWU1uSDA?oc=5",
+          "imagem_url": "",
+          "titulo": "Altman diz que governo dos EUA deve supervisionar pesquisas de IA em criptografia",
+          "publicado": "2026-12-07T01:45:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "f6eec5e96c60",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 9.0,
-      "titulo": "Drake realiza show virtual histórico em evento de encerramento do Fortnite",
-      "resumo": "O rapper canadense Drake realizou um show virtual inédito dentro do Fortnite no sábado (5), marcando o encerramento do Capítulo 7 do jogo da Epic Games. A apresentação integrou o evento chamado \"Sem Tempo\" (ou \"Out of Time\"), que teve início às 16h no horário de Brasília e serviu para fazer a transição do game para a nova fase, batizada de Fortnite Infinito.\n\nO espetáculo reuniu mais de 18 milhões de jogadores simultâneos, estabelecendo um recorde histórico para eventos virtuais na plataforma. A apresentação utilizou a tecnologia MetaHuman da Epic Games para reproduzir os movimentos e expressões do artista em tempo real, contando também com vocais gravados exclusivamente para a experiência digital.\n\nAntes do evento, a participação foi confirmada pelo próprio artista em seu perfil no Instagram. A Epic Games também utilizou a ocasião para revelar a identidade por trás da máscara do personagem Capitão X e anunciou uma mecânica inédita para a fase Fortnite Infinito, permitindo que vencedores do Battle Royale emendem outra partida.",
-      "fontes": [
-        {
-          "nome": "Alternativa Nerd",
-          "url": "https://alternativanerd.com.br/games/drake-bate-recorde-historico-com-show-de-fortnite/",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0htcEdIT0JpZUpfdGVpLUNzeHQzQ2t6TjRxU3lEX2M5a251ZHlOR2JTajRGRkVBRXBQdkN4cVpvN2J5clA4THJjMWp0V1NQeVZ6QThnOGtReGVzcl9yb3VBU2Z2czJfYVg4dV94VFNQMnhPS1NHSG9EbG1vNXZNQjlJSXVFNDIwYS1xWjFCYlQ?oc=5",
-          "imagem_url": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/AN_Drake-bate-recorde-historico-com-show-de-Fortnite.webp",
-          "titulo": "Drake bate recorde histórico com show de Fortnite",
-          "publicado": "2026-12-06T02:50:22+00:00"
-        },
-        {
-          "nome": "Tribuna do Sertão",
-          "url": "https://www.tribunadosertao.com.br/cultura-pop/2026/12/05/1038010-drake-faz-show-virtual-no-encerramento-do-capitulo-7-de-fortnite",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVVJpT2VTdWUwU252S3JyV21ta0NnMnIwTkVsWlozY29hZmFHWWZwdlNYVGtfUW9CYkY4MVpLMW1wc05GT0pwZGgwMmZHRXowOFJ6SkNxNk1qV3I5eUZrRFZLbElnc3VaVVhNdU5CczFCZ3BzSUY2YmFaQ28zbTJxUjdneng0Z1NpWm5oV3ZQcTVndzZTenBLaVpyU1BCcXNsYlNTbld6RHBDWnMwUVBEdjVMYnR0bnNPZllXcm1IWGIwdjc4dTVxd1Jn?oc=5",
-          "imagem_url": "https://img.dhost.cloud/TFT_4grHtnt3Ym8Sb58j-XGB5FQ=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/f504a/9d5b18c528019622bfe38ba5208ad885d9c.webp?name=drake-no-palco-do-madison-square-garden-em-nova-york-em-25-de-agosto-de-2018-foto-de-arquivo.webp",
-          "titulo": "Drake faz show virtual no encerramento do Capítulo 7 de Fortnite",
-          "publicado": "2026-12-06T01:02:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "c1fc96a9eb63",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "id": "cbdc7bd2e0b7",
+      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
       "nicho": "Entretenimento",
       "relevancia": 8.0,
-      "titulo": "HarperCollins confirma a chegada do selo Kazé ao Brasil com 25 títulos em 2027",
-      "resumo": "O grupo HarperCollins Brasil confirmou oficialmente o lançamento do selo de mangás Kazé no país, com a chegada de 25 títulos licenciados a partir do segundo semestre de 2027. O anúncio foi feito durante o painel \"O Futuro Geek na HarperCollins Brasil\" na CCXP26, que contou com a participação da criadora de conteúdo Mikannn, do publisher Samuel Coto e da editora Brunna Prado.\n\nO catálogo inicial poderá incluir obras de grandes criadores, publicações originais da HarperCollins Japão, além de manhwas, manhuas e mangás produzidos em inglês. Enquanto as contas oficiais da Kazé não são criadas, os leitores podem enviar sugestões de títulos por meio dos perfis da HarperCollins Brasil nas redes sociais. Os primeiros títulos e a ordem de publicação ainda serão divulgados.\n\nA marca Kazé foi fundada na França em 1994, adquirida em 2009 pela Shogakukan e Shueisha, e passou para o controle da Crunchyroll em 2022, quando foi renomeada como Crunchyroll Manga. Após ser comprada pela HarperCollins em 2025, o nome original foi retomado e sua expansão internacional para Brasil, Estados Unidos e Espanha foi anunciada na New York Comic Con. No Brasil, a editora já havia publicado neste ano o mangá \"As grandes desventuras amorosas de Yumeko\" pelo selo Harlequin.",
+      "titulo": "Novidades sobre One Piece incluem revelação sobre a avó de Luffy e detalhes do remake The One Piece",
+      "resumo": "O universo de One Piece ganhou novas atualizações importantes para os fãs da franquia. O autor Eiichiro Oda revelou recentemente quem era a avó de Monkey D. Luffy, trazendo um detalhe inédito sobre a árvore genealógica do protagonista da história.\n\nAlém disso, novas discussões surgiram em torno do aguardado remake intitulado The One Piece. A produção tem gerado expectativas na comunidade, especialmente no que diz respeito ao ritmo da nova adaptação e à velocidade com que a narrativa será desenvolvida em comparação com a animação clássica original.\n\nEssas novidades reforçam a força contínua da obra tanto nos mangás quanto nas futuras adaptações para as telas, mantendo o engajamento dos leitores e espectadores da franquia em alta.",
       "fontes": [
         {
           "nome": "Critical Hits",
-          "url": "https://criticalhits.com.br/anime/harpercollins-traz-o-selo-kaze-ao-brasil-com-25-titulos-em-2027/",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzFHR212eTFvYkV0Rm9ZVTFWbmlya1h4amNGVXZIRkdCZjFkN2ctTmFiekplVG5VOXlaRnowMUZCMUktV0RBaGZ1MmFmaGF2enBqWS04TGswWkk4UGNmQzZyeF9FOGtnV1ZnaEhvNkpYM2x4bjM4TElsZGRRQkJJT2VJN3NWRW1laU5kQnlnc21vMGpxazNEU2UwWkNlb2c?oc=5",
-          "imagem_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/harpercollins-traz-o-selo-kaze-ao-brasil-com-25-titulos-em-2027-featured.webp",
-          "titulo": "HarperCollins traz o selo Kazé ao Brasil com 25 títulos em 2027",
-          "publicado": "2026-12-05T23:52:21+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0Unp1bE9pOWRfUEszRmFJVThIWFF1ZVduNVhMM1RCdmF1TmhkSlBUS2s5RU5pNHh1SHBwalZQeE04OTUtdEdoeS1MSkY1S3V3ZFpSTVdqSmhhbllweVZRVWRPRGZKNjJDLWM1b2ExTVowNERTQ0tzT3JfTG4xQUd1Y0ZHdm9lRlE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0Unp1bE9pOWRfUEszRmFJVThIWFF1ZVduNVhMM1RCdmF1TmhkSlBUS2s5RU5pNHh1SHBwalZQeE04OTUtdEdoeS1MSkY1S3V3ZFpSTVdqSmhhbllweVZRVWRPRGZKNjJDLWM1b2ExTVowNERTQ0tzT3JfTG4xQUd1Y0ZHdm9lRlE?oc=5",
+          "imagem_url": "",
+          "titulo": "Oda revela quem era a avó de Luffy em One Piece",
+          "publicado": "2026-12-07T00:22:31+00:00"
         },
         {
-          "nome": "O Vício",
-          "url": "https://ovicio.com.br/harpercollins-confirma-lancamento-da-kaze-manga-no-brasil-com-25-titulos/",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWgxSXFnek5TYWYybG5pazBQR081U2ZSWVJxSk1zdVZ4WWc4aEs1dXJXLWNvbkZlTFV3aHctODBVc2FMVzBLZUg2cThreHJ0LXc5RXdpdzlkc2hmeHNscWI5TkN5aVBVUHV4cW80dXg0RWJTOUJzMF9HWGFXSTJ2YlZzdXNiUkd4RVhyNmhDREdBdl9tYzRXR0FFc9IBoAFBVV95cUxNenFLMUQ2UEppdjNsQnctSlFaNmFzOWpteVJDZ1Bkb1dVaGpmSzdjQ3c0cGpfZTVCZU1feW1nUThqQnJWbkZPRC1FdEt3WExNcXpCcTBJZWFjb2U5MVppbnBPNV9MTkxpVlZKM3FvcHJhOGl6akpFWHJpbUhza3NQMmlkSVVRMk5QYzVCZWNjNXhXcUpwUnpaMXRmd0dxZjUx?oc=5",
-          "imagem_url": "https://ovicio.com.br/wp-content/uploads/2026/11/20261128-kaze-mangas-ovicio.webp",
-          "titulo": "HarperCollins confirma lançamento da Kazé Mangá no Brasil com 25 títulos",
-          "publicado": "2026-12-05T23:49:16+00:00"
+          "nome": "Geekdama",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUJyb2Y3dC1PTGg4NW81bVYxX09BMmp5akI2LWFsUlk2YUdKSV9qUHdWcmszdlpsbDd1NFNCdVVUX1B2VlFZeXVmQnVyVHRLZUZEekUxUkJjOUFpMDNLc0ltbFktMjdfMVFSdGw5UjJBb0U5NmtaQUl2Q1ZubjR1QldLRm54UUlSc2NnN2dYZlNZdlRQT1hROTdOMGYwVXJhbGdNQ2laVkw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUJyb2Y3dC1PTGg4NW81bVYxX09BMmp5akI2LWFsUlk2YUdKSV9qUHdWcmszdlpsbDd1NFNCdVVUX1B2VlFZeXVmQnVyVHRLZUZEekUxUkJjOUFpMDNLc0ltbFktMjdfMVFSdGw5UjJBb0U5NmtaQUl2Q1ZubjR1QldLRm54UUlSc2NnN2dYZlNZdlRQT1hROTdOMGYwVXJhbGdNQ2laVkw?oc=5",
+          "imagem_url": "",
+          "titulo": "The One Piece: Quanto mais rápido será o remake em relação ao anime original?",
+          "publicado": "2026-12-07T03:32:56+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "20261bf5f0d2",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
-      "nicho": "Esportes",
-      "relevancia": 9.0,
-      "titulo": "Fluminense elimina o Corinthians nos pênaltis na Copinha Feminina, com incidente médico com atacante",
-      "resumo": "Fluminense e Corinthians se enfrentaram neste sábado (5), no CERET, pelas quartas de final da Copinha Feminina. No tempo regulamentar, a partida terminou empatada em 2 a 2, com gols de Bia Colares e Carioca para o time carioca, enquanto o Fluminense saiu atrás após um gol contra de Kaylane no primeiro tempo. A vaga na semifinal foi decidida nos pênaltis, com vitória tricolor por 7 a 6 nas cobranças alternadas, com destaque para a goleira Thainá, que defendeu duas penalidades.\n\nDurante a disputa de pênaltis, a atacante Letícia Mara, do Corinthians, protagonizou um momento de apreensão ao desmaiar no gramado. A atleta, que havia começado como titular e sido substituída no segundo tempo, apresentou mal-estar e precisou ser retirada de maca e ambulância para atendimento hospitalar. Segundo nota oficial divulgada pelo clube paulista, ela foi atingida no rosto durante a primeira etapa, estava consciente e passou por exames complementares por precaução.\n\nCom o resultado, o Fluminense avançou para a semifinal da competição para enfrentar o Internacional em jogo único. Já a eliminação marcou o encerramento da temporada de 2026 para a categoria Sub-20 do Corinthians, cujas atletas devem retornar aos trabalhos apenas no próximo ano para a pré-temporada visando as competições de 2027.",
-      "fontes": [
-        {
-          "nome": "Fluminense Football Club",
-          "url": "https://www.fluminense.com.br/noticia/fluminense-vence-o-corinthians-nos-penaltis-e-vai-a-semifinal-da-copinha-feminina",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGIzZEZUdHMyQ21DX1JOX21JaTdtbFQ1VzVzci0zRW5wVkRFczhEdDBiN25zWjV3ZldURktOSmlrNlFZa00yMkhBczU4Z21YMnpWejUtQTlhY3FLU1ZJSThSSFlCUHBIcU1CYmdBLVBsT0c3ekQ5dWF5VTc0Q0lsM0JiY1ZGa1BLeFJzWXhHQWhXb1VhTEwwMEJSQTVvclItS21OeENZZ3JiZjJWaUdScUJmSjNJcTBOYzdJ?oc=5",
-          "imagem_url": "https://s3.amazonaws.com/assets-fluminense/posts/15446/3W6A0484.jpg_%281%29_banner.jpg?1796521166",
-          "titulo": "Fluminense vence o Corinthians nos pênaltis e vai à semifinal da Copinha Feminina",
-          "publicado": "2026-12-06T01:41:32+00:00"
-        },
-        {
-          "nome": "Meu Timão",
-          "url": "https://www.meutimao.com.br/noticias-do-corinthians/545565/corinthians-atualiza-o-estado-de-saude-de-atacante-que-desmaiou-durante-penaltis-da-copinha-feminina",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWm5sYXJkVHl6X1NCQmpUTG9tek9lZkRWWTZsNTktVlptUXpiMV9jZlpDbGRLc04td1hlSXEzNVFZTF84cTZGMThXb0w0YXFOaC1yaUdHQTdibGExSF9PUUE1OUNLZDk3WmdNaExSek91eFNIOS1nT0E0WDJ5TWVpNUNxNGxNU21xT0wtM05zaUkydXVfTEpNMjg1QTg5MTlwZWhkdFktNUdPWnpIYWtFdHZYV2hmN09uZXBOcUJpRHhybndkbnZTTVhCNDlER3hDQkZvZ20wOTdPVnRWM2lxeWhSWHZMUHhEMlE5YTJOa1A?oc=5",
-          "imagem_url": "https://cdn.meutimao.com.br/_upload/noticia/2026/12/05/leticia-foi-retirada-do-gramado-de-ambulancia-gq941w.jpg",
-          "titulo": "Corinthians atualiza o estado de saúde de atacante que desmaiou durante pênaltis da Copinha Feminina",
-          "publicado": "2026-12-06T01:18:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "725f7debb86c",
-      "gerado_em": "2026-12-06T03:18:54.904996+00:00",
+      "id": "b655e11e79e5",
+      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
       "nicho": "Notícias regionais",
       "relevancia": 8.0,
-      "titulo": "Juíza participa de formatura em escola de Campo Grande após projeto da Amamsul",
-      "resumo": "A juíza Joseliza Alessandra Vanzela Turine, auxiliar da Presidência do Tribunal de Justiça de Mato Grosso do Sul, participou da cerimônia de formatura dos alunos da Escola Estadual José Ferreira Barbosa, situada no Bairro Vila Bordon, em Campo Grande. A magistrada esteve presente para a entrega de diplomas aos formandos do Ensino Médio, do 9º ano e do 5º ano.\n\nA aproximação entre a representante do judiciário e a comunidade escolar ocorreu por meio do projeto \"Magistratura Vai à Escola\", desenvolvido pela Associação dos Magistrados de Mato Grosso do Sul (Amamsul). Na ocasião em que conheceu a instituição, a juíza recebeu um convite direto do diretor Edson Gauto Rios para retornar e prestigiar a conclusão desta etapa letiva dos estudantes.\n\nDurante o evento, Joseliza discursou para os estudantes, familiares e professores, além de ter sido surpreendida com uma homenagem preparada pela escola. Em sua fala, a magistrada destacou a educação como ferramenta fundamental para a transformação de sonhos em realidade, compartilhando que também veio de escola pública para incentivar os formandos a alcançarem seus objetivos por meio do esforço.",
+      "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
+      "resumo": "O Rio Ivinhema registrou uma elevação expressiva de quatro metros em seu nível, situação que resultou na submersão de casas de veraneio na região.\n\nO transbordamento e o aumento rápido das águas afetam diretamente a área de lazer e preocupam moradores e frequentadores locais diante dos impactos causados pelo volume do rio.\n\nAté o momento, as informações divulgadas detalham os estragos materiais nas construções atingidas pela cheia, enquanto a situação segue sendo acompanhada no município.",
       "fontes": [
         {
-          "nome": "viamorena",
-          "url": "https://www.viamorena.com/geral/magistratura-vai-a-escola-leva-juiza-a-formatura-de-alunos-em-campo-grande/",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnl0cGpoeGlnRlNNSjA0U2toUUc0QmRhLUhrOTlqdjc4NFN2LUh1QVNsN2oydUE1dDFYN1U3bkNaU0h4Qy00WjJLWkN3bkZVREU0UHVSek8xM0h0RVVhUGlQOEZGTXpZYmhaU2tCZnZzWE1RZGZSaEVfYVFJemgtbmNOSWpUQi1hR1UzaGlvZTk4ejVHX1RqUUFSWTJFenZkbWozaWhnOXFtUFk?oc=5",
-          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/Formatura-Principal-WhatsApp-Image-2026-12-05-at-13.20.46.jpeg",
-          "titulo": "Magistratura Vai à Escola leva juíza à formatura de alunos em Campo Grande",
-          "publicado": "2026-12-06T01:57:37+00:00"
+          "nome": "Fátima News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHlUUUdkd2d1bVRpVnJQZWViWFJUV3djX3VlRkF2Ry1QNlF6dmhJX05qd3hFcER0NEVqTWgxRDBCcFdJNE9GRUwxRFRzUlY2OHpxbHNuUEhmTnJvQ1lxUlVYZ1VFWUNoa2pBc3hBNlljcml4aTJ3LWp0Y3c1cXBaQ3ZLWlpHZXVXYVBJVURYZ2R4cEkyY2RCNU9NeXNoVnZRVU5GZDRacHlHWXdTVWxySWlFMmRtLU9vNXJmTlM5dV8?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHlUUUdkd2d1bVRpVnJQZWViWFJUV3djX3VlRkF2Ry1QNlF6dmhJX05qd3hFcER0NEVqTWgxRDBCcFdJNE9GRUwxRFRzUlY2OHpxbHNuUEhmTnJvQ1lxUlVYZ1VFWUNoa2pBc3hBNlljcml4aTJ3LWp0Y3c1cXBaQ3ZLWlpHZXVXYVBJVURYZ2R4cEkyY2RCNU9NeXNoVnZRVU5GZDRacHlHWXdTVWxySWlFMmRtLU9vNXJmTlM5dV8?oc=5",
+          "imagem_url": "",
+          "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
+          "publicado": "2026-12-06T23:43:55+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
