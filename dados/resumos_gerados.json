@@ -2,136 +2,85 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "ac4f4c77833e",
-      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Paulo Dantas renuncia ao governo de Alagoas e articula indicação ao Tribunal de Contas",
-      "resumo": "O governador de Alagoas, Paulo Dantas (MDB), oficializou sua renúncia ao cargo neste domingo (6), comunicando a decisão à Assembleia Legislativa e publicando-a em edição extra do Diário Oficial. Com a saída que encerra um ciclo de quase cinco anos no Palácio República dos Palmares, e considerando que o vice-governador Ronaldo Lessa (PDT) havia renunciado em outubro, a sucessão estadual deve ser conduzida pelo presidente da Assembleia, Marcelo Victor (MDB).\n\nA movimentação política é apontada como um passo estratégico para a nomeação de Dantas como conselheiro do Tribunal de Contas de Alagoas (TCE-AL). A articulação envolve a transferência do atual conselheiro Otávio Lessa para a presidência da Agência Reguladora de Serviços Públicos do estado. No entanto, o plano enfrenta resistência jurídica e política.\n\nO PSDB recorreu ao Supremo Tribunal Federal (STF) para tentar barrar a indicação, com o processo sob relatoria do ministro Nunes Marques. Além da investida judicial, o governador eleito JHC (PSDB) expressou críticas públicas à manobra que viabiliza o assento no tribunal de contas.",
-      "fontes": [
-        {
-          "nome": "www.plantaobrasil.net",
-          "url": "https://www.plantaobrasil.net/noticias/167516-paulo-dantas-deixa-governo-de-alagoas-e-articula-assento-no-tribunal-de-contas",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk5MUlBxZnoyclpfcWVRUV9zNFdSVjBKYjI5cXFIYzVFd2xlQWhFTG5ZT0JRc2hubEF4Y0YtWnk1alB0al9qRHRwU0NOb292V25mYUIwODAxdGRLNDNHYzVOQ3V4U3R4dTBPd0tKVWdaMjVhc2tpWnRsUml0cENNM1RyeGxBS0pjaG1zYnNNM3YwWFBaYWNoaE5kM3dWSlJBREVDemZnQ1Q3REZMT21icGVVZEZBZ0dwMUxuUTBUOFdxdw?oc=5",
-          "imagem_url": "https://www.plantaobrasil.net/social-photo/167516/fb3baf49d5825be59e41e9af21c915b2f89168f1d07ba21982060d907ac55a96.jpg",
-          "titulo": "Paulo Dantas deixa governo de Alagoas e articula assento no Tribunal de Contas",
-          "publicado": "2026-12-07T02:28:00+00:00"
-        },
-        {
-          "nome": "Plantão Brasil",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpRc3F2QjFsQ3hPelRTazAxaHR1ajVpSVg3M1dSR3NvdGxqMWdDaERKbEMwZnFacC1QTU5sWEZiS3ctbHhKZ1ItNVlqNU5zbk9XU1NHaWlYUWNWU0xvSFhaTXExVWlXTlkxTnZtSktxNHJaeXY4TW10dHBHQjIyalRBYWxlWjJEVWtKc01GMi1pVUpncEpBM0gwLTZ2WGJMU0M3REZ5alQtdDg4NURIdVhjVnJMSElvNWVSd3VLTQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpRc3F2QjFsQ3hPelRTazAxaHR1ajVpSVg3M1dSR3NvdGxqMWdDaERKbEMwZnFacC1QTU5sWEZiS3ctbHhKZ1ItNVlqNU5zbk9XU1NHaWlYUWNWU0xvSFhaTXExVWlXTlkxTnZtSktxNHJaeXY4TW10dHBHQjIyalRBYWxlWjJEVWtKc01GMi1pVUpncEpBM0gwLTZ2WGJMU0M3REZ5alQtdDg4NURIdVhjVnJMSElvNWVSd3VLTQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Paulo Dantas renuncia ao governo de Alagoas em meio a articulação para o TCE",
-          "publicado": "2026-12-07T01:54:17+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "23f4f97ce1a8",
-      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Filhos de Bolsonaro criticam aliados nas redes sociais após distanciamento político",
-      "resumo": "Os filhos do ex-presidente Jair Bolsonaro utilizaram as redes sociais neste fim de semana para criticar aliados que tentam se distanciar do bolsonarismo. Carlos, Eduardo e Flávio Bolsonaro fizeram publicações apontando o que consideram uma tentativa de sepultar o legado do pai e classificaram antigos parceiros políticos como traíras, destacando que momentos difíceis revelam amizades verdadeiras.\n\nAs manifestações ocorreram poucos dias após o deputado federal Nikolas Ferreira (PL-MG) deixar de seguir Carlos, Eduardo e Jair Renan no Instagram, embora continue seguindo Flávio, Michelle e Jair. Entre as reações, Carlos compartilhou um post da deputada estadual Ana Campagnolo (PL-SC) que abordava o conceito de uma direita independente e citava dados da pesquisa Quaest apontando que 32% dos brasileiros se dizem independentes e 21% de direita não bolsonarista. Carlos voltou a criticar a chamada \"direita permitida\" e os ataques coordenados.\n\nPor sua vez, Eduardo Bolsonaro compartilhou um vídeo com críticas ao jornalista Marcelo Rennó, que rompeu com o grupo, e relembrou figuras que se afastaram de Jair Bolsonaro ao longo do tempo, mencionando nomes como Kim Kataguiri (Missão-SP) e Joice Hasselmann (Podemos-SP). Para sustentar as críticas sobre lealdade e caráter, Eduardo recorreu a ensinamentos do escritor Olavo de Carvalho.",
-      "fontes": [
-        {
-          "nome": "Bahia Notícias",
-          "url": "https://www.bahianoticias.com.br/noticia/324390-filhos-de-bolsonaro-criticam-aliados-que-se-afastam-do-ex-presidente",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZTZhOGpGX0FmdUlEOUxaYVZkX1ZRa0JoT055SUViZEJ2Q09oQTFINVM1TDlPM1J0a3lMYTQwZ0haV0s1LUVNekpiRlhfYkE0eW1TdFowbWppT2hYY0xmQzFHYWt2UXYydGlWdDJBdC0xaWIzNEd3ZTFoUTN0cWVUdjFKdUlKcjJQalFEUndib3B3Mi1xekZRenhuOHAzbGtoRk1iM0o1akZ6MUFVU1RINzNEa01NQm8?oc=5",
-          "imagem_url": "https://www.bahianoticias.com.br/fotos/principal_noticias/324390/IMAGEM_NOTICIA_9.jpg?checksum=1796591116",
-          "titulo": "Filhos de Bolsonaro criticam aliados que se afastam do ex-presidente",
-          "publicado": "2026-12-07T00:20:00+00:00"
-        },
-        {
-          "nome": "Folha PE",
-          "url": "https://www.folhape.com.br/noticia/amp/528172/apos-unfollow-de-nikolas-filhos-de-bolsonaro-criticam-aliados-por/",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE9YaklORjVhVmxHdk5NcWFIcjE4d3ZTaFQyaTN1c1FEbXBSZ2JBSHdXdk1uUjZlaFBBTFdMb3JkS1BkaTh0RVVENDltQ0JiaGFoRWNQbGNCWVpjbXV2NUZYaF9lZ1dIM0Zma3NDblJ5WTBncXVSRzFIYjNURk8xVHpGLXJkNjQ3dWs1dkhvLTloaW0xNllxNXJkcFN3Y0pEekRyN011ZjEzUVVoNmlvWG130gGyAUFVX3lxTE9UT1hqSU5GNWFWbEd2Tk1xYUhyMTh3dlNoVDJpM3VzUURtcFJnYkFId1d2TW5SNmVoUEFMV0xvcmRLUGRpOHRFVUQ0OW1DQmJoYWhFY1BsY0JZWmNtdXY1RlhoX2VnV0gzRmZrc0NuUnlZMGdxdVJHMUhiM1RGTzFUekYtcmQ2NDd1azV2SG8tOWhpbTE2WXE1cmRwU3djSkR6RHI3TXVmMTNRVWg2aW9YbXc?oc=5",
-          "imagem_url": "",
-          "titulo": "Após unfollow de Nikolas, filhos de Bolsonaro criticam aliados por afastar direita do bolsonarismo",
-          "publicado": "2026-12-06T20:32:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "71777ca16325",
-      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
+      "id": "d82891305cb3",
+      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
       "nicho": "Tecnologia",
       "relevancia": 8.0,
-      "titulo": "Governo dos EUA quer supervisionar e restringir pesquisas de IA em criptografia",
-      "resumo": "A OpenAI relatou que o governo dos Estados Unidos tem o objetivo de supervisionar a criptografia utilizada por empresas de inteligência artificial. A agência responsável indicou que o governo quer restringir pesquisas conduzidas com IA nessa área específica.\n\nEnquanto veículos apontam a intenção de supervisão e restrição sobre as pesquisas com criptografia, declarações atribuídas a Altman indicam que o próprio governo dos EUA deveria supervisionar tais pesquisas de IA no setor.\n\nAs informações divulgadas pelos veículos trazem diferentes perspectivas sobre o envolvimento governamental e o controle de investigações e tecnologias de criptografia voltadas para a inteligência artificial.",
+      "titulo": "OpenAI recomendou alertar polícia canadense antes de tiroteio, diz WSJ",
+      "resumo": "De acordo com reportagem do Wall Street Journal publicada em 8 de dezembro de 2026 e baseada em fontes anônimas, a equipe de segurança da OpenAI recomendou em junho de 2025 alertar a polícia canadense sobre mensagens de Jesse Van Rootselaar no ChatGPT.\n\nConforme o jornal, integrantes da equipe de Inteligência e Investigações leram as mensagens da usuária que tratavam de violência em massa e defenderam o aviso. No entanto, os líderes da empresa teriam recusado a recomendação por considerar as mensagens como fantasia, citar questões de privacidade e decidir apenas pelo banimento da conta.\n\nA usuária teria retornado à plataforma com outra conta dois dias depois, sendo ligada a ela apenas após o tiroteio ocorrido em 10 de fevereiro de 2026 em Tumbler Ridge, na Colúmbia Britânica. O ataque resultou em oito vítimas fatais, além da própria atiradora, e deixou mais de 25 feridos.\n\nA matéria aponta que o caso envolve discussões sobre critérios de risco iminente e pedidos de desculpas anteriores de Sam Altman. Processos civis continuam em andamento, e uma ordem judicial recente tratou de sigilo sobre o caso.",
       "fontes": [
         {
-          "nome": "O GLOBO",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1VmVGNJa1FSUncxNWF0NTlDcGFQQzlPQ01XcVpNQjhjd0p0MmZQZXctVGtiMFcybi1PY3o1TWpUVG5IeElfLWtobURGUk55RWQ5YmIzVzE5dlhJOXJvZ1FTU2pCZk9FTHlHczQ1R01USmpvbmtQckh6NTVKazF3MENEQjJLX0ZQMFVmVnRmX1JMekNmZWFxem5CMlNlLTVPamxqNTV0NW5XZVY5ZzRoZ3FxMDlJSnlLUXhfMkliTmlYSlBuWGdqeFNFekRkRkd6Ump0V1FNckQzNGxyV1M3LURkLTk?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1VmVGNJa1FSUncxNWF0NTlDcGFQQzlPQ01XcVpNQjhjd0p0MmZQZXctVGtiMFcybi1PY3o1TWpUVG5IeElfLWtobURGUk55RWQ5YmIzVzE5dlhJOXJvZ1FTU2pCZk9FTHlHczQ1R01USmpvbmtQckh6NTVKazF3MENEQjJLX0ZQMFVmVnRmX1JMekNmZWFxem5CMlNlLTVPamxqNTV0NW5XZVY5ZzRoZ3FxMDlJSnlLUXhfMkliTmlYSlBuWGdqeFNFekRkRkd6Ump0V1FNckQzNGxyV1M3LURkLTk?oc=5",
-          "imagem_url": "",
-          "titulo": "OpenAI diz que governo dos EUA quer supervisionar criptografia de empresas de IA",
-          "publicado": "2026-12-07T02:38:36+00:00"
-        },
-        {
-          "nome": "Folha PE",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkVpX2drdm1zZHZrY2YtMlVnUkpmT05PQm5meDRya2xsaHpWa2lIcjJPZzJBNThsUG5HejZvekhtT1JLcm14UF9jMVdCX1FHSlpUQVlld25GSUt4c2FUMlpTZmgxM2wxN0pETkNNOEQ5MXh0TGMyZE5aa2ttcVAtc1ZmNFZSLUp0QjRpSExnbXpWTmk5T3VoUktMSkd1TXdwLTh4dTg0NHlwNE5Qd3VuSmFoSC3SAbQBQVVfeXFMT2JFaV9na3Ztc2R2a2NmLTJVZ1JKZk9OT0JuZng0cmtsbGh6VmtpSHIyT2cyQTU4bFBuR3o2b3pIbU9SS3JteFBfYzFXQl9RR0paVEFZZXduRklLeHNhVDJaU2ZoMTNsMTdKRE5DTThEOTF4dExjMmROWmtrbXFQLXNWZjRWUi1KdEI0aUhMZ216Vk5pOU91aFJLTEpHdU13cC04eHU4NDR5cDROUHd1bkphaEgt?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkVpX2drdm1zZHZrY2YtMlVnUkpmT05PQm5meDRya2xsaHpWa2lIcjJPZzJBNThsUG5HejZvekhtT1JLcm14UF9jMVdCX1FHSlpUQVlld25GSUt4c2FUMlpTZmgxM2wxN0pETkNNOEQ5MXh0TGMyZE5aa2ttcVAtc1ZmNFZSLUp0QjRpSExnbXpWTmk5T3VoUktMSkd1TXdwLTh4dTg0NHlwNE5Qd3VuSmFoSC3SAbQBQVVfeXFMT2JFaV9na3Ztc2R2a2NmLTJVZ1JKZk9OT0JuZng0cmtsbGh6VmtpSHIyT2cyQTU4bFBuR3o2b3pIbU9SS3JteFBfYzFXQl9RR0paVEFZZXduRklLeHNhVDJaU2ZoMTNsMTdKRE5DTThEOTF4dExjMmROWmtrbXFQLXNWZjRWUi1KdEI0aUhMZ216Vk5pOU91aFJLTEpHdU13cC04eHU4NDR5cDROUHd1bkphaEgt?oc=5",
-          "imagem_url": "",
-          "titulo": "Governo dos EUA quer restringir pesquisas com IA sobre criptografia, diz agência",
-          "publicado": "2026-12-06T22:24:00+00:00"
-        },
-        {
-          "nome": "Times Brasil | CNBC",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ081T1pmV3huanhlU08zRmUwcC1GdGpkcDFGMFJ6MHN0M0wzaEc2ZlQ3bFRvenRFVGpLLTdIQ3ZuSnJydnVPaGtERUNjVkNmY2JkbHFLM0NocnBKM3hXYi1tbW5yWms5UElyd1QteF9wTGswbE82aVdtWlNaS0FpOG9ZVTFMNXRlZ3poamZtWU1uSDA?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ081T1pmV3huanhlU08zRmUwcC1GdGpkcDFGMFJ6MHN0M0wzaEc2ZlQ3bFRvenRFVGpLLTdIQ3ZuSnJydnVPaGtERUNjVkNmY2JkbHFLM0NocnBKM3hXYi1tbW5yWms5UElyd1QteF9wTGswbE82aVdtWlNaS0FpOG9ZVTFMNXRlZ3poamZtWU1uSDA?oc=5",
-          "imagem_url": "",
-          "titulo": "Altman diz que governo dos EUA deve supervisionar pesquisas de IA em criptografia",
-          "publicado": "2026-12-07T01:45:00+00:00"
+          "nome": "NeoTeo",
+          "url": "https://www.neoteo.com/pt/alertas-da-openai-em-tumbler-ridge-o-que-o-wsj-relatou-sobre-o-aviso-a-policia",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGJDR2J5V21rNHFteVBjdWRhZ0RGc3Y2b09vX0pqN1hramplU19namxfSnJrbWh6N2ZFaVhjZDNCVGo2bWs2UzVJdHNSUWpxdVBYT0l1NllKQmd6QjcyYWJGTWlwaHRUbG42elo4LVNzV1paUk5nX3otVXgzemFsYldqVE9melAwRFFSY3Vtc1JPZmF2bkQtVi1SMGF3MHN6b1N6UHFNOA?oc=5",
+          "imagem_url": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fpt%2Falertas-da-openai-em-tumbler-ridge-o-que-o-wsj-relatou-sobre-o-aviso-a-policia",
+          "titulo": "Alertas da OpenAI em Tumbler Ridge segundo o WSJ",
+          "publicado": "2026-12-08T05:04:33+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "cbdc7bd2e0b7",
-      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
+      "id": "41d4b4fefdbd",
+      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
       "nicho": "Entretenimento",
-      "relevancia": 8.0,
-      "titulo": "Novidades sobre One Piece incluem revelação sobre a avó de Luffy e detalhes do remake The One Piece",
-      "resumo": "O universo de One Piece ganhou novas atualizações importantes para os fãs da franquia. O autor Eiichiro Oda revelou recentemente quem era a avó de Monkey D. Luffy, trazendo um detalhe inédito sobre a árvore genealógica do protagonista da história.\n\nAlém disso, novas discussões surgiram em torno do aguardado remake intitulado The One Piece. A produção tem gerado expectativas na comunidade, especialmente no que diz respeito ao ritmo da nova adaptação e à velocidade com que a narrativa será desenvolvida em comparação com a animação clássica original.\n\nEssas novidades reforçam a força contínua da obra tanto nos mangás quanto nas futuras adaptações para as telas, mantendo o engajamento dos leitores e espectadores da franquia em alta.",
+      "relevancia": 7.0,
+      "titulo": "Vazamento revela que o pai de Ash quase teve rosto em anime cancelado de Pokémon",
+      "resumo": "Um vazamento recente trouxe à tona informações sobre um projeto de anime cancelado da franquia Pokémon. O material inédito mostra que o pai de Ash quase ganhou um rosto na produção que acabou não indo para frente.\n\nA revelação também expõe o receio que a Pokémon Company possui em relação a alterações no cânone oficial da história. A figura paterna de Ash sempre foi um dos grandes mistérios não resolvidos para os fãs da série ao longo dos anos.\n\nDetalhes sobre os motivos exatos do cancelamento da obra não foram detalhados, mas o caso ilustra o rigor da empresa com os elementos centrais do universo dos monstros de bolso.",
       "fontes": [
         {
-          "nome": "Critical Hits",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0Unp1bE9pOWRfUEszRmFJVThIWFF1ZVduNVhMM1RCdmF1TmhkSlBUS2s5RU5pNHh1SHBwalZQeE04OTUtdEdoeS1MSkY1S3V3ZFpSTVdqSmhhbllweVZRVWRPRGZKNjJDLWM1b2ExTVowNERTQ0tzT3JfTG4xQUd1Y0ZHdm9lRlE?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0Unp1bE9pOWRfUEszRmFJVThIWFF1ZVduNVhMM1RCdmF1TmhkSlBUS2s5RU5pNHh1SHBwalZQeE04OTUtdEdoeS1MSkY1S3V3ZFpSTVdqSmhhbllweVZRVWRPRGZKNjJDLWM1b2ExTVowNERTQ0tzT3JfTG4xQUd1Y0ZHdm9lRlE?oc=5",
+          "nome": "radiogeekbr.com.br",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41OGlYOXBZQVhEbjZNVno4THhReTE2cGVXMGc0WUdZWlVIMHVkVHZSdHpTY2lEMzF0N3VEdjdqV0JGSjRWZVNmdHIzaU5FRmtmOHhuWktPVHdXTzh6M0ZKekQ3RVZ6b04tYVBtdjBjV1hKNGllRVE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41OGlYOXBZQVhEbjZNVno4THhReTE2cGVXMGc0WUdZWlVIMHVkVHZSdHpTY2lEMzF0N3VEdjdqV0JGSjRWZVNmdHIzaU5FRmtmOHhuWktPVHdXTzh6M0ZKekQ3RVZ6b04tYVBtdjBjV1hKNGllRVE?oc=5",
           "imagem_url": "",
-          "titulo": "Oda revela quem era a avó de Luffy em One Piece",
-          "publicado": "2026-12-07T00:22:31+00:00"
-        },
-        {
-          "nome": "Geekdama",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUJyb2Y3dC1PTGg4NW81bVYxX09BMmp5akI2LWFsUlk2YUdKSV9qUHdWcmszdlpsbDd1NFNCdVVUX1B2VlFZeXVmQnVyVHRLZUZEekUxUkJjOUFpMDNLc0ltbFktMjdfMVFSdGw5UjJBb0U5NmtaQUl2Q1ZubjR1QldLRm54UUlSc2NnN2dYZlNZdlRQT1hROTdOMGYwVXJhbGdNQ2laVkw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUJyb2Y3dC1PTGg4NW81bVYxX09BMmp5akI2LWFsUlk2YUdKSV9qUHdWcmszdlpsbDd1NFNCdVVUX1B2VlFZeXVmQnVyVHRLZUZEekUxUkJjOUFpMDNLc0ltbFktMjdfMVFSdGw5UjJBb0U5NmtaQUl2Q1ZubjR1QldLRm54UUlSc2NnN2dYZlNZdlRQT1hROTdOMGYwVXJhbGdNQ2laVkw?oc=5",
-          "imagem_url": "",
-          "titulo": "The One Piece: Quanto mais rápido será o remake em relação ao anime original?",
-          "publicado": "2026-12-07T03:32:56+00:00"
+          "titulo": "Vazamento mostra que pai de Ash quase ganhou rosto em anime cancelado e expõe medo da Pokémon Company de mexer no cânone",
+          "publicado": "2026-12-08T06:58:45+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "b655e11e79e5",
-      "gerado_em": "2026-12-07T03:34:34.358928+00:00",
+      "id": "cee56baf1184",
+      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
+      "nicho": "Esportes",
+      "relevancia": 9.0,
+      "titulo": "Corinthians enfrenta processo judicial movido por Yuri Alberto e define comando do futebol para 2027",
+      "resumo": "O atacante Yuri Alberto move um processo contra o Corinthians motivado por promessas descumpridas e insatisfação com a gestão do clube, conforme noticiado nesta segunda-feira (8).\n\nParalelamente aos bastidores jurídicos, o novo presidente do Corinthians definiu a estrutura para a próxima temporada. Ricardinho deixou sua função na televisão para assumir a responsabilidade pelo departamento de futebol alvinegro a partir de 2027.\n\nAs novidades evidenciam o momento de transição administrativa e os desafios extracampo que o clube enfrenta na reta final de 2026, abrangendo tanto a relação com atletas do atual elenco quanto a montagem da nova cúpula diretiva.",
+      "fontes": [
+        {
+          "nome": "ge",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdFFDdmExeDJRX2ZlYjZoRlBPYTFZc3ZHeUgyb0JQWVFxODVlOS1RUlNrbFo4YnV5QlpHSFZQQVh2U0xSX01HVXBRckVURWdjaDFmY1ZUMlhTV0g0ZThsOGpIN3NxOUFWVU1kRW5weVdHVnJEa3Y4WnBDdm5PSnJOeFJNWmFDcXU4d0xCMWR1dHc0dGdia3FDbHJ6SzFGQlhxSFNpNlp0MDloazNJYnhPLXpKVnpYcnhfemdxZjJ5bDRMT0dxR0VWQm9jSTdSUElUVWJYcW9ZbGtkV0k3T0cxV3VlX0tBYWNq0gH3AUFVX3lxTFBpa3NuN2VDUHFGaGpxVGdYT0Mwbm5pNEZyNVJUMkhmak11eF9GQkRhS09SUVRULXhNVndRZlVtaEFubk01LThDNlZXN21XZDFVdG1qazJHeWZibW9OS0ROLXdGVkpxb3Rqblg1a3lFZWdWQUl1UjNXOC1nSVZSRDFCZFNjYmNUMkM0bjFiSlRsZjhWV2x5aU1Jc0NHS0NfNTdyQmRvb2RDc2xfUmV2alo5eG0xWWY0Ujg4aVN0aldEcVZ6OE5BbkJnUHd1TW9DVkRySUlJenhKYmZQUVpSaFVaNmtCZkxmSFNtbjZzTGJvUl9WYURybjQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdFFDdmExeDJRX2ZlYjZoRlBPYTFZc3ZHeUgyb0JQWVFxODVlOS1RUlNrbFo4YnV5QlpHSFZQQVh2U0xSX01HVXBRckVURWdjaDFmY1ZUMlhTV0g0ZThsOGpIN3NxOUFWVU1kRW5weVdHVnJEa3Y4WnBDdm5PSnJOeFJNWmFDcXU4d0xCMWR1dHc0dGdia3FDbHJ6SzFGQlhxSFNpNlp0MDloazNJYnhPLXpKVnpYcnhfemdxZjJ5bDRMT0dxR0VWQm9jSTdSUElUVWJYcW9ZbGtkV0k3T0cxV3VlX0tBYWNq0gH3AUFVX3lxTFBpa3NuN2VDUHFGaGpxVGdYT0Mwbm5pNEZyNVJUMkhmak11eF9GQkRhS09SUVRULXhNVndRZlVtaEFubk01LThDNlZXN21XZDFVdG1qazJHeWZibW9OS0ROLXdGVkpxb3Rqblg1a3lFZWdWQUl1UjNXOC1nSVZSRDFCZFNjYmNUMkM0bjFiSlRsZjhWV2x5aU1Jc0NHS0NfNTdyQmRvb2RDc2xfUmV2alo5eG0xWWY0Ujg4aVN0aldEcVZ6OE5BbkJnUHd1TW9DVkRySUlJenhKYmZQUVpSaFVaNmtCZkxmSFNtbjZzTGJvUl9WYURybjQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Promessas descumpridas e insatisfação: por que Yuri Alberto processa o Corinthians",
+          "publicado": "2026-12-08T07:00:01+00:00"
+        },
+        {
+          "nome": "R7 Esportes",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSEZTa1dqdHNuNHhCZERpd182UGpVUmFvUFlxWUtPRHVOTVVVaTNsQVZ0MTZBdzIyb01ocVp0Z3hjRXBmd1RjYWUwenZZMHYtaHU3QTVkaGFRQldCYVlBWlI3RWJuNmdkTGNNa2hPX3NsVlA3NEkxZzlGaDl3b3MwelZ5aVlsU2RNTGx3MG82SW1VbmdNdWlTanMzbmREUVdmRGx3eTRJOE96QzlQeGd2Rm1fWThPWWtONTZYa0Vyci10azJLNnI3Smd0RFROWGlKc3d0VTVuNkJMQmdFR0FvdXk1MHBUUjFLX1F0QUpfODZhQTVOeUlLUk0zaUZsVmpwYkk2d3Zn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSEZTa1dqdHNuNHhCZERpd182UGpVUmFvUFlxWUtPRHVOTVVVaTNsQVZ0MTZBdzIyb01ocVp0Z3hjRXBmd1RjYWUwenZZMHYtaHU3QTVkaGFRQldCYVlBWlI3RWJuNmdkTGNNa2hPX3NsVlA3NEkxZzlGaDl3b3MwelZ5aVlsU2RNTGx3MG82SW1VbmdNdWlTanMzbmREUVdmRGx3eTRJOE96QzlQeGd2Rm1fWThPWWtONTZYa0Vyci10azJLNnI3Smd0RFROWGlKc3d0VTVuNkJMQmdFR0FvdXk1MHBUUjFLX1F0QUpfODZhQTVOeUlLUk0zaUZsVmpwYkk2d3Zn?oc=5",
+          "imagem_url": "",
+          "titulo": "Novo presidente do Corinthians escolhe seu escudo. Ricardinho. Ele largou a Globo e será o responsável pelo futebol em 2027",
+          "publicado": "2026-12-08T06:33:57+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "7e233153ea47",
+      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
       "nicho": "Notícias regionais",
       "relevancia": 8.0,
-      "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
-      "resumo": "O Rio Ivinhema registrou uma elevação expressiva de quatro metros em seu nível, situação que resultou na submersão de casas de veraneio na região.\n\nO transbordamento e o aumento rápido das águas afetam diretamente a área de lazer e preocupam moradores e frequentadores locais diante dos impactos causados pelo volume do rio.\n\nAté o momento, as informações divulgadas detalham os estragos materiais nas construções atingidas pela cheia, enquanto a situação segue sendo acompanhada no município.",
+      "titulo": "Mato Grosso do Sul inicia instalação de 470 câmeras com inteligência artificial para segurança",
+      "resumo": "Mato Grosso do Sul deu início ao processo de instalação de 470 câmeras equipadas com tecnologia de inteligência artificial com o objetivo de reforçar a segurança pública em todo o estado.\n\nA iniciativa busca modernizar o monitoramento urbano e o policiamento ostensivo, utilizando recursos tecnológicos avançados para auxiliar as autoridades na prevenção e no combate à criminalidade nas regiões contempladas pelo projeto estadual.\n\nMais detalhes sobre o cronograma de implantação, os municípios prioritários e os locais exatos onde os equipamentos serão fixados não foram detalhados nas informações divulgadas pelas fontes oficiais até o momento.",
       "fontes": [
         {
-          "nome": "Fátima News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHlUUUdkd2d1bVRpVnJQZWViWFJUV3djX3VlRkF2Ry1QNlF6dmhJX05qd3hFcER0NEVqTWgxRDBCcFdJNE9GRUwxRFRzUlY2OHpxbHNuUEhmTnJvQ1lxUlVYZ1VFWUNoa2pBc3hBNlljcml4aTJ3LWp0Y3c1cXBaQ3ZLWlpHZXVXYVBJVURYZ2R4cEkyY2RCNU9NeXNoVnZRVU5GZDRacHlHWXdTVWxySWlFMmRtLU9vNXJmTlM5dV8?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHlUUUdkd2d1bVRpVnJQZWViWFJUV3djX3VlRkF2Ry1QNlF6dmhJX05qd3hFcER0NEVqTWgxRDBCcFdJNE9GRUwxRFRzUlY2OHpxbHNuUEhmTnJvQ1lxUlVYZ1VFWUNoa2pBc3hBNlljcml4aTJ3LWp0Y3c1cXBaQ3ZLWlpHZXVXYVBJVURYZ2R4cEkyY2RCNU9NeXNoVnZRVU5GZDRacHlHWXdTVWxySWlFMmRtLU9vNXJmTlM5dV8?oc=5",
+          "nome": "Aquidauana Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxRkdiUjB5Vi1DSW5wM3FRQzdFR1I3NVZOX1M5TnhlQU5wT2ZpRF9SQjVxd0FOQjlEUVhDY1pVSmxQWHRHZTdWSlZ0bFdjQ2I5LTRRTg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxRkdiUjB5Vi1DSW5wM3FRQzdFR1I3NVZOX1M5TnhlQU5wT2ZpRF9SQjVxd0FOQjlEUVhDY1pVSmxQWHRHZTdWSlZ0bFdjQ2I5LTRRTg?oc=5",
           "imagem_url": "",
-          "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
-          "publicado": "2026-12-06T23:43:55+00:00"
+          "titulo": "Mato Grosso do Sul começa a instalar 470 câmeras com inteligência artificial para reforçar segurança pública",
+          "publicado": "2026-12-07T18:54:21+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"

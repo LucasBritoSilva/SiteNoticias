@@ -1,6 +1,50 @@
 {
  "versao": 1,
  "urls": {
+  "8a8b385a21ea6f2e": {
+   "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "2104de895bcbb9b8": {
+   "url": "https://sbtnews.sbt.com.br/noticia/politica/comissao-da-camara-deve-votar-hoje-reducao-da-maioridade-penal",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "3a5bd4566860e8df": {
+   "url": "https://www.nordinvestimentos.com.br/blog/investimentos-ano-eleitoral/",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "f50c74a80141cc28": {
+   "url": "https://www.h2foz.com.br/blog-da-redacao/erica-goncalves-candidata-foz-do-iguacu/",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "4fcc895ce9f40547": {
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-e-pais-pobre-com-tributacao-de-rico-diz-marcos-lisboa/",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "f0aed5c5fa2c44db": {
+   "url": "https://sbtnews.sbt.com.br/noticia/brasil/ranking-da-cbf-mostra-flamengo-lider-palmeiras-em-2-e-vasco-no-top-5",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "feafb02ccb783a34": {
+   "url": "https://www.unite.ai/pt/pretrained-ai-image-models-any-order-editing/",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "d82891305cb3a616": {
+   "url": "https://www.neoteo.com/pt/alertas-da-openai-em-tumbler-ridge-o-que-o-wsj-relatou-sobre-o-aviso-a-policia",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "9e70adf46d7ce15f": {
+   "url": "https://oglobo.globo.com/opiniao/pedro-doria/coluna/2026/12/nova-fronteira-da-ia-poe-em-xeque-seguranca-de-sistemas-digitais.ghtml",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "32a5d68455356b4b": {
+   "url": "https://blockchain.news/pt/news/vidu-s3-real-time-ai-models-pt",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
+  "2a3149be5cd701dc": {
+   "url": "https://mais.opovo.com.br/jornal/opiniao/2026/12/08/germana-belchior-educar-em-tempos-de-inteligencia-artificial.html",
+   "em": "2026-12-08T07:45:15.304837+00:00"
+  },
   "1858cb59358247c8": {
    "url": "https://www.plantaobrasil.net/noticias/167516-paulo-dantas-deixa-governo-de-alagoas-e-articula-assento-no-tribunal-de-contas",
    "em": "2026-12-07T03:34:34.358928+00:00"
@@ -164,114 +208,6 @@
   "8699948711d444a8": {
    "url": "https://rbtv.com.br/noticia/39592/semas-divulga-informacoes-sobre-a-qualidade-do-ar-em-municipios-paraenses",
    "em": "2026-12-06T03:18:54.904996+00:00"
-  },
-  "2ce2e6c4f97070af": {
-   "url": "https://www.cnnbrasil.com.br/politica/analise-pacote-fiscal-e-escolhas-ministeriais-sao-pendencias-para-lula/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "1cb8c1c30ea4b230": {
-   "url": "https://sbtnews.sbt.com.br/noticia/mundo/brasileira-presa-na-russia-tera-primeira-visita-diplomatica",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "7bbf90e7125a6d94": {
-   "url": "https://www.congressoemfoco.com.br/amp/noticia/132208/ex-prefeito-agride-vereador-durante-sessao-em-tailandia-pa",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "15300db1dec49576": {
-   "url": "https://olivre.com.br/rafaell-milas-se-aproxima-de-pivetta-mas-descarta-assumir-cargo-no-governo/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "a6ca908d95ed01c9": {
-   "url": "https://revistaoeste.com/politica/os-primeiros-nomes-do-futuro-governo-do-maranhao/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "6c2a88dea6ba7942": {
-   "url": "https://sbtnews.sbt.com.br/noticia/politica/comunicado-final-do-mercosul-ignora-racha-e-impasse-no-bloco",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "a801fe9f725f4720": {
-   "url": "https://www.neoteo.com/pt/comissao-europeia-avalia-respostas-de-openai-e-anthropic-reportagem-relata-plano-de-procedimentos-formais",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "975562870562de3a": {
-   "url": "https://www.diariodaregiao.com.br/m/agilidade-e-inteligencia-artificial.1796265040669",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "d17aadc067e9d955": {
-   "url": "https://www.neoteo.com/pt/anthropic-diz-que-perda-no-pre-treinamento-nao-mede-toda-a-capacidade-da-ia",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "cb707a73068c8f83": {
-   "url": "https://www.segundabase.com.br/noticias/ibm-descobre-maneira-barata-de-ajustar-modelos-de-ia-para-torna-los-mais-faceis-de-fazer-o-jailbreak/374755/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "71d410020b7ed221": {
-   "url": "https://brasilinovador.com.br/sarah-friar-da-openai-anuncia-us-130-bilhoes-em-caixa-e-fala-sobre-o-modelo-de-monetizacao/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "e1851b9147e52c7f": {
-   "url": "https://www.correiobraziliense.com.br/colunistas/coluna-do-sodre/2026/12/7549658-grupocelmi-desenvolve-chip-brasileiro-com-inteligencia-artificial-embarcada-para-impulsionar-nova-geracao-de-equipamentos-inteligentes.html",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "45eb33bbfbd32546": {
-   "url": "https://radiogeekbr.com.br/ia-ressuscita-dead-or-alive-anime-yakuza/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "f208019fbc90b4b7": {
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/veja-quanto-fatua-a-industria-de-games-brasileira/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "311b91e74e98ef29": {
-   "url": "https://criticalhits.com.br/anime/one-piece-revela-que-scopper-gaban-empunha-o-machado-yamabiko/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "bd3baf212fe018fe": {
-   "url": "https://agorafloripa.com.br/programa-gratuito-de-games-forma-mais-de-90-jovens-em-florianopolis-veja-como-funciona/",
-   "em": "2026-12-05T03:40:24.952586+00:00"
-  },
-  "66b455b597fd7c10": {
-   "url": "https://leiasemprebrasil.com.br/2026/12/04/andre-barreto-promove-mudancas-no-governo-e-prepara-nova-fase-politica-no-crato/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "2299a88d6a120f34": {
-   "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-comeca-a-julgar-lei-que-pode-reduzir-pena-de-bolsonaro",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "3f7352ce927f8617": {
-   "url": "https://www.blogdorobertoararipina.com.br/1-tirinete-03-12-a-oposicao-a-lula-as-propostas-e-o-debate-com-limites-na-politica/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "7e6bd464d690ff42": {
-   "url": "https://portaln10.com.br/politica/kim-kataguiri-projeto-pensoes-filhas-servidores-federais-stf-358599/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "5551c6192c98fc81": {
-   "url": "https://capitaldigital.com.br/mdic-tem-15-dias-para-definir-prioridades-da-industria-mineral-brasileira/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "31bf77d1a3bdc1bb": {
-   "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-participa-de-cupula-do-mercosul-em-meio-a-racha-interno",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "1ed50d47c0f0cdba": {
-   "url": "https://agoralitoral.com.br/2026/12/04/o-que-esperar-do-chatgpt-em-2027-entenda-desafios-que-a-openai-vai-encarar/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "a92a25c5f28490e2": {
-   "url": "https://panoramadabahia.com.br/bahia-tera-centro-nacional-de-inteligencia-artificial-para-a-industria-com-investimento-de-r-195-milhoes/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "ac2d0b02b7f3ade9": {
-   "url": "https://tugatech.com.pt/t95595-a-ia-da-anthropic-ameaca-o-seu-banco-online-especialistas-explicam-o-risco-real",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "ef76d41b59fd34b2": {
-   "url": "https://agenciasertao.com/2026/12/04/centro-nacional-inteligencia-artificial-industria-senai-cimatec-bahia/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
-  },
-  "e5110f59817ca43a": {
-   "url": "https://www.blogdoandersonsoares.com.br/2026/12/lucas-ribeiro-participa-de-evento-internacional-sobre-inteligencia-artificial-no-mit-nos-estados-unidos/",
-   "em": "2026-12-04T11:05:54.548440+00:00"
   }
  }
 }
