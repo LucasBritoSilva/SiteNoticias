@@ -84,6 +84,71 @@
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "9d0be52bc6c2",
+      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Cleitinho afirma que recebe ajuda de Renan Santos para planejar governo em MG",
+      "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), declarou nesta terça-feira (8), durante participação no podcast IronTalks, que conta com a colaboração do ex-candidato à Presidência Renan Santos (Missão) na elaboração de propostas para a sua futura gestão. Cleitinho relatou que mantém diálogo quase diário com Renan e que costuma pedir orientações a ele.\n\nDurante a entrevista, o político do Republicanos também defendeu a necessidade de conversar com diferentes correntes políticas, inclusive com o presidente Lula, apesar de sofrer críticas de apoiadores por essa postura. A aproximação ocorre após divergências registradas durante o período eleitoral, que antecederam uma reunião entre ambos na sede do movimento Missão no final de novembro, ocasião em que Renan elogiou o governador eleito e se colocou à disposição para colaborar com o planejamento administrativo em Minas Gerais.",
+      "fontes": [
+        {
+          "nome": "Vero Notícias",
+          "url": "https://veronoticias.com/politica/cleitinho-diz-que-renan-santos-ajuda-a-planejar-governo-em-mg/",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkJnOW55U1R4NHBaczZxS1Z4alNDYWszblVETmNRZVRTYWlGbVlmYTJjSFhxTjNzeFljQzlPMmtfY2MxdFd5WERWWDF4amZlR3QxaG5fVGpoclh3d0w3SEpYTFF1RXZ4TW1fRTYzbTVYY3VGZmEzXzhGaThIRjQ2cXNwcDlJU1daLVM4NUd0aGEyV1lCY2xYeHlDLXM?oc=5",
+          "imagem_url": "https://veronoticias.com/wp-content/uploads/2026/10/foto-sen-cleitinho-debate-band-junia-garrido-17-08-26-e1791578356784.webp",
+          "titulo": "Cleitinho diz que Renan Santos ajuda a planejar governo em MG",
+          "publicado": "2026-12-09T01:45:00+00:00"
+        },
+        {
+          "nome": "BOL",
+          "url": "https://www.bol.uol.com.br/noticias/2026/12/08/cleitinho-afirma-que-recebe-ajuda-de-renan-santos-na-elaboracao-da-futura-gestao-em-mg.htm",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaENpNXpSYmVoemtkeUZXLUFxdmJibFVTMWhzbTU4ZkNaWHZUbWtPSzdBOFZvTXI3QWVoaGlHblE4cF9PODR3MVRYX3ZmTjBHTGNCcE1CeUJ6cDBuLTY5MVduS29LSkttRnd6aUk0bVZCcVZQczdQc21KbGRieDh2Z2xseVE1Rm4tZlFXbExiVmxfOU5ScW01UF9WR3loSVJyNFVSamh1RGxIMU40RWVhUFhBcGZDQ3RBa245aEU4SjY5Q1RfWVMxQ3VCdHVRM0ZyZmlF0gHYAUFVX3lxTFB6a09RcXVhdlk3LXVwZDJHWXJNY1dXZGFmWndZU1FfdDcxdG9IRWRySU1sYTN0SzVqcUNqSTJIaWt3ZFNxUVI3VWF3V1Zfc0IxR3lPa29YM1dKRTI2bGpaQVJOd2pZUUR1bFpOLXYyVnFhUlZlNWlLSGZyOExrSWM1SkFGWkdmWXNDaEFnQWh4LWp1TEEwOHRzbTNEVDZlSEgxdXhma1U3QkJrT2JUVG1hell3ZGxKRmpnTXpBejB3bHdnRHBWbkJtT2lJcjctRXpTclh6bXpYTQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Cleitinho afirma que recebe ajuda de Renan Santos na elaboração da futura gestão em MG",
+          "publicado": "2026-12-08T20:25:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "d7598129b452",
+      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 8.0,
+      "titulo": "Mercado Livre bloqueia assistentes de IA como ChatGPT e Claude de realizarem compras",
+      "resumo": "O Mercado Livre implementou um bloqueio em todas as páginas de seu site contra robôs de inteligência artificial que tentam efetuar compras em nome dos usuários. A restrição está presente no arquivo robots.txt da plataforma e afeta agentes associados ao ChatGPT, Claude, Perplexity e o robô da Amazon. A medida ocorre enquanto a empresa testa um assistente de compras próprio no Brasil.\n\nOs robôs bloqueados incluem versões como GPTBot, ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Perplexity-User e Amazonbot. Com a evolução dessas ferramentas para funções de agentes, os chatbots passaram a ser capazes de abrir páginas, comparar preços e montar carrinhos de compras, atuando como intermediários entre os consumidores e as vitrines virtuais das lojas.\n\nEnquanto os robôs identificados com \"User\" operam a pedido direto de pessoas, os demais realizam coletas automáticas de conteúdo. A OpenAI esclarece que o GPTBot coleta dados para treinamento de modelos, enquanto o ChatGPT-User visita páginas atendendo a solicitações feitas no próprio chat da plataforma.",
+      "fontes": [
+        {
+          "nome": "Super Rádio Tupi",
+          "url": "https://www.tupi.fm/economia/mercado-livre-proibe-chatgpt-claude-perplexity-entrar-site/",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3pCaDdqWms1djVVdm9lVFRmcjFHOFpXUTVneWh0Q21vWUM4cW95SEUxWlotZS1tWmhDQTVqamlaX1F3aVVMSC1IQWxhUkJtNmRvd19ZLUVPbVVSSzVRVnNXSUh2WHY5ZnlveHNMT2ZuUktkM09aZUFFUVJsREZ3ZlBIa2VWcFQ5YmdjbmFGVGdSQQ?oc=5",
+          "imagem_url": "https://www.tupi.fm/wp-content/uploads/2026/12/mercado-livre-proibe-chatgpt-claude-perplexity-entrar-site-capa-r1.jpg",
+          "titulo": "Mercado Livre proíbe ChatGPT, Claude e Perplexity de entrar no site para fazer compras em nome dos usuários, enquanto prepara os próprios assistentes de IA",
+          "publicado": "2026-12-09T06:09:57+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "6eea16ec5c63",
+      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 7.0,
+      "titulo": "Framework GigaEvo-Robotics avança no controle de robôs de longo prazo",
+      "resumo": "Pesquisadores liderados por Egor Cherepanov apresentaram o GigaEvo-Robotics, um framework evolutivo projetado para refinar controladores de robôs e aprimorar o sucesso em tarefas de manipulação de longo prazo. A tecnologia foi divulgada em um artigo no arXiv em dezembro de 2026 e demonstra eficácia tanto em ambientes simulados quanto no mundo real.\n\nO sistema combina evolução baseada em agentes, refinamento de programas direcionados a rollouts e buscas por qualidade e diversidade para gerar planejadores adaptáveis e reutilizáveis. O framework utiliza agentes de codificação para propor candidatos, avaliados em simulações, enquanto o refinamento identifica melhorias e guia a seleção evolutiva em uma biblioteca persistente.\n\nEm avaliações de desempenho no benchmark BEHAVIOR-1K, o framework alcançou pontuação média de Q de nível de tarefa de 0.689 em 14 tarefas. A ferramenta também comprovou adaptabilidade em ambientes de cozinha do RoboCasa365 que não haviam sido vistos previamente pela tecnologia.",
+      "fontes": [
+        {
+          "nome": "blockchain.news",
+          "url": "https://blockchain.news/pt/news/gigaevo-robotics-framework-long-horizon-control-pt",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU04SXpPSUNOVzN3TF8yb3gwVVpYdlpJem1za2VJTXVRWDJCTHd1N1Q4VUtsTDJSMWdqUjB2bVVreDBocHhFakM1dGxHTVlZQmhYZHNaa2RwZ2hzbE5wRnBaLXRCMkg5X2FqZlJPN0pwT0dzRk04b0IwbTc3U0dXWVl2Y20xRl9iQkE?oc=5",
+          "imagem_url": "https://image.blockchain.news/sharedimage/blockchain_Logo_black-02%20.jpg",
+          "titulo": "Framework GigaEvo-Robotics Avança no Controle de Robôs de Longo Prazo",
+          "publicado": "2026-12-09T04:18:36+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
     }
   ]
 }
