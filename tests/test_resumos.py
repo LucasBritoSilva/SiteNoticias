@@ -244,3 +244,14 @@ def test_escolher_com_cobertura_mantem_a_ordem():
     assert escolhidos == ["a1", "b1", "c1"]
     assert resumos.escolher_com_cobertura(itens, 2, lambda s: s[0], ["c"]) == ["a1", "c1"]
     assert resumos.escolher_com_cobertura(itens, 9, lambda s: s[0], ["z"]) == itens
+
+
+def test_folga_sobe_as_vagas_sem_criar_lotes():
+    def art(i):
+        return Artigo(titulo=f"t{i}", link=f"https://x/{i}", fonte="F", fonte_url="", publicado="", nicho="A")
+
+    lotes = [resumos.Lote("A", 2, [art(i) for i in range(3)]), resumos.Lote("A", 1, [art(i) for i in range(3, 5)]),
+             resumos.Lote("B", 1, [art(9)])]
+    resumos.acrescentar_folga(lotes, {"A": 9, "B": 3, "C": 2})
+    assert [l.vagas for l in lotes] == [3, 2, 1]                  # nunca mais vagas que matérias no lote
+    assert len(lotes) == 3                                        # nichos sem lote não ganham lote novo

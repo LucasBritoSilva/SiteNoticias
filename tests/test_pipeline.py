@@ -51,8 +51,9 @@ def test_1_fluxo_normal_publica_com_ia_em_lotes_por_nicho(amb):
     assert met.estado is Estado.SUCESSO_COMPLETO and met.estado.codigo_saida == 0
     assert len(cliente.chamadas) == 4 == met.lotes_ia                # um lote por nicho
     assert all(len(ids_do_prompt(p)) <= 6 for p in cliente.prompts)  # lotes pequenos
-    # 9 vagas; o mesmo fato (regras do MEC) caiu em dois nichos no dado de teste e aparece uma vez só
-    assert met.publicados_ia == cartoes(amb) == 8 and met.publicados_local == 0
+    # 9 vagas; o mesmo fato (regras do MEC) caiu em dois nichos e aparece uma vez só, e a folga
+    # de vagas completa o lugar que ele deixaria vazio
+    assert met.publicados_ia == cartoes(amb) == 9 and met.publicados_local == 0
     assert set(nichos_dos_cartoes(amb)) == set(NICHOS4)                # todos os nichos representados
     index = amb.index()
     assert "Sem resumo por IA" not in index and not (amb.raiz / ".staging").exists()

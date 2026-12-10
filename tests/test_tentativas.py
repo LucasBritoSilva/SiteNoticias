@@ -227,5 +227,12 @@ def test_segunda_execucao_no_mesmo_dia_reaproveita_o_cache(amb):
     antes = len(amb.ler("requisicoes"))
     r = amb.ciclo("200")
     assert r.returncode == 0, r.saida
-    assert len(amb.ler("requisicoes")) == antes                       # nada novo para o Gemini
-    assert "reaproveitado" in r.saida
+    # A 1ª execução publica 8 (um fato repetido sai) e só os publicados vão ao cache: a 2ª
+    # reaproveita os 8 e faz uma única chamada, só para a vaga que ficou livre.
+    assert "Cache: 8 resumo(s) reaproveitado(s)" in r.saida, r.saida
+    assert len(amb.ler("requisicoes")) == antes + 1, r.saida
+    assert "com 9 notícias" in r.saida
+    # Uma 3ª execução com o site completo não chama o Gemini.
+    antes = len(amb.ler("requisicoes"))
+    r = amb.ciclo("200")
+    assert r.returncode == 0 and len(amb.ler("requisicoes")) == antes, r.saida

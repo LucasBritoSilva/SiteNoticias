@@ -50,17 +50,18 @@ atualização em andamento, a manual espera na fila.
 ## Arquitetura da atualização
 
 ```text
-nichos.json -> Google Notícias (RSS, várias consultas por nicho, espaçadas; falha isolada por consulta)
+nichos.json -> Google Notícias (RSS, consultas em rodadas entre os nichos, espaçadas; falha isolada por consulta)
             -> filtros: janela do nicho, termos excluídos, só português, sem vídeos/redes sociais
             -> remoção de duplicadas; até 3 notícias por consulta (rodízio entre as consultas)
             -> cache de resumos (24 h): o que já foi resumido não volta ao Gemini
-            -> lotes por nicho (até 6 notícias cada)
+            -> lotes por nicho (até 6 notícias cada; cada lote pode devolver uns 50% a mais de grupos)
             -> leitura das matérias (URL original, trecho, imagem; respeita robots.txt)
             -> para cada lote (com os critérios editoriais do nicho):
                  Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
                    └── continua falhando ──> próximo modelo da lista
                          └── todos falharam ──> modo local (sem IA) só para aquele lote
-            -> escolha final (9 notícias, sem fatos repetidos, todos os nichos)
+            -> escolha final (9 notícias, sem fatos repetidos, todos os nichos; os extras cobrem
+               nichos que vierem vazios)
             -> site em pasta temporária -> validação -> troca de docs/ e dados/
 ```
 
@@ -105,7 +106,7 @@ Dá para editar pelo arquivo ou pela página `editar.html` do site.
 | `janela_dias` | não | Quantos dias para trás buscar (1 a 7). Sem o campo: últimas 24 horas. |
 
 Limites: 10 nichos, 5 consultas por nicho e 30 consultas no total (as buscas são espaçadas de
-2 s; o Google Notícias passa a recusar com HTTP 429 depois de umas 30 buscas seguidas). Uma entrada
+3 s; o Google Notícias passa a recusar com HTTP 429 depois de umas 30 buscas seguidas). Uma entrada
 inválida é ignorada com aviso no log; as outras continuam valendo.
 
 - Cada nicho guarda até 3 notícias por consulta (entre 10 e 20 no total), em rodízio entre as
@@ -114,7 +115,11 @@ inválida é ignorada com aviso no log; as outras continuam valendo.
 - Se o Gemini concluir, pelos critérios, que nada de um lote é relevante, o lote fica sem notícia
   (não vai para o modo local, que publicaria justamente o que a IA descartou).
 - Uma consulta com erro não derruba o nicho; o nicho só conta como falho se todas as consultas
-  falharem. A coleta para depois de 3 respostas 429 seguidas ou de 4 minutos.
+  falharem. As consultas são feitas em rodadas (a 1ª de cada nicho, depois a 2ª...), para que uma
+  interrupção não deixe nichos inteiros sem notícia. Depois de 3 respostas 429 seguidas, a coleta
+  pausa 60 s e repete as consultas recusadas (até 2 vezes); depois disso, ou passados 7 minutos, para.
+- Só os resumos publicados vão para o cache: os extras que sobraram voltam a concorrer na próxima
+  execução.
 - O formato antigo (lista de textos, ex.: `"nichos": ["Economia"]`) continua aceito: o texto é o
   nome e a busca é a frase exata. Ao salvar pela página, ele é gravado no formato novo.
 

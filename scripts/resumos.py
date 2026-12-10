@@ -13,6 +13,9 @@ from coleta import Artigo, normalizar_titulo
 MAX_FONTES_POR_GRUPO = 3
 MIN_FONTES_POR_GRUPO = 2
 TOTAL_GRUPOS = 9
+# Vagas extras pedidas à IA (fração do que falta): se um nicho vier vazio ou com menos grupos,
+# os extras dos outros nichos completam o site; a escolha final continua limitada a TOTAL_GRUPOS.
+FOLGA_VAGAS = 0.5
 TAMANHO_POOL = 6  # padrão de matérias por lote (o pipeline usa Config.lote_max_noticias)
 LIMIAR_SIMILARIDADE = 0.3
 MAX_POR_ASSUNTO_NO_POOL = 3
@@ -239,6 +242,23 @@ def montar_lotes(artigos: list[Artigo], vagas: dict[str, int], tamanho_max: int)
         for i, parte in enumerate(partes):
             lotes.append(Lote(nicho, max(1, base + (1 if i < sobra else 0)), parte))
     return lotes
+
+
+def acrescentar_folga(lotes: list[Lote], pedidos: dict[str, int]) -> None:
+    """Sobe as vagas dos lotes já montados até `pedidos[nicho]`, em rodízio entre os lotes do
+    nicho, sem passar do número de matérias de cada lote. Não cria lotes (nem chamadas à IA)."""
+    for nicho, alvo in pedidos.items():
+        do_nicho = [l for l in lotes if chave_nicho(l.nicho) == chave_nicho(nicho)]
+        extra = alvo - sum(l.vagas for l in do_nicho)
+        while extra > 0:
+            abertos = [l for l in do_nicho if l.vagas < len(l.artigos)]
+            if not abertos:
+                break
+            for l in abertos:
+                if extra <= 0:
+                    break
+                l.vagas += 1
+                extra -= 1
 
 
 def _dividir_sem_separar_assuntos(pool: list[Artigo], tamanho_max: int) -> list[list[Artigo]]:

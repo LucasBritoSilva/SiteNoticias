@@ -7,6 +7,7 @@ import logging
 import re
 import time
 import unicodedata
+from collections import deque
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from html import unescape
@@ -33,10 +34,13 @@ MAX_CARACTERES_CRITERIOS = 2000
 MAX_TERMOS_EXCLUIR = 20
 MAX_JANELA_DIAS = 7
 # O Google Notícias responde 429 depois de umas 30 buscas seguidas com 1 s de intervalo
-# (teste de 03/12/2026): as consultas são espaçadas e a coleta para se o limite persistir.
-INTERVALO_FEEDS = 2.0
+# (teste de 03/12/2026): as consultas são espaçadas, alternadas entre os nichos (uma interrupção
+# não apaga nichos inteiros) e, se o limite persistir, a coleta pausa e retoma antes de desistir.
+INTERVALO_FEEDS = 3.0
 MAX_429_SEGUIDOS = 3
-PRAZO_COLETA = 240.0  # segundos para todas as consultas; o que faltar é registrado como falha
+PAUSA_APOS_429 = 60.0  # segundos de pausa depois de MAX_429_SEGUIDOS respostas 429 seguidas
+MAX_PAUSAS_429 = 2     # pausas por execução; depois disso a coleta para
+PRAZO_COLETA = 420.0  # segundos para todas as consultas; o que faltar é registrado como falha
 TIMEOUT_FEED = (5, 20)  # (conexão, leitura) em segundos
 TENTATIVAS_FEED = 3
 ESPERAS_FEED = (2.0, 6.0)  # antes da 2ª e da 3ª tentativa
@@ -487,8 +491,13 @@ def coletar_detalhado(nichos, agora: datetime | None = None, buscar=None, dormir
     `nichos`: lista de Nicho (ou de textos, o formato antigo). Uma consulta com erro é registrada e
     ignorada; o nicho só conta como falho se TODAS as consultas dele falharem; se todos os nichos
     falharem, levanta RuntimeError. `buscar(consulta)` devolve o feed já interpretado (testes);
-    sem ele, as buscas vão ao Google Notícias espaçadas de `INTERVALO_FEEDS` segundos, param depois
-    de `MAX_429_SEGUIDOS` respostas 429 seguidas e respeitam o prazo `PRAZO_COLETA`.
+    sem ele, as buscas vão ao Google Notícias espaçadas de `INTERVALO_FEEDS` segundos.
+
+    As consultas são feitas em rodadas (a 1ª de cada nicho, depois a 2ª de cada nicho...), para
+    que uma interrupção no meio deixe todos os nichos com alguma notícia. Depois de
+    `MAX_429_SEGUIDOS` respostas 429 seguidas, a coleta pausa `PAUSA_APOS_429` segundos e repete
+    as consultas limitadas (até `MAX_PAUSAS_429` vezes); depois disso, ou passado o prazo
+    `PRAZO_COLETA`, as consultas restantes ficam registradas como não buscadas.
     """
     agora = agora or datetime.now(timezone.utc)
     nichos = [como_nicho(n) for n in nichos]
@@ -506,44 +515,71 @@ def coletar_detalhado(nichos, agora: datetime | None = None, buscar=None, dormir
     inicio = relogio()
     ultima: float | None = None
     limitados_seguidos = 0
+    pausas = 0
     interrompida = ""
     todos: list[Artigo] = []
     descartes: dict[str, int] = {}
+    # As linhas do relatório ficam na ordem de nichos.json; a ordem das buscas é em rodadas.
     linhas: list[dict] = []
-    for nicho in nichos:
-        for texto in nicho.consultas:
+    por_rodada: list[tuple[int, int, Nicho, str, dict]] = []
+    for i, nicho in enumerate(nichos):
+        for j, texto in enumerate(nicho.consultas):
             linha = {"nicho": nicho.nome, "consulta": texto, "itens": 0, "aproveitadas": 0, "erro": ""}
             linhas.append(linha)
-            if not interrompida and relogio() - inicio > PRAZO_COLETA:
-                interrompida = f"prazo de {PRAZO_COLETA:.0f}s da coleta esgotado"
-            if interrompida:
-                linha["erro"] = f"não buscada ({interrompida})"
+            por_rodada.append((j, i, nicho, texto, linha))
+    fila = deque((n, t, l) for _, _, n, t, l in sorted(por_rodada, key=lambda x: x[:2]))
+    limitadas: list[tuple[Nicho, str, dict]] = []  # consultas com 429 desde a última pausa
+    while fila:
+        nicho, texto, linha = fila.popleft()
+        if not interrompida and relogio() - inicio > PRAZO_COLETA:
+            interrompida = f"prazo de {PRAZO_COLETA:.0f}s da coleta esgotado"
+        if interrompida:
+            linha["erro"] = f"não buscada ({interrompida})"
+            continue
+        if ultima is not None and espaco > 0:
+            falta = espaco - (relogio() - ultima)
+            if falta > 0:
+                dormir(falta)
+        ultima = relogio()
+        try:
+            feed = buscar_rede(nicho, texto) if buscar_rede else buscar(texto)
+        except Exception as exc:  # noqa: BLE001 - erro de rede/parse conta só para esta consulta
+            linha["erro"] = str(exc) or type(exc).__name__
+            log.warning("Falha na consulta '%s' (nicho '%s'): %s", texto, nicho.nome, exc)
+            if not getattr(exc, "limitado", False):
+                limitados_seguidos, limitadas = 0, []
                 continue
-            if ultima is not None and espaco > 0:
-                falta = espaco - (relogio() - ultima)
-                if falta > 0:
-                    dormir(falta)
-            ultima = relogio()
-            try:
-                feed = buscar_rede(nicho, texto) if buscar_rede else buscar(texto)
-            except Exception as exc:  # noqa: BLE001 - erro de rede/parse conta só para esta consulta
-                linha["erro"] = str(exc) or type(exc).__name__
-                log.warning("Falha na consulta '%s' (nicho '%s'): %s", texto, nicho.nome, exc)
-                limitados_seguidos = limitados_seguidos + 1 if getattr(exc, "limitado", False) else 0
-                if limitados_seguidos >= MAX_429_SEGUIDOS:
-                    interrompida = f"{MAX_429_SEGUIDOS} respostas HTTP 429 seguidas do Google Notícias"
-                    log.warning("Coleta interrompida: %s. As consultas restantes ficam para a próxima execução.",
-                                interrompida)
+            limitados_seguidos += 1
+            limitadas.append((nicho, texto, linha))
+            if limitados_seguidos < MAX_429_SEGUIDOS:
                 continue
-            limitados_seguidos = 0
-            est: dict[str, int] = {}
-            novos = converter_feed(feed, nicho.nome, agora, nicho.horas, est, texto, nicho.excluir)
-            for motivo, n in est.items():
-                descartes[motivo] = descartes.get(motivo, 0) + n
-            linha["itens"], linha["aproveitadas"] = len(feed.entries), len(novos)
-            log.info("Consulta '%s' (nicho '%s'): %d itens no feed, %d aproveitados (janela %dh), descartes: %s",
-                     texto, nicho.nome, len(feed.entries), len(novos), nicho.horas, est or "nenhum")
-            todos.extend(novos)
+            motivo = f"{MAX_429_SEGUIDOS} respostas HTTP 429 seguidas do Google Notícias"
+            if pausas < MAX_PAUSAS_429 and relogio() - inicio + PAUSA_APOS_429 < PRAZO_COLETA:
+                pausas += 1
+                log.warning("%s; pausa de %.0fs (%d/%d) e nova tentativa de %d consulta(s).", motivo,
+                            PAUSA_APOS_429, pausas, MAX_PAUSAS_429, len(limitadas))
+                dormir(PAUSA_APOS_429)
+                ultima = relogio()
+                for item in reversed(limitadas):
+                    item[2]["erro"] = ""
+                    fila.appendleft(item)
+                limitadas = []
+                limitados_seguidos = 0
+                continue
+            interrompida = motivo
+            log.warning("Coleta interrompida: %s. As consultas restantes ficam para a próxima execução.",
+                        interrompida)
+            continue
+        limitados_seguidos = 0
+        limitadas = []
+        est: dict[str, int] = {}
+        novos = converter_feed(feed, nicho.nome, agora, nicho.horas, est, texto, nicho.excluir)
+        for motivo, n in est.items():
+            descartes[motivo] = descartes.get(motivo, 0) + n
+        linha["itens"], linha["aproveitadas"] = len(feed.entries), len(novos)
+        log.info("Consulta '%s' (nicho '%s'): %d itens no feed, %d aproveitados (janela %dh), descartes: %s",
+                 texto, nicho.nome, len(feed.entries), len(novos), nicho.horas, est or "nenhum")
+        todos.extend(novos)
     falhas = [n.nome for n in nichos if all(l["erro"] for l in linhas if l["nicho"] == n.nome)]
     if len(falhas) == len(nichos):
         raise RuntimeError("Nenhum feed RSS pôde ser lido.")

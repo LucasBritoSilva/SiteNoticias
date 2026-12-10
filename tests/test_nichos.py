@@ -111,8 +111,21 @@ def test_falha_parcial_de_consulta_nao_derruba_o_nicho():
         coleta.coletar_detalhado([nicho()], AGORA, lambda q: (_ for _ in ()).throw(coleta.FeedErro("x")))
 
 
-def test_para_depois_de_429_seguidos():
+def test_busca_em_rodadas_entre_os_nichos():
     chamadas = []
+
+    def buscar(q):
+        chamadas.append(q)
+        return feed_xml(itens(q, 1))
+
+    outro = coleta.Nicho("Outro", ("d", "e"))
+    r = coleta.coletar_detalhado([nicho(), outro], AGORA, buscar)
+    assert chamadas == ["a", "d", "b", "e", "c"]                  # 1ª de cada nicho, depois a 2ª...
+    assert [c["consulta"] for c in r.consultas] == ["a", "b", "c", "d", "e"]   # relatório na ordem do arquivo
+
+
+def test_429_seguidos_pausam_e_depois_param():
+    chamadas, esperas = [], []
 
     def buscar(q):
         chamadas.append(q)
@@ -120,11 +133,34 @@ def test_para_depois_de_429_seguidos():
 
     outro = coleta.Nicho("Outro", ("d", "e"))
     with pytest.raises(RuntimeError):
-        coleta.coletar_detalhado([nicho(), outro], AGORA, buscar)
-    assert chamadas == ["a", "b", "c"]                            # as 2 restantes nem foram pedidas
+        coleta.coletar_detalhado([nicho(), outro], AGORA, buscar, dormir=esperas.append, relogio=lambda: 0.0)
+    assert esperas == [coleta.PAUSA_APOS_429] * coleta.MAX_PAUSAS_429
+    assert chamadas == ["a", "d", "b"] * (coleta.MAX_PAUSAS_429 + 1)  # "c" e "e" nem foram pedidas
 
 
-def test_espaca_as_buscas_e_respeita_o_prazo():
+def test_429_seguidos_pausam_e_a_coleta_retoma():
+    chamadas, esperas = [], []
+    limitado = [True]
+
+    def buscar(q):
+        chamadas.append(q)
+        if limitado[0]:
+            raise coleta.FeedErro("HTTP 429", limitado=True)
+        return feed_xml(itens(q, 1))
+
+    def dormir(s):
+        esperas.append(s)
+        limitado[0] = False                                       # o Google libera depois da pausa
+
+    outro = coleta.Nicho("Outro", ("d", "e"))
+    r = coleta.coletar_detalhado([nicho(), outro], AGORA, buscar, dormir=dormir, relogio=lambda: 0.0)
+    assert esperas == [coleta.PAUSA_APOS_429]
+    assert chamadas == ["a", "d", "b", "a", "d", "b", "e", "c"]
+    assert r.consultas_com_falha == [] and r.nichos_com_falha == [] and len(r.artigos) == 5
+
+
+def test_espaca_as_buscas_e_respeita_o_prazo(monkeypatch):
+    monkeypatch.setattr(coleta, "PRAZO_COLETA", 240.0)
     agora = [0.0]
     esperas = []
 

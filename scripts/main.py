@@ -14,6 +14,7 @@ política de nova tentativa fica no Python (gemini.OrquestradorModelos); o workf
 from __future__ import annotations
 
 import logging
+import math
 import os
 import shutil
 import sys
@@ -144,6 +145,11 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
         cobertos = {resumos.chave_nicho(g.nicho) for g in grupos_cache}
         vagas = resumos.distribuir_vagas(novos_artigos, nichos, faltam, cobertos)
         lotes = resumos.montar_lotes(novos_artigos, vagas, cfg.lote_max_noticias)
+        # Cada lote pode devolver um pouco mais do que falta (sem novas chamadas ao Gemini): nichos
+        # que voltarem vazios ou com menos grupos são compensados pelos outros; a escolha final
+        # (passo 3) corta em TOTAL_GRUPOS.
+        pedidos = faltam + math.ceil(faltam * resumos.FOLGA_VAGAS)
+        resumos.acrescentar_folga(lotes, resumos.distribuir_vagas(novos_artigos, nichos, pedidos, cobertos))
         por_nome = {resumos.chave_nicho(n.nome): n for n in config_nichos}
         for lote in lotes:
             if (n := por_nome.get(resumos.chave_nicho(lote.nicho))) is not None:
@@ -182,7 +188,10 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     # 4) Tudo é preparado e validado em .staging; só então docs/ e dados/ são trocados.
     site_builder.gerar_site(itens, nichos, staging, agora)
     novo_cache = staging / "dados" / "resumos_gerados.json"
-    cache.salvar(novo_cache, entradas + [cache.entrada_de_grupo(g, agora) for g in novos_ia], agora)
+    # Só os grupos publicados vão ao cache: os extras da folga voltam a concorrer na próxima execução.
+    publicados = {id(g) for g in grupos}
+    cache.salvar(novo_cache, entradas + [cache.entrada_de_grupo(g, agora) for g in novos_ia if id(g) in publicados],
+                 agora)
     urls.caminho = staging / "dados" / "urls_resolvidas.json"
     urls.salvar()
     site_builder.publicar(staging, docs)
