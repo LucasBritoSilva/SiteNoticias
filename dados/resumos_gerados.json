@@ -2,153 +2,153 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "d82891305cb3",
-      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 8.0,
-      "titulo": "OpenAI recomendou alertar polícia canadense antes de tiroteio, diz WSJ",
-      "resumo": "De acordo com reportagem do Wall Street Journal publicada em 8 de dezembro de 2026 e baseada em fontes anônimas, a equipe de segurança da OpenAI recomendou em junho de 2025 alertar a polícia canadense sobre mensagens de Jesse Van Rootselaar no ChatGPT.\n\nConforme o jornal, integrantes da equipe de Inteligência e Investigações leram as mensagens da usuária que tratavam de violência em massa e defenderam o aviso. No entanto, os líderes da empresa teriam recusado a recomendação por considerar as mensagens como fantasia, citar questões de privacidade e decidir apenas pelo banimento da conta.\n\nA usuária teria retornado à plataforma com outra conta dois dias depois, sendo ligada a ela apenas após o tiroteio ocorrido em 10 de fevereiro de 2026 em Tumbler Ridge, na Colúmbia Britânica. O ataque resultou em oito vítimas fatais, além da própria atiradora, e deixou mais de 25 feridos.\n\nA matéria aponta que o caso envolve discussões sobre critérios de risco iminente e pedidos de desculpas anteriores de Sam Altman. Processos civis continuam em andamento, e uma ordem judicial recente tratou de sigilo sobre o caso.",
-      "fontes": [
-        {
-          "nome": "NeoTeo",
-          "url": "https://www.neoteo.com/pt/alertas-da-openai-em-tumbler-ridge-o-que-o-wsj-relatou-sobre-o-aviso-a-policia",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGJDR2J5V21rNHFteVBjdWRhZ0RGc3Y2b09vX0pqN1hramplU19namxfSnJrbWh6N2ZFaVhjZDNCVGo2bWs2UzVJdHNSUWpxdVBYT0l1NllKQmd6QjcyYWJGTWlwaHRUbG42elo4LVNzV1paUk5nX3otVXgzemFsYldqVE9melAwRFFSY3Vtc1JPZmF2bkQtVi1SMGF3MHN6b1N6UHFNOA?oc=5",
-          "imagem_url": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fpt%2Falertas-da-openai-em-tumbler-ridge-o-que-o-wsj-relatou-sobre-o-aviso-a-policia",
-          "titulo": "Alertas da OpenAI em Tumbler Ridge segundo o WSJ",
-          "publicado": "2026-12-08T05:04:33+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "41d4b4fefdbd",
-      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 7.0,
-      "titulo": "Vazamento revela que o pai de Ash quase teve rosto em anime cancelado de Pokémon",
-      "resumo": "Um vazamento recente trouxe à tona informações sobre um projeto de anime cancelado da franquia Pokémon. O material inédito mostra que o pai de Ash quase ganhou um rosto na produção que acabou não indo para frente.\n\nA revelação também expõe o receio que a Pokémon Company possui em relação a alterações no cânone oficial da história. A figura paterna de Ash sempre foi um dos grandes mistérios não resolvidos para os fãs da série ao longo dos anos.\n\nDetalhes sobre os motivos exatos do cancelamento da obra não foram detalhados, mas o caso ilustra o rigor da empresa com os elementos centrais do universo dos monstros de bolso.",
-      "fontes": [
-        {
-          "nome": "radiogeekbr.com.br",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41OGlYOXBZQVhEbjZNVno4THhReTE2cGVXMGc0WUdZWlVIMHVkVHZSdHpTY2lEMzF0N3VEdjdqV0JGSjRWZVNmdHIzaU5FRmtmOHhuWktPVHdXTzh6M0ZKekQ3RVZ6b04tYVBtdjBjV1hKNGllRVE?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41OGlYOXBZQVhEbjZNVno4THhReTE2cGVXMGc0WUdZWlVIMHVkVHZSdHpTY2lEMzF0N3VEdjdqV0JGSjRWZVNmdHIzaU5FRmtmOHhuWktPVHdXTzh6M0ZKekQ3RVZ6b04tYVBtdjBjV1hKNGllRVE?oc=5",
-          "imagem_url": "",
-          "titulo": "Vazamento mostra que pai de Ash quase ganhou rosto em anime cancelado e expõe medo da Pokémon Company de mexer no cânone",
-          "publicado": "2026-12-08T06:58:45+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "cee56baf1184",
-      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
-      "nicho": "Esportes",
+      "id": "01332e8ad1da",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Política",
       "relevancia": 9.0,
-      "titulo": "Corinthians enfrenta processo judicial movido por Yuri Alberto e define comando do futebol para 2027",
-      "resumo": "O atacante Yuri Alberto move um processo contra o Corinthians motivado por promessas descumpridas e insatisfação com a gestão do clube, conforme noticiado nesta segunda-feira (8).\n\nParalelamente aos bastidores jurídicos, o novo presidente do Corinthians definiu a estrutura para a próxima temporada. Ricardinho deixou sua função na televisão para assumir a responsabilidade pelo departamento de futebol alvinegro a partir de 2027.\n\nAs novidades evidenciam o momento de transição administrativa e os desafios extracampo que o clube enfrenta na reta final de 2026, abrangendo tanto a relação com atletas do atual elenco quanto a montagem da nova cúpula diretiva.",
+      "titulo": "Câmara aprova projeto relatar por Kim Kataguiri que garante cancelamento imediato de contratos",
+      "resumo": "A Câmara dos Deputados aprovou o Projeto de Lei 4734/24, que altera o Código de Defesa do Consumidor para assegurar o cancelamento imediato e simplificado de contratos com cláusula de renovação automática. O texto segue agora para votação no Senado.\n\nA iniciativa foi apresentada pela deputada Adriana Ventura (Novo-SP) e recebeu voto favorável em forma de substitutivo do relator, deputado Kim Kataguiri (Missão-SP). Kataguiri declarou que a proposta trata de uma questão justa de direito do consumidor e criticou a dificuldade para rescindir contratos em comparação à facilidade para contratá-los.\n\nO novo texto estabelece que o pedido de cancelamento produzirá efeitos imediatos com a suspensão de cobranças futuras. Para contratos com renovação automática com prazo igual ou superior a 12 meses, o fornecedor precisará comunicar o consumidor com antecedência mínima de 30 dias do vencimento. Se virar lei, a norma entrará em vigor 180 dias após a publicação oficial.",
       "fontes": [
         {
-          "nome": "ge",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdFFDdmExeDJRX2ZlYjZoRlBPYTFZc3ZHeUgyb0JQWVFxODVlOS1RUlNrbFo4YnV5QlpHSFZQQVh2U0xSX01HVXBRckVURWdjaDFmY1ZUMlhTV0g0ZThsOGpIN3NxOUFWVU1kRW5weVdHVnJEa3Y4WnBDdm5PSnJOeFJNWmFDcXU4d0xCMWR1dHc0dGdia3FDbHJ6SzFGQlhxSFNpNlp0MDloazNJYnhPLXpKVnpYcnhfemdxZjJ5bDRMT0dxR0VWQm9jSTdSUElUVWJYcW9ZbGtkV0k3T0cxV3VlX0tBYWNq0gH3AUFVX3lxTFBpa3NuN2VDUHFGaGpxVGdYT0Mwbm5pNEZyNVJUMkhmak11eF9GQkRhS09SUVRULXhNVndRZlVtaEFubk01LThDNlZXN21XZDFVdG1qazJHeWZibW9OS0ROLXdGVkpxb3Rqblg1a3lFZWdWQUl1UjNXOC1nSVZSRDFCZFNjYmNUMkM0bjFiSlRsZjhWV2x5aU1Jc0NHS0NfNTdyQmRvb2RDc2xfUmV2alo5eG0xWWY0Ujg4aVN0aldEcVZ6OE5BbkJnUHd1TW9DVkRySUlJenhKYmZQUVpSaFVaNmtCZkxmSFNtbjZzTGJvUl9WYURybjQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdFFDdmExeDJRX2ZlYjZoRlBPYTFZc3ZHeUgyb0JQWVFxODVlOS1RUlNrbFo4YnV5QlpHSFZQQVh2U0xSX01HVXBRckVURWdjaDFmY1ZUMlhTV0g0ZThsOGpIN3NxOUFWVU1kRW5weVdHVnJEa3Y4WnBDdm5PSnJOeFJNWmFDcXU4d0xCMWR1dHc0dGdia3FDbHJ6SzFGQlhxSFNpNlp0MDloazNJYnhPLXpKVnpYcnhfemdxZjJ5bDRMT0dxR0VWQm9jSTdSUElUVWJYcW9ZbGtkV0k3T0cxV3VlX0tBYWNq0gH3AUFVX3lxTFBpa3NuN2VDUHFGaGpxVGdYT0Mwbm5pNEZyNVJUMkhmak11eF9GQkRhS09SUVRULXhNVndRZlVtaEFubk01LThDNlZXN21XZDFVdG1qazJHeWZibW9OS0ROLXdGVkpxb3Rqblg1a3lFZWdWQUl1UjNXOC1nSVZSRDFCZFNjYmNUMkM0bjFiSlRsZjhWV2x5aU1Jc0NHS0NfNTdyQmRvb2RDc2xfUmV2alo5eG0xWWY0Ujg4aVN0aldEcVZ6OE5BbkJnUHd1TW9DVkRySUlJenhKYmZQUVpSaFVaNmtCZkxmSFNtbjZzTGJvUl9WYURybjQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Promessas descumpridas e insatisfação: por que Yuri Alberto processa o Corinthians",
-          "publicado": "2026-12-08T07:00:01+00:00"
-        },
-        {
-          "nome": "R7 Esportes",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSEZTa1dqdHNuNHhCZERpd182UGpVUmFvUFlxWUtPRHVOTVVVaTNsQVZ0MTZBdzIyb01ocVp0Z3hjRXBmd1RjYWUwenZZMHYtaHU3QTVkaGFRQldCYVlBWlI3RWJuNmdkTGNNa2hPX3NsVlA3NEkxZzlGaDl3b3MwelZ5aVlsU2RNTGx3MG82SW1VbmdNdWlTanMzbmREUVdmRGx3eTRJOE96QzlQeGd2Rm1fWThPWWtONTZYa0Vyci10azJLNnI3Smd0RFROWGlKc3d0VTVuNkJMQmdFR0FvdXk1MHBUUjFLX1F0QUpfODZhQTVOeUlLUk0zaUZsVmpwYkk2d3Zn?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSEZTa1dqdHNuNHhCZERpd182UGpVUmFvUFlxWUtPRHVOTVVVaTNsQVZ0MTZBdzIyb01ocVp0Z3hjRXBmd1RjYWUwenZZMHYtaHU3QTVkaGFRQldCYVlBWlI3RWJuNmdkTGNNa2hPX3NsVlA3NEkxZzlGaDl3b3MwelZ5aVlsU2RNTGx3MG82SW1VbmdNdWlTanMzbmREUVdmRGx3eTRJOE96QzlQeGd2Rm1fWThPWWtONTZYa0Vyci10azJLNnI3Smd0RFROWGlKc3d0VTVuNkJMQmdFR0FvdXk1MHBUUjFLX1F0QUpfODZhQTVOeUlLUk0zaUZsVmpwYkk2d3Zn?oc=5",
-          "imagem_url": "",
-          "titulo": "Novo presidente do Corinthians escolhe seu escudo. Ricardinho. Ele largou a Globo e será o responsável pelo futebol em 2027",
-          "publicado": "2026-12-08T06:33:57+00:00"
+          "nome": "Jornal Somos",
+          "url": "https://jornalsomos.com.br/brasil/detalhe/camara-aprova-direito-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUhwT1JYUHdYaTF1Si1qdFBmV2JjMnRCemdFQmlGUnFZd3pSdGhIaW4tM09mdC1YOFU5R0I1R0xLemFGZThQdU1IcHprZGg5R1NqaDE2cmhtSDZSZHFpb3l5V2JkemdoQ0hrZjRKcWpJX2ZDbEgtZ2ktMGt3RU5NLVRNVTFwNFZCaUgyaDZBSzByUGZpNTNXQmxhR2Z3ejNQODg2Tm81Qlo2dGFGSEhOSVB0MGVrZHdWTXVBaGFpVllPVTBI?oc=5",
+          "imagem_url": "https://jornalsomos.com.br/admin/media/uploads/noticias/camara-aprova-direito-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica-1796896802.jpg",
+          "titulo": "Câmara aprova direito ao cancelamento imediato de contratos com renovação automática",
+          "publicado": "2026-12-10T10:01:52+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "7e233153ea47",
-      "gerado_em": "2026-12-08T07:45:15.304837+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 8.0,
-      "titulo": "Mato Grosso do Sul inicia instalação de 470 câmeras com inteligência artificial para segurança",
-      "resumo": "Mato Grosso do Sul deu início ao processo de instalação de 470 câmeras equipadas com tecnologia de inteligência artificial com o objetivo de reforçar a segurança pública em todo o estado.\n\nA iniciativa busca modernizar o monitoramento urbano e o policiamento ostensivo, utilizando recursos tecnológicos avançados para auxiliar as autoridades na prevenção e no combate à criminalidade nas regiões contempladas pelo projeto estadual.\n\nMais detalhes sobre o cronograma de implantação, os municípios prioritários e os locais exatos onde os equipamentos serão fixados não foram detalhados nas informações divulgadas pelas fontes oficiais até o momento.",
-      "fontes": [
-        {
-          "nome": "Aquidauana Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxRkdiUjB5Vi1DSW5wM3FRQzdFR1I3NVZOX1M5TnhlQU5wT2ZpRF9SQjVxd0FOQjlEUVhDY1pVSmxQWHRHZTdWSlZ0bFdjQ2I5LTRRTg?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxRkdiUjB5Vi1DSW5wM3FRQzdFR1I3NVZOX1M5TnhlQU5wT2ZpRF9SQjVxd0FOQjlEUVhDY1pVSmxQWHRHZTdWSlZ0bFdjQ2I5LTRRTg?oc=5",
-          "imagem_url": "",
-          "titulo": "Mato Grosso do Sul começa a instalar 470 câmeras com inteligência artificial para reforçar segurança pública",
-          "publicado": "2026-12-07T18:54:21+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "9d0be52bc6c2",
-      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
+      "id": "39bd589bad0d",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
       "nicho": "Política",
       "relevancia": 8.0,
-      "titulo": "Cleitinho afirma que recebe ajuda de Renan Santos para planejar governo em MG",
-      "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), declarou nesta terça-feira (8), durante participação no podcast IronTalks, que conta com a colaboração do ex-candidato à Presidência Renan Santos (Missão) na elaboração de propostas para a sua futura gestão. Cleitinho relatou que mantém diálogo quase diário com Renan e que costuma pedir orientações a ele.\n\nDurante a entrevista, o político do Republicanos também defendeu a necessidade de conversar com diferentes correntes políticas, inclusive com o presidente Lula, apesar de sofrer críticas de apoiadores por essa postura. A aproximação ocorre após divergências registradas durante o período eleitoral, que antecederam uma reunião entre ambos na sede do movimento Missão no final de novembro, ocasião em que Renan elogiou o governador eleito e se colocou à disposição para colaborar com o planejamento administrativo em Minas Gerais.",
+      "titulo": "Ex-integrante do MBL e comentarista Cristiano Beraldo é considerado foragido em operação contra fraudes fiscais",
+      "resumo": "O comentarista político Cristiano Beraldo (PP-SP), ex-integrante do MBL (Movimento Brasil Livre) e suplente de deputado federal, tornou-se alvo de um mandado de prisão na Operação Caronte, realizada na quarta-feira (11). Suas participações na Jovem Pan foram interrompidas após o mandado.\n\nBeraldo é investigado por suspeita de envolvimento em um esquema bilionário de fraudes fiscais e lavagem de dinheiro ligado ao grupo Refit, antiga Refinaria de Manguinhos. Segundo o MPRJ, ele seria operador de confiança do empresário Ricardo Andrade Magro, controlador da Refit. A investigação apura prejuízos de cerca de R$ 15 bilhões aos cofres públicos em cinco anos.\n\nO ex-MBL estaria nos Estados Unidos e é considerado foragido pela Justiça, assim como Ricardo Magro. A operação resultou em dez prisões e na determinação de bloqueio de R$ 5,6 bilhões em bens e valores. Na política, Beraldo disputou uma vaga na Câmara dos Deputados por São Paulo em 2022, recebendo 13.858 votos.",
       "fontes": [
         {
-          "nome": "Vero Notícias",
-          "url": "https://veronoticias.com/politica/cleitinho-diz-que-renan-santos-ajuda-a-planejar-governo-em-mg/",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkJnOW55U1R4NHBaczZxS1Z4alNDYWszblVETmNRZVRTYWlGbVlmYTJjSFhxTjNzeFljQzlPMmtfY2MxdFd5WERWWDF4amZlR3QxaG5fVGpoclh3d0w3SEpYTFF1RXZ4TW1fRTYzbTVYY3VGZmEzXzhGaThIRjQ2cXNwcDlJU1daLVM4NUd0aGEyV1lCY2xYeHlDLXM?oc=5",
-          "imagem_url": "https://veronoticias.com/wp-content/uploads/2026/10/foto-sen-cleitinho-debate-band-junia-garrido-17-08-26-e1791578356784.webp",
-          "titulo": "Cleitinho diz que Renan Santos ajuda a planejar governo em MG",
-          "publicado": "2026-12-09T01:45:00+00:00"
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/politica/quem-e-cristiano-beraldo-jovem-pan-ex-mbl-operacao-refit/",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnZtUUxqS3ZkeFk3NjRQa0FDWVJTUVZDWkpncDhucm1fczZTckNCX1JjSC1LRXJCeXJibmpMVnEwYmk2M2ZpMzRfbzZVdllNYkVPQkNOdW9seE5wZUkyRTVpU3EtQlhLQjhXcFdGQW92RUNhbWZWeGh5X0VEV3hBU3NDc1dUZHZTMnlnOUNfekJCdw?oc=5",
+          "imagem_url": "https://static.ndmais.com.br/2026/11/cristiano-beraldo-jovem-pan-ex-mbl-operacao-refitjpg-1200x675.jpg",
+          "titulo": "Quem é Cristiano Beraldo, ex-MBL afastado da Jovem Pan e procurado em operação bilionária contra a Refit",
+          "publicado": "2026-12-10T10:10:28+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "85646e3fb6b5",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 6.0,
+      "titulo": "ChatGPT apresenta instabilidade e bloqueia conversas nesta quinta-feira (10)",
+      "resumo": "Nesta quinta-feira (10), usuários do ChatGPT relataram problemas técnicos ao utilizar a ferramenta.\n\nDe acordo com as informações divulgadas, o chatbot de inteligência artificial da OpenAI apresentou instabilidade em seu funcionamento.\n\nAlém da lentidão ou falhas de conexão, a plataforma também bloqueou conversas durante os relatos registrados pelos usuários afetados.",
+      "fontes": [
+        {
+          "nome": "TudoCelular.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0lVZ3VtbDJfRGdaeVFkdjFiTm81blZZWGJ4UmEyODh1UFhSOGNaTEhZWkFuWDZrWmlYZ3R3SndqeUE2djRMYjI3a2QzSHBXUlctTHJxNy16QThXcXV5VndraGt6T1J2b1RsZVRWeXJKckFxZXR3eFdWc0xwcnlGMkxNcnN1dXJKdDh4Ri1Ec19pQlFXN3VSdkswcEpMaEd0MHc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0lVZ3VtbDJfRGdaeVFkdjFiTm81blZZWGJ4UmEyODh1UFhSOGNaTEhZWkFuWDZrWmlYZ3R3SndqeUE2djRMYjI3a2QzSHBXUlctTHJxNy16QThXcXV5VndraGt6T1J2b1RsZVRWeXJKckFxZXR3eFdWc0xwcnlGMkxNcnN1dXJKdDh4Ri1Ec19pQlFXN3VSdkswcEpMaEd0MHc?oc=5",
+          "imagem_url": "",
+          "titulo": "Não é só com você: ChatGPT apresenta instabilidade e bloqueia conversas nesta quinta (10)",
+          "publicado": "2026-12-10T10:25:36+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "733647965b5f",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 8.0,
+      "titulo": "Maydare Tensei Monogatari vai ganhar adaptação em anime",
+      "resumo": "Foi anunciado no dia 10 de dezembro de 2026 que a obra Maydare Tensei Monogatari receberá uma adaptação em formato de anime.\n\nA novidade foi divulgada pelo portal Critical Hits, embora os detalhes específicos sobre o estúdio responsável, a equipe de produção ou a data exata de estreia não tenham sido especificados na publicação original.\n\nA anúncia expande o universo da franquia para o mercado audiovisual, somando-se a outras produções voltadas para o público de animes e mangás.",
+      "fontes": [
+        {
+          "nome": "Critical Hits",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGVmRnozOUJ2NGZDMnVjb0F4cHRxQUdyOHF2WnlyZ0ktN0NFYVlGbDZOSHhyLV9oWUQtdlJ3ZzBJeXFnaGQwT1Q3SzB3dVBLY1hIY0Z5bUVFd083RzE0VUdmazZYOXBudjRWTkI4N2tzaTFuV2dwSVNHdkVMVzFtX0dyMDhSanJfM0xpcjEwd1VGQ2tP?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGVmRnozOUJ2NGZDMnVjb0F4cHRxQUdyOHF2WnlyZ0ktN0NFYVlGbDZOSHhyLV9oWUQtdlJ3ZzBJeXFnaGQwT1Q3SzB3dVBLY1hIY0Z5bUVFd083RzE0VUdmazZYOXBudjRWTkI4N2tzaTFuV2dwSVNHdkVMVzFtX0dyMDhSanJfM0xpcjEwd1VGQ2tP?oc=5",
+          "imagem_url": "",
+          "titulo": "Maydare Tensei Monogatari vai ganhar adaptação em anime",
+          "publicado": "2026-12-10T10:25:04+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "97a163a7994b",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Esportes",
+      "relevancia": 9.0,
+      "titulo": "Transição no Corinthians enfrenta dívidas bilionárias e Justiça libera volante André",
+      "resumo": "O Corinthians atravessa um momento delicado em sua transição administrativa, marcada por um cenário financeiro desafiador. Entre os principais problemas enfrentados pelo clube estão transfer bans, uma dívida acumulada que atinge a marca de R$ 2,8 bilhões e o cerco do Ministério Público.\n\nEm meio a esse panorama econômico e institucional turbulento, a Justiça concedeu liberação para o volante André deixar o clube. A saída do atleta ocorre justamente no período em que a diretoria lida com cobranças e restrições financeiras severas que impactam o planejamento do departamento de futebol.\n\nAs informações divulgadas detalham o peso dos compromissos financeiros e as movimentações jurídicas que afetam diretamente o cotidiano alvinegro. A situação financeira e os desdobramentos da transição continuam no centro das atenções dos bastidores do clube corinthiano.",
+      "fontes": [
+        {
+          "nome": "Gazeta Esportiva",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHRHQmNWY0dIeHE1Qy1QcG1BOEktdFVlWW90XzAyMHdYRjU5NzFvb0NrVXRPM01tTzdGODNiRzg2emo2eGRZMFNSbVBOSWhBa2NqZnZCeXlGNi1hQ1hMVy14d3hXLWZjZVJCR1FvMkRwVmtia08zdzlBQkN6Q09oUktOelVhSWxWQndGMkJhWE9JRUltbXFwWHI5ZDE0X3hIeXVTbHRfWlBuYV9jZEVoRy1NYnRDN3RJQTJHZU5wa1FPSjdTMHRF0gHMAUFVX3lxTFBCOFpNbVh3a3VBeW9rQ2hlU0JzS0MzNmlZNHY4cGJJTV9qRzFTc0xmVTZVWDJQTTZaT0Z4Z0pfbU9hWl92aWE1YklKNF9qTFdIVFNSYTdmQWpxRkFlZTZDOTdwTHdMc29tbUtESFVESmhXYnFrYmlzNTRCZzVaZERidFFYUURkMjg5dlNYcFZhY21QbmZaOVdzMjBBLWhIQTV0UVJzRGhtR1VkYnVGdnIwTHI2anVLVUlKcGRPWFFjYkZaRHpOSTJzYWlIQg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHRHQmNWY0dIeHE1Qy1QcG1BOEktdFVlWW90XzAyMHdYRjU5NzFvb0NrVXRPM01tTzdGODNiRzg2emo2eGRZMFNSbVBOSWhBa2NqZnZCeXlGNi1hQ1hMVy14d3hXLWZjZVJCR1FvMkRwVmtia08zdzlBQkN6Q09oUktOelVhSWxWQndGMkJhWE9JRUltbXFwWHI5ZDE0X3hIeXVTbHRfWlBuYV9jZEVoRy1NYnRDN3RJQTJHZU5wa1FPSjdTMHRF0gHMAUFVX3lxTFBCOFpNbVh3a3VBeW9rQ2hlU0JzS0MzNmlZNHY4cGJJTV9qRzFTc0xmVTZVWDJQTTZaT0Z4Z0pfbU9hWl92aWE1YklKNF9qTFdIVFNSYTdmQWpxRkFlZTZDOTdwTHdMc29tbUtESFVESmhXYnFrYmlzNTRCZzVaZERidFFYUURkMjg5dlNYcFZhY21QbmZaOVdzMjBBLWhIQTV0UVJzRGhtR1VkYnVGdnIwTHI2anVLVUlKcGRPWFFjYkZaRHpOSTJzYWlIQg?oc=5",
+          "imagem_url": "",
+          "titulo": "Transfer bans, dívida de R$ 2,8 bi e cerco do MP marcam transição no Corinthians",
+          "publicado": "2026-12-10T10:00:00+00:00"
         },
         {
-          "nome": "BOL",
-          "url": "https://www.bol.uol.com.br/noticias/2026/12/08/cleitinho-afirma-que-recebe-ajuda-de-renan-santos-na-elaboracao-da-futura-gestao-em-mg.htm",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaENpNXpSYmVoemtkeUZXLUFxdmJibFVTMWhzbTU4ZkNaWHZUbWtPSzdBOFZvTXI3QWVoaGlHblE4cF9PODR3MVRYX3ZmTjBHTGNCcE1CeUJ6cDBuLTY5MVduS29LSkttRnd6aUk0bVZCcVZQczdQc21KbGRieDh2Z2xseVE1Rm4tZlFXbExiVmxfOU5ScW01UF9WR3loSVJyNFVSamh1RGxIMU40RWVhUFhBcGZDQ3RBa245aEU4SjY5Q1RfWVMxQ3VCdHVRM0ZyZmlF0gHYAUFVX3lxTFB6a09RcXVhdlk3LXVwZDJHWXJNY1dXZGFmWndZU1FfdDcxdG9IRWRySU1sYTN0SzVqcUNqSTJIaWt3ZFNxUVI3VWF3V1Zfc0IxR3lPa29YM1dKRTI2bGpaQVJOd2pZUUR1bFpOLXYyVnFhUlZlNWlLSGZyOExrSWM1SkFGWkdmWXNDaEFnQWh4LWp1TEEwOHRzbTNEVDZlSEgxdXhma1U3QkJrT2JUVG1hell3ZGxKRmpnTXpBejB3bHdnRHBWbkJtT2lJcjctRXpTclh6bXpYTQ?oc=5",
+          "nome": "Poder360",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlhFVjFaa3ZKMWpyTXZYQVJQcFBFZWZnd1lhcGdwVmlQX3hCclhIOVptQUFXSHlodk5lX2YwckQwQnI0Q1lIYkNkOUI2eVhjNUduVmI1V1JLbmxuT01BUkxhdmlGdE1QM3Q2eHBtcm9VdjlkNlNEWFBLelZBQzh6S1h1V3VCeWRHamtteEoxOXljUnZnckdpLWNZTHo2M0lTWllJ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlhFVjFaa3ZKMWpyTXZYQVJQcFBFZWZnd1lhcGdwVmlQX3hCclhIOVptQUFXSHlodk5lX2YwckQwQnI0Q1lIYkNkOUI2eVhjNUduVmI1V1JLbmxuT01BUkxhdmlGdE1QM3Q2eHBtcm9VdjlkNlNEWFBLelZBQzh6S1h1V3VCeWRHamtteEoxOXljUnZnckdpLWNZTHo2M0lTWllJ?oc=5",
           "imagem_url": "",
-          "titulo": "Cleitinho afirma que recebe ajuda de Renan Santos na elaboração da futura gestão em MG",
-          "publicado": "2026-12-08T20:25:00+00:00"
+          "titulo": "Justiça libera o volante André para deixar o Corinthians",
+          "publicado": "2026-12-10T10:19:37+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "d7598129b452",
-      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 8.0,
-      "titulo": "Mercado Livre bloqueia assistentes de IA como ChatGPT e Claude de realizarem compras",
-      "resumo": "O Mercado Livre implementou um bloqueio em todas as páginas de seu site contra robôs de inteligência artificial que tentam efetuar compras em nome dos usuários. A restrição está presente no arquivo robots.txt da plataforma e afeta agentes associados ao ChatGPT, Claude, Perplexity e o robô da Amazon. A medida ocorre enquanto a empresa testa um assistente de compras próprio no Brasil.\n\nOs robôs bloqueados incluem versões como GPTBot, ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Perplexity-User e Amazonbot. Com a evolução dessas ferramentas para funções de agentes, os chatbots passaram a ser capazes de abrir páginas, comparar preços e montar carrinhos de compras, atuando como intermediários entre os consumidores e as vitrines virtuais das lojas.\n\nEnquanto os robôs identificados com \"User\" operam a pedido direto de pessoas, os demais realizam coletas automáticas de conteúdo. A OpenAI esclarece que o GPTBot coleta dados para treinamento de modelos, enquanto o ChatGPT-User visita páginas atendendo a solicitações feitas no próprio chat da plataforma.",
+      "id": "c4c0d0db6ea7",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 9.0,
+      "titulo": "Chuvas intensas atingem Campo Grande e colocam municípios de MS sob alertas meteorológico e de dengue",
+      "resumo": "O estado de Mato Grosso do Sul enfrenta transtornos causados pelo elevado volume de chuvas nesta quinta-feira. A capital, Campo Grande, já se aproxima da marca de 100 milímetros de precipitação acumulada, mantendo o município em estado de atenção diante das instabilidades do tempo.\n\nAlém do volume expressivo de água registrado na capital, o Instituto Nacional de Meteorologia renovou o alerta para tempestades em diversos municípios sul-mato-grossenses. A situação meteorológica adversa atinge locais que já enfrentavam cenários críticos, afetando a infraestrutura e os serviços básicos em várias regiões do estado.\n\nOs impactos dos temporais também atingem diretamente a saúde pública. O acúmulo de água provocado pelas chuvas deixou municípios em situação de emergência sob alerta para o aumento dos casos de dengue. Adicionalmente, as condições climáticas prejudicaram o deslocamento de pacientes que precisavam de atendimento médico e tratamento fora de suas cidades de origem.",
       "fontes": [
         {
-          "nome": "Super Rádio Tupi",
-          "url": "https://www.tupi.fm/economia/mercado-livre-proibe-chatgpt-claude-perplexity-entrar-site/",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3pCaDdqWms1djVVdm9lVFRmcjFHOFpXUTVneWh0Q21vWUM4cW95SEUxWlotZS1tWmhDQTVqamlaX1F3aVVMSC1IQWxhUkJtNmRvd19ZLUVPbVVSSzVRVnNXSUh2WHY5ZnlveHNMT2ZuUktkM09aZUFFUVJsREZ3ZlBIa2VWcFQ5YmdjbmFGVGdSQQ?oc=5",
-          "imagem_url": "https://www.tupi.fm/wp-content/uploads/2026/12/mercado-livre-proibe-chatgpt-claude-perplexity-entrar-site-capa-r1.jpg",
-          "titulo": "Mercado Livre proíbe ChatGPT, Claude e Perplexity de entrar no site para fazer compras em nome dos usuários, enquanto prepara os próprios assistentes de IA",
-          "publicado": "2026-12-09T06:09:57+00:00"
+          "nome": "Enfoque MS",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOallpVk1JX0lYT3BfbDBiZzZPZEZDSU9FeTJ1Q1dJdERHVU1IekpQTnJNVmlraTltWTNfc1ZJeDczV2dZTmVZTVp3Y1NOOUh4emQ0RkV5S3E3UzRXcHJpa0dhYW9Yc2hjYlNTX1J0cEtlb2stSWlyckZtM0hLVlVlMXZRUGQxVlV5dHAwZmF5NFZ2LWJWSHR2U2VBS0NiT0p6UGUwNHZMUjJXeVdCSWJkOGRzMzd2WjQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOallpVk1JX0lYT3BfbDBiZzZPZEZDSU9FeTJ1Q1dJdERHVU1IekpQTnJNVmlraTltWTNfc1ZJeDczV2dZTmVZTVp3Y1NOOUh4emQ0RkV5S3E3UzRXcHJpa0dhYW9Yc2hjYlNTX1J0cEtlb2stSWlyckZtM0hLVlVlMXZRUGQxVlV5dHAwZmF5NFZ2LWJWSHR2U2VBS0NiT0p6UGUwNHZMUjJXeVdCSWJkOGRzMzd2WjQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Campo Grande se aproxima de 100 mm de chuva e MS tem alerta de tempestade nesta quinta",
+          "publicado": "2026-12-10T10:15:00+00:00"
+        },
+        {
+          "nome": "A Crítica de Campo Grande",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0dpVjQzOVRDSU1hTThVSlhqbnBUckFxZS1qWHBTWG9wRUgwN0p4RHdJMVlCTE9GYnJfd1F6NHB5NEg2T0xpLWVia2xBOGtrdm1SejJBSG16OXJSbXpFS0doZTFVRVU0ZUVESEUzdU9EbGxib2EtM2JuZWExV256Nk16RmdnWWJtZ213dG9ocw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0dpVjQzOVRDSU1hTThVSlhqbnBUckFxZS1qWHBTWG9wRUgwN0p4RHdJMVlCTE9GYnJfd1F6NHB5NEg2T0xpLWVia2xBOGtrdm1SejJBSG16OXJSbXpFS0doZTFVRVU0ZUVESEUzdU9EbGxib2EtM2JuZWExV256Nk16RmdnWWJtZ213dG9ocw?oc=5",
+          "imagem_url": "",
+          "titulo": "Chuvas em MS deixam pacientes longe de casa e cidades em emergência sob alerta de dengue",
+          "publicado": "2026-12-10T10:12:00+00:00"
         }
       ],
-      "modelo": "gemini-3.5-flash-lite"
+      "modelo": "gemini-3.6-flash"
     },
     {
-      "id": "6eea16ec5c63",
-      "gerado_em": "2026-12-09T06:48:43.403343+00:00",
-      "nicho": "Tecnologia",
+      "id": "2c238136fc69",
+      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "nicho": "Notícias regionais",
       "relevancia": 7.0,
-      "titulo": "Framework GigaEvo-Robotics avança no controle de robôs de longo prazo",
-      "resumo": "Pesquisadores liderados por Egor Cherepanov apresentaram o GigaEvo-Robotics, um framework evolutivo projetado para refinar controladores de robôs e aprimorar o sucesso em tarefas de manipulação de longo prazo. A tecnologia foi divulgada em um artigo no arXiv em dezembro de 2026 e demonstra eficácia tanto em ambientes simulados quanto no mundo real.\n\nO sistema combina evolução baseada em agentes, refinamento de programas direcionados a rollouts e buscas por qualidade e diversidade para gerar planejadores adaptáveis e reutilizáveis. O framework utiliza agentes de codificação para propor candidatos, avaliados em simulações, enquanto o refinamento identifica melhorias e guia a seleção evolutiva em uma biblioteca persistente.\n\nEm avaliações de desempenho no benchmark BEHAVIOR-1K, o framework alcançou pontuação média de Q de nível de tarefa de 0.689 em 14 tarefas. A ferramenta também comprovou adaptabilidade em ambientes de cozinha do RoboCasa365 que não haviam sido vistos previamente pela tecnologia.",
+      "titulo": "Bancada parlamentar de Mato Grosso do Sul registra cinco votos a favor da taxação de big techs e bancos",
+      "resumo": "A bancada parlamentar de Mato Grosso do Sul posicionou-se favoravelmente à proposta de tributação voltada a grandes empresas de tecnologia, conhecidas como big techs, e a instituições financeiras. Ao todo, a representação do estado contabilizou cinco votos favoráveis à medida durante a votação do projeto.\n\nA deliberação envolve a cobrança de impostos sobre setores de alto faturamento do mercado financeiro e de tecnologia. A votação reflete a articulação dos deputados e senadores sul-mato-grossenses em torno de pautas econômicas e tributárias de impacto nacional.\n\nO resultado da votação e a adesão da maioria dos parlamentares da bancada de MS marcam o avanço das discussões sobre a elevação da carga tributária dessas corporações no âmbito federal.",
       "fontes": [
         {
-          "nome": "blockchain.news",
-          "url": "https://blockchain.news/pt/news/gigaevo-robotics-framework-long-horizon-control-pt",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU04SXpPSUNOVzN3TF8yb3gwVVpYdlpJem1za2VJTXVRWDJCTHd1N1Q4VUtsTDJSMWdqUjB2bVVreDBocHhFakM1dGxHTVlZQmhYZHNaa2RwZ2hzbE5wRnBaLXRCMkg5X2FqZlJPN0pwT0dzRk04b0IwbTc3U0dXWVl2Y20xRl9iQkE?oc=5",
-          "imagem_url": "https://image.blockchain.news/sharedimage/blockchain_Logo_black-02%20.jpg",
-          "titulo": "Framework GigaEvo-Robotics Avança no Controle de Robôs de Longo Prazo",
-          "publicado": "2026-12-09T04:18:36+00:00"
+          "nome": "Campo Grande News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0FpaXppdDIwMkk5cl9ua2NodUNWVHpia0tIUnpjWFRSRnI1UVdlMFIyTGhLUnZRZXQ2anRtZlJuM3VnZzBtdk5IWnAyZXFfY1lESm4tenZxSmoxZzd6R2k4X3BlZHFEWV9vU3A5RUttYXF1TTJSZ1B1V0JhLU5GREhldzhaaGhEZUpmeGZRMXkzRWRXR1p5UnlLV2JVckVjbG84eHI4TXpuQVRaalE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0FpaXppdDIwMkk5cl9ua2NodUNWVHpia0tIUnpjWFRSRnI1UVdlMFIyTGhLUnZRZXQ2anRtZlJuM3VnZzBtdk5IWnAyZXFfY1lESm4tenZxSmoxZzd6R2k4X3BlZHFEWV9vU3A5RUttYXF1TTJSZ1B1V0JhLU5GREhldzhaaGhEZUpmeGZRMXkzRWRXR1p5UnlLV2JVckVjbG84eHI4TXpuQVRaalE?oc=5",
+          "imagem_url": "",
+          "titulo": "Bancada de MS dá cinco votos à taxação das big techs e dos bancos",
+          "publicado": "2026-12-10T10:18:00+00:00"
         }
       ],
-      "modelo": "gemini-3.5-flash-lite"
+      "modelo": "gemini-3.6-flash"
     }
   ]
 }
