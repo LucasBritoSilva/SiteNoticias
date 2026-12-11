@@ -2,153 +2,199 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "01332e8ad1da",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
-      "nicho": "Política",
-      "relevancia": 9.0,
-      "titulo": "Câmara aprova projeto relatar por Kim Kataguiri que garante cancelamento imediato de contratos",
-      "resumo": "A Câmara dos Deputados aprovou o Projeto de Lei 4734/24, que altera o Código de Defesa do Consumidor para assegurar o cancelamento imediato e simplificado de contratos com cláusula de renovação automática. O texto segue agora para votação no Senado.\n\nA iniciativa foi apresentada pela deputada Adriana Ventura (Novo-SP) e recebeu voto favorável em forma de substitutivo do relator, deputado Kim Kataguiri (Missão-SP). Kataguiri declarou que a proposta trata de uma questão justa de direito do consumidor e criticou a dificuldade para rescindir contratos em comparação à facilidade para contratá-los.\n\nO novo texto estabelece que o pedido de cancelamento produzirá efeitos imediatos com a suspensão de cobranças futuras. Para contratos com renovação automática com prazo igual ou superior a 12 meses, o fornecedor precisará comunicar o consumidor com antecedência mínima de 30 dias do vencimento. Se virar lei, a norma entrará em vigor 180 dias após a publicação oficial.",
-      "fontes": [
-        {
-          "nome": "Jornal Somos",
-          "url": "https://jornalsomos.com.br/brasil/detalhe/camara-aprova-direito-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUhwT1JYUHdYaTF1Si1qdFBmV2JjMnRCemdFQmlGUnFZd3pSdGhIaW4tM09mdC1YOFU5R0I1R0xLemFGZThQdU1IcHprZGg5R1NqaDE2cmhtSDZSZHFpb3l5V2JkemdoQ0hrZjRKcWpJX2ZDbEgtZ2ktMGt3RU5NLVRNVTFwNFZCaUgyaDZBSzByUGZpNTNXQmxhR2Z3ejNQODg2Tm81Qlo2dGFGSEhOSVB0MGVrZHdWTXVBaGFpVllPVTBI?oc=5",
-          "imagem_url": "https://jornalsomos.com.br/admin/media/uploads/noticias/camara-aprova-direito-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica-1796896802.jpg",
-          "titulo": "Câmara aprova direito ao cancelamento imediato de contratos com renovação automática",
-          "publicado": "2026-12-10T10:01:52+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "39bd589bad0d",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "id": "ec0b02f98790",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
       "nicho": "Política",
       "relevancia": 8.0,
-      "titulo": "Ex-integrante do MBL e comentarista Cristiano Beraldo é considerado foragido em operação contra fraudes fiscais",
-      "resumo": "O comentarista político Cristiano Beraldo (PP-SP), ex-integrante do MBL (Movimento Brasil Livre) e suplente de deputado federal, tornou-se alvo de um mandado de prisão na Operação Caronte, realizada na quarta-feira (11). Suas participações na Jovem Pan foram interrompidas após o mandado.\n\nBeraldo é investigado por suspeita de envolvimento em um esquema bilionário de fraudes fiscais e lavagem de dinheiro ligado ao grupo Refit, antiga Refinaria de Manguinhos. Segundo o MPRJ, ele seria operador de confiança do empresário Ricardo Andrade Magro, controlador da Refit. A investigação apura prejuízos de cerca de R$ 15 bilhões aos cofres públicos em cinco anos.\n\nO ex-MBL estaria nos Estados Unidos e é considerado foragido pela Justiça, assim como Ricardo Magro. A operação resultou em dez prisões e na determinação de bloqueio de R$ 5,6 bilhões em bens e valores. Na política, Beraldo disputou uma vaga na Câmara dos Deputados por São Paulo em 2022, recebendo 13.858 votos.",
+      "titulo": "Lula e Alckmin são diplomados pelo TSE e governo anuncia projeto contra supersalários",
+      "resumo": "O presidente Luiz Inácio Lula da Silva e o vice-presidente Geraldo Alckmin foram diplomados para um novo mandato em cerimônia realizada na noite de quinta-feira (10) no Tribunal Superior Eleitoral (TSE), em Brasília. O evento foi conduzido pelo presidente da Corte, ministro Kassio Nunes Marques, oficializando o resultado das eleições e habilitando a chapa a tomar posse perante o Congresso Nacional em 5 de janeiro de 2027. O plenário do tribunal contou com a presença de ministros de Estado, parlamentares e autoridades.\n\nDurante a solenidade, Lula fez um discurso improvisado no qual relembrou sua trajetória pessoal e política, mencionando sua saída de Garanhuns na infância e destacando que assume o que será seu quarto e último mandato presidencial. Alckmin também participou da diplomação para o novo mandato da chapa reeleita.\n\nNo mesmo dia da cerimônia, Lula anunciou que o governo enviará ao Congresso Nacional um projeto de lei para combater os chamados supersalários no serviço público. A proposta poderá ser encaminhada ao Legislativo ainda na mesma semana, aproveitando o momento de votações do pacote de ajuste fiscal. O objetivo da medida é moralizar a administração pública e contribuir para o equilíbrio das contas federais.\n\nAtualmente, o teto constitucional do funcionalismo está fixado em R$ 46.366,19, valor equivalente à remuneração dos ministros do Supremo Tribunal Federal (STF). Contudo, o pagamento de benefícios e verbas indenizatórias conhecidas como penduricalhos permite que servidores e integrantes dos diferentes Poderes ultrapassem o limite estabelecido.",
       "fontes": [
         {
-          "nome": "ND Mais",
-          "url": "https://ndmais.com.br/politica/quem-e-cristiano-beraldo-jovem-pan-ex-mbl-operacao-refit/",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnZtUUxqS3ZkeFk3NjRQa0FDWVJTUVZDWkpncDhucm1fczZTckNCX1JjSC1LRXJCeXJibmpMVnEwYmk2M2ZpMzRfbzZVdllNYkVPQkNOdW9seE5wZUkyRTVpU3EtQlhLQjhXcFdGQW92RUNhbWZWeGh5X0VEV3hBU3NDc1dUZHZTMnlnOUNfekJCdw?oc=5",
-          "imagem_url": "https://static.ndmais.com.br/2026/11/cristiano-beraldo-jovem-pan-ex-mbl-operacao-refitjpg-1200x675.jpg",
-          "titulo": "Quem é Cristiano Beraldo, ex-MBL afastado da Jovem Pan e procurado em operação bilionária contra a Refit",
-          "publicado": "2026-12-10T10:10:28+00:00"
+          "nome": "Opinião em Pauta",
+          "url": "https://opiniaoempauta.com.br/governo-enviara-projeto-sobre-supersalarios-ao-congresso/",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUxwWWZpaldRUGxId0l3UE9ZVHJsZXlOX2tZRVJJOFBsdUpXTVV1MzByVHNlQjZXaFZkd2J1aWlkVWtwT3gyaks5NlNxQU1RRzR3UHI0cGxNcUlLMldSbUJrdm93WWhPa1JLQWZtMWFKWE9RQnl2TWRtQzBCb0wzd3owLW9HRmtza3A1ZTI2LU4?oc=5",
+          "imagem_url": "https://opiniaoempauta.com.br/wp-content/uploads/2026/12/lula.jpg",
+          "titulo": "Governo enviará projeto sobre supersalários ao Congresso",
+          "publicado": "2026-12-11T11:29:00+00:00"
+        },
+        {
+          "nome": "Portal Terra da Luz",
+          "url": "https://portalterradaluz.com.br/principal/politica-lula-e-alckmin-sao-diplomados-para-novo-mandato/",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVi10TkNmWVk0VHVRdnNwLThtSFh6dDNKdFFOTTU3cTVacGp2aUE4b0RwZEZFTEtzNFJSQXd0eW5wR0xsSzZoZjRkYnAwN2xWbFpROVgzdGhTUlhPX1IxZWljUE5xQTk0dTFOSUZ0b1VqcGgyZEYtOFlaUllNR2JNQzh4LXk2cVRFdDZBYllYdVh1TEhjVXVKRlFudktqc2FR?oc=5",
+          "imagem_url": "https://portalterradaluz.com.br/wp-content/uploads/2021/07/icon-portal-terra-da-luz.png",
+          "titulo": "Lula e Alckmin são diplomados para novo mandato",
+          "publicado": "2026-12-11T11:24:34+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "85646e3fb6b5",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "id": "5359d4402dbd",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "nicho": "Política",
+      "relevancia": 9.0,
+      "titulo": "Câmara dos Deputados aprova PEC do ajuste fiscal com oposição unânime do Missão, PSOL e Novo",
+      "resumo": "A Câmara dos Deputados aprovou em primeiro turno, nesta quinta-feira, a Proposta de Emenda à Constituição (PEC) do Ajuste Fiscal. A votação registrou 356 votos favoráveis e 116 contrários. A proposta cria gatilhos para conter gastos públicos sempre que a dívida do país apresentar crescimento em relação ao PIB, integrando o pacote de ajuste fiscal enviado pelo governo.\n\nA aprovação na Câmara ocorreu pouco tempo após o Senado aprovar a matéria por 66 votos a 8 no segundo turno, apenas três dias após a apresentação da proposta pelo governo. A PEC segue agora para promulgação pelo Congresso Nacional caso seja aprovada sem alterações.\n\nO texto contou com amplo apoio partidário, mas enfrentou rejeição unânime de três legendas: PSOL, Novo e o partido Missão, representado pelo deputado federal Kim Kataguiri (SP). No PL, partido de oposição, 22 deputados votaram a favor. Já no PT, a base governista registrou os votos contrários dos parlamentares Lindbergh Farias (PT-RJ) e Natália Bonavides (PT-RN), enquanto outros 59 deputados da sigla apoiaram a proposta.",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido/",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnNybXpUdm0wWkJzTm42VllXcXN0YzFEM05DRF8tS090NzZ4MVpycWs4eHYxSjJxU1NLcm4zYUd6UkVCVXZabkk0dHllRkVGOUxmMmNqVEdPT1hYRTJWQ0FiRXpkTm1JNV80QW83Y3dUMDJJRU9zYXBORFZyZkU3a3VoRzlfdFBTQUNKSzZVN3pCSkNFWHNRZHhTZEEyR19S?oc=5",
+          "imagem_url": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123195850224MED.jpg",
+          "titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
+          "publicado": "2026-12-11T09:24:58+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "9ad199d7ef0d",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
       "nicho": "Tecnologia",
-      "relevancia": 6.0,
-      "titulo": "ChatGPT apresenta instabilidade e bloqueia conversas nesta quinta-feira (10)",
-      "resumo": "Nesta quinta-feira (10), usuários do ChatGPT relataram problemas técnicos ao utilizar a ferramenta.\n\nDe acordo com as informações divulgadas, o chatbot de inteligência artificial da OpenAI apresentou instabilidade em seu funcionamento.\n\nAlém da lentidão ou falhas de conexão, a plataforma também bloqueou conversas durante os relatos registrados pelos usuários afetados.",
+      "relevancia": 9.0,
+      "titulo": "OpenAI atualiza agentes Dots do ChatGPT com suporte a endereços de email próprios",
+      "resumo": "Os agentes de inteligência artificial da OpenAI, conhecidos como Dots, ganharam a capacidade de possuir endereços de email próprios utilizando o domínio @dotmail.com. A novidade foi anunciada em dezembro de 2026 e permite que os usuários enviem tarefas, reencaminhem mensagens ou adicionem os agentes diretamente em conversas de email sem precisarem de conectar a caixa de entrada principal ao ChatGPT.\n\nCom a funcionalidade, os utilizadores podem solicitar que um Dot analise contratos recebidos, busque horários para reuniões ou transforme recibos em relatórios de despesas. Os Dots funcionam como agentes capazes de executar tarefas de forma proativa na nuvem, aproximando-se de assistentes digitais que operam fora da interface tradicional da plataforma.",
       "fontes": [
         {
-          "nome": "TudoCelular.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0lVZ3VtbDJfRGdaeVFkdjFiTm81blZZWGJ4UmEyODh1UFhSOGNaTEhZWkFuWDZrWmlYZ3R3SndqeUE2djRMYjI3a2QzSHBXUlctTHJxNy16QThXcXV5VndraGt6T1J2b1RsZVRWeXJKckFxZXR3eFdWc0xwcnlGMkxNcnN1dXJKdDh4Ri1Ec19pQlFXN3VSdkswcEpMaEd0MHc?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0lVZ3VtbDJfRGdaeVFkdjFiTm81blZZWGJ4UmEyODh1UFhSOGNaTEhZWkFuWDZrWmlYZ3R3SndqeUE2djRMYjI3a2QzSHBXUlctTHJxNy16QThXcXV5VndraGt6T1J2b1RsZVRWeXJKckFxZXR3eFdWc0xwcnlGMkxNcnN1dXJKdDh4Ri1Ec19pQlFXN3VSdkswcEpMaEd0MHc?oc=5",
-          "imagem_url": "",
-          "titulo": "Não é só com você: ChatGPT apresenta instabilidade e bloqueia conversas nesta quinta (10)",
-          "publicado": "2026-12-10T10:25:36+00:00"
+          "nome": "MaisTecnologia",
+          "url": "https://www.maistecnologia.com/os-dots-do-chatgpt-passam-a-ter-email-proprio/",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDVNclBfQnVZTG5Jb3NpN3Q0dmNJRXFaVGhkTzFpLVhTTWxtUGtfNE5YbVF0R3ZVSUVzejhhWW1pUE13VTRrbjdpR3dqS2pBcGxMNHRPTmIxTXdyS21rWDJBd2ZvVTFyOWExVTg5Um4tWEV4bW1iUUxleGcyWmVPOE1sNA?oc=5",
+          "imagem_url": "https://www.maistecnologia.com/wp-content/uploads/2026/12/os-dots-do-chatgpt-passam-a-ter-email-proprio-maistecnologia.com.jpg",
+          "titulo": "Os Dots do ChatGPT passam a ter email próprio",
+          "publicado": "2026-12-11T10:41:10+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "733647965b5f",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
-      "nicho": "Entretenimento",
+      "id": "152c368fc264",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "nicho": "Tecnologia",
       "relevancia": 8.0,
-      "titulo": "Maydare Tensei Monogatari vai ganhar adaptação em anime",
-      "resumo": "Foi anunciado no dia 10 de dezembro de 2026 que a obra Maydare Tensei Monogatari receberá uma adaptação em formato de anime.\n\nA novidade foi divulgada pelo portal Critical Hits, embora os detalhes específicos sobre o estúdio responsável, a equipe de produção ou a data exata de estreia não tenham sido especificados na publicação original.\n\nA anúncia expande o universo da franquia para o mercado audiovisual, somando-se a outras produções voltadas para o público de animes e mangás.",
+      "titulo": "Quest Diagnostics integra resultados de exames laboratoriais ao ChatGPT nos EUA",
+      "resumo": "A Quest Diagnostics anunciou, em 10 de dezembro de 2026, a integração de seus resultados de exames laboratoriais com o ChatGPT nos Estados Unidos. A conexão opcional, liberada gradualmente para contas elegíveis nas versões Free, Go, Plus e Pro, permite que os pacientes vinculem o histórico do MyQuest à área Health da plataforma para acompanhar a evolução dos exames e preparar perguntas para consultas médicas.\n\nA ferramenta também auxilia na localização de unidades de atendimento da empresa para agendamentos. Especialistas lembram que a interpretação de variações nos laudos exige cautela e a verificação de métodos analíticos e unidades de medida, recomendando a realização de exames no mesmo laboratório para manter a consistência no acompanhamento de tendências de saúde.",
       "fontes": [
         {
-          "nome": "Critical Hits",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGVmRnozOUJ2NGZDMnVjb0F4cHRxQUdyOHF2WnlyZ0ktN0NFYVlGbDZOSHhyLV9oWUQtdlJ3ZzBJeXFnaGQwT1Q3SzB3dVBLY1hIY0Z5bUVFd083RzE0VUdmazZYOXBudjRWTkI4N2tzaTFuV2dwSVNHdkVMVzFtX0dyMDhSanJfM0xpcjEwd1VGQ2tP?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGVmRnozOUJ2NGZDMnVjb0F4cHRxQUdyOHF2WnlyZ0ktN0NFYVlGbDZOSHhyLV9oWUQtdlJ3ZzBJeXFnaGQwT1Q3SzB3dVBLY1hIY0Z5bUVFd083RzE0VUdmazZYOXBudjRWTkI4N2tzaTFuV2dwSVNHdkVMVzFtX0dyMDhSanJfM0xpcjEwd1VGQ2tP?oc=5",
-          "imagem_url": "",
-          "titulo": "Maydare Tensei Monogatari vai ganhar adaptação em anime",
-          "publicado": "2026-12-10T10:25:04+00:00"
+          "nome": "newslab.com.br",
+          "url": "https://newslab.com.br/quest-diagnostics-resultados-exames-laboratoriais-chatgpt/",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTRMUmZURWNNaklSdGJEVEY1blJlNHlxQTlVVDRsbi1qZW0xLW9hV3FYeUJtcEJMZGIwd1h4Yk5xUG44XzJaVHVWLVgwV2FUakZfNXRlUjl6RFJIMmduR3BBa3BqZUlldzlkWXlCYnRfWXlwdHNNZUI2LUIzR2dvT0JRWmp1TjA4?oc=5",
+          "imagem_url": "https://newslab.com.br/wp-content/uploads/2026/12/quest-diagnostics-resultados-exames-laboratoriais-chatgpt.jpg",
+          "titulo": "Quest Diagnostics integra resultados de exames laboratoriais ao ChatGPT",
+          "publicado": "2026-12-11T11:30:48+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "97a163a7994b",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "id": "562d5b4dff7d",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 8.0,
+      "titulo": "Revista Time elege Dario Amodei, CEO da Anthropic, como Pessoa do Ano de 2026",
+      "resumo": "A revista Time escolheu Dario Amodei, CEO da Anthropic, como a Pessoa do Ano de 2026, destacando seu papel central no avanço acelerado da inteligência artificial. A escolha ocorre em um cenário de preocupações crescentes sobre segurança cibernética, impactos no mercado de trabalho e riscos ambientais associados às novas tecnologias.\n\nNo mesmo período, a Anthropic elevou sua avaliação de riscos catastróficos decorrentes de pesquisas automatizadas de baixo para incerto e apontou que os riscos de sistemas agindo contra a intenção humana aumentaram desde agosto. A decisão da publicação reflete o debate global sobre a necessidade de maior controle e regulamentação para o setor de IA.",
+      "fontes": [
+        {
+          "nome": "www.bra1.com.br",
+          "url": "https://www.bra1.com.br/tecnologia/id-743049/ceo_da_anthropic_e_eleito_pessoa_do_ano_pela_revista_time",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1lETlZiM256RF9lOW5FWUV6eGhBUldfZkItRmFHX1VEb1paakFFTi1rMGdxT1ZkakM5eDFpaEtVck9EVkY2cG5DRG5FUlg5YXpoZndtajdtUXlpekRIemltS182MXdlX0UtQVZJRFVVejlxaXpaQzV0OGVfQ1ZZbEJiR3QtSlRSQ1BtNmh6VHl0RDJXS28yb1dtV1J1M3pkdjJHaQ?oc=5",
+          "imagem_url": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/743049.webp",
+          "titulo": "CEO da Anthropic é eleito Pessoa do Ano pela revista Time",
+          "publicado": "2026-12-11T11:01:17+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "311796788403",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 10.0,
+      "titulo": "GTA 6 conquista o prêmio de Jogo do Ano e domina o The Game Awards 2026 com oito troféus",
+      "resumo": "Grand Theft Auto VI foi eleito o Jogo do Ano (GOTY) durante a cerimônia do The Game Awards 2026, realizada na noite de quinta-feira (10) no Peacock Theater, em Los Angeles. O título da Rockstar Games encerrou a premiação com um total de oito troféus após registrar nove indicações.\n\nNa disputa pelo prêmio principal, GTA 6 superou concorrentes como Resident Evil Requiem, Phantom Blade Zero, Control Resonant, 007 First Light e o remake de The Legend of Zelda: Ocarina of Time. Além do troféu de Jogo do Ano, o jogo venceu nas categorias de narrativa, direção, trilha sonora, design de áudio e Players' Voice, esta última decidida exclusivamente pela votação popular. Manni L. Perez também foi premiada na categoria de Melhor Performance por sua interpretação da personagem Lucia.\n\nCom as conquistas, GTA 6 registrou o segundo maior número de prêmios em uma única edição na história do evento, ficando atrás apenas de Clair Obscur: Expedition 33, que obteve nove troféus em 2025. O título da Rockstar superou a marca de The Last of Us Part II, que havia conquistado sete prêmios em 2020. A única categoria em que GTA 6 foi derrotado na noite foi Melhor Direção de Arte, vencida por The Legend of Zelda: Ocarina of Time.",
+      "fontes": [
+        {
+          "nome": "Hardware.com.br",
+          "url": "https://www.hardware.com.br/games/gta-6-e-eleito-o-jogo-do-ano/",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzVmtCclFKVjVIWVZHMkVneWs5TGFQa0o4bTNGbTJzSnJQMW1jZXdQQV9udkZqNjlzTlo1RFpFV3RpVVRUVmhJaUVyOW5hQ0JDQXFBdUFheVN2clg1WmVNUHM3WVdHQXJaSEtUUjAtU0Q?oc=5",
+          "imagem_url": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-e-eleito-o-Jogo-do-Ano-e-domina-o-The-Game-Awards-2026-com-oito-premios.jpg",
+          "titulo": "GTA 6 é eleito o Jogo do Ano e domina o The Game Awards 2026 com oito prêmios",
+          "publicado": "2026-12-11T11:20:03+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "c73df29da439",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 9.0,
+      "titulo": "Sabotage Studio anuncia Ovates of the Wheel durante o The Game Awards 2026",
+      "resumo": "A Sabotage Studio revelou oficialmente Ovates of the Wheel durante o The Game Awards 2026. Conhecido por desenvolver os aclamados Sea of Stars e The Messenger, o estúdio apresenta com este projeto a sua primeira experiência de ação em 3D, ambientada no mesmo universo compartilhado de seus títulos anteriores.\n\nA nova aventura se passa em uma região situada além do Mar de Estrelas apresentado em Sea of Stars. A história do jogo gira em torno de um mundo moldado por forças ancestrais associadas aos Anciãos da Vida, do Fogo, da Morte e do Gelo, que uniram seus poderes para criar um novo cenário. Os jogadores assumem o controle do Ovate das Estações, um guardião encarregado de manipular os ciclos naturais e preservar a estrutura da realidade conhecida como The Wheel.\n\nO principal diferencial mecânico da jogabilidade será um sistema de progressão fundamentado nas estações do ano, permitindo que os jogadores absorvam e utilizem habilidades elementais. O conceito central da narrativa enfatiza a busca pelo equilíbrio entre essas forças em meio a ameaças misteriosas que rondam os alicerces do mundo.",
+      "fontes": [
+        {
+          "nome": "Alternativa Nerd",
+          "url": "https://alternativanerd.com.br/games/ovates-of-the-wheel-e-a-nova-aventura-da-sabotage-studio/",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnpvV01MNUVGMEM3RmF0LW5wSWpHdHh0RExmTmllNUhEYlVsSG5lVDZqRERJajl2cWUtbDZuaXVhM3NxNWJtMlZXTWRkSXF3cVFCQXdpM1psYTVVYzNIWnJ3clpBSk9ldXNuQTg5T1phdDkyRWpFWG4xUlRNUk1YZ0owYlRiVTVJMzEzVDRvX0JxTGNEUmZRSENR?oc=5",
+          "imagem_url": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/AN_Ovates-of-the-Wheel.webp",
+          "titulo": "Ovates of the Wheel é a nova aventura da Sabotage Studio",
+          "publicado": "2026-12-11T11:27:02+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "38d1d9512724",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
       "nicho": "Esportes",
-      "relevancia": 9.0,
-      "titulo": "Transição no Corinthians enfrenta dívidas bilionárias e Justiça libera volante André",
-      "resumo": "O Corinthians atravessa um momento delicado em sua transição administrativa, marcada por um cenário financeiro desafiador. Entre os principais problemas enfrentados pelo clube estão transfer bans, uma dívida acumulada que atinge a marca de R$ 2,8 bilhões e o cerco do Ministério Público.\n\nEm meio a esse panorama econômico e institucional turbulento, a Justiça concedeu liberação para o volante André deixar o clube. A saída do atleta ocorre justamente no período em que a diretoria lida com cobranças e restrições financeiras severas que impactam o planejamento do departamento de futebol.\n\nAs informações divulgadas detalham o peso dos compromissos financeiros e as movimentações jurídicas que afetam diretamente o cotidiano alvinegro. A situação financeira e os desdobramentos da transição continuam no centro das atenções dos bastidores do clube corinthiano.",
+      "relevancia": 8.0,
+      "titulo": "Sorteio da Copa do Mundo Feminina define grupos da competição nesta sexta-feira no Rio de Janeiro",
+      "resumo": "A definição dos grupos da Copa do Mundo Feminina de 2027 ocorre nesta sexta-feira (11), a partir das 13h30 (horário de Brasília), em cerimônia realizada no Museu de Arte Moderna (MAM) e no Museu de Arte do Rio de Janeiro, com vista para o Pão de Açúcar e a Marina da Glória. O evento definirá as chaves da competição, que será disputada pela primeira vez no Brasil e na América do Sul.\n\nA cerimônia estabelecerá os oito grupos, de A a H, formados por quatro seleções cada. Como país-sede, o Brasil já tem vaga garantida no Grupo A e conhecerá suas primeiras adversárias no torneio que acontecerá de 24 de junho a 25 de julho em oito cidades brasileiras, incluindo Salvador, com a estreia prevista para o Maracanã. A transmissão ao vivo será realizada pela TV Globo, sportv, CazéTV e pela plataforma oficial da FIFA.\n\nA seleção comandada por Arthur Elias busca o seu primeiro título mundial e pode enfrentar adversárias duras na primeira fase, como Holanda, Irlanda ou Áustria. O torneio reunirá 32 equipes e contará com seleções de destaque no cenário internacional, como as favoritas Estados Unidos e a Espanha, atual campeã.",
       "fontes": [
         {
-          "nome": "Gazeta Esportiva",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHRHQmNWY0dIeHE1Qy1QcG1BOEktdFVlWW90XzAyMHdYRjU5NzFvb0NrVXRPM01tTzdGODNiRzg2emo2eGRZMFNSbVBOSWhBa2NqZnZCeXlGNi1hQ1hMVy14d3hXLWZjZVJCR1FvMkRwVmtia08zdzlBQkN6Q09oUktOelVhSWxWQndGMkJhWE9JRUltbXFwWHI5ZDE0X3hIeXVTbHRfWlBuYV9jZEVoRy1NYnRDN3RJQTJHZU5wa1FPSjdTMHRF0gHMAUFVX3lxTFBCOFpNbVh3a3VBeW9rQ2hlU0JzS0MzNmlZNHY4cGJJTV9qRzFTc0xmVTZVWDJQTTZaT0Z4Z0pfbU9hWl92aWE1YklKNF9qTFdIVFNSYTdmQWpxRkFlZTZDOTdwTHdMc29tbUtESFVESmhXYnFrYmlzNTRCZzVaZERidFFYUURkMjg5dlNYcFZhY21QbmZaOVdzMjBBLWhIQTV0UVJzRGhtR1VkYnVGdnIwTHI2anVLVUlKcGRPWFFjYkZaRHpOSTJzYWlIQg?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHRHQmNWY0dIeHE1Qy1QcG1BOEktdFVlWW90XzAyMHdYRjU5NzFvb0NrVXRPM01tTzdGODNiRzg2emo2eGRZMFNSbVBOSWhBa2NqZnZCeXlGNi1hQ1hMVy14d3hXLWZjZVJCR1FvMkRwVmtia08zdzlBQkN6Q09oUktOelVhSWxWQndGMkJhWE9JRUltbXFwWHI5ZDE0X3hIeXVTbHRfWlBuYV9jZEVoRy1NYnRDN3RJQTJHZU5wa1FPSjdTMHRF0gHMAUFVX3lxTFBCOFpNbVh3a3VBeW9rQ2hlU0JzS0MzNmlZNHY4cGJJTV9qRzFTc0xmVTZVWDJQTTZaT0Z4Z0pfbU9hWl92aWE1YklKNF9qTFdIVFNSYTdmQWpxRkFlZTZDOTdwTHdMc29tbUtESFVESmhXYnFrYmlzNTRCZzVaZERidFFYUURkMjg5dlNYcFZhY21QbmZaOVdzMjBBLWhIQTV0UVJzRGhtR1VkYnVGdnIwTHI2anVLVUlKcGRPWFFjYkZaRHpOSTJzYWlIQg?oc=5",
-          "imagem_url": "",
-          "titulo": "Transfer bans, dívida de R$ 2,8 bi e cerco do MP marcam transição no Corinthians",
-          "publicado": "2026-12-10T10:00:00+00:00"
+          "nome": "Alô Alô Bahia",
+          "url": "https://aloalobahia.com/esportes/2026/12/11/sorteio-da-copa-do-mundo-feminina-acontece-nesta-sexta-feira-11-saiba-onde-assistir/",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWUVCVGtPZG1XcUg2S3ZDelVUNWwxRm1nWmdxUmVjWTFidXFRaWJKdHFJYTdDdjgxdjY1Z08zc2NtaDhpZzhDck9OYWhIX0xEb0tPOWhMcF93SVdhR2FhN3JrU1BkaFdLYjY4RzFrWnFaZTh4QjBoZExOQUxOMHdHajNSa3hlUHI1S09sNWt2X2NWdXBhdmdLekMyamp2OUFOcklXRWZvRWUxSHhkYkZpbmhJSGlTVTA1Xy1lZnFJalBWb2duNDh3?oc=5",
+          "imagem_url": "https://aloalobahia.com/wp-content/uploads/2026/12/Taca-da-Copa-do-Mundo-Feminina-da-FIFA-2027-Luciana-Vermell_CBF.jpg",
+          "titulo": "Sorteio da Copa do Mundo Feminina acontece nesta sexta-feira (11); saiba onde assistir",
+          "publicado": "2026-12-11T11:35:50+00:00"
         },
         {
-          "nome": "Poder360",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlhFVjFaa3ZKMWpyTXZYQVJQcFBFZWZnd1lhcGdwVmlQX3hCclhIOVptQUFXSHlodk5lX2YwckQwQnI0Q1lIYkNkOUI2eVhjNUduVmI1V1JLbmxuT01BUkxhdmlGdE1QM3Q2eHBtcm9VdjlkNlNEWFBLelZBQzh6S1h1V3VCeWRHamtteEoxOXljUnZnckdpLWNZTHo2M0lTWllJ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlhFVjFaa3ZKMWpyTXZYQVJQcFBFZWZnd1lhcGdwVmlQX3hCclhIOVptQUFXSHlodk5lX2YwckQwQnI0Q1lIYkNkOUI2eVhjNUduVmI1V1JLbmxuT01BUkxhdmlGdE1QM3Q2eHBtcm9VdjlkNlNEWFBLelZBQzh6S1h1V3VCeWRHamtteEoxOXljUnZnckdpLWNZTHo2M0lTWllJ?oc=5",
-          "imagem_url": "",
-          "titulo": "Justiça libera o volante André para deixar o Corinthians",
-          "publicado": "2026-12-10T10:19:37+00:00"
+          "nome": "UOL",
+          "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/11/a-copa-do-mundo-comeca-nesta-sexta-feira-com-sorteio-dos-grupos-no-rio.htm",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFFtWkhmOGsyUDlQeWw0UGIyOEFwZjRNWHBJTGZXV2lwYThJNzRpYzdqSHdHamI2UjlCZlFEblJNeEVJWHV5dlR0bnUxMHRHV3ZidmhBY3hFVjNyM3lMWXFyS0ZjRWJIdmx3ZzBfd0dCVEFIQ2pWd2I1NmZ3bDI5OFUyT0F4VDEydkJrUjJmS1RBNktnOHlFVFFvSmtmTVVKb05FaWlwZFNLYmdFZlVPeDUtRk0wYnJyc2tpNWtFaW80NGlQRUNN?oc=5",
+          "imagem_url": "https://conteudo.imguol.com.br/c/esporte/1c/2026/11/11/sorteio-da-copa-do-mundo-feminina-1794406256430_v2_615x300.png",
+          "titulo": "Paulo Vinicius Coelho (PVC): A Copa do Mundo começa nesta sexta-feira com sorteio dos grupos no Rio",
+          "publicado": "2026-12-11T11:20:17+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "c4c0d0db6ea7",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
+      "id": "fa155dbfbd26",
+      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
       "nicho": "Notícias regionais",
-      "relevancia": 9.0,
-      "titulo": "Chuvas intensas atingem Campo Grande e colocam municípios de MS sob alertas meteorológico e de dengue",
-      "resumo": "O estado de Mato Grosso do Sul enfrenta transtornos causados pelo elevado volume de chuvas nesta quinta-feira. A capital, Campo Grande, já se aproxima da marca de 100 milímetros de precipitação acumulada, mantendo o município em estado de atenção diante das instabilidades do tempo.\n\nAlém do volume expressivo de água registrado na capital, o Instituto Nacional de Meteorologia renovou o alerta para tempestades em diversos municípios sul-mato-grossenses. A situação meteorológica adversa atinge locais que já enfrentavam cenários críticos, afetando a infraestrutura e os serviços básicos em várias regiões do estado.\n\nOs impactos dos temporais também atingem diretamente a saúde pública. O acúmulo de água provocado pelas chuvas deixou municípios em situação de emergência sob alerta para o aumento dos casos de dengue. Adicionalmente, as condições climáticas prejudicaram o deslocamento de pacientes que precisavam de atendimento médico e tratamento fora de suas cidades de origem.",
+      "relevancia": 8.0,
+      "titulo": "Inmet emite alerta de tempestade para Mato Grosso do Sul e trânsito é alterado em Campo Grande",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) manteve um alerta de perigo (aviso laranja) para tempestades nesta sexta-feira (11) em Mato Grosso do Sul, indicando riscos de chuvas intensas entre 30 e 60 milímetros por hora ou de 50 a 100 milímetros por dia, acompanhadas de ventos de 60 a 100 km/h e queda de granizo. A previsão aponta calor predominante no estado, com máximas que podem chegar a 37°C em municípios do interior como Corumbá e Aquidauana, enquanto Campo Grande tem máxima estimada em 34°C, além de índices de umidade relativa do ar variando entre 25% e 45% nas regiões Pantaneira e Sudoeste.\n\nEm decorrência das condições meteorológicas e de eventos locais, a Agência Municipal de Transporte e Trânsito (Agetran) programou interdições temporárias na região do Segredo, em Campo Grande, nesta sexta-feira. A Rua Livramento foi fechada das 7h às 15h para a realização de uma campanha de Natal Solidário, e a Avenida Monte Castelo terá bloqueio das 18h às 22h por conta de um evento social. Como rotas alternativas, os motoristas devem utilizar as próprias vias que delimitam os trechos bloqueados.\n\nA Agetran informou que o horário de liberação das vias poderá sofrer alterações caso ocorram chuvas fortes associadas aos avisos de tempestade do Inmet na capital. O instituto aponta que as instabilidades meteorológicas no estado decorrem do transporte de ar quente combinado à umidade disponível e ao deslocamento de cavados, afetando diversas regiões sul-mato-grossenses com pancadas isoladas e trovoadas.",
       "fontes": [
         {
-          "nome": "Enfoque MS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOallpVk1JX0lYT3BfbDBiZzZPZEZDSU9FeTJ1Q1dJdERHVU1IekpQTnJNVmlraTltWTNfc1ZJeDczV2dZTmVZTVp3Y1NOOUh4emQ0RkV5S3E3UzRXcHJpa0dhYW9Yc2hjYlNTX1J0cEtlb2stSWlyckZtM0hLVlVlMXZRUGQxVlV5dHAwZmF5NFZ2LWJWSHR2U2VBS0NiT0p6UGUwNHZMUjJXeVdCSWJkOGRzMzd2WjQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOallpVk1JX0lYT3BfbDBiZzZPZEZDSU9FeTJ1Q1dJdERHVU1IekpQTnJNVmlraTltWTNfc1ZJeDczV2dZTmVZTVp3Y1NOOUh4emQ0RkV5S3E3UzRXcHJpa0dhYW9Yc2hjYlNTX1J0cEtlb2stSWlyckZtM0hLVlVlMXZRUGQxVlV5dHAwZmF5NFZ2LWJWSHR2U2VBS0NiT0p6UGUwNHZMUjJXeVdCSWJkOGRzMzd2WjQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Campo Grande se aproxima de 100 mm de chuva e MS tem alerta de tempestade nesta quinta",
-          "publicado": "2026-12-10T10:15:00+00:00"
+          "nome": "HoraMS",
+          "url": "https://horams.com.br/agetran-bloqueio-rua-livramento-avenida-monte-castelo-sexta-11/",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnZOd0g5MmhoY1kyMFI0QkRBa3NYb0ZpRWtRSW5YSHZ1VTJ3Rnh6cWVUbjM3SGV2MkpNQkpqYXQ1aWI1QjQ1ZGo5Z1loQU5oYUhLVENCNUprNl96dVA3cVVqTlZfREt6bzFVTHd6V1FCclIwaFdUWklkVHRwQXQ3U19tVEd5SkY5b0Z3TU1B?oc=5",
+          "imagem_url": "https://horams.com.br/wp-content/uploads/2026/12/foto-interna-agetran-bloqueio-rua-livramento-monte-castelo-sexta-11.jpg",
+          "titulo": "Rua Livramento e Av. Monte Castelo têm bloqueio nesta sexta",
+          "publicado": "2026-12-11T11:36:32+00:00"
         },
         {
-          "nome": "A Crítica de Campo Grande",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0dpVjQzOVRDSU1hTThVSlhqbnBUckFxZS1qWHBTWG9wRUgwN0p4RHdJMVlCTE9GYnJfd1F6NHB5NEg2T0xpLWVia2xBOGtrdm1SejJBSG16OXJSbXpFS0doZTFVRVU0ZUVESEUzdU9EbGxib2EtM2JuZWExV256Nk16RmdnWWJtZ213dG9ocw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0dpVjQzOVRDSU1hTThVSlhqbnBUckFxZS1qWHBTWG9wRUgwN0p4RHdJMVlCTE9GYnJfd1F6NHB5NEg2T0xpLWVia2xBOGtrdm1SejJBSG16OXJSbXpFS0doZTFVRVU0ZUVESEUzdU9EbGxib2EtM2JuZWExV256Nk16RmdnWWJtZ213dG9ocw?oc=5",
-          "imagem_url": "",
-          "titulo": "Chuvas em MS deixam pacientes longe de casa e cidades em emergência sob alerta de dengue",
-          "publicado": "2026-12-10T10:12:00+00:00"
+          "nome": "Costa Leste News",
+          "url": "https://costalestenews.com.br/277947-2/",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUmdiRGZLN3pxT1hMZzJXOGw3ckRGQ0JUbG80MGZfb202MlZERS02YjdRbWhZTnh2US1MeXVyalF4RTFMZEY4ckZ1ZHRoZVBa?oc=5",
+          "imagem_url": "https://costalestenews.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-08.20.39.jpeg",
+          "titulo": "Inmet prevê pancadas de chuva nesta sexta em Aparecida do Taboado",
+          "publicado": "2026-12-11T11:28:32+00:00"
         }
       ],
-      "modelo": "gemini-3.6-flash"
-    },
-    {
-      "id": "2c238136fc69",
-      "gerado_em": "2026-12-10T10:29:52.910865+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 7.0,
-      "titulo": "Bancada parlamentar de Mato Grosso do Sul registra cinco votos a favor da taxação de big techs e bancos",
-      "resumo": "A bancada parlamentar de Mato Grosso do Sul posicionou-se favoravelmente à proposta de tributação voltada a grandes empresas de tecnologia, conhecidas como big techs, e a instituições financeiras. Ao todo, a representação do estado contabilizou cinco votos favoráveis à medida durante a votação do projeto.\n\nA deliberação envolve a cobrança de impostos sobre setores de alto faturamento do mercado financeiro e de tecnologia. A votação reflete a articulação dos deputados e senadores sul-mato-grossenses em torno de pautas econômicas e tributárias de impacto nacional.\n\nO resultado da votação e a adesão da maioria dos parlamentares da bancada de MS marcam o avanço das discussões sobre a elevação da carga tributária dessas corporações no âmbito federal.",
-      "fontes": [
-        {
-          "nome": "Campo Grande News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0FpaXppdDIwMkk5cl9ua2NodUNWVHpia0tIUnpjWFRSRnI1UVdlMFIyTGhLUnZRZXQ2anRtZlJuM3VnZzBtdk5IWnAyZXFfY1lESm4tenZxSmoxZzd6R2k4X3BlZHFEWV9vU3A5RUttYXF1TTJSZ1B1V0JhLU5GREhldzhaaGhEZUpmeGZRMXkzRWRXR1p5UnlLV2JVckVjbG84eHI4TXpuQVRaalE?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0FpaXppdDIwMkk5cl9ua2NodUNWVHpia0tIUnpjWFRSRnI1UVdlMFIyTGhLUnZRZXQ2anRtZlJuM3VnZzBtdk5IWnAyZXFfY1lESm4tenZxSmoxZzd6R2k4X3BlZHFEWV9vU3A5RUttYXF1TTJSZ1B1V0JhLU5GREhldzhaaGhEZUpmeGZRMXkzRWRXR1p5UnlLV2JVckVjbG84eHI4TXpuQVRaalE?oc=5",
-          "imagem_url": "",
-          "titulo": "Bancada de MS dá cinco votos à taxação das big techs e dos bancos",
-          "publicado": "2026-12-10T10:18:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.6-flash"
+      "modelo": "gemini-3.5-flash-lite"
     }
   ]
 }
