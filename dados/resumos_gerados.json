@@ -2,196 +2,123 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "ec0b02f98790",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "id": "39bd589bad0d",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
       "nicho": "Política",
       "relevancia": 8.0,
-      "titulo": "Lula e Alckmin são diplomados pelo TSE e governo anuncia projeto contra supersalários",
-      "resumo": "O presidente Luiz Inácio Lula da Silva e o vice-presidente Geraldo Alckmin foram diplomados para um novo mandato em cerimônia realizada na noite de quinta-feira (10) no Tribunal Superior Eleitoral (TSE), em Brasília. O evento foi conduzido pelo presidente da Corte, ministro Kassio Nunes Marques, oficializando o resultado das eleições e habilitando a chapa a tomar posse perante o Congresso Nacional em 5 de janeiro de 2027. O plenário do tribunal contou com a presença de ministros de Estado, parlamentares e autoridades.\n\nDurante a solenidade, Lula fez um discurso improvisado no qual relembrou sua trajetória pessoal e política, mencionando sua saída de Garanhuns na infância e destacando que assume o que será seu quarto e último mandato presidencial. Alckmin também participou da diplomação para o novo mandato da chapa reeleita.\n\nNo mesmo dia da cerimônia, Lula anunciou que o governo enviará ao Congresso Nacional um projeto de lei para combater os chamados supersalários no serviço público. A proposta poderá ser encaminhada ao Legislativo ainda na mesma semana, aproveitando o momento de votações do pacote de ajuste fiscal. O objetivo da medida é moralizar a administração pública e contribuir para o equilíbrio das contas federais.\n\nAtualmente, o teto constitucional do funcionalismo está fixado em R$ 46.366,19, valor equivalente à remuneração dos ministros do Supremo Tribunal Federal (STF). Contudo, o pagamento de benefícios e verbas indenizatórias conhecidas como penduricalhos permite que servidores e integrantes dos diferentes Poderes ultrapassem o limite estabelecido.",
+      "titulo": "Ex-integrante do MBL e comentarista Cristiano Beraldo viraforagido em operação contra fraudes",
+      "resumo": "O comentarista político Cristiano Beraldo, que teve passagem pelo Movimento Brasil Livre (MBL) e é filiado ao PP de São Paulo, tornou-se alvo de um mandado de prisão durante a Operação Caronte, realizada na quarta-feira (11). Apontado como operador de confiança do empresário Ricardo Andrade Magro, Beraldo não foi localizado pelas autoridades e é considerado foragido.\n\nA operação investiga um esquema bilionário de fraudes fiscais e lavagem de dinheiro ligado ao grupo Refit, a antiga Refinaria de Manguinhos. De acordo com o Ministério Público do Rio de Janeiro, o grupo teria causado prejuízos estimados em cerca de R$ 15 bilhões aos cofres públicos ao longo de cinco anos.\n\nEm decorrência da operação, dez prisões foram efetuadas e a Justiça determinou o bloqueio de R$ 5,6 bilhões em bens e valores. Beraldo, que atuava como suplente de deputado federal e comentarista sem contrato fixo na Jovem Pan, teve suas participações na emissora interrompidas após a deflagração da investigação.",
       "fontes": [
         {
-          "nome": "Opinião em Pauta",
-          "url": "https://opiniaoempauta.com.br/governo-enviara-projeto-sobre-supersalarios-ao-congresso/",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUxwWWZpaldRUGxId0l3UE9ZVHJsZXlOX2tZRVJJOFBsdUpXTVV1MzByVHNlQjZXaFZkd2J1aWlkVWtwT3gyaks5NlNxQU1RRzR3UHI0cGxNcUlLMldSbUJrdm93WWhPa1JLQWZtMWFKWE9RQnl2TWRtQzBCb0wzd3owLW9HRmtza3A1ZTI2LU4?oc=5",
-          "imagem_url": "https://opiniaoempauta.com.br/wp-content/uploads/2026/12/lula.jpg",
-          "titulo": "Governo enviará projeto sobre supersalários ao Congresso",
-          "publicado": "2026-12-11T11:29:00+00:00"
-        },
-        {
-          "nome": "Portal Terra da Luz",
-          "url": "https://portalterradaluz.com.br/principal/politica-lula-e-alckmin-sao-diplomados-para-novo-mandato/",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVi10TkNmWVk0VHVRdnNwLThtSFh6dDNKdFFOTTU3cTVacGp2aUE4b0RwZEZFTEtzNFJSQXd0eW5wR0xsSzZoZjRkYnAwN2xWbFpROVgzdGhTUlhPX1IxZWljUE5xQTk0dTFOSUZ0b1VqcGgyZEYtOFlaUllNR2JNQzh4LXk2cVRFdDZBYllYdVh1TEhjVXVKRlFudktqc2FR?oc=5",
-          "imagem_url": "https://portalterradaluz.com.br/wp-content/uploads/2021/07/icon-portal-terra-da-luz.png",
-          "titulo": "Lula e Alckmin são diplomados para novo mandato",
-          "publicado": "2026-12-11T11:24:34+00:00"
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/politica/quem-e-cristiano-beraldo-jovem-pan-ex-mbl-operacao-refit/",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnZtUUxqS3ZkeFk3NjRQa0FDWVJTUVZDWkpncDhucm1fczZTckNCX1JjSC1LRXJCeXJibmpMVnEwYmk2M2ZpMzRfbzZVdllNYkVPQkNOdW9seE5wZUkyRTVpU3EtQlhLQjhXcFdGQW92RUNhbWZWeGh5X0VEV3hBU3NDc1dUZHZTMnlnOUNfekJCdw?oc=5",
+          "imagem_url": "https://static.ndmais.com.br/2026/11/cristiano-beraldo-jovem-pan-ex-mbl-operacao-refitjpg-1200x675.jpg",
+          "titulo": "Quem é Cristiano Beraldo, ex-MBL afastado da Jovem Pan e procurado em operação bilionária contra a Refit",
+          "publicado": "2026-12-11T20:58:22+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "5359d4402dbd",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
-      "nicho": "Política",
-      "relevancia": 9.0,
-      "titulo": "Câmara dos Deputados aprova PEC do ajuste fiscal com oposição unânime do Missão, PSOL e Novo",
-      "resumo": "A Câmara dos Deputados aprovou em primeiro turno, nesta quinta-feira, a Proposta de Emenda à Constituição (PEC) do Ajuste Fiscal. A votação registrou 356 votos favoráveis e 116 contrários. A proposta cria gatilhos para conter gastos públicos sempre que a dívida do país apresentar crescimento em relação ao PIB, integrando o pacote de ajuste fiscal enviado pelo governo.\n\nA aprovação na Câmara ocorreu pouco tempo após o Senado aprovar a matéria por 66 votos a 8 no segundo turno, apenas três dias após a apresentação da proposta pelo governo. A PEC segue agora para promulgação pelo Congresso Nacional caso seja aprovada sem alterações.\n\nO texto contou com amplo apoio partidário, mas enfrentou rejeição unânime de três legendas: PSOL, Novo e o partido Missão, representado pelo deputado federal Kim Kataguiri (SP). No PL, partido de oposição, 22 deputados votaram a favor. Já no PT, a base governista registrou os votos contrários dos parlamentares Lindbergh Farias (PT-RJ) e Natália Bonavides (PT-RN), enquanto outros 59 deputados da sigla apoiaram a proposta.",
-      "fontes": [
-        {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido/",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnNybXpUdm0wWkJzTm42VllXcXN0YzFEM05DRF8tS090NzZ4MVpycWs4eHYxSjJxU1NLcm4zYUd6UkVCVXZabkk0dHllRkVGOUxmMmNqVEdPT1hYRTJWQ0FiRXpkTm1JNV80QW83Y3dUMDJJRU9zYXBORFZyZkU3a3VoRzlfdFBTQUNKSzZVN3pCSkNFWHNRZHhTZEEyR19S?oc=5",
-          "imagem_url": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123195850224MED.jpg",
-          "titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
-          "publicado": "2026-12-11T09:24:58+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "9ad199d7ef0d",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 9.0,
-      "titulo": "OpenAI atualiza agentes Dots do ChatGPT com suporte a endereços de email próprios",
-      "resumo": "Os agentes de inteligência artificial da OpenAI, conhecidos como Dots, ganharam a capacidade de possuir endereços de email próprios utilizando o domínio @dotmail.com. A novidade foi anunciada em dezembro de 2026 e permite que os usuários enviem tarefas, reencaminhem mensagens ou adicionem os agentes diretamente em conversas de email sem precisarem de conectar a caixa de entrada principal ao ChatGPT.\n\nCom a funcionalidade, os utilizadores podem solicitar que um Dot analise contratos recebidos, busque horários para reuniões ou transforme recibos em relatórios de despesas. Os Dots funcionam como agentes capazes de executar tarefas de forma proativa na nuvem, aproximando-se de assistentes digitais que operam fora da interface tradicional da plataforma.",
-      "fontes": [
-        {
-          "nome": "MaisTecnologia",
-          "url": "https://www.maistecnologia.com/os-dots-do-chatgpt-passam-a-ter-email-proprio/",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDVNclBfQnVZTG5Jb3NpN3Q0dmNJRXFaVGhkTzFpLVhTTWxtUGtfNE5YbVF0R3ZVSUVzejhhWW1pUE13VTRrbjdpR3dqS2pBcGxMNHRPTmIxTXdyS21rWDJBd2ZvVTFyOWExVTg5Um4tWEV4bW1iUUxleGcyWmVPOE1sNA?oc=5",
-          "imagem_url": "https://www.maistecnologia.com/wp-content/uploads/2026/12/os-dots-do-chatgpt-passam-a-ter-email-proprio-maistecnologia.com.jpg",
-          "titulo": "Os Dots do ChatGPT passam a ter email próprio",
-          "publicado": "2026-12-11T10:41:10+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "152c368fc264",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "id": "5a969f3c11e7",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
       "nicho": "Tecnologia",
       "relevancia": 8.0,
-      "titulo": "Quest Diagnostics integra resultados de exames laboratoriais ao ChatGPT nos EUA",
-      "resumo": "A Quest Diagnostics anunciou, em 10 de dezembro de 2026, a integração de seus resultados de exames laboratoriais com o ChatGPT nos Estados Unidos. A conexão opcional, liberada gradualmente para contas elegíveis nas versões Free, Go, Plus e Pro, permite que os pacientes vinculem o histórico do MyQuest à área Health da plataforma para acompanhar a evolução dos exames e preparar perguntas para consultas médicas.\n\nA ferramenta também auxilia na localização de unidades de atendimento da empresa para agendamentos. Especialistas lembram que a interpretação de variações nos laudos exige cautela e a verificação de métodos analíticos e unidades de medida, recomendando a realização de exames no mesmo laboratório para manter a consistência no acompanhamento de tendências de saúde.",
+      "titulo": "Sauter Digital transforma cidade pernambucana em polo de IA e parceria da Anthropic",
+      "resumo": "A cidade de Garanhuns, com 150 mil habitantes no agreste de Pernambuco, tornou-se um importante polo de desenvolvimento de inteligência artificial graças à Sauter Digital. Fundada em 2000 por Emerson Lima, a empresa destacou-se por ser a primeira parceira brasileira da Anthropic, criadora do modelo Claude.\n\nO escritório local abriga engenheiros responsáveis por soluções globais e sistemas para empresas como Grupo OLX e Dasa, desenvolvendo desde ferramentas de busca imobiliária até leitores de laudos médicos e assistentes corporativos em português. Em fevereiro de 2026, dados da consultoria EY apontavam que a operação em Garanhuns reunia mais de 80 profissionais e respondia por parcela significativa das entregas da companhia.",
       "fontes": [
         {
-          "nome": "newslab.com.br",
-          "url": "https://newslab.com.br/quest-diagnostics-resultados-exames-laboratoriais-chatgpt/",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTRMUmZURWNNaklSdGJEVEY1blJlNHlxQTlVVDRsbi1qZW0xLW9hV3FYeUJtcEJMZGIwd1h4Yk5xUG44XzJaVHVWLVgwV2FUakZfNXRlUjl6RFJIMmduR3BBa3BqZUlldzlkWXlCYnRfWXlwdHNNZUI2LUIzR2dvT0JRWmp1TjA4?oc=5",
-          "imagem_url": "https://newslab.com.br/wp-content/uploads/2026/12/quest-diagnostics-resultados-exames-laboratoriais-chatgpt.jpg",
-          "titulo": "Quest Diagnostics integra resultados de exames laboratoriais ao ChatGPT",
-          "publicado": "2026-12-11T11:30:48+00:00"
+          "nome": "Exame",
+          "url": "https://exame.com/negocios/como-uma-cidade-de-150-mil-habitantes-virou-o-polo-de-ia-da-primeira-parceira-da-anthropic-no-brasil/",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHoxcW1ySlJXYXhTNUIybTQ1UzBOMkw2NHF6UkZEWmI0VFZXa0JGS0dvZ2xadUtPc2NwR3gxQUZGWUdkajdkRVVMalJIbXBwdjUxbXJpUzhOZHl5U3dJZzhVcmZDTkgyQXFKSkhnQVh1dmc1bzIwYWR2RnYtVW5yb3dSZDV5SzFRWU51Ny16cDVMYzg4cG9aaDB3UlZWT1dHaXJkX1psMHNXOGVVZEQ2TGtIVk5DOWxBWDJLYUFPbUZKRkZpTktR?oc=5",
+          "imagem_url": "https://classic.exame.com/wp-content/uploads/2026/12/GARANHUNS.jpg",
+          "titulo": "Como uma cidade de 150 mil habitantes virou o polo de IA da primeira parceira da Anthropic no Brasil",
+          "publicado": "2026-12-12T11:05:34+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "562d5b4dff7d",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "id": "d17cc3fb9dcb",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
       "nicho": "Tecnologia",
       "relevancia": 8.0,
-      "titulo": "Revista Time elege Dario Amodei, CEO da Anthropic, como Pessoa do Ano de 2026",
-      "resumo": "A revista Time escolheu Dario Amodei, CEO da Anthropic, como a Pessoa do Ano de 2026, destacando seu papel central no avanço acelerado da inteligência artificial. A escolha ocorre em um cenário de preocupações crescentes sobre segurança cibernética, impactos no mercado de trabalho e riscos ambientais associados às novas tecnologias.\n\nNo mesmo período, a Anthropic elevou sua avaliação de riscos catastróficos decorrentes de pesquisas automatizadas de baixo para incerto e apontou que os riscos de sistemas agindo contra a intenção humana aumentaram desde agosto. A decisão da publicação reflete o debate global sobre a necessidade de maior controle e regulamentação para o setor de IA.",
+      "titulo": "CEO da Anthropic defende uso de IA para condensar décadas de pesquisa médica",
+      "resumo": "Dario Amodei, cofundador e CEO da Anthropic, defende que a inteligência artificial avançada tem o potencial de acelerar a ciência e a medicina, comprimindo em poucos anos o que levaria décadas de pesquisas tradicionais. A perspectiva do executivo é fortemente influenciada por vivências pessoais, como a morte do pai por hepatite C em 2006 e seu próprio tratamento contra um câncer de testículo em 2014.\n\nPara Amodei, a mente humana sozinha não dá conta da complexidade dos problemas biológicos. Em ensaio de 2024, ele projetou que sistemas potentes poderiam condensar de 50 a 100 anos de progresso biológico em um intervalo de cinco a dez anos, auxiliando na eliminação de cânceres, cura de doenças genéticas e combate ao Alzheimer. A Anthropic já iniciou testes nessa frente, embora estudos apontem uso ainda limitado da tecnologia na geração de ideias, somado a preocupações de segurança.",
       "fontes": [
         {
-          "nome": "www.bra1.com.br",
-          "url": "https://www.bra1.com.br/tecnologia/id-743049/ceo_da_anthropic_e_eleito_pessoa_do_ano_pela_revista_time",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1lETlZiM256RF9lOW5FWUV6eGhBUldfZkItRmFHX1VEb1paakFFTi1rMGdxT1ZkakM5eDFpaEtVck9EVkY2cG5DRG5FUlg5YXpoZndtajdtUXlpekRIemltS182MXdlX0UtQVZJRFVVejlxaXpaQzV0OGVfQ1ZZbEJiR3QtSlRSQ1BtNmh6VHl0RDJXS28yb1dtV1J1M3pkdjJHaQ?oc=5",
-          "imagem_url": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/743049.webp",
-          "titulo": "CEO da Anthropic é eleito Pessoa do Ano pela revista Time",
-          "publicado": "2026-12-11T11:01:17+00:00"
+          "nome": "sentidohorario.com.br",
+          "url": "https://sentidohorario.com.br/ceo-da-anthropic-defende-ia-para-encurtar-decadas-de-pesquisa-medica/",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLThQRjVqOHh2YkMtbDBOMzJQanpRR0VKVW5ub1d0ZnZWNElNdERWTjc5Wm9FTFpZVkh3aFNQRVF2dFhOSEVHd3dFYjZfN09RSXNvb0pNVDZTQjZYRzJJd3ZxT096S19nY1p5eWlzQ05ObDlNblRFX2MtWWlEb1VRVjlXZ2lDbkRvSkdsUHZKNUhrWG02YTZ5RFktQ3Zsa3Bt?oc=5",
+          "imagem_url": "https://sentidohorario.com.br/wp-content/uploads/2026/06/cropped-cropped-logo-sh-png-1.png",
+          "titulo": "CEO da Anthropic defende IA para encurtar décadas de pesquisa médica",
+          "publicado": "2026-12-12T11:03:36+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "311796788403",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "id": "b1c2340419f2",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 7.0,
+      "titulo": "Cloudsmith lança registro para governar habilidades de agentes de IA como pacotes",
+      "resumo": "A Cloudsmith apresentou um novo Registro de Skills de IA voltado para hospedar, armazenar em cache e governar habilidades e plugins do Claude como pacotes versionados. Anunciado em novembro na KubeCon, o recurso permite que equipes de plataforma configurem repositórios do GitHub como proxy, apliquem listas de permissão e bloqueio e registrem downloads na mesma trilha de auditoria de outros artefatos.\n\nCada habilidade reúne arquivos como SKILL.md com scripts e modelos utilizados por agentes. Como esses recursos circulam amplamente por canais corporativos e comunitários criados por diferentes perfis de colaboradores, o sistema da Cloudsmith trata cada item como um pacote dotado de versão semântica ou SHA de commit do git e checksum SHA-256, facilitando o controle de acesso e publicação por meio de API, CLI ou aplicativo web.",
+      "fontes": [
+        {
+          "nome": "news.lavx.hu",
+          "url": "https://news.lavx.hu/pt-BR/article/a-cloudsmith-lanca-um-registro-de-habilidades-de-ia-para-governar-habilidades-de-agentes-como-pacotes-de-software",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEYyOWhBUGF6MG00YmJyS3N3MTRldEhpOWVjVERobEJfbXFfNVlfa0l1TkZOcXFiM1hZeFQ2REpvdXVVUGpvX1hpQjNPVktLSjh5aXhGcGpycUM0bGxrMXRGTF96QVJMVDhlMXRPNlVfSVVKMEJ3eTRUZWwtZ3hkdFVORXIzTldBSHFOMVVhSkIwNW5xOEJGQks4cEh5VDF3TURWV2JZWTZBQ2l1b21jaG9BNktoUU5MTXBTRGp3NnlSeDBjVUdEYVdxVHlXODl2WFlxNk5XOV80dmxONXVwRlN3?oc=5",
+          "imagem_url": "https://news.lavx.hu/assets/og-image.png",
+          "titulo": "A Cloudsmith lança um registro de habilidades de IA para governar habilidades de agentes como pacotes de software",
+          "publicado": "2026-12-12T10:07:55+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ef25b75cdd87",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
       "nicho": "Entretenimento",
-      "relevancia": 10.0,
-      "titulo": "GTA 6 conquista o prêmio de Jogo do Ano e domina o The Game Awards 2026 com oito troféus",
-      "resumo": "Grand Theft Auto VI foi eleito o Jogo do Ano (GOTY) durante a cerimônia do The Game Awards 2026, realizada na noite de quinta-feira (10) no Peacock Theater, em Los Angeles. O título da Rockstar Games encerrou a premiação com um total de oito troféus após registrar nove indicações.\n\nNa disputa pelo prêmio principal, GTA 6 superou concorrentes como Resident Evil Requiem, Phantom Blade Zero, Control Resonant, 007 First Light e o remake de The Legend of Zelda: Ocarina of Time. Além do troféu de Jogo do Ano, o jogo venceu nas categorias de narrativa, direção, trilha sonora, design de áudio e Players' Voice, esta última decidida exclusivamente pela votação popular. Manni L. Perez também foi premiada na categoria de Melhor Performance por sua interpretação da personagem Lucia.\n\nCom as conquistas, GTA 6 registrou o segundo maior número de prêmios em uma única edição na história do evento, ficando atrás apenas de Clair Obscur: Expedition 33, que obteve nove troféus em 2025. O título da Rockstar superou a marca de The Last of Us Part II, que havia conquistado sete prêmios em 2020. A única categoria em que GTA 6 foi derrotado na noite foi Melhor Direção de Arte, vencida por The Legend of Zelda: Ocarina of Time.",
-      "fontes": [
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/games/gta-6-e-eleito-o-jogo-do-ano/",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzVmtCclFKVjVIWVZHMkVneWs5TGFQa0o4bTNGbTJzSnJQMW1jZXdQQV9udkZqNjlzTlo1RFpFV3RpVVRUVmhJaUVyOW5hQ0JDQXFBdUFheVN2clg1WmVNUHM3WVdHQXJaSEtUUjAtU0Q?oc=5",
-          "imagem_url": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-e-eleito-o-Jogo-do-Ano-e-domina-o-The-Game-Awards-2026-com-oito-premios.jpg",
-          "titulo": "GTA 6 é eleito o Jogo do Ano e domina o The Game Awards 2026 com oito prêmios",
-          "publicado": "2026-12-11T11:20:03+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "c73df29da439",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 9.0,
-      "titulo": "Sabotage Studio anuncia Ovates of the Wheel durante o The Game Awards 2026",
-      "resumo": "A Sabotage Studio revelou oficialmente Ovates of the Wheel durante o The Game Awards 2026. Conhecido por desenvolver os aclamados Sea of Stars e The Messenger, o estúdio apresenta com este projeto a sua primeira experiência de ação em 3D, ambientada no mesmo universo compartilhado de seus títulos anteriores.\n\nA nova aventura se passa em uma região situada além do Mar de Estrelas apresentado em Sea of Stars. A história do jogo gira em torno de um mundo moldado por forças ancestrais associadas aos Anciãos da Vida, do Fogo, da Morte e do Gelo, que uniram seus poderes para criar um novo cenário. Os jogadores assumem o controle do Ovate das Estações, um guardião encarregado de manipular os ciclos naturais e preservar a estrutura da realidade conhecida como The Wheel.\n\nO principal diferencial mecânico da jogabilidade será um sistema de progressão fundamentado nas estações do ano, permitindo que os jogadores absorvam e utilizem habilidades elementais. O conceito central da narrativa enfatiza a busca pelo equilíbrio entre essas forças em meio a ameaças misteriosas que rondam os alicerces do mundo.",
-      "fontes": [
-        {
-          "nome": "Alternativa Nerd",
-          "url": "https://alternativanerd.com.br/games/ovates-of-the-wheel-e-a-nova-aventura-da-sabotage-studio/",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnpvV01MNUVGMEM3RmF0LW5wSWpHdHh0RExmTmllNUhEYlVsSG5lVDZqRERJajl2cWUtbDZuaXVhM3NxNWJtMlZXTWRkSXF3cVFCQXdpM1psYTVVYzNIWnJ3clpBSk9ldXNuQTg5T1phdDkyRWpFWG4xUlRNUk1YZ0owYlRiVTVJMzEzVDRvX0JxTGNEUmZRSENR?oc=5",
-          "imagem_url": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/AN_Ovates-of-the-Wheel.webp",
-          "titulo": "Ovates of the Wheel é a nova aventura da Sabotage Studio",
-          "publicado": "2026-12-11T11:27:02+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "38d1d9512724",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
-      "nicho": "Esportes",
       "relevancia": 8.0,
-      "titulo": "Sorteio da Copa do Mundo Feminina define grupos da competição nesta sexta-feira no Rio de Janeiro",
-      "resumo": "A definição dos grupos da Copa do Mundo Feminina de 2027 ocorre nesta sexta-feira (11), a partir das 13h30 (horário de Brasília), em cerimônia realizada no Museu de Arte Moderna (MAM) e no Museu de Arte do Rio de Janeiro, com vista para o Pão de Açúcar e a Marina da Glória. O evento definirá as chaves da competição, que será disputada pela primeira vez no Brasil e na América do Sul.\n\nA cerimônia estabelecerá os oito grupos, de A a H, formados por quatro seleções cada. Como país-sede, o Brasil já tem vaga garantida no Grupo A e conhecerá suas primeiras adversárias no torneio que acontecerá de 24 de junho a 25 de julho em oito cidades brasileiras, incluindo Salvador, com a estreia prevista para o Maracanã. A transmissão ao vivo será realizada pela TV Globo, sportv, CazéTV e pela plataforma oficial da FIFA.\n\nA seleção comandada por Arthur Elias busca o seu primeiro título mundial e pode enfrentar adversárias duras na primeira fase, como Holanda, Irlanda ou Áustria. O torneio reunirá 32 equipes e contará com seleções de destaque no cenário internacional, como as favoritas Estados Unidos e a Espanha, atual campeã.",
+      "titulo": "Path of Exile 2 chega à versão 1.0 e deixa o acesso antecipado com novidades",
+      "resumo": "O jogo Path of Exile 2 encerrou sua fase de acesso antecipado nesta sexta-feira (12), alcançando oficialmente a versão 1.0 após cerca de dois anos de testes abertos. Desenvolvido pela neozelandesa Grinding Gear Games, o RPG de ação gratuito (free-to-play) introduziu um novo capítulo na campanha, chefes inéditos, áreas adicionadas e uma classe inédita que não estava disponível nas fases anteriores.\n\nA atualização de lançamento veio acompanhada de um trailer comemorativo divulgado pelo estúdio e seguiu a tradicional estrutura de temporadas do título, inaugurando uma nova liga com mecânicas e recompensas exclusivas que durarão alguns meses antes de serem integradas ao jogo permanente. Durante o período de testes, iniciado em dezembro de 2024, a equipe realizou ajustes de balanceamento, melhorias de desempenho e correções nos servidores.\n\nA franquia mantém a base de fãs construída ao longo de mais de uma década, destacando-se pelo complexo sistema de gemas de habilidade, árvore de talentos gigantesca e um estilo de combate mais pesado. A nova liga segue o modelo padrão de recomeço do zero a cada temporada, oferecendo novos desafios para os jogadores da comunidade de ARPG.",
       "fontes": [
         {
-          "nome": "Alô Alô Bahia",
-          "url": "https://aloalobahia.com/esportes/2026/12/11/sorteio-da-copa-do-mundo-feminina-acontece-nesta-sexta-feira-11-saiba-onde-assistir/",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWUVCVGtPZG1XcUg2S3ZDelVUNWwxRm1nWmdxUmVjWTFidXFRaWJKdHFJYTdDdjgxdjY1Z08zc2NtaDhpZzhDck9OYWhIX0xEb0tPOWhMcF93SVdhR2FhN3JrU1BkaFdLYjY4RzFrWnFaZTh4QjBoZExOQUxOMHdHajNSa3hlUHI1S09sNWt2X2NWdXBhdmdLekMyamp2OUFOcklXRWZvRWUxSHhkYkZpbmhJSGlTVTA1Xy1lZnFJalBWb2duNDh3?oc=5",
-          "imagem_url": "https://aloalobahia.com/wp-content/uploads/2026/12/Taca-da-Copa-do-Mundo-Feminina-da-FIFA-2027-Luciana-Vermell_CBF.jpg",
-          "titulo": "Sorteio da Copa do Mundo Feminina acontece nesta sexta-feira (11); saiba onde assistir",
-          "publicado": "2026-12-11T11:35:50+00:00"
-        },
-        {
-          "nome": "UOL",
-          "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/11/a-copa-do-mundo-comeca-nesta-sexta-feira-com-sorteio-dos-grupos-no-rio.htm",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFFtWkhmOGsyUDlQeWw0UGIyOEFwZjRNWHBJTGZXV2lwYThJNzRpYzdqSHdHamI2UjlCZlFEblJNeEVJWHV5dlR0bnUxMHRHV3ZidmhBY3hFVjNyM3lMWXFyS0ZjRWJIdmx3ZzBfd0dCVEFIQ2pWd2I1NmZ3bDI5OFUyT0F4VDEydkJrUjJmS1RBNktnOHlFVFFvSmtmTVVKb05FaWlwZFNLYmdFZlVPeDUtRk0wYnJyc2tpNWtFaW80NGlQRUNN?oc=5",
-          "imagem_url": "https://conteudo.imguol.com.br/c/esporte/1c/2026/11/11/sorteio-da-copa-do-mundo-feminina-1794406256430_v2_615x300.png",
-          "titulo": "Paulo Vinicius Coelho (PVC): A Copa do Mundo começa nesta sexta-feira com sorteio dos grupos no Rio",
-          "publicado": "2026-12-11T11:20:17+00:00"
+          "nome": "Espaço do Povo",
+          "url": "https://espacodopovo.com.br/path-of-exile-2-versao-1-0-lancada/",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53X0plUWdtVWZtSnUxWS1vT0ZsYnRUcHNScW0zNUlyai0xelgxZk1FVGpma3lNdEV2eGRXdGhqcTFoclpOZEVuM01TVlJnSFFWN1VDT3VkcllnNGhjd24ydjd6MnB3aEtVNl9uRGVrWlk?oc=5",
+          "imagem_url": "https://espacodopovo.com.br/wp-content/uploads/2026/12/foto-48199-2.jpg",
+          "titulo": "Path of Exile 2 deixa o acesso antecipado e chega à versão 1.0",
+          "publicado": "2026-12-12T10:14:33+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
     },
     {
-      "id": "fa155dbfbd26",
-      "gerado_em": "2026-12-11T11:36:48.595112+00:00",
+      "id": "0c7e11a5c445",
+      "gerado_em": "2026-12-12T11:52:34.665888+00:00",
       "nicho": "Notícias regionais",
       "relevancia": 8.0,
-      "titulo": "Inmet emite alerta de tempestade para Mato Grosso do Sul e trânsito é alterado em Campo Grande",
-      "resumo": "O Instituto Nacional de Meteorologia (Inmet) manteve um alerta de perigo (aviso laranja) para tempestades nesta sexta-feira (11) em Mato Grosso do Sul, indicando riscos de chuvas intensas entre 30 e 60 milímetros por hora ou de 50 a 100 milímetros por dia, acompanhadas de ventos de 60 a 100 km/h e queda de granizo. A previsão aponta calor predominante no estado, com máximas que podem chegar a 37°C em municípios do interior como Corumbá e Aquidauana, enquanto Campo Grande tem máxima estimada em 34°C, além de índices de umidade relativa do ar variando entre 25% e 45% nas regiões Pantaneira e Sudoeste.\n\nEm decorrência das condições meteorológicas e de eventos locais, a Agência Municipal de Transporte e Trânsito (Agetran) programou interdições temporárias na região do Segredo, em Campo Grande, nesta sexta-feira. A Rua Livramento foi fechada das 7h às 15h para a realização de uma campanha de Natal Solidário, e a Avenida Monte Castelo terá bloqueio das 18h às 22h por conta de um evento social. Como rotas alternativas, os motoristas devem utilizar as próprias vias que delimitam os trechos bloqueados.\n\nA Agetran informou que o horário de liberação das vias poderá sofrer alterações caso ocorram chuvas fortes associadas aos avisos de tempestade do Inmet na capital. O instituto aponta que as instabilidades meteorológicas no estado decorrem do transporte de ar quente combinado à umidade disponível e ao deslocamento de cavados, afetando diversas regiões sul-mato-grossenses com pancadas isoladas e trovoadas.",
+      "titulo": "Aumento de área com aviso laranja e previsão de calor e temporais em MS",
+      "resumo": "O sábado em Mato Grosso do Sul é marcado por altas temperaturas, variação de nebulosidade e pela expansão da área sob aviso laranja de risco de tempestades, conforme apontam as previsões divulgadas neste dia 12 de dezembro de 2026. Em Campo Grande, os termômetros devem registrar mínima de 24°C e máxima de 33°C.\n\nEnquanto o Centro de Monitoramento do Tempo e do Clima (Cemtec) indica sol e redução nos acumulados gerais de chuva, o risco de tempestades isoladas permanece ativo, podendo vir acompanhado de raios e rajadas de vento nas regiões centro-sul, sudeste, leste, norte e nordeste do Estado. Paralelamente, nas áreas Pantaneira e Sudoeste, a umidade relativa do ar pode cair para índices entre 25% e 45% durante a tarde.\n\nAs temperaturas variam bastante entre os municípios sul-mato-grossenses. Corumbá tem previsão de máxima de 38°C, Porto Murtinho chega a 36°C, e cidades como Aquidauana, Coxim, Três Lagoas, Camapuã, Paranaíba e Dourados registram máximas na casa dos 33°C e 34°C. Já em Ponta Porã e Iguatemi, os termômetros oscilam entre 23°C e 31°C.",
       "fontes": [
         {
-          "nome": "HoraMS",
-          "url": "https://horams.com.br/agetran-bloqueio-rua-livramento-avenida-monte-castelo-sexta-11/",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnZOd0g5MmhoY1kyMFI0QkRBa3NYb0ZpRWtRSW5YSHZ1VTJ3Rnh6cWVUbjM3SGV2MkpNQkpqYXQ1aWI1QjQ1ZGo5Z1loQU5oYUhLVENCNUprNl96dVA3cVVqTlZfREt6bzFVTHd6V1FCclIwaFdUWklkVHRwQXQ3U19tVEd5SkY5b0Z3TU1B?oc=5",
-          "imagem_url": "https://horams.com.br/wp-content/uploads/2026/12/foto-interna-agetran-bloqueio-rua-livramento-monte-castelo-sexta-11.jpg",
-          "titulo": "Rua Livramento e Av. Monte Castelo têm bloqueio nesta sexta",
-          "publicado": "2026-12-11T11:36:32+00:00"
+          "nome": "JD1 Notícias",
+          "url": "https://www.jd1noticias.com/clima/2026/12/12/temperaturas-sobem-mas-risco-de-temporais-permanece-em-ms.html",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnNRRWk4X1FONlNaMl9PbVRHLWphSjBuWlQwNWpaVjM0WHJtbUg3cjVRNFp2NTBRQ2xhZ0pCS3pJd3hfSUFfV1I0SDlMc0ZnaVp1U2RFS0xrb2NCZGRfeC1NR1VJei1uUXg4UFd5c2o3Y1VSMU5sTnRZN1ZKcm8zNml5R04yME9xbWs2SjRncXRRdFp1RWdmYXZ5TnJPeGZaUFRGVG9Mc2tmQkE?oc=5",
+          "imagem_url": "https://cdn1.jd1noticias.com/Folder/2026/12/58642a01-c6d2-4dc6-9056-5529afbc88b2/conversions/20261212-074359-large.webp",
+          "titulo": "Temperaturas sobem, mas risco de temporais permanece em MS",
+          "publicado": "2026-12-12T11:46:00+00:00"
         },
         {
-          "nome": "Costa Leste News",
-          "url": "https://costalestenews.com.br/277947-2/",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUmdiRGZLN3pxT1hMZzJXOGw3ckRGQ0JUbG80MGZfb202MlZERS02YjdRbWhZTnh2US1MeXVyalF4RTFMZEY4ckZ1ZHRoZVBa?oc=5",
-          "imagem_url": "https://costalestenews.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-08.20.39.jpeg",
-          "titulo": "Inmet prevê pancadas de chuva nesta sexta em Aparecida do Taboado",
-          "publicado": "2026-12-11T11:28:32+00:00"
+          "nome": "Jovem Sul News",
+          "url": "https://jovemsulnews.com.br/?noticias=aumenta-a-area-de-ms-com-aviso-laranja-de-risco-de-tempestade-neste-sabado-12",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNlExLUxwNi15N3pzRU9pTF9KdUVNQXl0bXFndWRlVUpNZm40SWU1MGZJVnVRc2E4TUQ5U1p3LUpQSkRudHQyUmVYc1VxQ3hlN0FSODllZlBCN0RNNUp2ako2NFJXZWlRaXZUUkhLOG5oaG40RkZSdndBa0lPUnEtc1drb0dXcGtHbldGd09oVjQ4THhOVnhZVTFNMkNwU0RERFpQQUU0YTVfVzI3MkJXdzd2bFhqQQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Aumenta a área de MS com aviso laranja de risco de tempestade neste sábado (12)",
+          "publicado": "2026-12-12T11:30:12+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
