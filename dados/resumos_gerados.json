@@ -122,6 +122,71 @@
         }
       ],
       "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "341cb7b8e938",
+      "gerado_em": "2026-12-13T09:41:56.124602+00:00",
+      "nicho": "Esportes",
+      "relevancia": 8.0,
+      "titulo": "Dupla do Corinthians deve desfalcar a equipe na disputa da Copinha a pedido de Seedorf",
+      "resumo": "O Corinthians inicia a preparação para a Copa São Paulo de Futebol Júnior de 2027 sob o comando do técnico William Batista, mas já sabe que não contará com pelo menos dois jogadores na competição de base. A reapresentação do Sub-20 ocorreu na última quarta-feira (09/12), visando o torneio que terá o Timãozinho em campo.\n\nO volante Luiz Gustavo Bahia, de 20 anos, tem o mesmo calendário de férias do elenco profissional e só vai se reapresentar no CT Joaquim Grava junto aos demais atletas no dia 26 de dezembro para a pré-temporada, a pedido de Seedorf. Como está no último ano de idade para a categoria, o meio-campista poderá ser negociado caso não seja aproveitado pela equipe principal, tendo contrato válido até 30 de setembro de 2027.\n\nJá o zagueiro Iago Machado, de 17 anos, possui uma situação integrada ao profissional e também está de férias, mas pediu para disputar a Supercopa do Brasil Sub-17 e foi liberado por Seedorf. Ele participará da decisão nacional contra o Athletico-PR nesta terça-feira (15/12), na Neo Química Arena, antes de sair de férias e se reapresentar no dia 26 de dezembro.",
+      "fontes": [
+        {
+          "nome": "tmc.com.br",
+          "url": "https://tmc.com.br/esporte/seedorf-dupla-desfalca-corinthians-copinha/",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VQm03aFpSSzlmOHA4TGVnNUxSSWVJV3NxNUlTUGlEMnk1d3I1OFpmRVZuRlloTWFqX0V4cWo1dlg3cnhtTlNTWGVwaFpJem1FUEN0RUl0RFBzS1phUi1QTGVZTEQwUjdGakdRakNwdXNnNm85WXhkdnhR?oc=5",
+          "imagem_url": "https://tmc.com.br/wp-content/uploads/2026/10/corinthians-vive-novo-dia-d-por-estreia-de-seedorf.jpg.optimal.jpg",
+          "titulo": "A pedido de Seedorf, dupla deve desfalcar o Corinthians na Copinha; entenda",
+          "publicado": "2026-12-13T09:02:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "e2d9d95bd1ae",
+      "gerado_em": "2026-12-13T09:41:56.124602+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 9.0,
+      "titulo": "Chuvas intensas isolam Novo Horizonte do Sul e comprometem serviços essenciais",
+      "resumo": "O município de Novo Horizonte do Sul enfrenta uma situação crítica após fortes chuvas que atingiram a região entre os dias 11 e 12 de dezembro de 2026. A destruição de trechos de rodovias, incluindo a interdição total da MS-475, deixou a cidade isolada, sendo o acesso possível apenas por uma estrada vicinal sem pavimentação, inadequada para veículos de grande porte.\n\nA falta de energia elétrica e o comprometimento do abastecimento de água potável afetam gravemente a população. O hospital municipal opera parcialmente com auxílio de geradores, e a chegada de novos equipamentos de suporte foi impedida pelas condições das vias. Além disso, o único posto de combustível da cidade apresenta limitações de atendimento, e estabelecimentos comerciais enfrentam dificuldades operacionais.\n\nEquipes do 2º SGBM/8º GBM realizaram vistorias na área para avaliar as condições de acesso e levantar informações junto à Defesa Civil Municipal e à Procuradoria-Geral. Esforços para enviar recursos, como um gerador vindo da Usina Adecoagro, em Angélica, foram frustrados pela precariedade das estradas, que também impedem o deslocamento de equipes de reparo da rede elétrica.",
+      "fontes": [
+        {
+          "nome": "Iviagora",
+          "url": "https://iviagora.com.br/noticia/37394/chuvas-destroem-rodovia-da-regiao-de-ivinhema-ms141-novo-horizonte-do-sul-ms-475",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkdPcktqQ2tETWpRMUxtMnBXekpwQnVuaGtQN0xvUzJ1S1QzWEFnZmFfU2R0MVBQcS1tOGdJQW81aVFHYU9EV0F1eW9veXZWSFJla09HT3duVVo4WHBwYlBLMWRGenExTmJiM2g1cktla253UC1LWV9RMmlvTnJnWlpFSDJ4MU1IX21wcENXcHIxOGw4Tkw1MmgwM0gxR3g2ZnJ4ZF9naENxOGlwRC1kY0JZY1lXOFVTb1E?oc=5",
+          "imagem_url": "https://iviagora.com.br/userfiles/uploads/imagens/materias/2026/12/original/3f674d4bdb1c98c901c789719fdf4e97_1.jpg",
+          "titulo": "Chuvas destroem rodovia da região de Ivinhema MS-141, Novo Horizonte do Sul MS - 475",
+          "publicado": "2026-12-13T09:21:54+00:00"
+        },
+        {
+          "nome": "REDE JOTA FM",
+          "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/13/chuvas-deixam-novo-horizonte-do-sul-isolado-e-afetam-servicos-essenciais.html",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWUdBWjBLcHRYM0gyN3Z6Qnl5MVNoQnFsVUhoUjFWWmtUV0t3NWZRQlNORF9wVkFIS0dtaHRxdVlHUWJHUk1UVmFIRFdJYmdHSkhDUDJqeE9wRlM0VGI4T1JKNGJYR05rNmthdGJTLWxFdXY4MndJaVVzTFBvNURnN1RUZzRaYU5BN2lyODl2QmdQTlNKT180bXhDTmYxejY3Q01sS2tpUloxQTliMzRHM0lnbEpoU3JoaE1xRGVINXhNYV94bGlr?oc=5",
+          "imagem_url": "https://cdn1.radiojotafm.com.br/Folder/2026/12/efbd4a59-68b9-4148-a5e2-b77684fee209/conversions/26db8d7b-41f6-416b-9ee2-4fcaf7ff5069-1-large.webp",
+          "titulo": "Chuvas deixam Novo Horizonte do Sul isolado e afetam serviços essenciais",
+          "publicado": "2026-12-13T09:01:18+00:00"
+        }
+      ],
+      "modelo": "gemini-3.1-flash-lite"
+    },
+    {
+      "id": "3a9d4f440243",
+      "gerado_em": "2026-12-13T09:41:56.124602+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 7.0,
+      "titulo": "Cemtec monitora 36 municípios de Mato Grosso do Sul devido ao risco de alagamentos",
+      "resumo": "O Centro de Monitoramento do Tempo e do Clima de Mato Grosso do Sul (Cemtec) identificou 36 municípios prioritários para monitoramento devido aos elevados volumes de chuva registrados nos últimos meses. Entre as cidades em atenção estão Nova Andradina, Ivinhema, Angélica, Anaurilândia e Bataguassu, onde a combinação de solo saturado e previsão de novos temporais eleva o risco de enxurradas, inundações e danos à infraestrutura.\n\nDados do relatório de novembro de 2026 destacam que, entre setembro e outubro, Nova Andradina acumulou 455,4 milímetros de chuva, um índice 83% superior à média histórica do período. Outras localidades, como Aral Moreira, Porto Murtinho e Fátima do Sul, também registraram volumes expressivos que superaram os 300 milímetros em um curto intervalo de tempo.\n\nO órgão, vinculado à Semadesc, alerta para a necessidade de vigilância constante sobre as condições de drenagem, níveis de rios e a integridade de pontes e estradas vicinais. A tendência meteorológica indica que o verão deve manter chuvas acima da média em diversas regiões do estado, exigindo prontidão das defesas civis locais.",
+      "fontes": [
+        {
+          "nome": "Jornal da Nova",
+          "url": "https://jornaldanova.com.br/noticia/477445/chuvas-acima-da-media-colocam-nova-andradina-e-outros-35-municipios-de-ms-em-atencao",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamE5Y0VOTlA0Z2J0SDlvTXhlXzRBM0JLczM4T1Nqd1I5ZmlHODZtdndTdmNoZjJZMUZvS2szck1IdlZNV0RWNlBzVjJka2stbXFkN1JZRFFtd0F2QXg4dlNlNnpRbGRETjhCVTZidmY2LUtGWUVIR2NhWF9NUzJtb1lFY2UwOFVsdEZwLUc5ZHJTeFNrbjg3aHgwVXAxbGVWX0lFbEtLa1hCcW5fSnh3N3FZQ2lKTkRtTEV2bVowYUhxMU9JaWc?oc=5",
+          "imagem_url": "https://jornaldanova.com.br/userfiles/uploads/imagens/materias/2026/12/original/d06bb6aa5c8fad1889668cd2f1f428d9_1.jpeg",
+          "titulo": "Chuvas acima da média colocam Nova Andradina e outros 35 municípios de MS em atenção",
+          "publicado": "2026-12-12T20:27:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.1-flash-lite"
     }
   ]
 }
