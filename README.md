@@ -60,6 +60,7 @@ nichos.json -> Google Notícias (RSS, consultas em rodadas entre os nichos, espa
                  Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
                    └── continua falhando ──> próximo modelo da lista
                          └── todos falharam ──> modo local (sem IA) só para aquele lote
+            -> abaixo de 9: resumos em cache que sobraram e uma reposição (só IA, candidatas não avaliadas)
             -> escolha final (9 notícias, sem fatos repetidos, todos os nichos; os extras cobrem
                nichos que vierem vazios)
             -> site em pasta temporária -> validação -> troca de docs/ e dados/
@@ -118,6 +119,12 @@ inválida é ignorada com aviso no log; as outras continuam valendo.
   falharem. As consultas são feitas em rodadas (a 1ª de cada nicho, depois a 2ª...), para que uma
   interrupção não deixe nichos inteiros sem notícia. Depois de 3 respostas 429 seguidas, a coleta
   pausa 60 s e repete as consultas recusadas (até 2 vezes); depois disso, ou passados 7 minutos, para.
+- A meta é de 9 notícias, sem garantia. Se faltar depois dos lotes, entram os resumos ainda válidos do
+  cache e há **uma** reposição: no máximo um lote por nicho, com candidatas que a IA ainda não viu,
+  parando ao atingir a meta e dentro dos mesmos limites de chamadas, tempo e tokens. A reposição não
+  usa o modo local, e os critérios editoriais são os mesmos.
+- O tamanho do resumo acompanha o texto lido. Com só manchetes ou trechos curtos (menos de 1000
+  caracteres no grupo), o resumo pode ser de 1 ou 2 frases e a página avisa "Informação limitada".
 - Só os resumos publicados vão para o cache: os extras que sobraram voltam a concorrer na próxima
   execução.
 - O formato antigo (lista de textos, ex.: `"nichos": ["Economia"]`) continua aceito: o texto é o
@@ -178,7 +185,9 @@ de resumos: na próxima execução com o Gemini disponível, essas notícias pod
 | `FALHA_CRITICA` | Sem dados confiáveis (ex.: todos os feeds falharam); nada publicado | 1 |
 
 O resumo de cada execução aparece no fim do log e no **Job Summary** da execução no GitHub Actions:
-duração, notícias coletadas, duplicadas e descartadas, lotes, chamadas e códigos HTTP por modelo,
+duração, meta e total publicado, contagens por nicho (e o motivo de um nicho ficar sem notícia: coleta,
+feed vazio, falta de candidatas, rejeição editorial, falha da IA ou corte posterior), resumos novos,
+do cache e do modo local, imagens genéricas por causa, notícias coletadas, duplicadas e descartadas, lotes, chamadas e códigos HTTP por modelo,
 retentativas, fallbacks, tokens e notícias publicadas. Chaves e tokens nunca são registrados.
 
 ### Proteção do site publicado

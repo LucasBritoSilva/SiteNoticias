@@ -44,14 +44,36 @@ class Metricas:
     lotes_falhas: list[str] = field(default_factory=list)
     lotes_sem_relevantes: list[str] = field(default_factory=list)  # a IA não achou nada relevante
     consultas: list[dict] = field(default_factory=list)  # coleta.ResultadoColeta.consultas
-    publicados_ia: int = 0
+    publicados_ia: int = 0  # inclui os do cache
     publicados_local: int = 0
+    publicados_cache: int = 0
+    meta: int = 0
+    por_nicho: dict[str, dict] = field(default_factory=dict)  # ver nicho()
+    lotes_reposicao: int = 0
+    resumos_limitados: int = 0  # publicados com só manchete ou trecho curto
+    imagens_genericas: Counter = field(default_factory=Counter)  # causa -> notícias
     gemini: dict = field(default_factory=dict)  # OrquestradorModelos.relatorio()
     gemini_motivo_sem_ia: str = ""
 
     @property
     def publicados(self) -> int:
         return self.publicados_ia + self.publicados_local
+
+    def nicho(self, nome: str) -> dict:
+        """Contadores de um nicho (criados na primeira vez)."""
+        return self.por_nicho.setdefault(nome, {
+            "consultas": 0, "consultas_falhas": 0, "no_feed": 0, "candidatas": 0, "novas": 0,
+            "avaliadas_ia": 0, "grupos": 0, "publicadas": 0, "falha_ia": "", "motivo": "",
+        })
+
+    @property
+    def cobertura(self) -> str:
+        """Meta editorial, à parte do estado operacional."""
+        if not self.meta:
+            return ""
+        sem = [n for n, d in self.por_nicho.items() if not d["publicadas"]]
+        texto = f"{self.publicados} de {self.meta} notícias" + (" (meta atingida)" if self.publicados >= self.meta else " (abaixo da meta)")
+        return texto + (f"; sem publicação: {', '.join(sem)}" if sem else "; todos os nichos com publicação")
 
     def encerrar(self, estado: Estado, motivo: str = "") -> None:
         self.estado, self.motivo = estado, motivo
@@ -92,6 +114,21 @@ class Metricas:
                 f"FALHA ({c['erro']})" if c["erro"] else f"{c['itens']} no feed, {c['aproveitadas']} aproveitadas"))
             posicao += 1
         linhas.append(f"Publicadas: {self.publicados} (IA: {self.publicados_ia}, modo local: {self.publicados_local})")
+        if self.meta:
+            linhas.append(f"Cobertura editorial: {self.cobertura}")
+            linhas.append(
+                f"Resumos: {self.publicados_ia - self.publicados_cache} novo(s), {self.publicados_cache} do cache, "
+                f"{self.publicados_local} em modo local | com informação limitada: {self.resumos_limitados} | "
+                f"lotes de reposição: {self.lotes_reposicao}")
+            linhas.append(f"Imagens genéricas: {sum(self.imagens_genericas.values())}"
+                          + "".join(f" | {causa}: {n}" for causa, n in self.imagens_genericas.most_common()))
+            if g.get("desativado"):
+                linhas.append(f"Limite do Gemini: {g['desativado']}")
+        for nome, d in self.por_nicho.items():
+            linhas.append(
+                f"Nicho {nome}: {d['publicadas']} publicada(s) | {d['no_feed']} no feed, {d['candidatas']} candidatas, "
+                f"{d['novas']} novas, {d['avaliadas_ia']} avaliadas pela IA, {d['grupos']} grupo(s) gerado(s)"
+                + (f" | sem publicação: {d['motivo']}" if d["motivo"] else ""))
         return linhas
 
     def markdown(self) -> str:

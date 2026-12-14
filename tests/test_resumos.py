@@ -135,7 +135,7 @@ def test_aceita_cerca_markdown_e_limpa_espacos():
 
 def test_resumo_curto_e_recusado_quando_ha_texto_das_materias():
     a, b = art(0), art(1)
-    a.trecho = b.trecho = "texto da matéria"
+    a.trecho = b.trecho = "texto da matéria " * 40
     curto = item([a, b], [0, 1], resumo="Resumo curto demais para publicar, genérico. " * 2)
     r, _, _, _ = responde({"grupos": [curto, item([a, b], [0, 1])]})
     assert [g.resumo for g in r.resumir_lote([a, b], "ia", 3)] == [RESUMO_LONGO]

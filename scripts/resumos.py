@@ -16,6 +16,8 @@ TOTAL_GRUPOS = 9
 # Vagas extras pedidas à IA (fração do que falta): se um nicho vier vazio ou com menos grupos,
 # os extras dos outros nichos completam o site; a escolha final continua limitada a TOTAL_GRUPOS.
 FOLGA_VAGAS = 0.5
+# Reposição (uma única passada, no máximo um lote por nicho): teto de vagas pedidas por lote.
+MAX_VAGAS_REPOSICAO = 3
 TAMANHO_POOL = 6  # padrão de matérias por lote (o pipeline usa Config.lote_max_noticias)
 LIMIAR_SIMILARIDADE = 0.3
 MAX_POR_ASSUNTO_NO_POOL = 3
@@ -31,6 +33,7 @@ class Grupo:
     origem: str = "ia"  # "ia" (resumo do Gemini) ou "local" (modo de contingência, sem IA)
     modelo: str = ""    # modelo que gerou o resumo (só para o log e o cache)
     gerado_em: str = ""  # ISO 8601 UTC de quando o resumo foi gerado (vazio = nesta execução)
+    base: str = ""  # evidência limitada do resumo: "manchete" ou "trecho_curto" (vazio = texto suficiente)
 
 
 @dataclass
@@ -40,6 +43,7 @@ class Resumo:
     # [{"nome", "url"} + opcionais "titulo", "publicado" (ISO) e "trecho" (modo local)]
     fontes: list[dict]
     origem: str = "ia"
+    base: str = ""  # ver Grupo.base
 
 
 class Resumidor(Protocol):
@@ -311,6 +315,16 @@ def remover_duplicados(grupos: list[Grupo]) -> list[Grupo]:
 
 
 LIMIAR_DUPLICADO = 0.6
+
+
+def ja_coberto(artigo: Artigo, grupos: list[Grupo]) -> bool:
+    """A matéria repete um fato que já está em `grupos` (mesmo critério de `remover_duplicados`)?"""
+    from coleta import normalizar_link
+
+    link = normalizar_link(artigo.link)
+    palavras = _palavras(artigo.titulo)
+    return any(link == normalizar_link(a.link) or _muito_parecidos(palavras, _palavras(a.titulo))
+               for g in grupos for a in g.artigos)
 
 
 def _muito_parecidos(a: set[str], b: set[str]) -> bool:

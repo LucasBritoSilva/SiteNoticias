@@ -66,6 +66,7 @@ class Artigo:
     trecho: str = ""  # descrição/primeiros parágrafos da matéria, usados no resumo
     imagem_url: str = ""  # og:image da matéria
     descricao: str = ""  # descrição curta publicada pelo próprio veículo (feed ou og:description)
+    motivo_sem_imagem: str = ""  # só para o relatório da execução
 
     def to_dict(self) -> dict:
         return asdict(self)

@@ -46,6 +46,7 @@ class Entrada:
     #   "titulo" e "publicado" (data real da matéria)}]
     fontes: list[dict] = field(default_factory=list)
     modelo: str = ""
+    base: str = ""  # ver resumos.Grupo.base (entradas antigas não têm o campo)
 
     def links(self) -> set[str]:
         return {normalizar_link(f["link"]) for f in self.fontes}
@@ -71,6 +72,7 @@ def entrada_de_grupo(grupo: Grupo, agora: datetime) -> Entrada:
             for a in grupo.artigos
         ],
         modelo=grupo.modelo,
+        base=grupo.base,
     )
 
 
@@ -82,7 +84,7 @@ def grupo_de_entrada(e: Entrada) -> Grupo:
         for f in e.fontes
     ]
     return Grupo(nicho=e.nicho, relevancia=e.relevancia, artigos=artigos, titulo=e.titulo, resumo=e.resumo,
-                 origem="ia", modelo=e.modelo, gerado_em=e.gerado_em)
+                 origem="ia", modelo=e.modelo, gerado_em=e.gerado_em, base=e.base)
 
 
 def _valida(e: Entrada, agora: datetime) -> bool:

@@ -540,7 +540,18 @@ class OrquestradorModelos:
 # ---------------------------------------------------------------- prompt e validação de um lote
 
 MIN_RESUMO_COM_TEXTO = 500  # caracteres; ~3 parágrafos curtos é o mínimo aceitável
-MIN_RESUMO_SO_MANCHETE = 60  # alternativa quando nenhuma matéria do lote teve o texto lido
+MIN_RESUMO_SO_MANCHETE = 60  # quando as matérias do grupo trazem só a manchete ou um trecho curto
+# Texto lido (somando as matérias do grupo) a partir do qual se exige o resumo desenvolvido. Abaixo
+# disso, exigir tamanho pressionaria o modelo a inventar; o site avisa que a informação é limitada.
+EVIDENCIA_SUFICIENTE = 1000
+
+
+def base_do_resumo(artigos: list[Artigo]) -> str:
+    """"" (texto suficiente), "trecho_curto" ou "manchete", conforme o que foi lido do grupo."""
+    lidos = sum(len(a.trecho.strip()) for a in artigos)
+    if lidos >= EVIDENCIA_SUFICIENTE:
+        return ""
+    return "trecho_curto" if lidos else "manchete"
 
 
 def _texto_limitado(texto: str, limite: int) -> str:
@@ -598,10 +609,13 @@ def prompt_lote(candidatos: list[Artigo], nicho: str, quantidade: int, config: C
         "relevante, devolva {\"grupos\": []}.\n"
         "3. Para cada grupo escreva `titulo` (explicativo e neutro, até 120 caracteres, dizendo o que "
         "aconteceu) e `resumo`.\n\n"
-        "Como escrever o `resumo`: um texto bem elaborado, de 3 a 5 parágrafos (cerca de 150 a 300 "
-        "palavras), separados por uma linha em branco. Abra com o fato principal (quem, o quê, "
-        "quando, onde). Depois desenvolva o contexto, os números, os nomes, as declarações, os "
-        "motivos e os desdobramentos que constarem nos textos. Una as informações de todas as "
+        "Como escrever o `resumo`: o tamanho depende do que os textos do grupo trazem. Com textos "
+        "detalhados, escreva de 3 a 5 parágrafos (até cerca de 300 palavras), separados por uma linha "
+        "em branco. Com só manchetes (`Texto:` indisponível) ou um trecho curto, escreva apenas 1 ou "
+        "2 frases com o que consta neles: não há tamanho a cumprir, e o site avisa o leitor de que a "
+        "informação é limitada. Abra com o fato principal (quem, o quê, quando, onde). Depois, se os "
+        "textos trouxerem, apresente o contexto, os números, os nomes, as declarações, os motivos e "
+        "os desdobramentos. Una as informações de todas as "
         "matérias do grupo; se as fontes divergirem, aponte a divergência. Escreva com suas próprias "
         "palavras, sem copiar frases inteiras, e evite frases vagas, genéricas ou de preenchimento.\n"
         "Regra de ouro: use SOMENTE o que está nos textos e manchetes do grupo. Não acrescente "
@@ -613,10 +627,12 @@ def prompt_lote(candidatos: list[Artigo], nicho: str, quantidade: int, config: C
     )
 
 
-def validar_resposta(dados: object, ids_validos: list[str], min_resumo: int = MIN_RESUMO_COM_TEXTO) -> list[dict]:
+def validar_resposta(dados: object, ids_validos: list[str],
+                     min_resumo: int | Callable[[list[int]], int] = MIN_RESUMO_COM_TEXTO) -> list[dict]:
     """Valida o JSON do lote. Estrutura errada invalida o lote; cada grupo é validado sozinho.
 
-    Devolve os grupos válidos com `ids` convertidos em índices de `ids_validos`.
+    Devolve os grupos válidos com `ids` convertidos em índices de `ids_validos`. `min_resumo` pode
+    ser uma função dos índices do grupo, para o mínimo acompanhar o texto disponível em cada um.
     """
     if not isinstance(dados, dict) or not isinstance(dados.get("grupos"), list):
         raise RespostaInvalida("Esperado objeto com a lista 'grupos'")
@@ -631,13 +647,17 @@ def validar_resposta(dados: object, ids_validos: list[str], min_resumo: int = MI
         if (not isinstance(ids, list) or not ids
                 or not all(isinstance(i, str) and i.strip() in posicao for i in ids)
                 or not isinstance(titulo, str) or not 10 <= len(titulo.strip()) <= 200
-                or not isinstance(texto, str) or len(texto.strip()) < min_resumo):
+                or not isinstance(texto, str)):
+            descartados += 1
+            continue
+        indices = list(dict.fromkeys(posicao[i.strip()] for i in ids))
+        if len(texto.strip()) < (min_resumo(indices) if callable(min_resumo) else min_resumo):
             descartados += 1
             continue
         rel = g.get("relevancia", 5)
         rel = float(rel) if isinstance(rel, (int, float)) and not isinstance(rel, bool) else 5.0
         validos.append({
-            "ids": list(dict.fromkeys(posicao[i.strip()] for i in ids)),
+            "ids": indices,
             "nicho": str(g.get("nicho") or ""),
             "relevancia": max(0.0, min(10.0, rel)),
             "titulo": " ".join(titulo.split()),
@@ -666,7 +686,10 @@ class GeminiResumidor:
         levanta RespostaInvalida quando ela propõe grupos mas nenhum passa nas regras."""
         prompt = prompt_lote(artigos, nicho, quantidade, self.config, criterios, excluir)
         ids = [id_artigo(a) for a in artigos]
-        minimo = MIN_RESUMO_COM_TEXTO if any(a.trecho.strip() for a in artigos) else MIN_RESUMO_SO_MANCHETE
+
+        def minimo(indices: list[int]) -> int:
+            return MIN_RESUMO_SO_MANCHETE if base_do_resumo([artigos[i] for i in indices]) else MIN_RESUMO_COM_TEXTO
+
         brutos, modelo = self.orquestrador.gerar_json(
             prompt, lambda d: validar_resposta(d, ids, minimo), rotulo=f"lote '{nicho}'")
         for b in brutos:
@@ -678,6 +701,6 @@ class GeminiResumidor:
         if not grupos:
             raise RespostaInvalida("Nenhum grupo aproveitável depois das regras de agrupamento")
         for g in grupos:
-            g.origem, g.modelo = "ia", modelo
+            g.origem, g.modelo, g.base = "ia", modelo, base_do_resumo(g.artigos)
         log.info("Lote '%s': %s devolveu %d grupos válidos; %d após as regras", nicho, modelo, len(brutos), len(grupos))
         return grupos

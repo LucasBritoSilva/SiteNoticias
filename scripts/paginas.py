@@ -270,6 +270,12 @@ class Robots:
             return True  # 404 etc.: o site não publica regras
         rp = RobotFileParser()
         rp.parse(resp.text.splitlines())
+        # RFC 9309: vale a regra mais específica (caminho mais longo; no empate, Allow). O
+        # RobotFileParser aplica a primeira que casar, o que recusava, por exemplo, o que um site
+        # libera com "Disallow: /" seguido de "Allow: /pasta/".
+        for entrada in [*rp.entries, rp.default_entry]:
+            if entrada:
+                entrada.rulelines.sort(key=lambda r: (-len(r.path), not r.allowance))
         return rp
 
 
@@ -355,25 +361,32 @@ def obter_pagina(url: str, robots: Robots, sessao=None, limitador: LimitadorPorD
 
 
 def baixar_imagem(
-    imagem_url: str, pasta: Path, nome: str, robots: Robots, sessao=None
+    imagem_url: str, pasta: Path, nome: str, robots: Robots, sessao=None, motivos: list[str] | None = None
 ) -> str | None:
-    """Salva a imagem em `pasta` e devolve o nome do arquivo, ou None se não for possível."""
-    if not imagem_url or not robots.permitido(imagem_url):
+    """Salva a imagem em `pasta` e devolve o nome do arquivo, ou None (o porquê vai em `motivos`)."""
+
+    def falhou(motivo: str) -> None:
+        if motivos is not None:
+            motivos.append(motivo)
+
+    if not imagem_url:
         return None
+    if not robots.permitido(imagem_url):
+        return falhou("imagem bloqueada pelo robots.txt")
     http = sessao or requests
     try:
         resp = http.get(imagem_url, headers={"User-Agent": USER_AGENT, "Accept": "image/*"}, timeout=TIMEOUT, stream=True)
         if resp.status_code != 200:
-            return None
+            return falhou(f"download da imagem: HTTP {resp.status_code}")
         tipo = resp.headers.get("Content-Type", "").split(";")[0].strip().lower()
         if tipo not in TIPOS_IMAGEM:
-            return None
+            return falhou(f"formato de imagem não aceito ({tipo or 'sem Content-Type'})")
         dados = _ler_limitado(resp, MAX_IMAGEM + 1)
     except Exception as exc:  # noqa: BLE001
         log.info("Falha ao baixar imagem %s: %s", imagem_url, exc)
-        return None
+        return falhou("download da imagem: erro de rede ou timeout")
     if not 500 < len(dados) <= MAX_IMAGEM:
-        return None
+        return falhou("imagem pequena ou grande demais")
     arquivo = f"{nome}.{TIPOS_IMAGEM[tipo]}"
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / arquivo).write_bytes(dados)
@@ -400,6 +413,7 @@ def enriquecer_artigos(artigos: list[Artigo], robots: Robots, sessao=None,
             a.url = resolvedor.resolver(a.link, local) or a.link
             if "news.google.com" in urlsplit(a.url).netloc:
                 local["sem_url_original"] += 1
+                a.motivo_sem_imagem = "link do Google Notícias não resolvido"
                 return  # não conseguimos chegar à matéria original: fica com os metadados do feed
             pagina = obter_pagina(a.url, robots, sessao, limitador)
             if pagina.motivo and not (pagina.trecho or pagina.descricao):
@@ -411,6 +425,8 @@ def enriquecer_artigos(artigos: list[Artigo], robots: Robots, sessao=None,
             if pagina.descricao:
                 a.descricao = pagina.descricao
             a.imagem_url = pagina.imagem_url
+            if not a.imagem_url:
+                a.motivo_sem_imagem = f"página: {pagina.motivo}" if pagina.motivo else "página sem og:image"
             if a.trecho:
                 local["texto_extraido"] += 1
         except Exception as exc:  # noqa: BLE001 - isolamento: uma matéria não derruba as outras
@@ -427,11 +443,11 @@ def enriquecer_artigos(artigos: list[Artigo], robots: Robots, sessao=None,
 
 
 def imagem_do_grupo(
-    artigos: list[Artigo], pasta: Path, nome: str, robots: Robots, sessao=None
+    artigos: list[Artigo], pasta: Path, nome: str, robots: Robots, sessao=None, motivos: list[str] | None = None
 ) -> str | None:
     """Tenta a imagem de cada fonte, na ordem; devolve o nome do arquivo salvo ou None."""
     for a in artigos:
-        arquivo = baixar_imagem(a.imagem_url, pasta, nome, robots, sessao)
+        arquivo = baixar_imagem(a.imagem_url, pasta, nome, robots, sessao, motivos)
         if arquivo:
             return arquivo
     return None

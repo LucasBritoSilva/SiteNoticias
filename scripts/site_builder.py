@@ -22,6 +22,12 @@ BRASILIA = timezone(timedelta(hours=-3), "Brasília")  # UTC-3 o ano todo, sem h
 HORARIOS_ATUALIZACAO = ("19:17",)
 TITULO_SITE = "Notícias por nicho"
 IMAGEM_GENERICA = "generica.svg"
+AVISOS_DE_BASE = {
+    "manchete": "Informação limitada: só as manchetes estavam disponíveis, porque o texto das matérias não "
+                "pôde ser lido. Confira as fontes originais.",
+    "trecho_curto": "Informação limitada: só trechos curtos das matérias estavam disponíveis. Confira as fontes "
+                    "originais.",
+}
 
 
 def _lista_horarios(horarios: tuple[str, ...]) -> str:
@@ -104,7 +110,8 @@ def _caminho_imagem(item: Item, prefixo: str) -> str:
 def pagina_index(itens: list[Item], nichos: list[str], atualizado: datetime) -> str:
     cartoes = []
     for it in itens:
-        selo = '\n    <p class="selo">Sem resumo por IA</p>' if it.local else ""
+        rotulo = "Sem resumo por IA" if it.local else "Informação limitada" if it.resumo.base else ""
+        selo = f'\n    <p class="selo">{rotulo}</p>' if rotulo else ""
         botao = "Ver fontes" if it.local else "Ler resumo"
         cartoes.append(
             f"""<article class="cartao">
@@ -172,6 +179,9 @@ def pagina_resumo(item: Item, atualizado: datetime) -> str:
         texto = "\n".join(
             f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", item.resumo.resumo) if p.strip()
         )
+        aviso = AVISOS_DE_BASE.get(item.resumo.base)
+        if aviso:
+            texto = f'<p class="aviso-local">{esc(aviso)}</p>\n{texto}'
         data = f"Resumo gerado em {data_legivel(item.data or atualizado)}"
         rodape = "Resumo gerado automaticamente a partir das fontes acima. Confira sempre as matérias originais."
         descricao = item.resumo.resumo[:150]

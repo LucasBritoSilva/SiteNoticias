@@ -24,14 +24,14 @@ jobs:
     timeout-minutes: 35
     steps:
       - name: Baixar o repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # A ponta atual da branch, e não o commit de quando a execução foi disparada: quem
           # ficou na fila precisa enxergar o que a execução anterior publicou.
           ref: ${{ github.ref_name }}
 
       - name: Instalar o Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip

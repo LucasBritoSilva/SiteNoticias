@@ -77,5 +77,11 @@ def test_execucao_na_fila_usa_a_ponta_atual_da_branch():
     assert "ref: ${{ github.ref_name }}" in TEXTO
 
 
+def test_actions_em_versoes_que_rodam_em_node_24_sem_flags_de_compatibilidade():
+    assert "actions/checkout@v7" in TEXTO and "actions/setup-python@v7" in TEXTO
+    assert "FORCE_JAVASCRIPT_ACTIONS" not in TEXTO and "ACTIONS_ALLOW_USE_UNSECURE" not in TEXTO
+    assert 'python-version: "3.12"' in TEXTO and "cache: pip" in TEXTO
+
+
 def test_workflow_versiona_o_cache_dos_resumos():
     assert "git add -A dados" in TEXTO
