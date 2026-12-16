@@ -176,6 +176,194 @@
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "manchete"
+    },
+    {
+      "id": "ebe46600d2fb",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Câmara dos Deputados aprova medida provisória da terceira edição do Desenrola Brasil",
+      "resumo": "A Câmara dos Deputados aprovou, nesta terça-feira (15), a medida provisória 1.393/2026, que institui a terceira edição do programa Desenrola Brasil. O texto obteve 365 votos favoráveis, 105 contrários e uma abstenção, contando com orientação contrária do PL, do Novo e do partido Missão, e ainda precisa ser votado pelo Senado.\n\nO programa autoriza o governo federal a adquirir carteiras de dívidas inadimplidas de instituições financeiras, estabelecimentos comerciais e prestadores de serviços, aplicando descontos mínimos de 90% sobre os valores para posterior renegociação com os consumidores. O relator, senador Cid Gomes (PSB-CE), incluiu os microempreendedores individuais (MEIs) entre os beneficiários e permitiu que fundos de investimento em direitos creditórios também vendam suas carteiras ao governo.\n\nCom um aporte autorizado de R$ 15 bilhões, o relator estima a aquisição de dívidas totais de pelo menos R$ 150 bilhões. O Desenrola Brasil 3.0 terá vigência até junho de 2028, priorizando débitos originais inferiores a R$ 10 mil com atraso entre 720 e 1.645 dias contados a partir de 25 de setembro de 2026.",
+      "fontes": [
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUhPUlFNSjNtQk5CX0x0NzFrSFBZbVl5dnVRSUNFNFhXaGV1R1ktYmJEU3FfLUhLSEpFXzNzWHpJZTdjdEdoaVdYQndHa3dVNEdNQl9vZlEtVFNGZHhjM0hSdG1FekhDV0w2MHphWkNOQmo4cEwtUmdXZkxwU2tUUXhXZFUtRFExODJVZVNTbE1qZ3ZKTEJzdUhPYkRYVTdGTWdZVUhJRVdKN1o4S1VCalVOUzNnN19pSU1vNw?oc=5",
+          "imagem_url": "https://static.congressoemfoco.com.br/2026/12/15/cong_redes_retangular/2026/12/15/8e773c_cong_redes_retangular_img20261215190946440med.jpg",
+          "titulo": "Câmara aprova medida provisória da terceira edição do Desenrola Brasil",
+          "publicado": "2026-12-16T00:22:05+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "88b7fd7d73a9",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 8.0,
+      "titulo": "Cloudflare fecha contrato de US$ 8,6 bilhões com empresa de inteligência artificial",
+      "resumo": "A Cloudflare anunciou um acordo de sete anos com uma empresa de inteligência artificial dos Estados Unidos, cujo valor supera US$ 8,6 bilhões (cerca de R$ 49,7 bilhões) para investimentos em infraestrutura computacional e serviços de nuvem. O montante é dividido em um contrato de US$ 7,9 bilhões para infraestrutura de processamento com CPUs e mais de US$ 750 milhões em serviços de nuvem. Embora o nome da parceira não tenha sido revelado, a expansão busca atender à alta demanda de capacidade de processamento exigida por aplicações e agentes de IA.",
+      "fontes": [
+        {
+          "nome": "Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/cloudflare-fecha-contrato-bilionario-com-empresa-de-tecnologia/",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakFZUkE4cTNOTkpTNHFvcVJMTzJzbk5oTEhLY1NHME1lc1ZjanRNOEtLSE52d0c5WDh6OEV0UXlDUmRoc0thQkhldWlSUDZpN0VoY2N3U0JlNGJpV1RaMFVsUklmTjBjYjV0V2tlZnA4ZVVyZnJNcHFnZ2RiRTdEYkJsTU1LRV9HT2owM1N3YlRjY0lqTE1JVGxWR21PTXJUUlNzTEgwLTUyNnZMMUY4?oc=5",
+          "imagem_url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/0e865830-cloudflare-fecha-contrato-de-us-86-bilhoes-com-empresa-de-inteligencia-artificial.webp",
+          "titulo": "Cloudflare fecha contrato de US$ 8,6 bilhões com empresa de inteligência artificial",
+          "publicado": "2026-12-16T09:30:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "99221bb57aee",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 7.0,
+      "titulo": "OpenAI, Anthropic e Meta revelam operação russa de desinformação com IA",
+      "resumo": "OpenAI, Anthropic e Meta uniram esforços para expor uma operação do exército russo voltada para o recrutamento no estrangeiro. A ação criminosa utilizava técnicas de desinformação em massa aliadas ao uso de inteligência artificial pelas gigantes tecnológicas para descobrir os contornos da iniciativa.",
+      "fontes": [
+        {
+          "nome": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/openai-anthropic-e-meta-unidas-contra-operacao-russa-de-desinformacao_n1785816",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlVjNVBJbGxwX25Ja1NjR0FHNDdjWkVVc1paZlRpZGVMTnhTUTYtbzJIdTdaek1NS2dBRTNMTE8xcG5reDR2eHBKc3ZCQkRRdVpHSHh6OUFFM3F6Zm16LTVBMWc4cXp5RnEyNVJPd2x5cW15Umd0dm5mNTJ1cHc4SUxzbXdHM21pUnpyOFBhWjNtSlZJV3F6Z28xSjdCc1Q2RDdSVEFXdkJ2eTB3LWp3SG5n?oc=5",
+          "imagem_url": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bd63e3e79979438d02e1a6bc91a72e8.JPG?w=860&q=75&auto=format",
+          "titulo": "OpenAI, Anthropic e Meta unidas contra operação russa de desinformação",
+          "publicado": "2026-12-16T09:50:13+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "trecho_curto"
+    },
+    {
+      "id": "e1eea0b23165",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Esportes",
+      "relevancia": 8.0,
+      "titulo": "Corinthians dificulta saída de Raniele após interesse do Athletico-PR para 2027",
+      "resumo": "O Athletico-PR demonstrou interesse na contratação do volante Raniele, do Corinthians, a pedido do técnico Odair Hellmann, visando reforçar o elenco para a disputa da Libertadores em 2027. O clube paranaense consultou a diretoria do Timão sobre as condições contratuais do jogador.\n\nContudo, o acordo é considerado difícil. Raniele tem vínculo com o clube paulista até dezembro de 2028, e a diretoria corinthiana não tem a intenção de negociá-lo, avaliando que sua saída exigiria uma reposição em um mercado onde a equipe já enfrenta dificuldades. O Corinthians convive com problemas financeiros, salários atrasados e transfer bans, buscando evitar uma saída em massa de atletas. Por enquanto, o Athletico-PR apenas acompanha a situação e o clube paulista não sinalizou abertura para conversas.",
+      "fontes": [
+        {
+          "nome": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/corinthians-dificulta-saida-de-raniele-apos-investida-do-athletico-pr,a951c5505b928c765cee2bcc716ba0a9wh6j4d7i.html",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQm1zMVlIa05kd201VmRyaEx4T1NSUkd3VEpocDJZWWdpRXliclFXWnVpQkFveE9HLVg0d2RtOVpIQW4tN3U1M24yU2lldlJ3eE54aHpTS1c2WWtrMmVZcFgzUC0tSnQ0aHY5djJHY0M4SUY2WUtyU0syRE9WYnJBeDhmY0VtZzloaVROd3NBVlBhY0xiTXN0N0w1dkdTSHcyZUFwQm9vQm5ablNRWlNGS0RGQ25Wc3R0ZGFOSWxPaGtwa0FSbnU4Xy05V1Y1cU9PTThfLW9IeTRhZlVhWWlMX2lzTElpbDBMN1pETDVtQXkxdEEzSlpLb1RiYVBjWmdIU2c4?oc=5",
+          "imagem_url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/16/1821366459-ranielesccp.jpg",
+          "titulo": "Corinthians dificulta saída de Raniele após investida do Athletico-PR",
+          "publicado": "2026-12-16T09:30:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "24aa14aaa8d5",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 9.0,
+      "titulo": "Aposta simples feita em Campo Grande acerta sozinha as seis dezenas da Mega-Sena e fatura R$ 15,3 milhões",
+      "resumo": "Uma aposta simples registrada em Campo Grande (MS) acertou sozinha as seis dezenas do concurso 3.099 da Mega-Sena, realizado na noite de terça-feira (15). O apostador vai receber o prêmio de R$ 15.317.036,35. O bilhete premiado foi feito na Lotérica Campo Grande, localizada na Rua Brilhante, na Vila Bandeirante.\n\nAlém do prêmio principal em solo sul-mato-grossense, o sorteio registrou outras 18 apostas vencedoras na quina, que vão pagar R$ 58.231,21 cada, incluindo uma aposta feita no município de Coxim, na Lotérica Júlia Maria. Na quadra, 1.883 apostas acertaram quatro números e receberão R$ 795,20 cada. O concurso arrecadou cerca de R$ 35,9 milhões.\n\nO concurso 3.099 marcou o último sorteio regular da Mega-Sena no ano de 2026. A partir desta quarta-feira (16), as apostas passam a ser exclusivas para a Mega da Virada (concurso 3.100), marcada para 1º de janeiro de 2027, com prêmio estimado em R$ 1 bilhão e cujos valores não acumulam.",
+      "fontes": [
+        {
+          "nome": "Vitória News",
+          "url": "https://vitorianews.com.br/mega-sena-3099-aposta-de-campo-grande-ganha-r-153-milhoes",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDF3ck91VlVydXdWTkNyaHJocVVrQktfai1ZWTFFZDJXLXZsRmFFcE5vNDFNMExKRnI5Y29xeVNYQVo5NEVSX3NFZ3lpMEJETW11bEJuU2dUR182eklTczNlbHlGZFp6VnJfZWtQTVJpM2pEUF9rY1VEQWczQjkyOGFPek9vSEpqcHRCeQ?oc=5",
+          "imagem_url": "https://vitorianews.com.br/storage/noticias/news_6a857df5e5118.webp",
+          "titulo": "Mega-Sena 3099: aposta de Campo Grande ganha R$ 15,3 milhões",
+          "publicado": "2026-12-16T09:39:32+00:00"
+        },
+        {
+          "nome": "G1",
+          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/sortudo-de-campo-grande-ganha-sozinho-r-153-milhoes-na-mega-sena.ghtml",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDV3UWs0NGRKcUtGNnpIUFpNZUJOUUFGa0tHQ1J3d2RjUkVKZkJRU1hZbF9NQk8xUVQzcUVnc0FiNG9fcWF3V2poQmlZS1NId18yUEhMZzd0ZHlEM2VEdzlpcWlfRk1jcWdMazFsUlozYXUxUzNkZnppc1FZYUZrQ0xzVENmbU1WWEF3d0RueXZlRWZHQ1owZTc3SkI4a0NfUzBNaXg0eVlOUmhhX1lHblU1cDJ1eUR3eld6NEV3bXRQZVQxbWN3T3ZfaS3SAdsBQVVfeXFMTW9pUXBBZF9qSFdQSlo4WFZTcVladUpvOXluRmdUUHdWTnJKcUI3M2tnSlB4cHlNaDV5b2o0WjJrZ1VCMl9zRGduNTAxQ1lmeDhDczREZGdEZEkzekZkaThCMEFZSFo0eUhQRVVtSkFyUGQxRmtwa2VIcUdjell1aUNsdWhkemV4dU9PTVhGLUUtcVFRbVZhZ3R2YzlCSHFMTEdUdmdwam9waFFFdU1fQnRNN0J3Qk1zdnpyTmxlMjN5OTFlSGJ2NElObGUtTEROWm1YdDV0OFZ1bnZz?oc=5",
+          "imagem_url": "https://s2-g1.glbimg.com/s5ir3XFCdJFw9zfmUZZ2zz4LIAY=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/n/5122vQSlypIk6b2elPsw/ddfhygj.png",
+          "titulo": "Sortudo de Campo Grande ganha sozinho R$ 15,3 milhões na Mega-Sena",
+          "publicado": "2026-12-16T09:40:37+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "89ad6b8f1b75",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Esportes",
+      "relevancia": 9.0,
+      "titulo": "Corinthians vence o Athletico por 2 a 0 e conquista a Supercopa Sub-17",
+      "resumo": "O Corinthians derrotou o Athletico por 2 a 0 e sagrou-se campeão da Supercopa Sub-17.",
+      "fontes": [
+        {
+          "nome": "É o Time do Povo - Notícias do Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRdIBsAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRdIBsAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Corinthians vence o Athletico por 2 a 0 e conquista a Supercopa Sub-17",
+          "publicado": "2026-12-16T02:47:59+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "1f48c352d457",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 8.0,
+      "titulo": "Mato Grosso do Sul tem 37 cidades atingidas pelas chuvas e alerta para novos acumulados",
+      "resumo": "O estado de Mato Grosso do Sul já registra 37 municípios afetados pelas chuvas e enfrenta a previsão de novos volumes significativos que podem chegar a 256 mm até o final do ano.",
+      "fontes": [
+        {
+          "nome": "Blog do Nélio",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDgxYWNMMVdaS2o4b2VRUGlXSmY0cHFpUm11LThaeFJGMGVyU1JOUVZIbmhQR0l1ekNHZzRNbWdCX3pwVWlkUFRDZ2otNFVYUU1kb3ZrNjVoZGdvU1JvTjBXM3JxME5sdUszV3dBVHBrWWp2RVRUd1ZvWmRNdFJPaGN1endVLTdJZ1Rmc216TmJLUWpqM1dHTTJ3c3hUZjNWMk5vXw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDgxYWNMMVdaS2o4b2VRUGlXSmY0cHFpUm11LThaeFJGMGVyU1JOUVZIbmhQR0l1ekNHZzRNbWdCX3pwVWlkUFRDZ2otNFVYUU1kb3ZrNjVoZGdvU1JvTjBXM3JxME5sdUszV3dBVHBrWWp2RVRUd1ZvWmRNdFJPaGN1endVLTdJZ1Rmc216TmJLUWpqM1dHTTJ3c3hUZjNWMk5vXw?oc=5",
+          "imagem_url": "",
+          "titulo": "Preocupante! Com 37 cidades atingidas, MS pode ter mais 256 mm de chuva até o fim do ano",
+          "publicado": "2026-12-15T21:59:49+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "7e0e9d042b92",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 7.0,
+      "titulo": "Novos recursos do ChatGPT permitem envio direto de e-mails pelos bots",
+      "resumo": "Os bots do ChatGPT ganharam a capacidade de enviar e-mails diretamente pelos usuários, pulando a etapa tradicional do rascunho.",
+      "fontes": [
+        {
+          "nome": "Notebookcheck.info",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1ZjRWx6dkpXUFdpdnQyTUFxVWh3SXlLZFVKTGticDkxb21Qbld2U183NHFPT0pBdjlyOEFRX3B2VlFSYXA1SVRLOHNjQmpGNkpfMHgzNjBCN2FCelNnX282OHNiQktIVFVzSVdCcUNtSFhjN1NzLTNFTFpMWmJ2OExVWDRoUkVGclktdTltVDhHaXoxcjFvdUx0aFNlWHhPdUc0WFpVNmV4Umx2dkNGVDR4czRqTk5NcDZMZHJYTHNSTjFjNEE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1ZjRWx6dkpXUFdpdnQyTUFxVWh3SXlLZFVKTGticDkxb21Qbld2U183NHFPT0pBdjlyOEFRX3B2VlFSYXA1SVRLOHNjQmpGNkpfMHgzNjBCN2FCelNnX282OHNiQktIVFVzSVdCcUNtSFhjN1NzLTNFTFpMWmJ2OExVWDRoUkVGclktdTltVDhHaXoxcjFvdUx0aFNlWHhPdUc0WFpVNmV4Umx2dkNGVDR4czRqTk5NcDZMZHJYTHNSTjFjNEE?oc=5",
+          "imagem_url": "",
+          "titulo": "Os bots do ChatGPT podem enviar e-mails por você: quando pulam a etapa do rascunho",
+          "publicado": "2026-12-16T09:04:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "7a5fa0270f03",
+      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 7.0,
+      "titulo": "Meta expande agentes de IA e leva o Muse para o mercado indiano",
+      "resumo": "A Meta levou o seu agente de inteligência artificial Muse para a Índia, movimento que ocorreu após a remoção de agentes concorrentes do WhatsApp.",
+      "fontes": [
+        {
+          "nome": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXZrUVl3N3NmVkZNS1dkUGE5VG1aZTE1Qndud0oxMFUzUXd1VUlydkxnYzVsYW9oNTFsUzhDQXlWbUFOYzhQYVp3NkRTX2N3RUtyRDZ0Q1VXS1pOSHNRSWFMQmdZd3JwajVPd2Fvd2tHdGppNEdULXRkSTFUMHBYeklBTHNUaEF2bV9tV0xBX2VETXZVbnRmdE1ZdS1LSHZWZ3pwRG1RRWJzUlRab2pXZmlXWFVyWkFuTy15NVZXR1V0M1FkR09URzln?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXZrUVl3N3NmVkZNS1dkUGE5VG1aZTE1Qndud0oxMFUzUXd1VUlydkxnYzVsYW9oNTFsUzhDQXlWbUFOYzhQYVp3NkRTX2N3RUtyRDZ0Q1VXS1pOSHNRSWFMQmdZd3JwajVPd2Fvd2tHdGppNEdULXRkSTFUMHBYeklBTHNUaEF2bV9tV0xBX2VETXZVbnRmdE1ZdS1LSHZWZ3pwRG1RRWJzUlRab2pXZmlXWFVyWkFuTy15NVZXR1V0M1FkR09URzln?oc=5",
+          "imagem_url": "",
+          "titulo": "Meta leva o agente de IA Muse para a Índia após tirar agentes concorrentes do WhatsApp na marra",
+          "publicado": "2026-12-16T06:16:04+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
     }
   ]
 }
