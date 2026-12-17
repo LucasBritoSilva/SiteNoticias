@@ -2,182 +2,6 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "fe94a2e737d1",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Renan Santos acusa grupo ligado a Nikolas Ferreira de atacar Cleitinho",
-      "resumo": "Renan Santos acusou um grupo ligado a Nikolas de realizar ataques contra Cleitinho após um show de pagode.",
-      "fontes": [
-        {
-          "nome": "Por Dentro de Minas",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUzQwNHFOY1NZTHMtMThsb05IbUl5RTE2TkduTUpSUGdiZzEtRGpCbGxSWnh2SzJPZDVpeGZ6WVk0X0xaZk80RGxlM2xCbkxIVlBUOEZMVkh5emNFd05SN2xndFU2WkNValRyaUMzTm01cWhILWdLTlZTOVR4WlVOYnNUX3VHYW0yQ2NyTEFRNlY1di14WVQxLV9jT2o1TjN6N0VxMjh4OWdTcmphTUJjU3RvZlZraVFDN3g4cG93Q3JuVEJ0UnJGd0U1dG8wYkJsbmQxWE1fTQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUzQwNHFOY1NZTHMtMThsb05IbUl5RTE2TkduTUpSUGdiZzEtRGpCbGxSWnh2SzJPZDVpeGZ6WVk0X0xaZk80RGxlM2xCbkxIVlBUOEZMVkh5emNFd05SN2xndFU2WkNValRyaUMzTm01cWhILWdLTlZTOVR4WlVOYnNUX3VHYW0yQ2NyTEFRNlY1di14WVQxLV9jT2o1TjN6N0VxMjh4OWdTcmphTUJjU3RvZlZraVFDN3g4cG93Q3JuVEJ0UnJGd0U1dG8wYkJsbmQxWE1fTQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Renan Santos acusa grupo ligado a Nikolas de atacar Cleitinho após show de pagode",
-          "publicado": "2026-12-14T22:24:12+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "cc532ef7e782",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 8.0,
-      "titulo": "ChatGPT ganha nova ferramenta para controlar computador por voz",
-      "resumo": "O ChatGPT recebeu uma nova ferramenta batizada de Skydive, que permite à inteligência artificial executar tarefas diretamente no computador por meio de instruções faladas ou digitadas. O recurso consegue ver a tela, clicar em botões, escrever textos e navegar entre aplicativos em tempo real, operando a uma velocidade superior a dez vezes a de ferramentas anteriores.\n\nDurante o uso, o usuário pode descrever a demanda e acompanhar a execução, além de fazer ajustes ou alterar a direção do processo a qualquer momento. A tecnologia funciona com um fluxo contínuo de vídeo da área de trabalho e áudio em tempo real, reduzindo o intervalo entre a ordem e a ação. Em testes com o benchmark OSWorld 2.1, o sistema demonstrou capacidade de auxiliar em tarefas como edição de imagens e uso de programas.",
-      "fontes": [
-        {
-          "nome": "Fast Company Brasil",
-          "url": "https://fastcompanybrasil.com/ia/chatgpt-ganha-ferramenta-controla-computador-comandos-de-voz/",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGQ2ZzF3WEVIRVQ1V0c3T0M2OURNT1RhUUJqSkZSLVJqdGdIT0NPSlNsa2tUUDk4LUpBMU5WQ3F6YUxscjlfRnJ4ZkJUbUdsSk9vRm1OZ3lKcHM2d3FBbWV3VVZyTHQwWGIyYTlMWk5FWFc2WGtMNnpwZ2pwX3Q3ZDZiZ3h2VnQxVDFlaWlDWUZWcWhBYmUtWVl3?oc=5",
-          "imagem_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/openai-skydive.jpg",
-          "titulo": "ChatGPT ganha ferramenta que controla o computador por comandos de voz",
-          "publicado": "2026-12-15T15:59:01+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "7ab59a35fc96",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 8.0,
-      "titulo": "Sekiro: No Defeat transforma jogo da FromSoftware em anime",
-      "resumo": "A obra Sekiro: No Defeat foi anunciada para transformar a brutalidade característica da desenvolvedora FromSoftware em uma produção de anime.",
-      "fontes": [
-        {
-          "nome": "Correio Braziliense",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnhKLS1DdVNOaWJLc0pRbGNOSUNNV0tmQmVBY2JnejNhaHZ1MGNMTzJFWjhNYl9lLUFaTGlrVDVnMWhWMkVXT2tyUl83U2tOem5lWFFlZ3Q0aVVaM1d1eGNOeW1aa0dERFd4amZWZjN3Rms1RkVQMnY1OFA1NmdYTzZSQmM5VlVVSkd5aXctQk5VWWtNUkNHV3BsdERySlpyblBSN3JxZGQ1YzA5akZBRzhGaDdlM2tIV0UwLU5mbWstcGRYaEdaMExmcnZYSW5zRzk3SExXbXDSAd4BQVVfeXFMT01KcTlJZmxNeVUtZUJKUW9iRlB1XzVzbWh5eFBsLTA3Y1ZFNzhjcnpLS3BmaEVHSzlVVUwzajRvTV84aWMtQUJtbjlOa2d2TFdlb2JPMEJic0NpbHRyMWZrZjR5NnBJdThha1ZaczI0bkU4cmh0aW13aDVLalNaYXh3VlNwTkZPVjhRcDJMMHlWOVFGc3dpNzBHUkEydDVES3owbXNuamZONVZQMGYxaFRibkF0czZwbjJWbzN6eDJQcHpZS013blBuWGJpaGI4c29ISk1MeWZndFlDT2VR?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnhKLS1DdVNOaWJLc0pRbGNOSUNNV0tmQmVBY2JnejNhaHZ1MGNMTzJFWjhNYl9lLUFaTGlrVDVnMWhWMkVXT2tyUl83U2tOem5lWFFlZ3Q0aVVaM1d1eGNOeW1aa0dERFd4amZWZjN3Rms1RkVQMnY1OFA1NmdYTzZSQmM5VlVVSkd5aXctQk5VWWtNUkNHV3BsdERySlpyblBSN3JxZGQ1YzA5akZBRzhGaDdlM2tIV0UwLU5mbWstcGRYaEdaMExmcnZYSW5zRzk3SExXbXDSAd4BQVVfeXFMT01KcTlJZmxNeVUtZUJKUW9iRlB1XzVzbWh5eFBsLTA3Y1ZFNzhjcnpLS3BmaEVHSzlVVUwzajRvTV84aWMtQUJtbjlOa2d2TFdlb2JPMEJic0NpbHRyMWZrZjR5NnBJdThha1ZaczI0bkU4cmh0aW13aDVLalNaYXh3VlNwTkZPVjhRcDJMMHlWOVFGc3dpNzBHUkEydDVES3owbXNuamZONVZQMGYxaFRibkF0czZwbjJWbzN6eDJQcHpZS013blBuWGJpaGI4c29ISk1MeWZndFlDT2VR?oc=5",
-          "imagem_url": "",
-          "titulo": "'Sekiro: No Defeat' transforma a brutalidade da FromSoftware em anime",
-          "publicado": "2026-12-15T15:38:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "08d5788a30d1",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 8.0,
-      "titulo": "O Arco Wano de One Piece chega à Netflix após espera de sete anos",
-      "resumo": "Após uma espera de sete anos pelos fãs, o Arco Wano de One Piece finalmente foi disponibilizado no catálogo da Netflix.",
-      "fontes": [
-        {
-          "nome": "Thunder Wave",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QRzhOVkdhd1FXSFR1anVkZjdib2JlNmlhRUZmRlRnS2FobVBmSEFSeU91MXBzZXFBZjdyelpNcnZrWm95T2RZUEQ1Y2h3Yms0TUdWSExyYjg0Wml6cjZlYzBXbW9qOVNaUy1wRmEzZDZiNzdP?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QRzhOVkdhd1FXSFR1anVkZjdib2JlNmlhRUZmRlRnS2FobVBmSEFSeU91MXBzZXFBZjdyelpNcnZrWm95T2RZUEQ1Y2h3Yms0TUdWSExyYjg0Wml6cjZlYzBXbW9qOVNaUy1wRmEzZDZiNzdP?oc=5",
-          "imagem_url": "",
-          "titulo": "Chegou ao Fim a Espera de 7 Anos: O Arco Wano de One Piece Agora Está no Netflix",
-          "publicado": "2026-12-15T15:20:03+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "b5685424ff0d",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Esportes",
-      "relevancia": 9.0,
-      "titulo": "Corinthians destrava negociação e encaminha a renovação de contrato de Miguel Moscardo",
-      "resumo": "O Corinthians resolveu um entrave para destravar a negociação e encaminhou a renovação de contrato de Miguel Moscardo, joia da base do clube. A nova multa rescisória do jogador chega a R$ 620 milhões. Além disso, a equipe se prepara para decidir a Supercopa Sub-17 contra o Athletico-PR.",
-      "fontes": [
-        {
-          "nome": "ESPN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMHBPd2VRd2dvT2RUSkx4bVNQOVJWZ1RVNWdMd2t6QmtxVmxIT29NdVRhaWRxMzNHdVhlMU5Iel9zeW1EVHQzX2x0M0xwQS1MM2JKeEtvWDNPcVo2alk4UUFWbUJ4Y3NpcmFBaHM0S2xGN1hXYzJEd3ZkaUxxWDVLcnlFYWVVYkV6RlMxLXp2bmNjVnR1OUdFMkhVb0l3Z3BMcWt4bHRBaGJoSnM2R3RUQjhGRDZ0cFBxUk5SbXVvWlFSbXRRT2FILThEN21aUmxfd3NJejU1UnlBR0xLODZhSEhxb09zR0ZlbHNKS3NUdG8?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMHBPd2VRd2dvT2RUSkx4bVNQOVJWZ1RVNWdMd2t6QmtxVmxIT29NdVRhaWRxMzNHdVhlMU5Iel9zeW1EVHQzX2x0M0xwQS1MM2JKeEtvWDNPcVo2alk4UUFWbUJ4Y3NpcmFBaHM0S2xGN1hXYzJEd3ZkaUxxWDVLcnlFYWVVYkV6RlMxLXp2bmNjVnR1OUdFMkhVb0l3Z3BMcWt4bHRBaGJoSnM2R3RUQjhGRDZ0cFBxUk5SbXVvWlFSbXRRT2FILThEN21aUmxfd3NJejU1UnlBR0xLODZhSEhxb09zR0ZlbHNKS3NUdG8?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians destrava negociação e encaminha renovação com Miguel Moscardo; multa chega a R$ 620 milhões",
-          "publicado": "2026-12-15T16:03:41+00:00"
-        },
-        {
-          "nome": "VAVEL.com",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVWxZeDl0aEh1WUVCRGJBS20wNHIyWHNUZHE4SXBqNnBJV1B0bjM2VTVpaUhzdXYwZUFkR2lZUkp2WTZvMXhLakhEU1pLM1BCdGhsODJUTFZBWnI4WndacS0tQUlZR0cwVUF4eHFPMUZUY3lnZTFJN2tleFBvcFFocTFLZGF2UGJYcEU0Zy1CZEJqN0RLanM1NnkxTzI0UmZwa3YxU0ZuX3JCNUg3UUFVc1YwSGNubzRLXzhZR0tMa0E4bE1zNEJhSVAwZGYwdkdrUlpTN0tFNi1HaElfdWZaSmJCNVFSdVhoeVluQ0lybXY5cy1XRFRUZ2tYcw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVWxZeDl0aEh1WUVCRGJBS20wNHIyWHNUZHE4SXBqNnBJV1B0bjM2VTVpaUhzdXYwZUFkR2lZUkp2WTZvMXhLakhEU1pLM1BCdGhsODJUTFZBWnI4WndacS0tQUlZR0cwVUF4eHFPMUZUY3lnZTFJN2tleFBvcFFocTFLZGF2UGJYcEU0Zy1CZEJqN0RLanM1NnkxTzI0UmZwa3YxU0ZuX3JCNUg3UUFVc1YwSGNubzRLXzhZR0tMa0E4bE1zNEJhSVAwZGYwdkdrUlpTN0tFNi1HaElfdWZaSmJCNVFSdVhoeVluQ0lybXY5cy1XRFRUZ2tYcw?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians decide Supercopa Sub-17 ante Athletico-PR e renova com Miguel Moscardo",
-          "publicado": "2026-12-15T16:00:21+00:00"
-        },
-        {
-          "nome": "ge",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYl9oMUEySUhZMGM3YjFpWEJsZzB3LTNDUE96V1Q2YzMyclhLWHFnOWxwNTRtUlAxbW56UUVzeUM3YjN0V0RGeVhfdjE3N01uT0hnVlNjdWgzWXhOLWN6S3BBZjVDZVZlRUJVMVR2RnVzNlhVT0lrR2taczdfMUp5RVh4dS1zWk91ZG96UF9YeDFDWEtUMGNscnVWc3JJQ0hBSkUyZjU1d05pVTNmVmFXUzRqbG1LOUdoLTBRNEViVWotcFc4SnFoZzV3N3dRQ2I0WWxLVEpad2Q1LUtseGFxQkJERlFNc1M3bGJ3TUhBQkHSAf8BQVVfeXFMTUE5RjlHMXU1SDhkM09hT0NBa1dkaUM3bElEWkpNYXhsS1VZbzdQODlBXzlUMnZQQV8wU0Y2dVRrMlVpV3RnS09xT1E0QTh5X3MyUUVFT0RQWFRsSDlxclk4Rk9uQzgyQ1RVd3IyQ25jcHM5a3h3ZllYb0kxOHBGQ2g4TURDc3UtWFZPVGRXRjRYZ2NNRGNyc3c1TF9iNmZuUFFsV1RhYUlDVVphN1pLbU42dGlMUERCX1p6LUkxQUFFbHBxSm1jZWNkZ0IzSjkzc3hMVjlEcFE4TlpoYzJuM3hlMG84SUNjQ2VOZm5qbHlvbWk4dnpzQnl0S2NoSzRj?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYl9oMUEySUhZMGM3YjFpWEJsZzB3LTNDUE96V1Q2YzMyclhLWHFnOWxwNTRtUlAxbW56UUVzeUM3YjN0V0RGeVhfdjE3N01uT0hnVlNjdWgzWXhOLWN6S3BBZjVDZVZlRUJVMVR2RnVzNlhVT0lrR2taczdfMUp5RVh4dS1zWk91ZG96UF9YeDFDWEtUMGNscnVWc3JJQ0hBSkUyZjU1d05pVTNmVmFXUzRqbG1LOUdoLTBRNEViVWotcFc4SnFoZzV3N3dRQ2I0WWxLVEpad2Q1LUtseGFxQkJERlFNc1M3bGJ3TUhBQkHSAf8BQVVfeXFMTUE5RjlHMXU1SDhkM09hT0NBa1dkaUM3bElEWkpNYXhsS1VZbzdQODlBXzlUMnZQQV8wU0Y2dVRrMlVpV3RnS09xT1E0QTh5X3MyUUVFT0RQWFRsSDlxclk4Rk9uQzgyQ1RVd3IyQ25jcHM5a3h3ZllYb0kxOHBGQ2g4TURDc3UtWFZPVGRXRjRYZ2NNRGNyc3c1TF9iNmZuUFFsV1RhYUlDVVphN1pLbU42dGlMUERCX1p6LUkxQUFFbHBxSm1jZWNkZ0IzSjkzc3hMVjlEcFE4TlpoYzJuM3hlMG84SUNjQ2VOZm5qbHlvbWk4dnpzQnl0S2NoSzRj?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians resolve entrave para assinatura de contrato de Miguel Moscardo, joia da base",
-          "publicado": "2026-12-15T15:55:18+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "9b2a8def1284",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Esportes",
-      "relevancia": 7.0,
-      "titulo": "CBF divulga regulamento do Brasileirão de 2027 com novas regras",
-      "resumo": "A CBF divulgou o regulamento do Campeonato Brasileiro de 2027, trazendo mudanças nas regras de transferências e nos critérios de desempate da competição.",
-      "fontes": [
-        {
-          "nome": "mundial.fm.br",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzVMTXVUTVRRbEM0aXU5a3hTclg3cVo1RDBEVXNkTlZ1bmQtd29TNWw4T2VhS29OY2M2X1ZhOEwzNnVBa1Nkd3NUc0ZEM2FmYU1LLWN6MHU4TmFiWXFCYzVDOUdkdzBEMURKRXVOckFpdGJoZ3N3aTMtb2E2SjctY2RTRWpIcmJmM2l4V0Etb3A0eEE4V1BRblNsS21wMDA5Wnk1bXpWdEFlQzVhbGlGakJudkJyMHVxUmFhSDFmYUk3Qmtj?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzVMTXVUTVRRbEM0aXU5a3hTclg3cVo1RDBEVXNkTlZ1bmQtd29TNWw4T2VhS29OY2M2X1ZhOEwzNnVBa1Nkd3NUc0ZEM2FmYU1LLWN6MHU4TmFiWXFCYzVDOUdkdzBEMURKRXVOckFpdGJoZ3N3aTMtb2E2SjctY2RTRWpIcmJmM2l4V0Etb3A0eEE4V1BRblNsS21wMDA5Wnk1bXpWdEFlQzVhbGlGakJudkJyMHVxUmFhSDFmYUk3Qmtj?oc=5",
-          "imagem_url": "",
-          "titulo": "CBF divulga regulamento do Brasileirão de 2027 com mudanças nas transferências e critérios de desempate",
-          "publicado": "2026-12-15T16:01:33+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "01f4c89d632c",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 8.0,
-      "titulo": "Aumento de 33% nos casos de Covid-19 em Campo Grande com concentração em dezembro",
-      "resumo": "Os casos de covid aumentaram 33% em Campo Grande. O mês de dezembro concentra mais da metade dos registros da doença.",
-      "fontes": [
-        {
-          "nome": "G1",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUmNCVGhweWtLMld3eWNJRkhDNzdOV0VvRkxtbFB0dkhjb3l5LW9rWndMMUEydUpnRk5HcEo4aElxWEJyUU5JV1pKYUN2VjZjY1IteWhOdlhxYWRHTEQyTWc5ZHgyaEhYUHdEYUpuREF1SUxrVzd0d3JiM0F1WGR5RzY4S252cG1BalFWUklLYVNFc1BocEdaTzg1WjA3TW9talppZnlSMVYtNHhxbUUyYWZJa2RveUYydGFuWjYwbnQ5NjFZYjZ2MzU0OFpnVFRWQUd5cF8zV09EeW1RbTBocmlSUzNEeEhfdGxOR2I2ZzNUSmZTQURGLVNXWdIBigJBVV95cUxOUmVFckJKelFVcTNSRmZON1o1a25FWV80VWlfTlRQa1IwX0Y5SnlxVDZyT2tGM3FjR0hYTjVKc0tyanhMazlNNTJhb3dVMlgwd1RYRkw5bVlublM1VnVhQmNKTHJXTmlBQVpEcVFjUEZqRHhfeFJvSFJaYi13dnM2cEpsRk1leVJ1dFhiZ3gzeEdNQ1JLdmo2TFNpc3ctUlRtQjJ1QmxWLWk2SXRHX3E4OFNZMTZtZXVWNXBaQmViVmJiREtwcUFBTE1nNHJyWXFaNmx1b1NaWFBtLUdrOHVFWTFsc205MWJ3QWVnd2ZOTGsxaE5iWFhGcVhDOWlablI1Z1hYYTlOYllqQQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUmNCVGhweWtLMld3eWNJRkhDNzdOV0VvRkxtbFB0dkhjb3l5LW9rWndMMUEydUpnRk5HcEo4aElxWEJyUU5JV1pKYUN2VjZjY1IteWhOdlhxYWRHTEQyTWc5ZHgyaEhYUHdEYUpuREF1SUxrVzd0d3JiM0F1WGR5RzY4S252cG1BalFWUklLYVNFc1BocEdaTzg1WjA3TW9talppZnlSMVYtNHhxbUUyYWZJa2RveUYydGFuWjYwbnQ5NjFZYjZ2MzU0OFpnVFRWQUd5cF8zV09EeW1RbTBocmlSUzNEeEhfdGxOR2I2ZzNUSmZTQURGLVNXWdIBigJBVV95cUxOUmVFckJKelFVcTNSRmZON1o1a25FWV80VWlfTlRQa1IwX0Y5SnlxVDZyT2tGM3FjR0hYTjVKc0tyanhMazlNNTJhb3dVMlgwd1RYRkw5bVlublM1VnVhQmNKTHJXTmlBQVpEcVFjUEZqRHhfeFJvSFJaYi13dnM2cEpsRk1leVJ1dFhiZ3gzeEdNQ1JLdmo2TFNpc3ctUlRtQjJ1QmxWLWk2SXRHX3E4OFNZMTZtZXVWNXBaQmViVmJiREtwcUFBTE1nNHJyWXFaNmx1b1NaWFBtLUdrOHVFWTFsc205MWJ3QWVnd2ZOTGsxaE5iWFhGcVhDOWlablI1Z1hYYTlOYllqQQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Casos de covid aumentam 33% em Campo Grande, e dezembro concentra mais da metade dos registros",
-          "publicado": "2026-12-15T15:52:18+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "d233ae9d6650",
-      "gerado_em": "2026-12-15T16:04:39.994743+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Kim Kataguiri apresenta proposta para permitir gravações secretas como prova de acusação",
-      "resumo": "O deputado Kim Kataguiri quer permitir que gravações secretas sejam utilizadas como prova de acusação. A informação foi veiculada pelo Congresso em Foco em 14 de dezembro de 2026.",
-      "fontes": [
-        {
-          "nome": "Congresso em Foco",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjVvQWRUdUVMS3lUVjBVNHJjZlE5NnV5TE5FUUZFXzRLN1pOSE1NYVZoSDFabVR0ZDh4TzZwR0xkWThPWXN5V2VaRldURTVBcHBBMHNoUFBqdVJhOU90Z3dqMVF5UERoZXFSZGdMUDRPRUUxdzdNalJWbUZ2U1VQSlRqWWVGNC1YTVVyOE9wRzBlVjFHdUREeUFlSDh4Yk9JTnp2WEJmNm93QlpsZ0RpRGZEYlFqVkdfLXFv?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjVvQWRUdUVMS3lUVjBVNHJjZlE5NnV5TE5FUUZFXzRLN1pOSE1NYVZoSDFabVR0ZDh4TzZwR0xkWThPWXN5V2VaRldURTVBcHBBMHNoUFBqdVJhOU90Z3dqMVF5UERoZXFSZGdMUDRPRUUxdzdNalJWbUZ2U1VQSlRqWWVGNC1YTVVyOE9wRzBlVjFHdUREeUFlSDh4Yk9JTnp2WEJmNm93QlpsZ0RpRGZEYlFqVkdfLXFv?oc=5",
-          "imagem_url": "",
-          "titulo": "Kim Kataguiri quer permitir gravações secretas como prova de acusação",
-          "publicado": "2026-12-14T18:00:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
       "id": "ebe46600d2fb",
       "gerado_em": "2026-12-16T09:52:48.731212+00:00",
       "nicho": "Política",
@@ -360,6 +184,202 @@
           "imagem_url": "",
           "titulo": "Meta leva o agente de IA Muse para a Índia após tirar agentes concorrentes do WhatsApp na marra",
           "publicado": "2026-12-16T06:16:04+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "70d60cef78f2",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Política",
+      "relevancia": 8.0,
+      "titulo": "Câmara dos Deputados aprova projeto de Kim Kataguiri que anula redução de pena de presos com falta grave",
+      "resumo": "A Câmara dos Deputados aprovou, nesta quarta-feira, um projeto de lei de autoria do deputado Kim Kataguiri (Missão-SP) que determina a revogação integral do tempo reduzido de pena de detentos que cometerem falta grave durante o cumprimento da condenação por trabalho ou estudo. O texto foi aprovado com um substitutivo do relator, deputado Cabo Gilberto Silva (PL-PB).\n\nConforme o projeto aprovado, diante da ocorrência de falta grave, o magistrado responsável deverá anular todo o período de pena remida, fazendo com que a contagem seja reiniciada a partir da data em que a infração disciplinar foi cometida. A legislação anterior dava ao juiz a prerrogativa de decidir se a revogação do tempo reduzido seria parcial ou total.\n\nA matéria estabelece ainda o prazo de trinta dias para que o juiz de execução da pena declare a remição, após ouvir o Ministério Público e a defesa jurídica. Com a aprovação no plenário da Câmara dos Deputados, o texto segue agora para análise e tramitação no Senado Federal.",
+      "fontes": [
+        {
+          "nome": "UOL Notícias",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/preso-pode-perder-todo-o-tempo-de-pena-reduzido-por-estudo-ou-trabalho.ghtm",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdUQ1pybXQtMmppaEk4SlRfN0Y4MTN1T2RtYnpDeHNsdnltNF8wcWQ0N3dxd1VHMFhOaEZ2c2dJWXdXWHpxYU54RDNMQnlaUGFQbUpmX19hTzdoaG43Y2VOS3A1d3dvRU04UUJfanhGNnBmTTZpb04tQ2lqWFFjNmY2YTBjRld6QVc1Y00xN3MtTkpjZzBFNlgwalRhTWR5MGU1TW9TdDNwSWlUZmVqdDd4TW92cEd1aDBka1k5ZzNTZk8wanRHUzJjSWRvSlZCUmZUMk1Xcw?oc=5",
+          "imagem_url": "",
+          "titulo": "Câmara aprova projeto que anula redução de pena de preso com falta grave",
+          "publicado": "2026-12-17T01:16:45+00:00"
+        },
+        {
+          "nome": "Página 1 MT",
+          "url": "https://www.pagina1.com.br/noticia/camara-dos-deputados-aprova-projeto-que-anula-tempo-reduzido-de-pena",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWtla0xiMG0xMjFtVG9uNWxYcHd1M1VoczFlcnFqSEZWcHRSQ21WMlZ2Y1hEbUVLNUYyVnVaWTVwSEhpVG1seUdKLWtOZjl3MGE5bUVNT29fOV9SZ0NKOW9mVzVDeGNDV3ZKVzhvME9pc3VFRVA5RzlXWDliOS0tZlpKYlo2ZFg0OEdWQTVWNzRnZHduOTlaYTFaOVZWTjFuaW1fYW1n?oc=5",
+          "imagem_url": "https://www.pagina1.com.br/uploads/images/2026/12/camara-aprova-projeto-que-anula-o-tempo-diminuido-de-pena-em-caso-de-falta-grave-do-preso1797467532.jpg",
+          "titulo": "Câmara dos Deputados aprova projeto que anula tempo reduzido de pena",
+          "publicado": "2026-12-17T00:31:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "d09aa283ce7c",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Tecnologia",
+      "relevancia": 8.0,
+      "titulo": "OpenAI retoma preparativos para IPO com registro público previsto para fevereiro de 2027",
+      "resumo": "A OpenAI está reativando os preparativos para realizar a sua oferta pública inicial de ações (IPO). De acordo com informações divulgadas pelo The Information, executivos da companhia discutiram a possibilidade de protocolar os documentos de registro público do IPO já no final de fevereiro de 2027, o que abriria caminho para uma estreia na bolsa norte-americana durante a primavera.\n\nO avanço nas discussões foi motivado pelo desempenho de mercado da rival Anthropic e gerou reflexos financeiros imediatos, impulsionando as ações do SoftBank Group, um dos principais investidores da empresa, que registraram alta superior a 5% no dia 17. A OpenAI projeta alcançar receitas de US$ 35 bilhões em 2026 e US$ 105 bilhões em 2027, embora enfrente desafios com uma alta queima de caixa estimada em US$ 45 bilhões e US$ 40 bilhões nesses mesmos anos, impulsionada por investimentos pesados em infraestrutura. Para atrair investidores institucionais e proteger seu valuation, a empresa busca priorizar o crescimento da receita e a expansão corporativa.",
+      "fontes": [
+        {
+          "nome": "TradingKey",
+          "url": "https://www.tradingkey.com/pt/analysis/stocks/more/262351998-openai-revives-ipo-late-february-public-softbank-surges-tradingkey",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQS1aTkJKMGlaRTUtRXN1VmNsNHFDczJZdnVSSDVkcUphUE5qdHR3NVJLb0pGRWVsbWxzNy1sek9Ud2o1WTJlOXppU2dPNERJZk9qbnZOY2VnaVQ0WXlLS2NmeXM1U3U5ZUxENTNXU1BhRlFMSXlTdTVTcUNuMnlFWFY2MnY1UTlQUFdGdlZuTEhibl9hLUZVbVlETElJZG85RkNvRjUwbVVncU9yOGhpUGwyaGZOZy13Z1RpcGQ0TXFTUHpHbXc?oc=5",
+          "imagem_url": "https://resource.tradingkey.com/uploads/20241101/f78caff58da2470f98d301634abaf8cdopenai2.jpg",
+          "titulo": "OpenAI retoma processo de IPO com registro público já no final de fevereiro; SoftBank salta mais de 5%",
+          "publicado": "2026-12-17T01:51:42+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "72c041f1e873",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 9.0,
+      "titulo": "Governo de MS e Assomasul criam força-tarefa e preveem R$ 20 milhões para recuperar cidades e rodovias afetadas por chuvas",
+      "resumo": "O Governo de Mato Grosso do Sul e a Associação dos Municípios (Assomasul) definiram nesta quarta-feira (16) uma força-tarefa integrada para enfrentar os estragos causados pelas fortes chuvas no estado. A articulação, anunciada após reunião entre o governador Eduardo Riedel e o presidente da Assomasul, Thalles Tomazelli, busca unir o diagnóstico das prefeituras, a capacidade estadual e o suporte federal e das Forças Armadas para dar respostas rápidas à população.\n\nDurante o encontro em Campo Grande, o governador Eduardo Riedel anunciou um investimento inicial de R$ 20 milhões voltado para a recuperação emergencial de rodovias estaduais danificadas. Segundo o levantamento oficial, o número de municípios em situação de emergência subiu para 30 com a inclusão de Tacuru e Iguatemi, e há 19 pontos bloqueados na malha viária do estado, incluindo problemas em cabeceiras de pontes. O valor previsto para os reparos deve aumentar conforme a conclusão dos diagnósticos dos prejuízos.\n\nA gestão estadual informou que negocia apoio federal, mas ressaltou que as obras de curtíssimo prazo não dependem desses recursos. Além dos danos à infraestrutura viária e urbana, o cenário de chuvas intensas também gera preocupação para a colheita, prevista para daqui a cerca de um mês e meio.",
+      "fontes": [
+        {
+          "nome": "viamorena",
+          "url": "https://www.viamorena.com/politica/forca-tarefa-vai-coordenar-ajuda-do-governo-de-ms-a-cidades-atingidas-pelas-chuvas/",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmlNZEpCWWF6RmdYRXFVU0VlVmlldkFEcmlGellINnA4dVBGY3B0bS1ja1Zfd1BUcUNFZi0tZWJtSjgycEtpbXNJV1lGWFV1X3h1RkxYbVd5LVQyV2JrdjVTRzkyTUR4ajF2OHdqeUdiaF9MTEZEbFNqb2VGNllTTjEwQzVlZ3NwNTVsWTdpeHBBQUVfRHJjVG92SC0xWDNpWWxBeWMwd2RJSzR2bEVpaU9ERThyMVhHQmc?oc=5",
+          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/Reuniao-governador-e-prefeitos-situacao-das-chuvas-Capa-Foto-Saul-Schramm-8-1024x724-1.jpeg",
+          "titulo": "Força-tarefa vai coordenar ajuda do Governo de MS a cidades atingidas pelas chuvas",
+          "publicado": "2026-12-17T01:33:46+00:00"
+        },
+        {
+          "nome": "Campo Grande News",
+          "url": "https://www.campograndenews.com.br/brasil/cidades/estado-preve-r-20-milhoes-para-recuperar-rodovias-atingidas-pelas-chuvas",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODhSZEdWTDhaMXJ2eFFSdTlYZ2tIMXBEcWwtNnh5alJDaFliRXNiMGpvRURMRWRWZ2Jnbk1QSl9hVHBZZ0tEQzc2Z2hTaEF4bDlkSVZ0dmdRLVhkems4UDFqTmE2bVNReG45LXdvSGJjUDJwNmxwbHR0QTlJVDBOVmVZT0lJdWxmcTEwYVJfVHVVRFpqaW5wS1VEUDRESzlTRXdpUEViY3VmR1pyZ2ZWMTNCUExSZjJ3UF9UU1hhSQ?oc=5",
+          "imagem_url": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/16/6b23265a1f39e.webp",
+          "titulo": "Estado prevê R$ 20 milhões para recuperar rodovias atingidas pelas chuvas",
+          "publicado": "2026-12-17T01:36:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "79b2e7a2bc37",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Notícias regionais",
+      "relevancia": 8.0,
+      "titulo": "Prefeito de Ivinhema é detido em São Paulo após denúncia de importunação sexual",
+      "resumo": "O prefeito de Ivinhema (MS), Juliano Ferro, de 43 anos, foi detido em flagrante durante a madrugada desta quarta-feira (16) em Jaguariúna, no interior paulista. O gestor foi levado à delegacia após uma funcionária de 23 anos de um hotel onde ele estava hospedado o denunciar por importunação sexual.\n\nEm um registro gravado após o episódio, o prefeito negou o crime, alegando que o desentendimento ocorreu durante o check-in ao lado de artistas que o acompanhavam e classificando sua conduta como uma brincadeira com a recepcionista. Ele ainda sugeriu que a acusação poderia ter motivações externas e afirmou estar na região para organizar uma campanha de auxílio às vítimas de enchentes em seu estado. A Secretaria da Segurança Pública de São Paulo confirmou a condução do político à delegacia, mas não detalhou os atos que motivaram a queixa.",
+      "fontes": [
+        {
+          "nome": "Plantão Brasil",
+          "url": "https://www.plantaobrasil.net/noticias/169603-prefeito-de-ivinhema-e-detido-em-sao-paulo-sob-acusacao-de-importunacao-sexual",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUIxak1naEI3TGNZaHV4MmhxaWVfUV9XZTQ4c1J1LUlTY1dUYVZKYXhkdmR2cUNhMXgtN202UDI5UUI1cmZjMGxtbEZEYVZKdVFlbTFscUQyM281Qm1ESzItN3V3SWJudVdPV1hoRWh1bHJPaHFTUXBoQ3RtbEFCWXR0ZDJDemJQeFlUT014SnRyTHBLTkdfUW1FOEFwMkoxLXgwYlZmaDF3dWFVN3lXUDM4R1l6Q3g5Q182TG9JYWxNUQ?oc=5",
+          "imagem_url": "https://www.plantaobrasil.net/social-photo/169603/fd8d93141668d580ee63210a703cd15072702dfd525e9c03144e6246f2317074.jpg",
+          "titulo": "Prefeito de Ivinhema é detido em São Paulo sob acusação de importunação sexual",
+          "publicado": "2026-12-16T23:09:53+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "88d0777c47e3",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Entretenimento",
+      "relevancia": 8.0,
+      "titulo": "1047 Games muda foco para jogos independentes e torna Empulse gratuito",
+      "resumo": "A 1047 Games publicou um balanço detalhado sobre os erros em seus projetos anteriores, como a franquia Splitgate e o jogo de tiro Empulse, e confirmou que continua em operação. Como parte de sua nova diretriz, o estúdio anunciou que o Empulse passará a ser gratuito para jogar.\n\nNa mesma publicação, os cofundadores Ian Proulx e Nicholas Bagamian relataram os desafios enfrentados, incluindo demissões e a percepção equivocada de que a empresa teria fechado as portas. Quem já havia adquirido o Empulse receberá de graça o próximo jogo do estúdio, que agora concentra esforços em produções independentes de menor escala.",
+      "fontes": [
+        {
+          "nome": "news.lavx.hu",
+          "url": "https://news.lavx.hu/pt-BR/article/a-1047-games-continua-aberta-muda-o-foco-para-jogos-independentes-e-torna-empulse-gratuito-para-jogar",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2ZTVFNmMk13YmU5MkthdUVZUUxHM1lnSlV1UENEMGxsVkJEWUkycGFPRmlOZ29FanZZZDlDWWVjNDd6WXVXaUZYSVhyaVpWUld0bzRCM0U5OVM4T2lHM3R1Z1J6bUM5eVZNdWxhdW4zcnFIaTVDYkxNd3lNZ0swemIzN1diTkFKZ0dlQlNWRTIzRzZIbW43Q3pXUUV3MnZMVVBHV1ZMT2JMWURMTnhnNXJIdk5kaUdkQXNPdFJKVUFUUmlHNTMxSElMS3RsclhBLWc?oc=5",
+          "imagem_url": "https://news.lavx.hu/api/media/file/1047-games-stays-open-pivots-to-indie-and-makes-empulse-free-to-play_gen_1797467464369-1200x630.jpg",
+          "titulo": "A 1047 Games continua aberta, muda o foco para jogos independentes e torna Empulse gratuito para jogar",
+          "publicado": "2026-12-17T00:31:06+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": ""
+    },
+    {
+      "id": "6a5aa815060f",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Esportes",
+      "relevancia": 8.0,
+      "titulo": "Corinthians vence o Athletico-PR e conquista título inédito da Supercopa Sub-17",
+      "resumo": "O Corinthians derrotou o Athletico-PR e sagrou-se campeão da Supercopa Sub-17, conquistando um título inédito para a categoria.",
+      "fontes": [
+        {
+          "nome": "Galáticos Online",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWXhKeTFOSWluUGszUDU4TVVTaWpCdGVBTVJQQ2tBNnNqNWhET1BaQ0l0dXVHUjZyeURUZXFpSjN6Z3RrYmlHd2lwYTRXZUlXeDFPLWo0VnRRTEhfdUxkUVpYZXJ6MmFxOS1aWVpvQ015bG5maWszVzFfZWt5QlY0LWlGSWdXbkEtMllwellFZVRQUGgtY0tKc3RwdGE1c052TmxkWUpYQ0xfMkpmcEloeE5Ud3haUmw3NDN6QTBMcFVwaklMMXhfb29iYWFWNXlO?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWXhKeTFOSWluUGszUDU4TVVTaWpCdGVBTVJQQ2tBNnNqNWhET1BaQ0l0dXVHUjZyeURUZXFpSjN6Z3RrYmlHd2lwYTRXZUlXeDFPLWo0VnRRTEhfdUxkUVpYZXJ6MmFxOS1aWVpvQ015bG5maWszVzFfZWt5QlY0LWlGSWdXbkEtMllwellFZVRQUGgtY0tKc3RwdGE1c052TmxkWUpYQ0xfMkpmcEloeE5Ud3haUmw3NDN6QTBMcFVwaklMMXhfb29iYWFWNXlO?oc=5",
+          "imagem_url": "",
+          "titulo": "Corinthians vence Athletico-PR e conquista título inédito da Supercopa Sub-17",
+          "publicado": "2026-12-16T23:32:55+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "937a9cf0c9cc",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Política",
+      "relevancia": 7.0,
+      "titulo": "Senado prevê votação do fim da reeleição nesta quinta-feira",
+      "resumo": "O Senado prevê a votação do fim da reeleição nesta quinta-feira (16), medida que pode alterar as regras das eleições no Brasil a partir de 2028.",
+      "fontes": [
+        {
+          "nome": "ND Mais",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxS3BLQ2NEMkhNR01maDQxNWtKR2ZFX1NvMWJiTVFYUUtqdG1kY3AyUlp2b0JwSVVzQUdHMURpeU1JZnlMSGVFQV9xNHFZLTJPbzZ5RTMwdU5sc2hkSm5LR0tZX1BEYTVJMG93X3pBODFkckJZaXA1Q2xB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxS3BLQ2NEMkhNR01maDQxNWtKR2ZFX1NvMWJiTVFYUUtqdG1kY3AyUlp2b0JwSVVzQUdHMURpeU1JZnlMSGVFQV9xNHFZLTJPbzZ5RTMwdU5sc2hkSm5LR0tZX1BEYTVJMG93X3pBODFkckJZaXA1Q2xB?oc=5",
+          "imagem_url": "",
+          "titulo": "Senado prevê votação do fim da reeleição na quinta (16); veja o que pode mudar nas eleições do Brasil a partir de 2028",
+          "publicado": "2026-12-16T23:16:19+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "1c995c16af0c",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Política",
+      "relevancia": 6.0,
+      "titulo": "Resistência no governo pode esvaziar Autoridade Climática e afetar Marina Silva",
+      "resumo": "Há resistência dentro do governo que pode esvaziar a Autoridade Climática e dificultar a permanência de Marina Silva no cargo.",
+      "fontes": [
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTXk3THhDd3FCT3BOZWpva3c4eV80dm5QZm82UUhkQ0NEc0pVc1FKdlpTWGpOUmNsWDBzamZ1YTBJUVJOUEZRRDdSOWc3S0NRT09wcFM1TnJzUUpVNm84ek9uazU5d3FlQU02dFdNdzBpYkdOcWNpaVlyMzZrZUxUVHpheXk4R1RMV0ZaSGJXOUE1S0JYSjlVVGZUc1hsU01Oa1JzSEtzNHRUQU1lY0JJTWt5WExpOXFUdXJOSUswa2tKNXRKbmFHaU5PRFgzUHBqVjYwM1ZvaE5SVzF4UmVHSGhYcXY5SDYySmpVNVEwRQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTXk3THhDd3FCT3BOZWpva3c4eV80dm5QZm82UUhkQ0NEc0pVc1FKdlpTWGpOUmNsWDBzamZ1YTBJUVJOUEZRRDdSOWc3S0NRT09wcFM1TnJzUUpVNm84ek9uazU5d3FlQU02dFdNdzBpYkdOcWNpaVlyMzZrZUxUVHpheXk4R1RMV0ZaSGJXOUE1S0JYSjlVVGZUc1hsU01Oa1JzSEtzNHRUQU1lY0JJTWt5WExpOXFUdXJOSUswa2tKNXRKbmFHaU5PRFgzUHBqVjYwM1ZvaE5SVzF4UmVHSGhYcXY5SDYySmpVNVEwRQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Resistência no governo pode esvaziar Autoridade Climática e dificultar permanência de Marina Silva",
+          "publicado": "2026-12-16T23:09:59+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete"
+    },
+    {
+      "id": "1bff3366cf56",
+      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
+      "nicho": "Política",
+      "relevancia": 6.0,
+      "titulo": "Câmara aprova requerimento de urgência para PL do Marco Legal de IA",
+      "resumo": "A Câmara dos Deputados aprovou o requerimento de urgência para a tramitação do Projeto de Lei do Marco Legal de Inteligência Artificial.",
+      "fontes": [
+        {
+          "nome": "Mobile Time",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnNfczkxYmtKN1laZlNlVUxIVWRsNnlXdk9kaHAtdFlLMEJ3a19ITHFIOGRrT24tS3QzOEJ0ampCNXdacmpBaS0yMjFKNF9BSXRiMHMteGVJdkpfUFJWZkg0UmNWck91SXhYQVQzZHJDNGtJR3NxbE5rRmFkOGh5TA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnNfczkxYmtKN1laZlNlVUxIVWRsNnlXdk9kaHAtdFlLMEJ3a19ITHFIOGRrT24tS3QzOEJ0ampCNXdacmpBaS0yMjFKNF9BSXRiMHMteGVJdkpfUFJWZkg0UmNWck91SXhYQVQzZHJDNGtJR3NxbE5rRmFkOGh5TA?oc=5",
+          "imagem_url": "",
+          "titulo": "Câmara aprova requerimento de urgência para PL do Marco Legal de IA",
+          "publicado": "2026-12-17T01:40:46+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
