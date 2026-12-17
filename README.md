@@ -4,6 +4,11 @@ O **SiteNoticias** é um projeto pessoal desenvolvido com o objetivo de criar um
 
 A proposta é reunir notícias recentes em um único ambiente, facilitando o acesso às informações de maneira prática e organizada.
 
+> **O site é em inglês.** Toda a interface (título, cartões, botões, datas, avisos e rodapé) e o texto
+> principal de cada notícia estão em inglês. As fontes são brasileiras, em português: a versão em
+> português de cada notícia continua disponível, mas só **dentro da página da notícia**, num bloco
+> recolhido ("Ler em português"). Veja [Idioma do site](#idioma-do-site).
+
 ## Como funciona?
 
 O projeto possui um processo automatizado de atualização das notícias:
@@ -11,7 +16,7 @@ O projeto possui um processo automatizado de atualização das notícias:
 1. **Coleta de notícias:** o sistema faz as buscas de cada tema no Google Notícias e fica com as notícias das últimas 24 horas (ou da janela definida para o tema).
 2. **Processamento com IA:** a inteligência artificial **Google Gemini** analisa as notícias de cada tema em lotes pequenos.
 3. **Organização do conteúdo:** notícias relacionadas ao mesmo acontecimento são agrupadas, evitando conteúdos repetidos.
-4. **Geração de resumos:** a IA produz resumos das notícias com base nas fontes encontradas.
+4. **Geração de resumos:** a IA produz, na mesma chamada, o título e o resumo em **inglês** (principais) e em **português**, com base nas fontes encontradas.
 5. **Atualização automática:** o GitHub Actions executa o processo uma vez ao dia, mantendo o portal atualizado sem intervenção manual.
 
 Se o Gemini estiver indisponível, o site é atualizado mesmo assim, em **modo de contingência**: as
@@ -46,6 +51,47 @@ Se o Gemini estiver indisponível nesse horário, o site é atualizado em modo d
 O GitHub pode atrasar (ou, sob muita carga, descartar) execuções agendadas.
 Também dá para rodar na hora pelo gatilho manual (`workflow_dispatch`); se já houver uma
 atualização em andamento, a manual espera na fila.
+
+## Idioma do site
+
+O site é publicado em **inglês** (`<html lang="en">`). As matérias de origem são em português.
+
+| Onde | Idioma |
+|---|---|
+| Página inicial: título do site, cartões (título de cada notícia), botões, selos, data, rodapé | Inglês |
+| Página da notícia: título, resumo, datas, avisos, lista de fontes ("Sources") | Inglês |
+| Página da notícia: bloco "Ler em português" (título e resumo em português), recolhido por padrão | Português |
+| Manchetes originais na lista de fontes (marcadas com `lang="pt-BR"`) | Português, como publicadas |
+| Nomes dos nichos (`nome` em `nichos.json`) | O que estiver escrito no arquivo; hoje, em inglês |
+| Página `editar.html` (edição de nichos, ferramenta administrativa, `noindex`) | Português |
+
+Como funciona:
+
+- **Uma única chamada por lote.** O Gemini devolve, para cada grupo, `titulo` e `resumo` em português
+  e `titulo_en` e `resumo_en` em inglês. Não há chamada extra de tradução. O prompt exige tradução
+  fiel: mesmo conteúdo e mesmo número de parágrafos, sem acrescentar, omitir ou alterar fatos,
+  números, nomes ou datas, e com nomes próprios mantidos.
+- **Validação.** Um grupo só é aceito se tiver as quatro peças. O inglês precisa ter pelo menos 80%
+  do tamanho mínimo do português (ou 60 caracteres, quando há só manchete). Grupo incompleto é
+  descartado; se nenhum servir, vale a regra normal de fallback entre modelos.
+- **Página da notícia.** O bloco em inglês vem primeiro; o português fica num `<details lang="pt-BR">`,
+  que funciona sem JavaScript. O aviso de "Limited information" aparece nos dois idiomas.
+- **Cartão da página inicial.** Mostra só o título em inglês. O link e o nome do arquivo da notícia
+  (`resumos/NN-titulo-em-ingles.html`) também usam o título em inglês.
+- **Modo de contingência (sem IA).** Não há tradução sem IA. Esses cartões mostram a manchete original
+  em português (`lang="pt-BR"`), o selo "No AI summary (Portuguese only)" e, na página, as explicações
+  em inglês com os trechos dos veículos em português.
+- **Cache.** `dados/resumos_gerados.json` guarda também `titulo_en` e `resumo_en`. Uma entrada sem a
+  versão em inglês (por exemplo, de antes desta mudança) **não é reaproveitada**: o resumo é refeito
+  na próxima execução com o Gemini disponível. Na primeira atualização depois da mudança, o cache
+  anterior é, portanto, descartado.
+- **Custo.** A saída por lote fica quase duas vezes maior. Por isso o padrão de `GEMINI_MAX_TOKENS_SAIDA`
+  passou de 8192 para 12288. O número de chamadas não muda, e os limites de chamadas, tempo e tokens
+  da execução continuam valendo.
+- **Nomes dos nichos.** Aparecem como estão em `nichos.json`; por isso os nichos padrão foram
+  renomeados para `Politics`, `Technology`, `Entertainment`, `Sports`, `IT public exams` e
+  `Regional news`. As consultas e os critérios continuam em português, pois orientam a busca e o
+  Gemini sobre fontes em português. Renomear um nicho descarta o cache dos resumos dele.
 
 ## Arquitetura da atualização
 
@@ -88,7 +134,7 @@ Dá para editar pelo arquivo ou pela página `editar.html` do site.
 {
   "nichos": [
     {
-      "nome": "Esportes",
+      "nome": "Sports",
       "consultas": ["Corinthians", "Corinthians (\"sub-17\" OR \"sub-20\" OR base)"],
       "criterios": "Priorizar o Corinthians, buscando aproximadamente 50% da cobertura...",
       "excluir": ["palpites de apostas"],
@@ -100,7 +146,7 @@ Dá para editar pelo arquivo ou pela página `editar.html` do site.
 
 | Campo | Obrigatório | O que faz |
 |---|---|---|
-| `nome` | sim | Nome do nicho no site (até 100 caracteres, sem repetir). |
+| `nome` | sim | Nome do nicho no site, exibido como está (o site é em inglês; até 100 caracteres, sem repetir). |
 | `consultas` | sim | Buscas enviadas ao Google Notícias como estão escritas: aspas para frase exata, `OR` para alternativas e parênteses para agrupar (`A ("x" OR "y")` não é o mesmo que `A "x" OR "y"`). O filtro de data (`when:`) é colocado automaticamente; não o escreva. |
 | `criterios` | não | Orientações editoriais para o Gemini selecionar, filtrar e priorizar. **Não** são termos de busca. Proporções citadas são metas flexíveis, não cotas. |
 | `excluir` | não | Assuntos descartados antes do Gemini: a notícia sai se o título ou a descrição contiver o termo (sem diferenciar maiúsculas e acentos). |
@@ -124,7 +170,7 @@ inválida é ignorada com aviso no log; as outras continuam valendo.
   parando ao atingir a meta e dentro dos mesmos limites de chamadas, tempo e tokens. A reposição não
   usa o modo local, e os critérios editoriais são os mesmos.
 - O tamanho do resumo acompanha o texto lido. Com só manchetes ou trechos curtos (menos de 1000
-  caracteres no grupo), o resumo pode ser de 1 ou 2 frases e a página avisa "Informação limitada".
+  caracteres no grupo), o resumo pode ser de 1 ou 2 frases e a página avisa "Limited information" (e "Informação limitada" no bloco em português).
 - Só os resumos publicados vão para o cache: os extras que sobraram voltam a concorrer na próxima
   execução.
 - O formato antigo (lista de textos, ex.: `"nichos": ["Economia"]`) continua aceito: o texto é o
@@ -169,7 +215,7 @@ está fora do ar. Ele:
 - mantém as manchetes, os veículos, os links e as datas de publicação originais;
 - mostra, no máximo, um trecho curto publicado pelo próprio veículo, entre aspas e atribuído, e
   só quando o `robots.txt` permite ler a página;
-- marca o cartão com "Sem resumo por IA" e explica isso na página da notícia.
+- marca o cartão com "No AI summary (Portuguese only)" e explica isso na página da notícia, em inglês.
 
 Nada é inventado nem apresentado como resumo de IA. O que o modo local publica não entra no cache
 de resumos: na próxima execução com o Gemini disponível, essas notícias podem ganhar resumo.
@@ -219,7 +265,7 @@ variáveis do repositório. Valores inválidos são ignorados e o padrão vale.
 | `GEMINI_ORCAMENTO_SEGUNDOS` | 600 | Tempo total com o Gemini por execução |
 | `GEMINI_MAX_TOKENS_EXECUCAO` | 300000 | Tokens por execução (conforme informado pela API) |
 | `GEMINI_INTERVALO_MINIMO` | 4 | Segundos entre duas chamadas |
-| `GEMINI_MAX_TOKENS_SAIDA` | 8192 | Por resposta |
+| `GEMINI_MAX_TOKENS_SAIDA` | 12288 | Por resposta (inclui as duas versões do texto) |
 | `GEMINI_NIVEL_RACIOCINIO` | `minimal` | `off` para não enviar `thinkingConfig` |
 | `LOTE_MAX_NOTICIAS` | 6 | Notícias por lote |
 | `MAX_CARACTERES_POR_NOTICIA` / `MAX_CARACTERES_PROMPT` | 1800 / 20000 | Tamanho do texto enviado |

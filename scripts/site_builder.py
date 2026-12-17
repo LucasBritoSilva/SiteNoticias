@@ -20,14 +20,21 @@ BRASILIA = timezone(timedelta(hours=-3), "Brasília")  # UTC-3 o ano todo, sem h
 # Horário de Brasília da execução agendada (cron do workflow em UTC: 22:17).
 # tests/test_workflow.py confere que estes valores batem com o cron.
 HORARIOS_ATUALIZACAO = ("19:17",)
-TITULO_SITE = "Notícias por nicho"
+TITULO_SITE = "News by niche"
 IMAGEM_GENERICA = "generica.svg"
-AVISOS_DE_BASE = {
+AVISOS_DE_BASE = {  # inglês: idioma principal do site
+    "manchete": "Limited information: only the headlines were available because the text of the stories "
+                "could not be read. Check the original sources.",
+    "trecho_curto": "Limited information: only short excerpts of the stories were available. Check the "
+                    "original sources.",
+}
+AVISOS_DE_BASE_PT = {
     "manchete": "Informação limitada: só as manchetes estavam disponíveis, porque o texto das matérias não "
                 "pôde ser lido. Confira as fontes originais.",
     "trecho_curto": "Informação limitada: só trechos curtos das matérias estavam disponíveis. Confira as fontes "
                     "originais.",
 }
+MESES = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
 
 def _lista_horarios(horarios: tuple[str, ...]) -> str:
@@ -50,6 +57,19 @@ class Item:
     def local(self) -> bool:
         return self.resumo.origem == "local"
 
+    @property
+    def em_ingles(self) -> bool:
+        """Tem a versão em inglês (a principal)? Só o modo local e resumos antigos não têm."""
+        return bool(self.resumo.titulo_en and self.resumo.resumo_en)
+
+    @property
+    def titulo(self) -> str:
+        return self.resumo.titulo_en if self.em_ingles else self.resumo.titulo
+
+    @property
+    def lang_titulo(self) -> str:
+        return "" if self.em_ingles else ' lang="pt-BR"'  # a página já é "en"
+
 
 # ---------------------------------------------------------------- utilitários
 
@@ -69,8 +89,12 @@ def url_segura(url: str) -> str:
     return esc(url) if urlsplit(url).scheme in ("http", "https") else "#"
 
 
+def _data_en(quando: datetime) -> str:
+    return f"{MESES[quando.month - 1]} {quando.day}, {quando.year} at {quando:%H:%M}"
+
+
 def data_legivel(quando: datetime) -> str:
-    return quando.astimezone(BRASILIA).strftime("%d/%m/%Y às %H:%M") + " (horário de Brasília)"
+    return _data_en(quando.astimezone(BRASILIA)) + " (Brasília time)"
 
 
 def data_da_fonte(publicado: str) -> str:
@@ -81,12 +105,12 @@ def data_da_fonte(publicado: str) -> str:
         return ""
     if quando.tzinfo is None:
         quando = quando.replace(tzinfo=timezone.utc)
-    return "publicada em " + quando.astimezone(BRASILIA).strftime("%d/%m/%Y às %H:%M")
+    return "published on " + _data_en(quando.astimezone(BRASILIA))
 
 
 def _pagina(titulo: str, corpo: str, prefixo: str, descricao: str) -> str:
     return f"""<!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -110,95 +134,115 @@ def _caminho_imagem(item: Item, prefixo: str) -> str:
 def pagina_index(itens: list[Item], nichos: list[str], atualizado: datetime) -> str:
     cartoes = []
     for it in itens:
-        rotulo = "Sem resumo por IA" if it.local else "Informação limitada" if it.resumo.base else ""
+        rotulo = ("No AI summary (Portuguese only)" if it.local
+                  else "" if it.em_ingles else "Portuguese only") or ("Limited information" if it.resumo.base else "")
         selo = f'\n    <p class="selo">{rotulo}</p>' if rotulo else ""
-        botao = "Ver fontes" if it.local else "Ler resumo"
+        botao = "View sources" if it.local else "Read summary"
         cartoes.append(
             f"""<article class="cartao">
   <img src="{_caminho_imagem(it, '')}" alt="" loading="lazy" width="640" height="360">
   <div class="cartao-corpo">
     <p class="nicho">{esc(it.nicho)}</p>
-    <h2>{esc(it.resumo.titulo)}</h2>{selo}
+    <h2{it.lang_titulo}>{esc(it.titulo)}</h2>{selo}
     <a class="botao" href="resumos/{esc(it.slug)}.html">{botao}</a>
   </div>
 </article>"""
         )
     lista_nichos = ", ".join(esc(n) for n in nichos)
-    vazio = "" if itens else '<p class="aviso">Nenhuma notícia disponível no momento.</p>'
+    vazio = "" if itens else '<p class="aviso">No news available right now.</p>'
     aviso_local = (
-        "\n  <p>As notícias marcadas com “Sem resumo por IA” foram organizadas automaticamente, sem "
-        "resumo por inteligência artificial: mostram as manchetes e os trechos publicados pelos próprios veículos.</p>"
+        "\n  <p>Stories marked “No AI summary (Portuguese only)” were organized automatically, without an "
+        "artificial intelligence summary: they show the headlines and excerpts published by the outlets "
+        "themselves, in Portuguese.</p>"
         if any(it.local for it in itens) else ""
     )
     corpo = f"""<header class="topo">
   <h1>{esc(TITULO_SITE)}</h1>
-  <p>Atualizado em {esc(data_legivel(atualizado))}</p>
-  <p class="nichos">Nichos: {lista_nichos}</p>
+  <p>Updated on {esc(data_legivel(atualizado))}</p>
+  <p class="nichos">Niches: {lista_nichos}</p>
 </header>
 <main class="grade">
 {vazio}{chr(10).join(cartoes)}
 </main>
 <footer class="rodape">
-  <p>Resumos gerados automaticamente a partir de notícias do Google Notícias. Confira sempre as fontes originais.</p>
-  <p>O site é atualizado todos os dias às {_lista_horarios(HORARIOS_ATUALIZACAO)} (horário de Brasília).</p>{aviso_local}
+  <p>Summaries are generated automatically from Google News stories, in English with the Portuguese version inside each story. Always check the original sources.</p>
+  <p>The site is updated every day at {_lista_horarios(HORARIOS_ATUALIZACAO)} (Brasília time).</p>{aviso_local}
 </footer>"""
-    return _pagina(TITULO_SITE, corpo, "", f"Notícias dos nichos: {', '.join(nichos)}")
+    return _pagina(TITULO_SITE, corpo, "", f"News by niche: {', '.join(nichos)}")
 
 
 def _fonte_li(f: dict) -> str:
-    detalhes = [x for x in (esc(f.get("titulo") or ""), esc(data_da_fonte(f.get("publicado") or ""))) if x]
+    # a manchete original está em português; a data fica no idioma do site
+    titulo = f'<span lang="pt-BR">{esc(f["titulo"])}</span>' if f.get("titulo") else ""
+    detalhes = [x for x in (titulo, esc(data_da_fonte(f.get("publicado") or ""))) if x]
     extra = f' <span class="meta">— {" · ".join(detalhes)}</span>' if detalhes else ""
     return (f'<li><a href="{url_segura(f["url"])}" target="_blank" rel="noopener noreferrer">'
             f'{esc(f["nome"])}</a>{extra}</li>')
 
 
+def _paragrafos(texto: str) -> str:
+    return "\n".join(f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", texto) if p.strip())
+
+
 def _texto_local(item: Item) -> str:
-    """Modo local: trechos dos próprios veículos, entre aspas e atribuídos; nada gerado por IA."""
-    blocos = ['<p class="aviso-local">Notícia organizada automaticamente, sem resumo por inteligência '
-              "artificial. Abaixo, as manchetes e os trechos publicados pelos próprios veículos.</p>"]
+    """Modo local: trechos dos próprios veículos (em português), entre aspas e atribuídos; nada gerado por IA."""
+    blocos = ['<p class="aviso-local">Organized automatically, without an artificial intelligence summary. '
+              "Below are the headlines and excerpts published by the outlets themselves, in Portuguese.</p>"]
     for f in item.resumo.fontes:
         trecho = f.get("trecho") or ""
-        citacao = f"\n  <blockquote>“{esc(trecho)}”</blockquote>" if trecho else ""
+        citacao = f'\n  <blockquote lang="pt-BR">“{esc(trecho)}”</blockquote>' if trecho else ""
         data = esc(data_da_fonte(f.get("publicado") or ""))
         blocos.append(
-            f'<div class="trecho">\n  <h2>{esc(f.get("titulo") or item.resumo.titulo)}</h2>\n'
+            f'<div class="trecho">\n  <h2 lang="pt-BR">{esc(f.get("titulo") or item.resumo.titulo)}</h2>\n'
             f'  <p class="meta">{esc(f["nome"])}{" · " + data if data else ""}</p>{citacao}\n'
             f'  <p><a href="{url_segura(f["url"])}" target="_blank" rel="noopener noreferrer">'
-            f'Ler a matéria completa em {esc(f["nome"])}</a></p>\n</div>'
+            f'Read the full story at {esc(f["nome"])}</a></p>\n</div>'
         )
     return "\n".join(blocos)
 
 
 def pagina_resumo(item: Item, atualizado: datetime) -> str:
+    base = item.resumo.base
+    bloco_pt = ""  # a versão em português, recolhida dentro da notícia
     if item.local:
         texto = _texto_local(item)
-        data = f"Organizado automaticamente em {data_legivel(atualizado)}"
-        rodape = "Manchetes e trechos reproduzidos das fontes acima, sem resumo por IA. Confira sempre as matérias originais."
-        descricao = item.resumo.titulo
-    else:
-        texto = "\n".join(
-            f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", item.resumo.resumo) if p.strip()
+        data = f"Organized automatically on {data_legivel(atualizado)}"
+        rodape = "Headlines and excerpts reproduced from the sources above, without an AI summary. Always check the original stories."
+        descricao = item.titulo
+    elif item.em_ingles:
+        aviso = AVISOS_DE_BASE.get(base)
+        texto = (f'<p class="aviso-local">{esc(aviso)}</p>\n' if aviso else "") + _paragrafos(item.resumo.resumo_en)
+        aviso_pt = AVISOS_DE_BASE_PT.get(base)
+        bloco_pt = (
+            '\n  <details class="versao-pt" lang="pt-BR">\n    <summary>Ler em português</summary>\n'
+            f"    <h2>{esc(item.resumo.titulo)}</h2>\n"
+            + (f'    <p class="aviso-local">{esc(aviso_pt)}</p>\n' if aviso_pt else "")
+            + _paragrafos(item.resumo.resumo)
+            + "\n  </details>"
         )
-        aviso = AVISOS_DE_BASE.get(item.resumo.base)
-        if aviso:
-            texto = f'<p class="aviso-local">{esc(aviso)}</p>\n{texto}'
-        data = f"Resumo gerado em {data_legivel(item.data or atualizado)}"
-        rodape = "Resumo gerado automaticamente a partir das fontes acima. Confira sempre as matérias originais."
+        data = f"Summary generated on {data_legivel(item.data or atualizado)}"
+        rodape = "Summary generated automatically from the sources above. Always check the original stories."
+        descricao = item.resumo.resumo_en[:150]
+    else:  # resumo antigo ou sem tradução: só em português
+        aviso = AVISOS_DE_BASE_PT.get(base)
+        texto = (f'<p class="aviso-local">{esc(aviso)}</p>\n' if aviso else "") + _paragrafos(item.resumo.resumo)
+        data = f"Summary generated on {data_legivel(item.data or atualizado)} (Portuguese only)"
+        rodape = "Summary generated automatically from the sources above. Always check the original stories."
         descricao = item.resumo.resumo[:150]
     fontes = "\n".join(_fonte_li(f) for f in item.resumo.fontes)
     corpo = f"""<header class="topo topo-interno">
-  <a class="voltar" href="../index.html">&larr; Voltar às notícias</a>
+  <a class="voltar" href="../index.html">&larr; Back to the news</a>
 </header>
 <main class="resumo">
   <p class="nicho">{esc(item.nicho)}</p>
-  <h1>{esc(item.resumo.titulo)}</h1>
+  <h1{item.lang_titulo}>{esc(item.titulo)}</h1>
   <p class="data">{esc(data)}</p>
   <img src="{_caminho_imagem(item, '../')}" alt="" width="640" height="360">
-  <div class="texto">
+  <div class="texto"{item.lang_titulo}>
 {texto}
-  </div>
+  </div>{bloco_pt}
   <section class="fontes">
-    <h2>Fontes</h2>
+    <h2>Sources</h2>
     <ul>
 {fontes}
     </ul>
@@ -207,7 +251,7 @@ def pagina_resumo(item: Item, atualizado: datetime) -> str:
 <footer class="rodape">
   <p>{rodape}</p>
 </footer>"""
-    return _pagina(item.resumo.titulo, corpo, "../", descricao)
+    return _pagina(item.titulo, corpo, "../", descricao)
 
 
 def gerar_site(itens: list[Item], nichos: list[str], destino: Path, atualizado: datetime) -> None:
@@ -236,7 +280,7 @@ def verificar_site(staging: Path, docs: Path) -> None:
         raise RuntimeError(f"index.html tem {cartoes} cartões, mas há {len(paginas) - 1} páginas de resumo")
     for pagina in paginas:
         texto = pagina.read_text(encoding="utf-8")
-        if len(texto) < 200 or not texto.rstrip().endswith("</html>") or "<h1>" not in texto:
+        if len(texto) < 200 or not texto.rstrip().endswith("</html>") or "<h1" not in texto:
             raise RuntimeError(f"Página incompleta ou corrompida: {pagina.name}")
         for alvo in re.findall(r'(?:href|src)="([^"#:]+)"', texto):
             if alvo.startswith(("http", "//")):

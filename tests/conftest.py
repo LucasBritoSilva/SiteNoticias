@@ -22,6 +22,7 @@ from gemini import GeminiResumidor, OrquestradorModelos, Resposta  # noqa: E402
 AGORA = datetime(2026, 11, 11, 7, 0, tzinfo=timezone.utc)
 FIXTURES = Path(__file__).parent / "fixtures"
 RESUMO_LONGO = ("Frase simulada do resumo, unindo as informações das fontes do grupo com contexto e detalhes. " * 8).strip()
+RESUMO_EN = ("Simulated summary sentence, joining the information from the group sources with context and details. " * 8).strip()
 NICHO_EXEMPLO = "inteligência artificial"
 
 
@@ -38,7 +39,8 @@ def texto_grupos(ids: list[str], prefixo: str = "do grupo", por_grupo: int = 2) 
     """JSON de resposta com grupos de `por_grupo` ids, na ordem do prompt."""
     blocos = [ids[i:i + por_grupo] for i in range(0, len(ids), por_grupo)]
     return json.dumps({"grupos": [
-        {"ids": b, "relevancia": max(1, 9 - n), "titulo": f"Resumo simulado {prefixo} {b[0]}", "resumo": RESUMO_LONGO}
+        {"ids": b, "relevancia": max(1, 9 - n), "titulo": f"Resumo simulado {prefixo} {b[0]}", "resumo": RESUMO_LONGO,
+         "titulo_en": f"Simulated summary {prefixo} {b[0]}", "resumo_en": RESUMO_EN}
         for n, b in enumerate(blocos)
     ]})
 

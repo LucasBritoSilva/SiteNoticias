@@ -47,6 +47,8 @@ class Entrada:
     fontes: list[dict] = field(default_factory=list)
     modelo: str = ""
     base: str = ""  # ver resumos.Grupo.base (entradas antigas não têm o campo)
+    titulo_en: str = ""
+    resumo_en: str = ""
 
     def links(self) -> set[str]:
         return {normalizar_link(f["link"]) for f in self.fontes}
@@ -73,6 +75,8 @@ def entrada_de_grupo(grupo: Grupo, agora: datetime) -> Entrada:
         ],
         modelo=grupo.modelo,
         base=grupo.base,
+        titulo_en=grupo.titulo_en,
+        resumo_en=grupo.resumo_en,
     )
 
 
@@ -84,7 +88,8 @@ def grupo_de_entrada(e: Entrada) -> Grupo:
         for f in e.fontes
     ]
     return Grupo(nicho=e.nicho, relevancia=e.relevancia, artigos=artigos, titulo=e.titulo, resumo=e.resumo,
-                 origem="ia", modelo=e.modelo, gerado_em=e.gerado_em, base=e.base)
+                 origem="ia", modelo=e.modelo, gerado_em=e.gerado_em, base=e.base,
+                 titulo_en=e.titulo_en, resumo_en=e.resumo_en)
 
 
 def _valida(e: Entrada, agora: datetime) -> bool:
@@ -106,7 +111,8 @@ def carregar(caminho: Path, agora: datetime) -> list[Entrada]:
     for b in brutas if isinstance(brutas, list) else []:
         try:
             e = Entrada(**b)
-            if e.fontes and all("link" in f and "nome" in f and "url" in f for f in e.fontes) and _valida(e, agora):
+            # sem a versão em inglês (principal no site) o resumo é refeito, e não reaproveitado
+            if e.titulo_en and e.resumo_en and e.fontes and all("link" in f and "nome" in f and "url" in f for f in e.fontes) and _valida(e, agora):
                 entradas.append(e)
         except (TypeError, ValueError):
             continue

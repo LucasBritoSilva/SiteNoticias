@@ -287,8 +287,10 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
                      "trecho": contingencia.trecho_permitido(a) if local else ""} for a in grupo.artigos],
             origem=grupo.origem,
             base=grupo.base,
+            titulo_en=grupo.titulo_en,
+            resumo_en=grupo.resumo_en,
         )
-        slug = f"{posicao:02d}-{site_builder.slugify(resumo.titulo)}"
+        slug = f"{posicao:02d}-{site_builder.slugify(resumo.titulo_en or resumo.titulo)}"
         motivos: list[str] = []
         imagem = paginas.imagem_do_grupo(grupo.artigos, staging / "img", slug, robots, sessao, motivos=motivos)
         if not imagem:

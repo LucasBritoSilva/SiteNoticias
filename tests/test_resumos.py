@@ -21,9 +21,10 @@ def art(i, fonte=None, nicho="ia", hora=10, titulo=None):
     )
 
 
-def item(arts, idx, rel=5, titulo=None, resumo=None):
+def item(arts, idx, rel=5, titulo=None, resumo=None, resumo_en=None):
     return {"ids": [id_artigo(arts[i]) for i in idx], "relevancia": rel,
-            "titulo": titulo or f"Título explicativo do grupo {idx[0]}", "resumo": resumo or RESUMO_LONGO}
+            "titulo": titulo or f"Título explicativo do grupo {idx[0]}", "resumo": resumo or RESUMO_LONGO,
+            "titulo_en": f"Explanatory title of group {idx[0]}", "resumo_en": resumo_en or resumo or RESUMO_LONGO}
 
 
 def responde(*respostas):
@@ -98,7 +99,8 @@ def test_id_inventado_invalida_so_aquele_grupo():
 
 
 @pytest.mark.parametrize("campo,valor", [
-    ("titulo", ""), ("titulo", 5), ("resumo", "curto"), ("resumo", None), ("ids", []), ("ids", "x"), ("ids", [True]),
+    ("titulo", ""), ("titulo", 5), ("resumo", "curto"), ("resumo", None),
+    ("titulo_en", ""), ("titulo_en", None), ("resumo_en", "short"), ("resumo_en", None), ("ids", []), ("ids", "x"), ("ids", [True]),
     ("ids", [0, 1]),
 ])
 def test_grupo_com_campo_invalido_e_descartado_sozinho(campo, valor):
@@ -119,10 +121,11 @@ def test_estrutura_invalida_em_todos_os_modelos_levanta_erro():
 
 def test_validar_resposta_converte_ids_em_indices():
     assert validar_resposta({"grupos": [{"ids": ["b", "a"], "titulo": "Título longo o bastante",
-                                         "resumo": "x" * 80}]}, ["a", "b"], 60)[0]["ids"] == [1, 0]
+                                         "resumo": "x" * 80, "titulo_en": "Long enough title", "resumo_en": "x" * 80}]}, ["a", "b"], 60)[0]["ids"] == [1, 0]
     assert validar_resposta({"grupos": []}, ["a"], 60) == []     # a IA não achou nada relevante
     with pytest.raises(RespostaInvalida):
-        validar_resposta({"grupos": [{"ids": ["z"], "titulo": "Título longo o bastante", "resumo": "x" * 80}]},
+        validar_resposta({"grupos": [{"ids": ["z"], "titulo": "Título longo o bastante", "resumo": "x" * 80,
+                                           "titulo_en": "Long enough title", "resumo_en": "x" * 80}]},
                          ["a"], 60)
 
 

@@ -14,7 +14,8 @@ def item(i, imagem=None, titulo=None):
         slug=f"{i:02d}-titulo-{i}", nicho="economia",
         resumo=Resumo(titulo or f"Título <b>{i}</b> & cia", "Primeiro parágrafo.\n\nSegundo <script>x</script>.",
                       [{"nome": "G1 & Cia", "url": "https://g1.globo.com/a?x=1&y=2"},
-                       {"nome": "Ruim", "url": "javascript:alert(1)"}]),
+                       {"nome": "Ruim", "url": "javascript:alert(1)"}],
+                      titulo_en=f"Title <b>{i}</b> & co", resumo_en="First paragraph.\n\nSecond <script>x</script>."),
         imagem=imagem,
     )
 
@@ -38,18 +39,23 @@ def test_index_tem_cartoes_com_imagem_titulo_e_botao():
     html = site_builder.pagina_index([item(1, "a.jpg"), item(2)], ["economia"], AGORA)
     assert html.count('class="cartao"') == 2
     assert 'src="img/a.jpg"' in html and 'src="img/generica.svg"' in html     # fallback genérico
-    assert 'href="resumos/01-titulo-1.html"' in html and "Ler resumo" in html
+    assert 'href="resumos/01-titulo-1.html"' in html and "Read summary" in html
     assert "<b>1</b>" not in html and "&lt;b&gt;1&lt;/b&gt;" in html          # escapado
     assert 'name="viewport"' in html
-    assert "11/11/2026 às 04:00 (horário de Brasília)" in html  # 07:00 UTC
+    assert "Nov 11, 2026 at 04:00 (Brasília time)" in html  # 07:00 UTC
+    assert '<html lang="en">' in html and "<h1>News by niche</h1>" in html
     assert "editar.html" not in html                                          # sem link para editar nichos
-    assert "atualizado todos os dias às 19:17 (horário de Brasília)" in html
-    assert "Sem resumo por IA" not in html                                    # nenhum item local
+    assert "updated every day at 19:17 (Brasília time)" in html
+    assert "No AI summary" not in html                                    # nenhum item local
 
 
 def test_pagina_de_resumo_lista_fontes_e_escapa():
     html = site_builder.pagina_resumo(item(1), AGORA)
     assert html.count("<p>") >= 2 and "<script>" not in html
+    assert "<h1>Title &lt;b&gt;1&lt;/b&gt; &amp; co</h1>" in html                # o inglês é o principal
+    assert 'lang="pt-BR"' in html and "Ler em português" in html and "Primeiro parágrafo." in html
+    assert html.index("First paragraph.") < html.index("Ler em português") < html.index("Primeiro parágrafo.")
+    assert "Título &lt;b&gt;1" in html                                          # título em português só dentro do bloco
     assert 'href="https://g1.globo.com/a?x=1&amp;y=2"' in html
     assert 'rel="noopener noreferrer"' in html
     assert 'href="#"' in html and "javascript:" not in html                    # esquema perigoso barrado
@@ -100,24 +106,24 @@ def item_local(i):
 
 def test_pagina_local_mostra_trechos_atribuidos_e_aviso_sem_ia():
     html = site_builder.pagina_resumo(item_local(1), AGORA)
-    assert "sem resumo por inteligência artificial" in html
+    assert "without an artificial intelligence summary" in html
     assert "“Trecho publicado pelo &lt;b&gt;veículo&lt;/b&gt;.”" in html       # entre aspas e escapado
-    assert "publicada em 11/11/2026 às 02:30" in html                          # data real (UTC-3)
-    assert "Ler a matéria completa em UOL" in html and html.count("<blockquote>") == 1
-    assert "Resumo gerado" not in html and "Organizado automaticamente em" in html
+    assert "published on Nov 11, 2026 at 02:30" in html                          # data real (UTC-3)
+    assert "Read the full story at UOL" in html and html.count('<blockquote lang="pt-BR">') == 1
+    assert "Summary generated" not in html and "Organized automatically on" in html
 
 
 def test_index_marca_discretamente_os_itens_locais():
     html = site_builder.pagina_index([item(1), item_local(2)], ["economia"], AGORA)
-    assert html.count('class="selo"') == 1 and "Ver fontes" in html and "Ler resumo" in html
-    assert "organizadas automaticamente" in html
+    assert html.count('class="selo"') == 1 and "View sources" in html and "Read summary" in html
+    assert "No AI summary (Portuguese only)" in html and "organized automatically" in html
 
 
 def test_resumo_preservado_mostra_a_data_em_que_foi_gerado():
     it = item(1)
     it.data = datetime(2026, 11, 10, 20, 0, tzinfo=timezone.utc)
     html = site_builder.pagina_resumo(it, AGORA)
-    assert "Resumo gerado em 10/11/2026 às 17:00" in html                      # não finge ser de agora
+    assert "Summary generated on Nov 10, 2026 at 17:00" in html                      # não finge ser de agora
 
 
 def test_24_publicar_recusa_pagina_corrompida_ou_vazia(docs, tmp_path):

@@ -37,7 +37,7 @@ class Config:
     max_tokens_execucao: int = 300_000      # soma de tokens informada pela API (entrada + saída)
     intervalo_minimo: float = 4.0           # entre duas requisições (respeita o limite por minuto)
     # --- geração
-    max_tokens_saida: int = 8192
+    max_tokens_saida: int = 12288
     nivel_raciocinio: str = "minimal"       # "" = não enviar thinkingConfig
     # --- lotes
     lote_max_noticias: int = 6

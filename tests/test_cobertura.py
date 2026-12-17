@@ -114,7 +114,7 @@ def test_429_na_reposicao_nao_publica_no_modo_local(amb):
     r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]) if vez == 1 else limite)
     met = rodar(amb, r.resumidor)
     assert cartoes(amb) == 3 and met.publicados_local == 0
-    assert "Sem resumo por IA" not in amb.index() and met.estado.value == "SUCESSO_PARCIAL"
+    assert "No AI summary" not in amb.index() and met.estado.value == "SUCESSO_PARCIAL"
     assert len(r.enviados) == 6                                     # 3 lotes + os 3 modelos, sem repetir
 
 
@@ -146,7 +146,8 @@ def test_resumo_em_cache_retido_completa_a_vaga_que_sobrou(amb):
 # ------------------------------------------------------------ evidência limitada
 
 def test_minimo_do_resumo_segue_o_texto_de_cada_grupo():
-    grupo = lambda i: {"ids": [i], "titulo": "Título longo o bastante", "resumo": "x" * 80}
+    grupo = lambda i: {"ids": [i], "titulo": "Título longo o bastante", "resumo": "x" * 80,
+                       "titulo_en": "Long enough title", "resumo_en": "x" * 80}
     validos = validar_resposta({"grupos": [grupo("a"), grupo("b")]}, ["a", "b"],
                                lambda indices: 500 if indices == [0] else 60)
     assert [g["ids"] for g in validos] == [[1]]                  # no mesmo lote, só o sem texto pode ser curto
@@ -167,11 +168,12 @@ def test_resumo_so_com_manchete_e_identificado_no_site_e_no_cache(amb, monkeypat
     amb.artigos = artigos("Tecnologia", 2)
     curto = "Segundo a manchete, a bolsa fechou estável nesta quarta-feira, sem outros detalhes."
     r = Roteiro(lambda nicho, vez, ids: json.dumps(
-        {"grupos": [{"ids": ids, "relevancia": 5, "titulo": "Bolsa fecha estável", "resumo": curto}]}))
+        {"grupos": [{"ids": ids, "relevancia": 5, "titulo": "Bolsa fecha estável", "resumo": curto,
+                      "titulo_en": "Stocks close steady", "resumo_en": "According to the headline, stocks closed steady on Wednesday, with no other details."}]}))
     for _ in range(2):                                           # a 2ª execução usa o cache
         met = rodar(amb, r.resumidor)
         pagina = next((amb.docs / "resumos").glob("*.html")).read_text(encoding="utf-8")
-        assert "Informação limitada: só as manchetes" in pagina and "Informação limitada" in amb.index()
+        assert "Limited information: only the headlines" in pagina and "Limited information" in amb.index()
         assert met.resumos_limitados == 1
     assert len(r.enviados) == 1
     prompt = r.cliente.prompts[0]
@@ -223,3 +225,33 @@ def test_resolucao_alterna_os_nichos(amb, monkeypatch):
     amb.artigos = artigos("Tecnologia", 6) + artigos("Esportes", 6) + artigos("Política", 6)
     rodar(amb, Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids)).resumidor)
     assert set(ordem[:3]) == {"Tecnologia", "Esportes", "Política"}
+
+
+# ------------------------------------------------------------ inglês como idioma principal
+
+def test_prompt_pede_a_versao_em_ingles_fiel_e_o_esquema_traz_os_campos():
+    from gemini import prompt_lote
+    p = prompt_lote(artigos("x", 2), "x", 2)
+    assert "titulo_en" in p and "resumo_en" in p and "tradução fiel" in p
+    assert "Não acrescente, omita nem altere fatos" in p
+
+
+def test_site_gerado_tem_o_ingles_na_pagina_inicial_e_o_portugues_so_dentro_da_noticia(amb):
+    amb.nichos = ["Technology"]
+    amb.artigos = artigos("Technology", 4)
+    rodar(amb, Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids)).resumidor)
+    index = amb.index()
+    assert "Simulated summary" in index and "Resumo simulado" not in index
+    pagina = next((amb.docs / "resumos").glob("*.html")).read_text(encoding="utf-8")
+    assert pagina.index("Simulated summary") < pagina.index("Ler em português") < pagina.index("Resumo simulado")
+    assert next((amb.docs / "resumos").glob("*.html")).name.startswith("01-simulated-summary")
+
+
+def test_resumo_sem_versao_em_ingles_aparece_em_portugues_com_aviso():
+    from datetime import datetime, timezone
+    from resumos import Resumo
+    from site_builder import Item, pagina_index, pagina_resumo
+    it = Item("01-x", "Politics", Resumo("Título só em português", "Texto em português.", [{"nome": "G1", "url": "https://g1.com/x"}]), None)
+    quando = datetime(2026, 11, 11, tzinfo=timezone.utc)
+    assert 'lang="pt-BR"' in pagina_index([it], ["Politics"], quando) and "Portuguese only" in pagina_index([it], ["Politics"], quando)
+    assert "(Portuguese only)" in pagina_resumo(it, quando) and "Ler em português" not in pagina_resumo(it, quando)

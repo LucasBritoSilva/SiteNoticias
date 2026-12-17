@@ -607,8 +607,8 @@ def prompt_lote(candidatos: list[Artigo], nicho: str, quantidade: int, config: C
         "matérias isoladas (grupo com um único id) relevantes para o nicho. Descarte matérias que não "
         "tenham relação com o nicho ou que não estejam em português. Se nenhuma matéria for "
         "relevante, devolva {\"grupos\": []}.\n"
-        "3. Para cada grupo escreva `titulo` (explicativo e neutro, até 120 caracteres, dizendo o que "
-        "aconteceu) e `resumo`.\n\n"
+        "3. Para cada grupo escreva, em PORTUGUÊS, `titulo` (explicativo e neutro, até 120 caracteres, "
+        "dizendo o que aconteceu) e `resumo` e, em INGLÊS, `titulo_en` e `resumo_en`.\n\n"
         "Como escrever o `resumo`: o tamanho depende do que os textos do grupo trazem. Com textos "
         "detalhados, escreva de 3 a 5 parágrafos (até cerca de 300 palavras), separados por uma linha "
         "em branco. Com só manchetes (`Texto:` indisponível) ou um trecho curto, escreva apenas 1 ou "
@@ -621,8 +621,13 @@ def prompt_lote(candidatos: list[Artigo], nicho: str, quantidade: int, config: C
         "Regra de ouro: use SOMENTE o que está nos textos e manchetes do grupo. Não acrescente "
         "fatos, números, nomes, datas ou explicações que não estejam neles e não especule. Se "
         "faltar detalhe, escreva menos em vez de inventar.\n\n"
+        "Versão em inglês: `titulo_en` e `resumo_en` são a tradução fiel de `titulo` e `resumo`, em "
+        "inglês natural e neutro, com o mesmo conteúdo e o mesmo número de parágrafos. Não acrescente, "
+        "omita nem altere fatos, números, nomes ou datas, e mantenha como estão os nomes próprios "
+        "(pessoas, partidos, clubes, veículos, produtos). Não adicione contexto para um lado ficar "
+        "mais longo que o outro.\n\n"
         'Responda SOMENTE com JSON neste esquema: {"grupos": [{"ids": ["<id>", "<id>"], '
-        '"relevancia": 8, "titulo": "...", "resumo": "..."}]}\n\n'
+        '"relevancia": 8, "titulo": "...", "resumo": "...", "titulo_en": "...", "resumo_en": "..."}]}\n\n'
         f"Matérias:\n\n{materias}\n"
     )
 
@@ -644,14 +649,18 @@ def validar_resposta(dados: object, ids_validos: list[str],
             descartados += 1
             continue
         ids, titulo, texto = g.get("ids"), g.get("titulo"), g.get("resumo")
+        titulo_en, texto_en = g.get("titulo_en"), g.get("resumo_en")
         if (not isinstance(ids, list) or not ids
                 or not all(isinstance(i, str) and i.strip() in posicao for i in ids)
                 or not isinstance(titulo, str) or not 10 <= len(titulo.strip()) <= 200
-                or not isinstance(texto, str)):
+                or not isinstance(texto, str)
+                or not isinstance(titulo_en, str) or not 10 <= len(titulo_en.strip()) <= 200
+                or not isinstance(texto_en, str)):
             descartados += 1
             continue
         indices = list(dict.fromkeys(posicao[i.strip()] for i in ids))
-        if len(texto.strip()) < (min_resumo(indices) if callable(min_resumo) else min_resumo):
+        minimo = min_resumo(indices) if callable(min_resumo) else min_resumo
+        if len(texto.strip()) < minimo or len(texto_en.strip()) < max(MIN_RESUMO_SO_MANCHETE, int(minimo * 0.8)):
             descartados += 1
             continue
         rel = g.get("relevancia", 5)
@@ -662,6 +671,8 @@ def validar_resposta(dados: object, ids_validos: list[str],
             "relevancia": max(0.0, min(10.0, rel)),
             "titulo": " ".join(titulo.split()),
             "resumo": texto.strip(),
+            "titulo_en": " ".join(titulo_en.split()),
+            "resumo_en": texto_en.strip(),
         })
     if descartados:
         log.info("%d grupo(s) da resposta descartado(s) na validação individual.", descartados)

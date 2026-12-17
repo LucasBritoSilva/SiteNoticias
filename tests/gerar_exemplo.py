@@ -45,7 +45,9 @@ def main(saida: Path, imagens: Path | None):
                 "Primeiro parágrafo do resumo simulado, que une as informações das fontes de forma clara e objetiva.\n\n"
                 "Segundo parágrafo com mais contexto sobre o assunto, apenas para testar a quebra de linhas e a leitura em telas pequenas.",
                 [{"nome": "G1", "url": "https://g1.globo.com/exemplo-de-url-bem-longa/para-testar-a-quebra-de-linha/materia-123456.ghtml"},
-                 {"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/exemplo"}]),
+                 {"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/exemplo"}],
+                titulo_en=f"Example headline {i} in English",
+                resumo_en="First paragraph of the simulated summary.\n\nSecond paragraph with more context."),
             imagem=img,
         ))
     site_builder.gerar_site(itens, ["inteligência artificial", "tecnologia", "economia"], saida,

@@ -144,7 +144,7 @@ def test_sucesso_com_ia_publica_sem_nenhuma_espera_no_shell(amb):
     assert set(amb.ler("requisicoes")) == {"200"}
     assert amb.commits_no_remoto() == 2
     index = (amb.repo / "docs" / "index.html").read_text(encoding="utf-8")
-    assert "Resumo simulado do grupo" in index and "Sem resumo por IA" not in index
+    assert "Simulated summary" in index and "No AI summary" not in index
     assert "Estado final: SUCESSO_COMPLETO" in r.saida
     assert (amb.repo / "dados" / "urls_resolvidas.json").exists()
 
@@ -167,7 +167,7 @@ def test_gemini_indisponivel_publica_em_modo_de_contingencia(amb, falha):
     assert len(amb.ler("requisicoes")) <= 16                           # limite total da execução
     assert amb.commits_no_remoto() == 2
     index = (amb.repo / "docs" / "index.html").read_text(encoding="utf-8")
-    assert "VERSAO ANTERIOR" not in index and "Sem resumo por IA" in index
+    assert "VERSAO ANTERIOR" not in index and "No AI summary" in index
     assert "Estado final: MODO_CONTINGENCIA" in r.saida and "::warning::MODO_CONTINGENCIA" in r.saida
     assert "MODO_CONTINGENCIA" in (amb.registro / "summary.md").read_text(encoding="utf-8")
 

@@ -135,3 +135,8 @@ img { max-width: 100%; height: auto; display: block; }
   .resumo h1 { font-size: 1.4rem; }
   .grade { grid-template-columns: 1fr; gap: 16px; }
 }
+
+/* Versão em português, recolhida dentro da notícia (o site é em inglês) */
+.versao-pt { margin-top: 24px; padding: 12px 16px; border: 1px solid var(--borda); border-radius: 8px; }
+.versao-pt summary { cursor: pointer; font-weight: 600; color: var(--destaque); }
+.versao-pt h2 { margin-top: 14px; font-size: 1.15rem; }

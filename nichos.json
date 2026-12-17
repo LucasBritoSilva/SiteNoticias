@@ -1,7 +1,7 @@
 {
   "nichos": [
     {
-      "nome": "Política",
+      "nome": "Politics",
       "consultas": [
         "\"Movimento Brasil Livre\" OR MBL OR \"Partido Missão\"",
         "\"Renan Santos\" OR \"Kim Kataguiri\"",
@@ -12,7 +12,7 @@
       "excluir": []
     },
     {
-      "nome": "Tecnologia",
+      "nome": "Technology",
       "consultas": [
         "OpenAI OR ChatGPT OR Codex",
         "Anthropic OR \"Claude Code\" OR (Claude IA)",
@@ -23,7 +23,7 @@
       "excluir": []
     },
     {
-      "nome": "Entretenimento",
+      "nome": "Entertainment",
       "consultas": [
         "Steam OR \"Epic Games\" OR \"jogos gratuitos\"",
         "\"jogos de PC\" OR \"jogos indie\" OR games",
@@ -34,7 +34,7 @@
       "excluir": []
     },
     {
-      "nome": "Esportes",
+      "nome": "Sports",
       "consultas": [
         "Corinthians",
         "Corinthians (\"sub-17\" OR \"sub-20\" OR base)",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "nome": "Concursos públicos",
+      "nome": "IT public exams",
       "consultas": [
         "concurso \"Campo Grande\" (TI OR informática OR tecnologia)",
         "concurso \"tecnologia da informação\"",
@@ -62,7 +62,7 @@
       "janela_dias": 3
     },
     {
-      "nome": "Notícias regionais",
+      "nome": "Regional news",
       "consultas": [
         "\"Campo Grande\" \"Mato Grosso do Sul\"",
         "Ivinhema",

@@ -34,6 +34,8 @@ class Grupo:
     modelo: str = ""    # modelo que gerou o resumo (só para o log e o cache)
     gerado_em: str = ""  # ISO 8601 UTC de quando o resumo foi gerado (vazio = nesta execução)
     base: str = ""  # evidência limitada do resumo: "manchete" ou "trecho_curto" (vazio = texto suficiente)
+    titulo_en: str = ""  # versão em inglês (a principal no site); vazia no modo local
+    resumo_en: str = ""
 
 
 @dataclass
@@ -44,6 +46,8 @@ class Resumo:
     fontes: list[dict]
     origem: str = "ia"
     base: str = ""  # ver Grupo.base
+    titulo_en: str = ""
+    resumo_en: str = ""
 
 
 class Resumidor(Protocol):
@@ -154,7 +158,8 @@ def montar_grupos(
         artigos = [candidatos[i] for i in indices]
         # o nicho devolvido pelo provedor é normalizado para a grafia de nichos.json
         nicho = conhecidos.get(chave_nicho(g["nicho"])) or artigos[0].nicho
-        return Grupo(nicho, g["relevancia"], artigos, g["titulo"], g["resumo"])
+        return Grupo(nicho, g["relevancia"], artigos, g["titulo"], g["resumo"],
+                     titulo_en=g.get("titulo_en", ""), resumo_en=g.get("resumo_en", ""))
 
     for g in por_relevancia:  # 1) grupos com 2 a 3 fontes
         if len(g["ids"]) < MIN_FONTES_POR_GRUPO:

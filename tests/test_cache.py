@@ -22,7 +22,7 @@ def test_20_primeira_execucao_grava_o_cache_com_datas_reais_e_modelo(amb):
     assert met.publicados_ia > 0 and len(cliente.chamadas) == met.lotes_ia
     dados = json.loads(arquivo(amb).read_text(encoding="utf-8"))
     g = dados["grupos"][0]
-    assert {"id", "gerado_em", "titulo", "resumo", "fontes", "modelo"} <= set(g) and g["modelo"] == "modelo-a"
+    assert {"id", "gerado_em", "titulo", "resumo", "titulo_en", "resumo_en", "fontes", "modelo"} <= set(g) and g["modelo"] == "modelo-a"
     assert all(set(f) >= {"nome", "url", "link", "titulo", "publicado"} for f in g["fontes"])
 
 
@@ -55,7 +55,7 @@ def test_entradas_com_mais_de_24h_nao_sao_reaproveitadas(amb):
     r, cliente, _, _ = resumidor_falso(prefixo="refeito")
     met = rodar(amb, r, agora=AGORA + timedelta(hours=25))
     assert met.reaproveitados_cache == 0 and cliente.chamadas
-    assert "Resumo simulado refeito" in amb.index()
+    assert "Simulated summary refeito" in amb.index()
 
 
 def test_cache_corrompido_equivale_a_cache_vazio(amb):
@@ -92,7 +92,8 @@ def test_cache_de_urls_e_salvo_sem_conteudo_das_materias(amb):
 
 def grupo_exemplo(i, j, rel=5):
     arts = artigos_do_exemplo()
-    return Grupo("ia", rel, [arts[i], arts[j]], f"Título {i}", "Resumo " * 12)
+    return Grupo("ia", rel, [arts[i], arts[j]], f"Título {i}", "Resumo " * 12,
+                 titulo_en=f"Title {i}", resumo_en="Summary " * 12)
 
 
 def test_id_do_grupo_nao_depende_da_ordem():
@@ -170,10 +171,19 @@ def test_14_planejar_preserva_entradas_do_nicho_cujo_feed_falhou():
     assert cache.planejar([e], arts, 9, nichos_sem_feed=["Geek"])[0] == [e]
 
 
-def test_cache_antigo_sem_campos_novos_continua_valido(tmp_path):
+def test_cache_sem_versao_em_ingles_nao_e_reaproveitado(tmp_path):
     caminho = tmp_path / "c.json"
     antigo = {"versao": 1, "grupos": [{"id": "a", "gerado_em": AGORA.isoformat(), "nicho": "n", "relevancia": 5,
                                        "titulo": "T", "resumo": "R",
+                                       "fontes": [{"nome": "G1", "url": "https://g1/x", "link": "https://l/1"}]}]}
+    caminho.write_text(json.dumps(antigo), encoding="utf-8")
+    assert cache.carregar(caminho, AGORA) == []       # o inglês é o idioma principal: o resumo é refeito
+
+
+def test_cache_antigo_sem_campos_novos_continua_valido(tmp_path):
+    caminho = tmp_path / "c.json"
+    antigo = {"versao": 1, "grupos": [{"id": "a", "gerado_em": AGORA.isoformat(), "nicho": "n", "relevancia": 5,
+                                       "titulo": "T", "resumo": "R", "titulo_en": "T", "resumo_en": "R",
                                        "fontes": [{"nome": "G1", "url": "https://g1/x", "link": "https://l/1"}]}]}
     caminho.write_text(json.dumps(antigo), encoding="utf-8")
     [e] = cache.carregar(caminho, AGORA)

@@ -28,7 +28,7 @@ def test_nichos_json_do_projeto_e_valido():
     assert len(nichos) == len(bruto) == 6                       # nenhum nicho ignorado
     assert all(not n.legado and n.consultas and n.criterios for n in nichos)
     assert sum(len(n.consultas) for n in nichos) <= coleta.MAX_CONSULTAS_TOTAL
-    concursos = next(n for n in nichos if n.nome == "Concursos públicos")
+    concursos = next(n for n in nichos if n.nome == "IT public exams")
     assert concursos.janela_dias == 3 and concursos.horas == 72
     assert all(n.horas == 24 for n in nichos if n is not concursos)
 
@@ -247,7 +247,7 @@ def test_pipeline_passa_os_nichos_completos_e_os_criterios(amb):
 
 def test_cache_de_nicho_removido_nao_e_reaproveitado():
     arts = artigos_do_exemplo()[:2]
-    e = cache.Entrada(id="x", nicho="Nicho antigo", relevancia=9, titulo="T", resumo="R",
+    e = cache.Entrada(id="x", nicho="Nicho antigo", relevancia=9, titulo="T", resumo="R", titulo_en="T", resumo_en="R",
                       fontes=[{"nome": a.fonte, "url": a.link, "link": a.link} for a in arts],
                       gerado_em=AGORA.isoformat())
     for a in arts:

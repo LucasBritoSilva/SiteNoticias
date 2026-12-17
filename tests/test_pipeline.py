@@ -56,7 +56,7 @@ def test_1_fluxo_normal_publica_com_ia_em_lotes_por_nicho(amb):
     assert met.publicados_ia == cartoes(amb) == 9 and met.publicados_local == 0
     assert set(nichos_dos_cartoes(amb)) == set(NICHOS4)                # todos os nichos representados
     index = amb.index()
-    assert "Sem resumo por IA" not in index and not (amb.raiz / ".staging").exists()
+    assert "No AI summary" not in index and not (amb.raiz / ".staging").exists()
     site_builder.verificar_site(amb.docs, amb.docs)
 
 
@@ -76,7 +76,7 @@ def test_integracao_todos_os_modelos_com_503_publica_em_modo_de_contingencia(amb
     for h2 in re.findall(r"<h2>(.*?)</h2>", index):
         assert h2.replace("&quot;", '"').replace("&#x27;", "'").replace("&amp;", "&") in titulos_originais  # nada inventado
     pagina = next((amb.docs / "resumos").glob("*.html")).read_text(encoding="utf-8")
-    assert "sem resumo por inteligência artificial" in pagina and "publicada em" in pagina
+    assert "without an artificial intelligence summary" in pagina and "published on" in pagina
     assert "Resumo simulado" not in index
     assert not amb.cache.exists() or json.loads(amb.cache.read_text(encoding="utf-8"))["grupos"] == []
     site_builder.verificar_site(amb.docs, amb.docs)
@@ -108,7 +108,7 @@ def test_13_falha_em_um_lote_so_ele_vai_para_o_modo_local(amb):
     assert any("Universo Geek" in f for f in met.lotes_falhas)
     index = amb.index()
     blocos = index.split('<article class="cartao">')[1:]
-    assert all(("Sem resumo por IA" in b) == ("Universo Geek" in b) for b in blocos)
+    assert all(("No AI summary" in b) == ("Universo Geek" in b) for b in blocos)
 
 
 def test_14_falha_no_feed_de_um_nicho_preserva_os_resumos_validos_dele(amb):
@@ -124,7 +124,7 @@ def test_14_falha_no_feed_de_um_nicho_preserva_os_resumos_validos_dele(amb):
     assert "Universo Geek" in nichos_dos_cartoes(amb)                  # dados anteriores preservados
     assert all("Universo Geek" not in p for p in cliente2.prompts)
     pagina = next(p for p in (amb.docs / "resumos").glob("*.html") if "Universo Geek" in p.read_text(encoding="utf-8"))
-    assert "Resumo gerado em 11/11/2026 às 04:00" in pagina.read_text(encoding="utf-8")   # data original, não a atual
+    assert "Summary generated on Nov 11, 2026 at 04:00" in pagina.read_text(encoding="utf-8")   # data original, não a atual
     # depois de 24 h o resumo antigo expira e não é mais mostrado
     rodar(amb, resumidor_falso()[0], agora=AGORA + timedelta(hours=25))
     assert "Universo Geek" not in nichos_dos_cartoes(amb)
@@ -144,7 +144,7 @@ def test_23_publicacao_parcial_valida_quando_o_gemini_cai_no_meio(amb):
     r2, cliente2, _, _ = resumidor_falso(prefixo="segunda")
     met2 = rodar(amb, r2, agora=AGORA + timedelta(hours=1))
     assert met2.estado is Estado.SUCESSO_COMPLETO and met2.reaproveitados_cache > 0
-    assert "Sem resumo por IA" not in amb.index()
+    assert "No AI summary" not in amb.index()
     for prompt in cliente2.prompts:                                    # o que já foi resumido não volta ao Gemini
         assert not any(normalizar_link(a.link) in links_guardados and cache_id(a) in prompt
                        for a in artigos_quatro_nichos())

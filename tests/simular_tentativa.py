@@ -61,7 +61,8 @@ def texto_dos_grupos(prompt: str) -> str:
     ids = re.findall(r"^\[([0-9a-f]{8})\]", prompt, re.M)
     resumo = "Frase simulada do resumo, unindo as informações das fontes do grupo. " * 10
     return json.dumps({"grupos": [
-        {"ids": ids[i:i + 2], "relevancia": 9, "titulo": f"Resumo simulado do grupo {ids[i]}", "resumo": resumo}
+        {"ids": ids[i:i + 2], "relevancia": 9, "titulo": f"Resumo simulado do grupo {ids[i]}", "resumo": resumo,
+         "titulo_en": f"Simulated summary of group {ids[i]}", "resumo_en": resumo}
         for i in range(0, len(ids) - 1, 2)
     ]})
 
