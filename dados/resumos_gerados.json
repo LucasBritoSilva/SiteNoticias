@@ -2,388 +2,250 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "ebe46600d2fb",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Política",
+      "id": "7ce636e099b0",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Politics",
       "relevancia": 8.0,
-      "titulo": "Câmara dos Deputados aprova medida provisória da terceira edição do Desenrola Brasil",
-      "resumo": "A Câmara dos Deputados aprovou, nesta terça-feira (15), a medida provisória 1.393/2026, que institui a terceira edição do programa Desenrola Brasil. O texto obteve 365 votos favoráveis, 105 contrários e uma abstenção, contando com orientação contrária do PL, do Novo e do partido Missão, e ainda precisa ser votado pelo Senado.\n\nO programa autoriza o governo federal a adquirir carteiras de dívidas inadimplidas de instituições financeiras, estabelecimentos comerciais e prestadores de serviços, aplicando descontos mínimos de 90% sobre os valores para posterior renegociação com os consumidores. O relator, senador Cid Gomes (PSB-CE), incluiu os microempreendedores individuais (MEIs) entre os beneficiários e permitiu que fundos de investimento em direitos creditórios também vendam suas carteiras ao governo.\n\nCom um aporte autorizado de R$ 15 bilhões, o relator estima a aquisição de dívidas totais de pelo menos R$ 150 bilhões. O Desenrola Brasil 3.0 terá vigência até junho de 2028, priorizando débitos originais inferiores a R$ 10 mil com atraso entre 720 e 1.645 dias contados a partir de 25 de setembro de 2026.",
+      "titulo": "Renan Santos e MBL aparecem em balanços eleitorais e debates sobre inteligência artificial",
+      "resumo": "Levantamento sobre o primeiro turno das Eleições 2026 em Aracaju apontou que o candidato a presidente Renan Santos (Missão) obteve 7.431 votos, o equivalente a 2,21% dos votos válidos no município, em disputa liderada por Lula (PT) e seguida por Flávio Bolsonaro (PL).\n\nEm paralelo, Renan Santos, cofundador do MBL e candidato pelo Missão em 2026, criticou declarações recentes do presidente Lula sobre inteligência artificial após a cúpula do G20 em Miami. Segundo Renan, o Brasil teria perdido a corrida histórica da IA, contestando os investimentos previstos no plano nacional em comparação com os gastos de empresas estrangeiras do setor.",
       "fontes": [
         {
-          "nome": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUhPUlFNSjNtQk5CX0x0NzFrSFBZbVl5dnVRSUNFNFhXaGV1R1ktYmJEU3FfLUhLSEpFXzNzWHpJZTdjdEdoaVdYQndHa3dVNEdNQl9vZlEtVFNGZHhjM0hSdG1FekhDV0w2MHphWkNOQmo4cEwtUmdXZkxwU2tUUXhXZFUtRFExODJVZVNTbE1qZ3ZKTEJzdUhPYkRYVTdGTWdZVUhJRVdKN1o4S1VCalVOUzNnN19pSU1vNw?oc=5",
-          "imagem_url": "https://static.congressoemfoco.com.br/2026/12/15/cong_redes_retangular/2026/12/15/8e773c_cong_redes_retangular_img20261215190946440med.jpg",
-          "titulo": "Câmara aprova medida provisória da terceira edição do Desenrola Brasil",
-          "publicado": "2026-12-16T00:22:05+00:00"
+          "nome": "Imprensa 24h",
+          "url": "https://imprensa24h.com.br/10-mais-votados-presidente-aracaju-2026/",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tdGJUOFlpNmpOdUxzcjQtakdhTjF4cWwyYnNVZGwtanpINERyVXpvLTNUM2pDR0JJeTR6Q0pxNUxtWHBNR2FfeDNWZExkN3FjOGp3QTNTYWpDTHFsSjU2blNOYlZzSlJDRG9aQ3lvVDdDUVBCYkE?oc=5",
+          "imagem_url": "https://imprensa24h.com.br/wp-content/uploads/2026/12/10-mais-votados-presidente-aracaju-2026.webp",
+          "titulo": "10 candidatos a presidente mais votados em Aracaju nas Eleições 2026",
+          "publicado": "2026-12-18T00:56:49+00:00"
+        },
+        {
+          "nome": "O Cafezinho",
+          "url": "https://www.ocafezinho.com/2026-12-17/a-urgencia-de-uma-politica-real-e-pratica-para-a-ia-no-brasil/",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWJwX2F5TzVJcF9XLXJHdDZ4QzNFVHJEV1pkZjUzT3dYTUVMdGhuRWMzbWs2aFdlaDAzYVYzTGs2YnN3bzB2OTkzVWE3U1Jta1JMZFdDaHdyR2RYdFU5VjQ3a2FuWVZtS19YMlZXTXhjbl84cTJ1VVFEeFpfZUVDbTQ5czBIUXE3WExnVTB1bnpfdm1LUUNEUURSTnZoR1hkbEHSAacBQVVfeXFMUE5SQjB4cmliVWhrX19sZVJiSEg5WXNvSVZfb0dfWThPTmpDcjRkTnVDT3N0cGFfZVlGOUhVZWI0NEppZXpXZW43cV84WDNBTURIeXpwMGlyR3RJMmp3a3k3NVd3U1NEUWgyQXpLQmh0VWlLSTBCNHM3RW45YjRNTWpKT2hxMW9FTDdITTFnUFZuTHlXcjRPY0JWcDV2NGxTekhKZW9kOHM?oc=5",
+          "imagem_url": "https://www.ocafezinho.com/wp-content/uploads/2026/12/lula-sorri-ao-microfone-durante-a-coletiva-de-15-de-dezembro.jpg",
+          "titulo": "A urgência de uma política real e prática para a IA no Brasil",
+          "publicado": "2026-12-18T00:55:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
-      "base": ""
+      "base": "",
+      "titulo_en": "Renan Santos and MBL featured in election balances and debates on artificial intelligence",
+      "resumo_en": "A survey on the first round of the 2026 elections in Aracaju showed that presidential candidate Renan Santos (Missão) received 7,431 votes, equivalent to 2.21% of valid votes in the municipality, in a race led by Lula (PT) and followed by Flávio Bolsonaro (PL).\n\nIn parallel, Renan Santos, co-founder of MBL and candidate for Missão in 2026, criticized recent statements by President Lula regarding artificial intelligence following the G20 summit in Miami. According to Renan, Brazil has missed the historical AI race, contesting the investments planned in the national agenda compared to the spending of foreign companies in the sector."
     },
     {
-      "id": "88b7fd7d73a9",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Tecnologia",
+      "id": "35ac96955404",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Technology",
       "relevancia": 8.0,
-      "titulo": "Cloudflare fecha contrato de US$ 8,6 bilhões com empresa de inteligência artificial",
-      "resumo": "A Cloudflare anunciou um acordo de sete anos com uma empresa de inteligência artificial dos Estados Unidos, cujo valor supera US$ 8,6 bilhões (cerca de R$ 49,7 bilhões) para investimentos em infraestrutura computacional e serviços de nuvem. O montante é dividido em um contrato de US$ 7,9 bilhões para infraestrutura de processamento com CPUs e mais de US$ 750 milhões em serviços de nuvem. Embora o nome da parceira não tenha sido revelado, a expansão busca atender à alta demanda de capacidade de processamento exigida por aplicações e agentes de IA.",
+      "titulo": "Anthropic lança programa de US$ 100 milhões para pesquisar hipóteses de biologia geradas por IA",
+      "resumo": "A Anthropic anunciou um programa de financiamento que oferece até US$ 100 milhões em bolsas para pesquisadores e instituições científicas investigarem hipóteses de biologia molecular levantadas por seus modelos de inteligência artificial Claude. A iniciativa faz parte do projeto \"Claude Conjectures\", um catálogo aberto desenvolvido ao longo de dois meses por cientistas e agentes de IA que analisaram dados genômicos públicos em busca de padrões e relações biológicas.\n\nSegundo as publicações, o catálogo reúne centenas de afirmações apoiadas por fortes evidências, mas que ainda não foram confirmadas por experimentos práticos, abrangendo áreas como estudos sobre vírus, tumores, algas e animais. A Anthropic detalhou que os interessados poderão solicitar bolsas individuais de cerca de US$ 120 mil, divididas em créditos para uso do Claude e valores para custos indiretos, enquanto a própria empresa já iniciou testes em seus laboratórios.",
       "fontes": [
+        {
+          "nome": "Estadão",
+          "url": "https://www.estadao.com.br/tecmundo/stem/anthropic-oferece-us-100-milhoes-em-bolsas-para-pesquisas-na-area-de-biologia/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjEySjBuMVJ2ekJobmo4S1AyZXVTOUdtel9LZ1d2REpIYXY3eEdic2dUaHpPbkhBRjlyQ2xWM0RlNFpsUmdmcXd0Yi1VWUhuYm5Ta1hlMmRkQ0hKeUlsa0Jmc3pRLV84VlpkU01aRlh2Rko5M0tMUy11QXZfT3RqamdPZTNQZXl1azEwUnMxelhPaUk5MWtFUTRzZm9aaDhWTlFTSXZKREk0WEJmblVucm42M3NIbzVHNVMw0gHAAUFVX3lxTE5HdFgwY0syRmJnSVFuUHdyUHR1b3ZQdkhkREZRcW5XQmlDVUMtbW1odjduOUFyNmdGay1oUHhLOTdOZ1VMdl9mbUdueGJTb3lsX3A3UVVudVJIckd4S1NjWXJBSFRFY1hadkRBSi1GQmJwdlJNdDlTOWdoTzlEYUdVYjFTcGszRFhWLW9lRE9VR2pIM01hMUFtQl9HRmxfeXdLNGVqTXNPNXRsbFNoUm5WbEFfclVhbmR0MlJrdDRWNQ?oc=5",
+          "imagem_url": "https://www.estadao.com.br/resizer/v2/R3GF6Z3VRFGAXLJW7ZOJSC5UDU.jpeg?quality=80&auth=6b1180d2760dc3af07d718f02b376a15314e83428d62d725dd03daef3bd08f18&width=1200&height=630&focal=2945,1774",
+          "titulo": "Anthropic oferece US$ 100 milhões em bolsas para pesquisas na área de biologia",
+          "publicado": "2026-12-18T01:00:00+00:00"
+        },
         {
           "nome": "Times Brasil | CNBC",
-          "url": "https://timesbrasil.com.br/empresas-e-negocios/cloudflare-fecha-contrato-bilionario-com-empresa-de-tecnologia/",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakFZUkE4cTNOTkpTNHFvcVJMTzJzbk5oTEhLY1NHME1lc1ZjanRNOEtLSE52d0c5WDh6OEV0UXlDUmRoc0thQkhldWlSUDZpN0VoY2N3U0JlNGJpV1RaMFVsUklmTjBjYjV0V2tlZnA4ZVVyZnJNcHFnZ2RiRTdEYkJsTU1LRV9HT2owM1N3YlRjY0lqTE1JVGxWR21PTXJUUlNzTEgwLTUyNnZMMUY4?oc=5",
-          "imagem_url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/0e865830-cloudflare-fecha-contrato-de-us-86-bilhoes-com-empresa-de-inteligencia-artificial.webp",
-          "titulo": "Cloudflare fecha contrato de US$ 8,6 bilhões com empresa de inteligência artificial",
-          "publicado": "2026-12-16T09:30:00+00:00"
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/inteligencia-artificial/anthropic-destina-us-100-milhoes-a-pesquisas-para-validar-hipoteses-biologicas-geradas-por-ia/",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSFlFXzV6dFF4NlhQcmN2dmh0VzREbFVZdFZhSUdFWVhTdkVfd3dIT0dzWjZ5QWhHQkZaWU80a2x3MXV5YjByOUxZVXVteHc5V1VCXzVqRldfNkhkcDlvd08wTFE1OW9OclJyRUNIQlMwdFB6cGJIbUpsT182TUVBMXpsVldQQ3FBb3RjaGgyMGg5eVFPVEcxNzI4V2NCbW1YNHpqVnltYVNSY0dSR05rRDdxN2VJWmZXbkdKaEN1SWdBc0ZYU21rYlJLNkdnQVpZaTAzUVdmR3plRndrRTgxc1c3blNiWTg3MzIyd09tQ2ZqNHFwTGh6Nw?oc=5",
+          "imagem_url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/f6c31f86-como-a-anthropic-tenta-equilibrar-seguranca-da-ia-e-crescimento-comercial.webp",
+          "titulo": "Anthropic destina US$ 100 milhões a pesquisas para validar hipóteses biológicas geradas por IA",
+          "publicado": "2026-12-17T23:47:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
-      "base": ""
+      "base": "",
+      "titulo_en": "Anthropic launches $100 million program to research AI-generated biological hypotheses",
+      "resumo_en": "Anthropic has announced a funding program offering up to $100 million in grants for researchers and scientific institutions to investigate molecular biology hypotheses raised by its Claude artificial intelligence models. The initiative is part of the \"Claude Conjectures\" project, an open catalog developed over two months by scientists and AI agents analyzing public genomic data in search of biological patterns and relationships.\n\nAccording to the reports, the catalog gathers hundreds of claims supported by strong evidence that have yet to be confirmed by practical experiments, spanning areas such as studies on viruses, tumors, algae, and animals. Anthropic detailed that interested parties can apply for individual grants of around $120,000, split between Claude usage credits and indirect costs, while the company itself has already begun testing hypotheses in its own laboratories."
     },
     {
-      "id": "99221bb57aee",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Tecnologia",
+      "id": "022b146f14b1",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Technology",
       "relevancia": 7.0,
-      "titulo": "OpenAI, Anthropic e Meta revelam operação russa de desinformação com IA",
-      "resumo": "OpenAI, Anthropic e Meta uniram esforços para expor uma operação do exército russo voltada para o recrutamento no estrangeiro. A ação criminosa utilizava técnicas de desinformação em massa aliadas ao uso de inteligência artificial pelas gigantes tecnológicas para descobrir os contornos da iniciativa.",
-      "fontes": [
-        {
-          "nome": "RTP",
-          "url": "https://www.rtp.pt/noticias/mundo/openai-anthropic-e-meta-unidas-contra-operacao-russa-de-desinformacao_n1785816",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlVjNVBJbGxwX25Ja1NjR0FHNDdjWkVVc1paZlRpZGVMTnhTUTYtbzJIdTdaek1NS2dBRTNMTE8xcG5reDR2eHBKc3ZCQkRRdVpHSHh6OUFFM3F6Zm16LTVBMWc4cXp5RnEyNVJPd2x5cW15Umd0dm5mNTJ1cHc4SUxzbXdHM21pUnpyOFBhWjNtSlZJV3F6Z28xSjdCc1Q2RDdSVEFXdkJ2eTB3LWp3SG5n?oc=5",
-          "imagem_url": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bd63e3e79979438d02e1a6bc91a72e8.JPG?w=860&q=75&auto=format",
-          "titulo": "OpenAI, Anthropic e Meta unidas contra operação russa de desinformação",
-          "publicado": "2026-12-16T09:50:13+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "trecho_curto"
-    },
-    {
-      "id": "e1eea0b23165",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Esportes",
-      "relevancia": 8.0,
-      "titulo": "Corinthians dificulta saída de Raniele após interesse do Athletico-PR para 2027",
-      "resumo": "O Athletico-PR demonstrou interesse na contratação do volante Raniele, do Corinthians, a pedido do técnico Odair Hellmann, visando reforçar o elenco para a disputa da Libertadores em 2027. O clube paranaense consultou a diretoria do Timão sobre as condições contratuais do jogador.\n\nContudo, o acordo é considerado difícil. Raniele tem vínculo com o clube paulista até dezembro de 2028, e a diretoria corinthiana não tem a intenção de negociá-lo, avaliando que sua saída exigiria uma reposição em um mercado onde a equipe já enfrenta dificuldades. O Corinthians convive com problemas financeiros, salários atrasados e transfer bans, buscando evitar uma saída em massa de atletas. Por enquanto, o Athletico-PR apenas acompanha a situação e o clube paulista não sinalizou abertura para conversas.",
-      "fontes": [
-        {
-          "nome": "Terra",
-          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/corinthians-dificulta-saida-de-raniele-apos-investida-do-athletico-pr,a951c5505b928c765cee2bcc716ba0a9wh6j4d7i.html",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQm1zMVlIa05kd201VmRyaEx4T1NSUkd3VEpocDJZWWdpRXliclFXWnVpQkFveE9HLVg0d2RtOVpIQW4tN3U1M24yU2lldlJ3eE54aHpTS1c2WWtrMmVZcFgzUC0tSnQ0aHY5djJHY0M4SUY2WUtyU0syRE9WYnJBeDhmY0VtZzloaVROd3NBVlBhY0xiTXN0N0w1dkdTSHcyZUFwQm9vQm5ablNRWlNGS0RGQ25Wc3R0ZGFOSWxPaGtwa0FSbnU4Xy05V1Y1cU9PTThfLW9IeTRhZlVhWWlMX2lzTElpbDBMN1pETDVtQXkxdEEzSlpLb1RiYVBjWmdIU2c4?oc=5",
-          "imagem_url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/16/1821366459-ranielesccp.jpg",
-          "titulo": "Corinthians dificulta saída de Raniele após investida do Athletico-PR",
-          "publicado": "2026-12-16T09:30:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "24aa14aaa8d5",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 9.0,
-      "titulo": "Aposta simples feita em Campo Grande acerta sozinha as seis dezenas da Mega-Sena e fatura R$ 15,3 milhões",
-      "resumo": "Uma aposta simples registrada em Campo Grande (MS) acertou sozinha as seis dezenas do concurso 3.099 da Mega-Sena, realizado na noite de terça-feira (15). O apostador vai receber o prêmio de R$ 15.317.036,35. O bilhete premiado foi feito na Lotérica Campo Grande, localizada na Rua Brilhante, na Vila Bandeirante.\n\nAlém do prêmio principal em solo sul-mato-grossense, o sorteio registrou outras 18 apostas vencedoras na quina, que vão pagar R$ 58.231,21 cada, incluindo uma aposta feita no município de Coxim, na Lotérica Júlia Maria. Na quadra, 1.883 apostas acertaram quatro números e receberão R$ 795,20 cada. O concurso arrecadou cerca de R$ 35,9 milhões.\n\nO concurso 3.099 marcou o último sorteio regular da Mega-Sena no ano de 2026. A partir desta quarta-feira (16), as apostas passam a ser exclusivas para a Mega da Virada (concurso 3.100), marcada para 1º de janeiro de 2027, com prêmio estimado em R$ 1 bilhão e cujos valores não acumulam.",
-      "fontes": [
-        {
-          "nome": "Vitória News",
-          "url": "https://vitorianews.com.br/mega-sena-3099-aposta-de-campo-grande-ganha-r-153-milhoes",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDF3ck91VlVydXdWTkNyaHJocVVrQktfai1ZWTFFZDJXLXZsRmFFcE5vNDFNMExKRnI5Y29xeVNYQVo5NEVSX3NFZ3lpMEJETW11bEJuU2dUR182eklTczNlbHlGZFp6VnJfZWtQTVJpM2pEUF9rY1VEQWczQjkyOGFPek9vSEpqcHRCeQ?oc=5",
-          "imagem_url": "https://vitorianews.com.br/storage/noticias/news_6a857df5e5118.webp",
-          "titulo": "Mega-Sena 3099: aposta de Campo Grande ganha R$ 15,3 milhões",
-          "publicado": "2026-12-16T09:39:32+00:00"
-        },
-        {
-          "nome": "G1",
-          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/sortudo-de-campo-grande-ganha-sozinho-r-153-milhoes-na-mega-sena.ghtml",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDV3UWs0NGRKcUtGNnpIUFpNZUJOUUFGa0tHQ1J3d2RjUkVKZkJRU1hZbF9NQk8xUVQzcUVnc0FiNG9fcWF3V2poQmlZS1NId18yUEhMZzd0ZHlEM2VEdzlpcWlfRk1jcWdMazFsUlozYXUxUzNkZnppc1FZYUZrQ0xzVENmbU1WWEF3d0RueXZlRWZHQ1owZTc3SkI4a0NfUzBNaXg0eVlOUmhhX1lHblU1cDJ1eUR3eld6NEV3bXRQZVQxbWN3T3ZfaS3SAdsBQVVfeXFMTW9pUXBBZF9qSFdQSlo4WFZTcVladUpvOXluRmdUUHdWTnJKcUI3M2tnSlB4cHlNaDV5b2o0WjJrZ1VCMl9zRGduNTAxQ1lmeDhDczREZGdEZEkzekZkaThCMEFZSFo0eUhQRVVtSkFyUGQxRmtwa2VIcUdjell1aUNsdWhkemV4dU9PTVhGLUUtcVFRbVZhZ3R2YzlCSHFMTEdUdmdwam9waFFFdU1fQnRNN0J3Qk1zdnpyTmxlMjN5OTFlSGJ2NElObGUtTEROWm1YdDV0OFZ1bnZz?oc=5",
-          "imagem_url": "https://s2-g1.glbimg.com/s5ir3XFCdJFw9zfmUZZ2zz4LIAY=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/n/5122vQSlypIk6b2elPsw/ddfhygj.png",
-          "titulo": "Sortudo de Campo Grande ganha sozinho R$ 15,3 milhões na Mega-Sena",
-          "publicado": "2026-12-16T09:40:37+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "89ad6b8f1b75",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Esportes",
-      "relevancia": 9.0,
-      "titulo": "Corinthians vence o Athletico por 2 a 0 e conquista a Supercopa Sub-17",
-      "resumo": "O Corinthians derrotou o Athletico por 2 a 0 e sagrou-se campeão da Supercopa Sub-17.",
-      "fontes": [
-        {
-          "nome": "É o Time do Povo - Notícias do Corinthians",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRdIBsAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRdIBsAFBVV95cUxPaUd2VDE1bmg4cGdtX0p6T3E4eVhYdF93SmFNczdfYU5ydDRQRl9hT1Vlcnplb1M3REQ2bFRNbFN2VzM5bFoxVmdFbGNIN1pRZExQN3VXWnRDSGZma2NPZldKZjVJLTBEanFrTFdLcEZPd01iQ3IzMUFycktJZW5zMWRpeFpLN1hic0JEbFlhYnloTWxFT2RNcHhFaldFVThuOENENGNNQnU0a3J2YjluRQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians vence o Athletico por 2 a 0 e conquista a Supercopa Sub-17",
-          "publicado": "2026-12-16T02:47:59+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "1f48c352d457",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 8.0,
-      "titulo": "Mato Grosso do Sul tem 37 cidades atingidas pelas chuvas e alerta para novos acumulados",
-      "resumo": "O estado de Mato Grosso do Sul já registra 37 municípios afetados pelas chuvas e enfrenta a previsão de novos volumes significativos que podem chegar a 256 mm até o final do ano.",
-      "fontes": [
-        {
-          "nome": "Blog do Nélio",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDgxYWNMMVdaS2o4b2VRUGlXSmY0cHFpUm11LThaeFJGMGVyU1JOUVZIbmhQR0l1ekNHZzRNbWdCX3pwVWlkUFRDZ2otNFVYUU1kb3ZrNjVoZGdvU1JvTjBXM3JxME5sdUszV3dBVHBrWWp2RVRUd1ZvWmRNdFJPaGN1endVLTdJZ1Rmc216TmJLUWpqM1dHTTJ3c3hUZjNWMk5vXw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDgxYWNMMVdaS2o4b2VRUGlXSmY0cHFpUm11LThaeFJGMGVyU1JOUVZIbmhQR0l1ekNHZzRNbWdCX3pwVWlkUFRDZ2otNFVYUU1kb3ZrNjVoZGdvU1JvTjBXM3JxME5sdUszV3dBVHBrWWp2RVRUd1ZvWmRNdFJPaGN1endVLTdJZ1Rmc216TmJLUWpqM1dHTTJ3c3hUZjNWMk5vXw?oc=5",
-          "imagem_url": "",
-          "titulo": "Preocupante! Com 37 cidades atingidas, MS pode ter mais 256 mm de chuva até o fim do ano",
-          "publicado": "2026-12-15T21:59:49+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "7e0e9d042b92",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 7.0,
-      "titulo": "Novos recursos do ChatGPT permitem envio direto de e-mails pelos bots",
-      "resumo": "Os bots do ChatGPT ganharam a capacidade de enviar e-mails diretamente pelos usuários, pulando a etapa tradicional do rascunho.",
-      "fontes": [
-        {
-          "nome": "Notebookcheck.info",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1ZjRWx6dkpXUFdpdnQyTUFxVWh3SXlLZFVKTGticDkxb21Qbld2U183NHFPT0pBdjlyOEFRX3B2VlFSYXA1SVRLOHNjQmpGNkpfMHgzNjBCN2FCelNnX282OHNiQktIVFVzSVdCcUNtSFhjN1NzLTNFTFpMWmJ2OExVWDRoUkVGclktdTltVDhHaXoxcjFvdUx0aFNlWHhPdUc0WFpVNmV4Umx2dkNGVDR4czRqTk5NcDZMZHJYTHNSTjFjNEE?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1ZjRWx6dkpXUFdpdnQyTUFxVWh3SXlLZFVKTGticDkxb21Qbld2U183NHFPT0pBdjlyOEFRX3B2VlFSYXA1SVRLOHNjQmpGNkpfMHgzNjBCN2FCelNnX282OHNiQktIVFVzSVdCcUNtSFhjN1NzLTNFTFpMWmJ2OExVWDRoUkVGclktdTltVDhHaXoxcjFvdUx0aFNlWHhPdUc0WFpVNmV4Umx2dkNGVDR4czRqTk5NcDZMZHJYTHNSTjFjNEE?oc=5",
-          "imagem_url": "",
-          "titulo": "Os bots do ChatGPT podem enviar e-mails por você: quando pulam a etapa do rascunho",
-          "publicado": "2026-12-16T09:04:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "7a5fa0270f03",
-      "gerado_em": "2026-12-16T09:52:48.731212+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 7.0,
-      "titulo": "Meta expande agentes de IA e leva o Muse para o mercado indiano",
-      "resumo": "A Meta levou o seu agente de inteligência artificial Muse para a Índia, movimento que ocorreu após a remoção de agentes concorrentes do WhatsApp.",
-      "fontes": [
-        {
-          "nome": "news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXZrUVl3N3NmVkZNS1dkUGE5VG1aZTE1Qndud0oxMFUzUXd1VUlydkxnYzVsYW9oNTFsUzhDQXlWbUFOYzhQYVp3NkRTX2N3RUtyRDZ0Q1VXS1pOSHNRSWFMQmdZd3JwajVPd2Fvd2tHdGppNEdULXRkSTFUMHBYeklBTHNUaEF2bV9tV0xBX2VETXZVbnRmdE1ZdS1LSHZWZ3pwRG1RRWJzUlRab2pXZmlXWFVyWkFuTy15NVZXR1V0M1FkR09URzln?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXZrUVl3N3NmVkZNS1dkUGE5VG1aZTE1Qndud0oxMFUzUXd1VUlydkxnYzVsYW9oNTFsUzhDQXlWbUFOYzhQYVp3NkRTX2N3RUtyRDZ0Q1VXS1pOSHNRSWFMQmdZd3JwajVPd2Fvd2tHdGppNEdULXRkSTFUMHBYeklBTHNUaEF2bV9tV0xBX2VETXZVbnRmdE1ZdS1LSHZWZ3pwRG1RRWJzUlRab2pXZmlXWFVyWkFuTy15NVZXR1V0M1FkR09URzln?oc=5",
-          "imagem_url": "",
-          "titulo": "Meta leva o agente de IA Muse para a Índia após tirar agentes concorrentes do WhatsApp na marra",
-          "publicado": "2026-12-16T06:16:04+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "70d60cef78f2",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Política",
-      "relevancia": 8.0,
-      "titulo": "Câmara dos Deputados aprova projeto de Kim Kataguiri que anula redução de pena de presos com falta grave",
-      "resumo": "A Câmara dos Deputados aprovou, nesta quarta-feira, um projeto de lei de autoria do deputado Kim Kataguiri (Missão-SP) que determina a revogação integral do tempo reduzido de pena de detentos que cometerem falta grave durante o cumprimento da condenação por trabalho ou estudo. O texto foi aprovado com um substitutivo do relator, deputado Cabo Gilberto Silva (PL-PB).\n\nConforme o projeto aprovado, diante da ocorrência de falta grave, o magistrado responsável deverá anular todo o período de pena remida, fazendo com que a contagem seja reiniciada a partir da data em que a infração disciplinar foi cometida. A legislação anterior dava ao juiz a prerrogativa de decidir se a revogação do tempo reduzido seria parcial ou total.\n\nA matéria estabelece ainda o prazo de trinta dias para que o juiz de execução da pena declare a remição, após ouvir o Ministério Público e a defesa jurídica. Com a aprovação no plenário da Câmara dos Deputados, o texto segue agora para análise e tramitação no Senado Federal.",
-      "fontes": [
-        {
-          "nome": "UOL Notícias",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/preso-pode-perder-todo-o-tempo-de-pena-reduzido-por-estudo-ou-trabalho.ghtm",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdUQ1pybXQtMmppaEk4SlRfN0Y4MTN1T2RtYnpDeHNsdnltNF8wcWQ0N3dxd1VHMFhOaEZ2c2dJWXdXWHpxYU54RDNMQnlaUGFQbUpmX19hTzdoaG43Y2VOS3A1d3dvRU04UUJfanhGNnBmTTZpb04tQ2lqWFFjNmY2YTBjRld6QVc1Y00xN3MtTkpjZzBFNlgwalRhTWR5MGU1TW9TdDNwSWlUZmVqdDd4TW92cEd1aDBka1k5ZzNTZk8wanRHUzJjSWRvSlZCUmZUMk1Xcw?oc=5",
-          "imagem_url": "",
-          "titulo": "Câmara aprova projeto que anula redução de pena de preso com falta grave",
-          "publicado": "2026-12-17T01:16:45+00:00"
-        },
-        {
-          "nome": "Página 1 MT",
-          "url": "https://www.pagina1.com.br/noticia/camara-dos-deputados-aprova-projeto-que-anula-tempo-reduzido-de-pena",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWtla0xiMG0xMjFtVG9uNWxYcHd1M1VoczFlcnFqSEZWcHRSQ21WMlZ2Y1hEbUVLNUYyVnVaWTVwSEhpVG1seUdKLWtOZjl3MGE5bUVNT29fOV9SZ0NKOW9mVzVDeGNDV3ZKVzhvME9pc3VFRVA5RzlXWDliOS0tZlpKYlo2ZFg0OEdWQTVWNzRnZHduOTlaYTFaOVZWTjFuaW1fYW1n?oc=5",
-          "imagem_url": "https://www.pagina1.com.br/uploads/images/2026/12/camara-aprova-projeto-que-anula-o-tempo-diminuido-de-pena-em-caso-de-falta-grave-do-preso1797467532.jpg",
-          "titulo": "Câmara dos Deputados aprova projeto que anula tempo reduzido de pena",
-          "publicado": "2026-12-17T00:31:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "d09aa283ce7c",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Tecnologia",
-      "relevancia": 8.0,
-      "titulo": "OpenAI retoma preparativos para IPO com registro público previsto para fevereiro de 2027",
-      "resumo": "A OpenAI está reativando os preparativos para realizar a sua oferta pública inicial de ações (IPO). De acordo com informações divulgadas pelo The Information, executivos da companhia discutiram a possibilidade de protocolar os documentos de registro público do IPO já no final de fevereiro de 2027, o que abriria caminho para uma estreia na bolsa norte-americana durante a primavera.\n\nO avanço nas discussões foi motivado pelo desempenho de mercado da rival Anthropic e gerou reflexos financeiros imediatos, impulsionando as ações do SoftBank Group, um dos principais investidores da empresa, que registraram alta superior a 5% no dia 17. A OpenAI projeta alcançar receitas de US$ 35 bilhões em 2026 e US$ 105 bilhões em 2027, embora enfrente desafios com uma alta queima de caixa estimada em US$ 45 bilhões e US$ 40 bilhões nesses mesmos anos, impulsionada por investimentos pesados em infraestrutura. Para atrair investidores institucionais e proteger seu valuation, a empresa busca priorizar o crescimento da receita e a expansão corporativa.",
-      "fontes": [
-        {
-          "nome": "TradingKey",
-          "url": "https://www.tradingkey.com/pt/analysis/stocks/more/262351998-openai-revives-ipo-late-february-public-softbank-surges-tradingkey",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQS1aTkJKMGlaRTUtRXN1VmNsNHFDczJZdnVSSDVkcUphUE5qdHR3NVJLb0pGRWVsbWxzNy1sek9Ud2o1WTJlOXppU2dPNERJZk9qbnZOY2VnaVQ0WXlLS2NmeXM1U3U5ZUxENTNXU1BhRlFMSXlTdTVTcUNuMnlFWFY2MnY1UTlQUFdGdlZuTEhibl9hLUZVbVlETElJZG85RkNvRjUwbVVncU9yOGhpUGwyaGZOZy13Z1RpcGQ0TXFTUHpHbXc?oc=5",
-          "imagem_url": "https://resource.tradingkey.com/uploads/20241101/f78caff58da2470f98d301634abaf8cdopenai2.jpg",
-          "titulo": "OpenAI retoma processo de IPO com registro público já no final de fevereiro; SoftBank salta mais de 5%",
-          "publicado": "2026-12-17T01:51:42+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "72c041f1e873",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 9.0,
-      "titulo": "Governo de MS e Assomasul criam força-tarefa e preveem R$ 20 milhões para recuperar cidades e rodovias afetadas por chuvas",
-      "resumo": "O Governo de Mato Grosso do Sul e a Associação dos Municípios (Assomasul) definiram nesta quarta-feira (16) uma força-tarefa integrada para enfrentar os estragos causados pelas fortes chuvas no estado. A articulação, anunciada após reunião entre o governador Eduardo Riedel e o presidente da Assomasul, Thalles Tomazelli, busca unir o diagnóstico das prefeituras, a capacidade estadual e o suporte federal e das Forças Armadas para dar respostas rápidas à população.\n\nDurante o encontro em Campo Grande, o governador Eduardo Riedel anunciou um investimento inicial de R$ 20 milhões voltado para a recuperação emergencial de rodovias estaduais danificadas. Segundo o levantamento oficial, o número de municípios em situação de emergência subiu para 30 com a inclusão de Tacuru e Iguatemi, e há 19 pontos bloqueados na malha viária do estado, incluindo problemas em cabeceiras de pontes. O valor previsto para os reparos deve aumentar conforme a conclusão dos diagnósticos dos prejuízos.\n\nA gestão estadual informou que negocia apoio federal, mas ressaltou que as obras de curtíssimo prazo não dependem desses recursos. Além dos danos à infraestrutura viária e urbana, o cenário de chuvas intensas também gera preocupação para a colheita, prevista para daqui a cerca de um mês e meio.",
-      "fontes": [
-        {
-          "nome": "viamorena",
-          "url": "https://www.viamorena.com/politica/forca-tarefa-vai-coordenar-ajuda-do-governo-de-ms-a-cidades-atingidas-pelas-chuvas/",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmlNZEpCWWF6RmdYRXFVU0VlVmlldkFEcmlGellINnA4dVBGY3B0bS1ja1Zfd1BUcUNFZi0tZWJtSjgycEtpbXNJV1lGWFV1X3h1RkxYbVd5LVQyV2JrdjVTRzkyTUR4ajF2OHdqeUdiaF9MTEZEbFNqb2VGNllTTjEwQzVlZ3NwNTVsWTdpeHBBQUVfRHJjVG92SC0xWDNpWWxBeWMwd2RJSzR2bEVpaU9ERThyMVhHQmc?oc=5",
-          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/Reuniao-governador-e-prefeitos-situacao-das-chuvas-Capa-Foto-Saul-Schramm-8-1024x724-1.jpeg",
-          "titulo": "Força-tarefa vai coordenar ajuda do Governo de MS a cidades atingidas pelas chuvas",
-          "publicado": "2026-12-17T01:33:46+00:00"
-        },
-        {
-          "nome": "Campo Grande News",
-          "url": "https://www.campograndenews.com.br/brasil/cidades/estado-preve-r-20-milhoes-para-recuperar-rodovias-atingidas-pelas-chuvas",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODhSZEdWTDhaMXJ2eFFSdTlYZ2tIMXBEcWwtNnh5alJDaFliRXNiMGpvRURMRWRWZ2Jnbk1QSl9hVHBZZ0tEQzc2Z2hTaEF4bDlkSVZ0dmdRLVhkems4UDFqTmE2bVNReG45LXdvSGJjUDJwNmxwbHR0QTlJVDBOVmVZT0lJdWxmcTEwYVJfVHVVRFpqaW5wS1VEUDRESzlTRXdpUEViY3VmR1pyZ2ZWMTNCUExSZjJ3UF9UU1hhSQ?oc=5",
-          "imagem_url": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/16/6b23265a1f39e.webp",
-          "titulo": "Estado prevê R$ 20 milhões para recuperar rodovias atingidas pelas chuvas",
-          "publicado": "2026-12-17T01:36:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "79b2e7a2bc37",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Notícias regionais",
-      "relevancia": 8.0,
-      "titulo": "Prefeito de Ivinhema é detido em São Paulo após denúncia de importunação sexual",
-      "resumo": "O prefeito de Ivinhema (MS), Juliano Ferro, de 43 anos, foi detido em flagrante durante a madrugada desta quarta-feira (16) em Jaguariúna, no interior paulista. O gestor foi levado à delegacia após uma funcionária de 23 anos de um hotel onde ele estava hospedado o denunciar por importunação sexual.\n\nEm um registro gravado após o episódio, o prefeito negou o crime, alegando que o desentendimento ocorreu durante o check-in ao lado de artistas que o acompanhavam e classificando sua conduta como uma brincadeira com a recepcionista. Ele ainda sugeriu que a acusação poderia ter motivações externas e afirmou estar na região para organizar uma campanha de auxílio às vítimas de enchentes em seu estado. A Secretaria da Segurança Pública de São Paulo confirmou a condução do político à delegacia, mas não detalhou os atos que motivaram a queixa.",
-      "fontes": [
-        {
-          "nome": "Plantão Brasil",
-          "url": "https://www.plantaobrasil.net/noticias/169603-prefeito-de-ivinhema-e-detido-em-sao-paulo-sob-acusacao-de-importunacao-sexual",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUIxak1naEI3TGNZaHV4MmhxaWVfUV9XZTQ4c1J1LUlTY1dUYVZKYXhkdmR2cUNhMXgtN202UDI5UUI1cmZjMGxtbEZEYVZKdVFlbTFscUQyM281Qm1ESzItN3V3SWJudVdPV1hoRWh1bHJPaHFTUXBoQ3RtbEFCWXR0ZDJDemJQeFlUT014SnRyTHBLTkdfUW1FOEFwMkoxLXgwYlZmaDF3dWFVN3lXUDM4R1l6Q3g5Q182TG9JYWxNUQ?oc=5",
-          "imagem_url": "https://www.plantaobrasil.net/social-photo/169603/fd8d93141668d580ee63210a703cd15072702dfd525e9c03144e6246f2317074.jpg",
-          "titulo": "Prefeito de Ivinhema é detido em São Paulo sob acusação de importunação sexual",
-          "publicado": "2026-12-16T23:09:53+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "88d0777c47e3",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Entretenimento",
-      "relevancia": 8.0,
-      "titulo": "1047 Games muda foco para jogos independentes e torna Empulse gratuito",
-      "resumo": "A 1047 Games publicou um balanço detalhado sobre os erros em seus projetos anteriores, como a franquia Splitgate e o jogo de tiro Empulse, e confirmou que continua em operação. Como parte de sua nova diretriz, o estúdio anunciou que o Empulse passará a ser gratuito para jogar.\n\nNa mesma publicação, os cofundadores Ian Proulx e Nicholas Bagamian relataram os desafios enfrentados, incluindo demissões e a percepção equivocada de que a empresa teria fechado as portas. Quem já havia adquirido o Empulse receberá de graça o próximo jogo do estúdio, que agora concentra esforços em produções independentes de menor escala.",
-      "fontes": [
-        {
-          "nome": "news.lavx.hu",
-          "url": "https://news.lavx.hu/pt-BR/article/a-1047-games-continua-aberta-muda-o-foco-para-jogos-independentes-e-torna-empulse-gratuito-para-jogar",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2ZTVFNmMk13YmU5MkthdUVZUUxHM1lnSlV1UENEMGxsVkJEWUkycGFPRmlOZ29FanZZZDlDWWVjNDd6WXVXaUZYSVhyaVpWUld0bzRCM0U5OVM4T2lHM3R1Z1J6bUM5eVZNdWxhdW4zcnFIaTVDYkxNd3lNZ0swemIzN1diTkFKZ0dlQlNWRTIzRzZIbW43Q3pXUUV3MnZMVVBHV1ZMT2JMWURMTnhnNXJIdk5kaUdkQXNPdFJKVUFUUmlHNTMxSElMS3RsclhBLWc?oc=5",
-          "imagem_url": "https://news.lavx.hu/api/media/file/1047-games-stays-open-pivots-to-indie-and-makes-empulse-free-to-play_gen_1797467464369-1200x630.jpg",
-          "titulo": "A 1047 Games continua aberta, muda o foco para jogos independentes e torna Empulse gratuito para jogar",
-          "publicado": "2026-12-17T00:31:06+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": ""
-    },
-    {
-      "id": "6a5aa815060f",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Esportes",
-      "relevancia": 8.0,
-      "titulo": "Corinthians vence o Athletico-PR e conquista título inédito da Supercopa Sub-17",
-      "resumo": "O Corinthians derrotou o Athletico-PR e sagrou-se campeão da Supercopa Sub-17, conquistando um título inédito para a categoria.",
-      "fontes": [
-        {
-          "nome": "Galáticos Online",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWXhKeTFOSWluUGszUDU4TVVTaWpCdGVBTVJQQ2tBNnNqNWhET1BaQ0l0dXVHUjZyeURUZXFpSjN6Z3RrYmlHd2lwYTRXZUlXeDFPLWo0VnRRTEhfdUxkUVpYZXJ6MmFxOS1aWVpvQ015bG5maWszVzFfZWt5QlY0LWlGSWdXbkEtMllwellFZVRQUGgtY0tKc3RwdGE1c052TmxkWUpYQ0xfMkpmcEloeE5Ud3haUmw3NDN6QTBMcFVwaklMMXhfb29iYWFWNXlO?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWXhKeTFOSWluUGszUDU4TVVTaWpCdGVBTVJQQ2tBNnNqNWhET1BaQ0l0dXVHUjZyeURUZXFpSjN6Z3RrYmlHd2lwYTRXZUlXeDFPLWo0VnRRTEhfdUxkUVpYZXJ6MmFxOS1aWVpvQ015bG5maWszVzFfZWt5QlY0LWlGSWdXbkEtMllwellFZVRQUGgtY0tKc3RwdGE1c052TmxkWUpYQ0xfMkpmcEloeE5Ud3haUmw3NDN6QTBMcFVwaklMMXhfb29iYWFWNXlO?oc=5",
-          "imagem_url": "",
-          "titulo": "Corinthians vence Athletico-PR e conquista título inédito da Supercopa Sub-17",
-          "publicado": "2026-12-16T23:32:55+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "937a9cf0c9cc",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Política",
-      "relevancia": 7.0,
-      "titulo": "Senado prevê votação do fim da reeleição nesta quinta-feira",
-      "resumo": "O Senado prevê a votação do fim da reeleição nesta quinta-feira (16), medida que pode alterar as regras das eleições no Brasil a partir de 2028.",
-      "fontes": [
-        {
-          "nome": "ND Mais",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxS3BLQ2NEMkhNR01maDQxNWtKR2ZFX1NvMWJiTVFYUUtqdG1kY3AyUlp2b0JwSVVzQUdHMURpeU1JZnlMSGVFQV9xNHFZLTJPbzZ5RTMwdU5sc2hkSm5LR0tZX1BEYTVJMG93X3pBODFkckJZaXA1Q2xB?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxS3BLQ2NEMkhNR01maDQxNWtKR2ZFX1NvMWJiTVFYUUtqdG1kY3AyUlp2b0JwSVVzQUdHMURpeU1JZnlMSGVFQV9xNHFZLTJPbzZ5RTMwdU5sc2hkSm5LR0tZX1BEYTVJMG93X3pBODFkckJZaXA1Q2xB?oc=5",
-          "imagem_url": "",
-          "titulo": "Senado prevê votação do fim da reeleição na quinta (16); veja o que pode mudar nas eleições do Brasil a partir de 2028",
-          "publicado": "2026-12-16T23:16:19+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
-    },
-    {
-      "id": "1c995c16af0c",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Política",
-      "relevancia": 6.0,
-      "titulo": "Resistência no governo pode esvaziar Autoridade Climática e afetar Marina Silva",
-      "resumo": "Há resistência dentro do governo que pode esvaziar a Autoridade Climática e dificultar a permanência de Marina Silva no cargo.",
+      "titulo": "Votação do marco legal da inteligência artificial na Câmara é adiada para segunda-feira",
+      "resumo": "A votação do Projeto de Lei 2.338/2023, que estabelece o marco regulatório da inteligência artificial no Brasil, foi adiada na Câmara dos Deputados e pode ocorrer na próxima segunda-feira (21). A mudança de data foi negociada pelo presidente do Congresso, senador Davi Alcolumbre, com o presidente da Câmara, Hugo Motta, após o prolongamento de uma sessão conjunta dedicada a vetos presidenciais e pautas orçamentárias.\n\nParlamentares apontaram que a sexta-feira seria marcada por cerimônias de diplomação eleitoral nos estados, o que esvaziarei o plenário e gerou críticas da oposição e de líderes partidários contra a análise de temas complexos sem quórum adequado. Com o acordo, a sessão da Câmara na sexta-feira ficou restrita a propostas de consenso, abrindo espaço para retomar a discussão da regulamentação da IA no início da próxima semana.",
       "fontes": [
         {
           "nome": "Tribuna do Sertão",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTXk3THhDd3FCT3BOZWpva3c4eV80dm5QZm82UUhkQ0NEc0pVc1FKdlpTWGpOUmNsWDBzamZ1YTBJUVJOUEZRRDdSOWc3S0NRT09wcFM1TnJzUUpVNm84ek9uazU5d3FlQU02dFdNdzBpYkdOcWNpaVlyMzZrZUxUVHpheXk4R1RMV0ZaSGJXOUE1S0JYSjlVVGZUc1hsU01Oa1JzSEtzNHRUQU1lY0JJTWt5WExpOXFUdXJOSUswa2tKNXRKbmFHaU5PRFgzUHBqVjYwM1ZvaE5SVzF4UmVHSGhYcXY5SDYySmpVNVEwRQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTXk3THhDd3FCT3BOZWpva3c4eV80dm5QZm82UUhkQ0NEc0pVc1FKdlpTWGpOUmNsWDBzamZ1YTBJUVJOUEZRRDdSOWc3S0NRT09wcFM1TnJzUUpVNm84ek9uazU5d3FlQU02dFdNdzBpYkdOcWNpaVlyMzZrZUxUVHpheXk4R1RMV0ZaSGJXOUE1S0JYSjlVVGZUc1hsU01Oa1JzSEtzNHRUQU1lY0JJTWt5WExpOXFUdXJOSUswa2tKNXRKbmFHaU5PRFgzUHBqVjYwM1ZvaE5SVzF4UmVHSGhYcXY5SDYySmpVNVEwRQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Resistência no governo pode esvaziar Autoridade Climática e dificultar permanência de Marina Silva",
-          "publicado": "2026-12-16T23:09:59+00:00"
+          "url": "https://www.tribunadosertao.com.br/politica/2026/12/17/1048172-votacao-do-marco-da-inteligencia-artificial-na-camara-pode-ficar-para-segunda-feira",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZkk1cUR6SmROTUxxbGJxcWV2RENuNUh6Z3ZvbVF0S21qX0xRMS1qV2Y1MTJTMzQxTEFodlk1U0tiakJWdXVTZVVNaDNFaUVtSW1pd1dsUloyaVRfcXBhNjBZekhRQWhaN1BrOU80NDhJbFMyS3FOR2dHQ1plUWVDMElmOE41dmFiUF9xX3RNMk1JQVBBTWQwVkVheVZBSldoYzFocW9fQ3FCUXZEeDZxaUgxd29jdlhlNW4tN2FnSTdIa0pta1NkbWtscmIwLVVBckFnd1lYRVNMMFdZQURn?oc=5",
+          "imagem_url": "https://img.dhost.cloud/59tJ_87eegyaKgRR_J2mD_nMcIg=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/837f4/e7b530fd78d5a464201032be40ee5f916ab.jpg",
+          "titulo": "Votação do marco da inteligência artificial na Câmara pode ficar para segunda-feira",
+          "publicado": "2026-12-18T01:04:55+00:00"
+        },
+        {
+          "nome": "Notícia Já",
+          "url": "https://www.noticiaja.com/noticia/camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMXRlWS0xQkY5Y196V3B6TUNMc3ZJdzVoSHd4eFl6cmdmdk9nM2M4cUN4SE1BM2NEWGl3dkRlbkN0Ql9yam5HZ19VZjhkMjNQX0IyelFYOGpYbDZHNXp2V2JSbHMzaXR6dkdoM1RHdDlsdDNHb3pGRkhRN19CeDVoSXpPTUFFUUNLd0V5WmY5Q0diaXhfekhaa1NPVHUtWnhPb2xWTWUtX2ZObTBXcklweUFXQ3NHT0dOa3c?oc=5",
+          "imagem_url": "https://www.noticiaja.com/uploads/images/2026/12/camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial1797555555.jpg",
+          "titulo": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+          "publicado": "2026-12-18T00:58:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
+      "base": "",
+      "titulo_en": "Vote on the artificial intelligence legal framework in the Chamber is postponed to Monday",
+      "resumo_en": "The vote on Bill 2,338/2023, which establishes the regulatory framework for artificial intelligence in Brazil, has been postponed in the Chamber of Deputies and may take place next Monday (21). The date change was negotiated by the president of Congress, Senator Davi Alcolumbre, with the president of the Chamber, Hugo Motta, following the extension of a joint session dedicated to presidential vetoes and budgetary agendas.\n\nLawmakers pointed out that Friday would be marked by electoral certification ceremonies in the states, which would empty the chamber and prompt criticism from the opposition and party leaders against analyzing complex issues without an adequate quorum. Under the agreement, Friday's session in the Chamber was restricted to consensus proposals, clearing the way to resume discussions on AI regulation early next week."
     },
     {
-      "id": "1bff3366cf56",
-      "gerado_em": "2026-12-17T02:31:19.461242+00:00",
-      "nicho": "Política",
+      "id": "2c283426ea64",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Sports",
       "relevancia": 6.0,
-      "titulo": "Câmara aprova requerimento de urgência para PL do Marco Legal de IA",
-      "resumo": "A Câmara dos Deputados aprovou o requerimento de urgência para a tramitação do Projeto de Lei do Marco Legal de Inteligência Artificial.",
+      "titulo": "União Corinthians vence o São José por 85 a 77 pelo NBB Caixa",
+      "resumo": "O União Corinthians derrotou o São José Basketball por 85 a 77 na noite de quinta-feira (17), no ginásio Poliesportivo do Arnão, em Santa Cruz do Sul, em partida válida pela 14ª rodada do NBB Caixa. Com o resultado, a equipe gaúcha soma sete vitórias em 14 jogos, ocupa a nona colocação e mantém viva a chance de classificação para a Copa Super 8. Já o time joseense conheceu sua 10ª derrota e permanece na 14ª ou 15ª posição da tabela.\n\nA partida começou favorável aos visitantes, que venceram o primeiro quarto por 22 a 16, impulsionados pelos pontos de Manny Payton e Derick Machado. No entanto, o União Corinthians reagiu no segundo período, virando o placar para 41 a 39 antes do intervalo. No terceiro quarto, com o apoio da torcida e comandado por nomes como Moises Andriassi e Juan Cárdenas, o time da casa ampliou a vantagem para 64 a 49. No último período, o São José tentou encostar no placar com as investidas de Paulo Scheuer e Jojo, mas a reação foi insuficiente.\n\nO cestinha da partida foi o armador Andriassi, do União Corinthians, com 21 pontos, sete rebotes e três assistências, além dos destaques de Gabriel Campos e Jonatan. Pelo lado do São José, Paulo Scheuer anotou 16 pontos e Payton marcou 14.",
       "fontes": [
         {
-          "nome": "Mobile Time",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnNfczkxYmtKN1laZlNlVUxIVWRsNnlXdk9kaHAtdFlLMEJ3a19ITHFIOGRrT24tS3QzOEJ0ampCNXdacmpBaS0yMjFKNF9BSXRiMHMteGVJdkpfUFJWZkg0UmNWck91SXhYQVQzZHJDNGtJR3NxbE5rRmFkOGh5TA?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnNfczkxYmtKN1laZlNlVUxIVWRsNnlXdk9kaHAtdFlLMEJ3a19ITHFIOGRrT24tS3QzOEJ0ampCNXdacmpBaS0yMjFKNF9BSXRiMHMteGVJdkpfUFJWZkg0UmNWck91SXhYQVQzZHJDNGtJR3NxbE5rRmFkOGh5TA?oc=5",
-          "imagem_url": "",
-          "titulo": "Câmara aprova requerimento de urgência para PL do Marco Legal de IA",
-          "publicado": "2026-12-17T01:40:46+00:00"
+          "nome": "www.band.com.br",
+          "url": "https://www.band.com.br/esportes/sao-jose-perde-para-uniao-corinthians-fora-de-casa-no-nbb-caixa",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0JvR0hWZW0tVW04SkhWZFVnTFVfWnlBMHFBRUpnbE42WTNyOHdvaTFiVEFuUExZenM5NFczUl9TQXJhazhjdTVpQlB3MVU5UUQtMi1zNWZXRFJwdm8tald3ZTI0YllCbElhUkVVOUJ2UkxLQml2RVo4bFJueWs5bFR4Y19XbEd3bXpvSDg5R3RQYzd4WEFhOWxHUzM?oc=5",
+          "imagem_url": "https://img.band.com.br/image/2026/12/Gemini_Generated_Image_7d9faa2385bdc6e2-scaled.webp",
+          "titulo": "São José perde para União Corinthians fora de casa no NBB Caixa",
+          "publicado": "2026-12-18T01:25:00+00:00"
+        },
+        {
+          "nome": "GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/uniao-corinthians-reage-vence-sao-jose-e-mantem-chances-na-copa-super-8-do-nbb-cmxsaobz801l2017fnqfhr1ls.html",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUZQQVpVNXAyNzdMTVNsWFF3dlo1Y1FUUzFieXdkeU1iMjMydU8tR05mMHk1anRnYTdMSXRfb2V4Z2gyTVBaUDU2bXkzSG5ib2NsZFR2UEZQMTlpTlhNTmVGd1hoYVJiQ0J2ZDhEOWFyM0Y3ZkU0WEVUV2pZaVBlVERyZmhPclFkdElsY3ZNWFktbUlLUTF1QkdhbzRoZ1lWblBDclhiYjFUQXMzaC1KUFZDNWNzM21RaTFmVmNvUWF3YmpHZDMzSUJQOV9fbXFZYUtibHQwQ1lCa2xaUEQxOEJFNUY2eHZGYTVaY09icDRQb21OaW1rUUZn?oc=5",
+          "imagem_url": "https://www.rbsdirect.com.br/filestore/1/3/5/8/3/2/6_1d4bae1c5f3484b/6238531_c29b96c9771c0f7.jpg?w=1200&h=675&a=c&version=1575255600",
+          "titulo": "União Corinthians reage, vence São José e mantém chances na Copa Super 8 do NBB",
+          "publicado": "2026-12-18T01:18:45+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete"
+      "base": "",
+      "titulo_en": "Unión Corinthians beats Sao Jose 85-77 in NBB Caixa",
+      "resumo_en": "Unión Corinthians defeated Sao Jose Basketball 85-77 on Thursday night (17) at the Arnão Poliesportivo gymnasium in Santa Cruz do Sul, in a match valid for the 14th round of NBB Caixa. With the result, the Gaúcho team secured its seventh victory in 14 games, standing in ninth place and keeping alive its chances of qualifying for the Super 8 Cup. Meanwhile, the Sao Jose team suffered its 10th defeat and remains in the 14th or 15th position in the standings.\n\nThe match started in favor of the visitors, who won the first quarter 22-16, driven by points from Manny Payton and Derick Machado. However, Unión Corinthians reacted in the second period, turning the score to 41-39 before halftime. In the third quarter, with the support of the home crowd and led by players such as Moises Andriassi and Juan Cárdenas, the home team extended its lead to 64-49. In the final period, Sao Jose tried to close the gap with efforts from Paulo Scheuer and Jojo, but the comeback fell short.\n\nThe game's top scorer was guard Andriassi from Unión Corinthians with 21 points, seven rebounds, and three assists, alongside contributions from Gabriel Campos and Jonatan. For Sao Jose, center Paulo Scheuer scored 16 points and Payton added 14."
+    },
+    {
+      "id": "9b6a8ac6666d",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "IT public exams",
+      "relevancia": 8.0,
+      "titulo": "Concursos de TI para 2027 reúnem editais previstos, bancas definidas e vagas em diversos órgãos",
+      "resumo": "O radar de concursos públicos para 2027 traz oportunidades voltadas para a área de tecnologia da informação, contemplando profissionais de desenvolvimento, segurança da informação, infraestrutura, dados, suporte e sistemas. As seleções abrangem tribunais, órgãos federais, bancos, assembleias e instituições ligadas à segurança da informação.\n\nAs oportunidades contam com cargos para os níveis médio, técnico e superior, com remunerações que podem alcançar até R$ 22.718,68 em uma das seleções previstas. Os cargos no serviço público não se limitam ao título de Analista de TI, incluindo também funções de Analista de Sistemas, Segurança da Informação, Infraestrutura, Dados, Suporte, Desenvolvimento e Tecnologia da Informação.",
+      "fontes": [
+        {
+          "nome": "Blog Gran Cursos Online",
+          "url": "https://blog.grancursosonline.com.br/concursos-2027-editais-ti/",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNcmtkdDZNVWdyWUVIU2JXOEdGLXV4Z1BBZk1td0ZhMXE1Tmt5LUJsOXV1MldQUVdqZmN2dlB3OVViUzQwYWZPakU0ckM3UUZRdTFGTlI0UlExVjd4R0FwaDNNZXhhaTVuUFpqVkhjMWQ?oc=5",
+          "imagem_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04171743/concursos-2027.webp",
+          "titulo": "Concursos 2027: confira os editais de TI previstos!",
+          "publicado": "2026-12-17T17:14:01+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "IT public exams for 2027 gather planned notices, defined organizing boards, and positions in various agencies",
+      "resumo_en": "The radar for public exams in 2027 brings opportunities focused on the information technology area, covering professionals in development, information security, infrastructure, data, support, and systems. The selections encompass courts, federal agencies, banks, legislative assemblies, and institutions related to information security.\n\nOpportunities include positions for middle, technical, and higher education levels, with salaries that can reach up to R$ 22.718,68 in one of the planned selections. Positions in the public service are not limited to the title of IT Analyst, also including roles as Systems Analyst, Information Security, Infrastructure, Data, Support, Development, and Information Technology."
+    },
+    {
+      "id": "cc55c18844f5",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Entertainment",
+      "relevancia": 8.0,
+      "titulo": "Expansão da Ferrari para Hot Wheels Infinite Rush traz nova ilha e oito carros",
+      "resumo": "A expansão da Ferrari para o jogo Hot Wheels Infinite Rush foi lançada nesta quinta-feira (17), trazendo a inédita ilha Isola Ferrari, corridas próprias e um pacote com oito veículos.\n\nO conteúdo adicional custa R$ 65 na Steam brasileira, mas já vem incluído para os compradores da Edição Ultimate. A nova área, quinta ilha do arquipélago, oferece trechos de alta velocidade e rotas inspiradas na fabricante italiana, além de opções de personalização para os carros e o perfil do jogador. A seleção de veículos inclui os modelos F40 Competizione, 250 GTO, LaFerrari, F50, Testarossa, Enzo, 12Cilindri e Dino 206 GT.\n\nO jogo está disponível para PS5, Xbox Series X|S, Nintendo Switch 2 e PC, com versões nas lojas Steam, Microsoft Store e Epic Games Store, além de suporte aos portáteis ROG Xbox Ally e Ally X. A desenvolvedora PLAION lembra que o DLC exige o jogo-base e não está incluso no Vehicle Pass.",
+      "fontes": [
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/hot-wheels-infinite-rush-ganha-expansao-da-ferrari-com-ilha-e-oito-carros/",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzNkSW5CZkdwRk54TGEwN0d4WGxaQjN2RUVPcXBmVlRnclE5VFozd3kzZFJHYTBxYVFITXJZVmhWRVlKblZ1dmZod1B5OVZUb3VlT1RPcURFZHQxTWkwanpkaHBPZjktQ0VjWGtSSDRHNmQ1ajFTOFZ4dWNnM19PS3BWQlQ3MHNUTWV3QzBnUms0a01lYS1NUGt3cFB5RDhVNFU0SDVoU3RNd28z?oc=5",
+          "imagem_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/hot-wheels-infinite-rush-ganha-expansao-da-ferrari-com-ilha-e-oito-carros-featured.webp",
+          "titulo": "Hot Wheels Infinite Rush ganha expansão da Ferrari com ilha e oito carros",
+          "publicado": "2026-12-18T00:38:51+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Ferrari expansion for Hot Wheels Infinite Rush brings new island and eight cars",
+      "resumo_en": "The Ferrari expansion for Hot Wheels Infinite Rush was released this Thursday (17), bringing the unprecedented Isola Ferrari island, dedicated races, and a package with eight vehicles.\n\nThe additional content costs R$ 65 on the Brazilian Steam store, but is already included for buyers of the Ultimate Edition. The new area, the archipelago's fifth island, offers high-speed stretches and routes inspired by the Italian manufacturer, alongside customization options for cars and the player's profile. The vehicle selection features the F40 Competizione, 250 GTO, LaFerrari, F50, Testarossa, Enzo, 12Cilindri, and Dino 206 GT models.\n\nThe game is available for PS5, Xbox Series X|S, Nintendo Switch 2, and PC, with versions on Steam, the Microsoft Store, and the Epic Games Store, as well as support for the ROG Xbox Ally and Ally X handhelds. Publisher PLAION reminds players that the DLC requires the base game and is not included in the Vehicle Pass."
+    },
+    {
+      "id": "c4d21a6038ea",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Regional news",
+      "relevancia": 9.0,
+      "titulo": "Prefeito de Ivinhema tem prisão preventiva decretada após suspeita de importunação sexual em Jaguariúna",
+      "resumo": "O prefeito de Ivinhema, Juliano Ferro Barros Donato, teve a prisão em flagrante convertida em preventiva na quinta-feira (17). Ele é suspeito de cometer importunação sexual contra uma funcionária de 23 anos de um hotel em Jaguariúna, na madrugada de quarta-feira (16). A vítima, que está grávida, relatou à polícia que foi agarrada pelo político, que também teria tentado beijá-la.\n\nImagens de câmeras de segurança do estabelecimento mostram o momento em que a funcionária faz sinais negativos e, em seguida, o prefeito aparece caminhando pelo corredor vestindo apenas roupas íntimas em direção à recepção. Após o ocorrido, a trabalhadora buscou ajuda com o gerente, que acionou a Polícia Militar. O hotel prestou assistência à colaboradora e repassou as imagens das câmeras para a Polícia Civil. Com a decisão da Justiça na audiência de custódia, o político seguirá preso durante as investigações.",
+      "fontes": [
+        {
+          "nome": "Portal ON",
+          "url": "https://portalon.com.br/jaguariuna/video-mostra-prefeito-de-ivinhema-saindo-de-quarto-de-cueca-em-hotel-de-jaguariuna/",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzVPLU4yZkVVNDJaa0lHZjBnN3g0UlNXZ2ZYc3FPbE92dURzaTVRMDJ1bVFLa2JEbThfRHlnNm5DM1lrdU94Vl9tOC1pZThueVctMHBsc3hMQnotUFZSTjNfTUluLVNISVEtaTJsY3FXOHBYbkVEYzBUZmtzWkQzWERzX2tWOFpIbng3aUlUc2h5SFlhOEs1cWNhMFF2SmFMTlVFQmZwdXZDc1YxeHNxbHZ2UnMzNDR3WUE?oc=5",
+          "imagem_url": "https://images2.jaguariunense.com.br/wp-content/uploads/2026/12/img-20261217-wa0087-1797549469-600x420.jpg",
+          "titulo": "Vídeo mostra prefeito de Ivinhema saindo de quarto de cueca em hotel de Jaguariúna",
+          "publicado": "2026-12-17T23:19:57+00:00"
+        },
+        {
+          "nome": "Capital News",
+          "url": "https://www.capitalnews.com.br/policia-e-justica/policia/prefeito-de-ivinhema-segue-detido-apos-denuncia-de-importunacao-sexual/451825",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRi1WdTZxVmh0Rm8xeUhJOXRibF9UVVRPeC1ta3lQc3FRNXVBVmtCamp5SFpLVWowd01XeXpWckFuanUzT1NDOW12ZHNkcjFQZlVlLThPdzFjcWhHZlh6RTY1di1iYTd6aFk0aHM2N0IyNHZDcnFqS19sa0lUTjNtWUlWR0Y1clhPYTB1SmpFQnllaDRKRVFsblcxMHpnVTJmMTVLSzZxUG12bUwtNHhBRWtna1k1NVhRaGR5MFNBWjJ0MGNkOE4wVG93RHFrdUU?oc=5",
+          "imagem_url": "",
+          "titulo": "Prefeito de Ivinhema segue detido após denúncia de importunação sexual",
+          "publicado": "2026-12-17T23:15:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Mayor of Ivinhema has preventive arrest ordered after suspicion of sexual harassment in Jaguariúna",
+      "resumo_en": "The mayor of Ivinhema, Juliano Ferro Barros Donato, had his flagrante delicto arrest converted into preventive detention on Thursday (17). He is suspected of committing sexual harassment against a 23-year-old female employee at a hotel in Jaguariúna, in the early hours of Wednesday (16). The victim, who is pregnant, reported to the police that she was grabbed by the politician, who also allegedly tried to kiss her.\n\nSecurity camera footage from the establishment shows the moment the employee makes negative gestures and, shortly after, the mayor is seen walking down the hallway wearing only underwear towards the front desk. After the incident, the worker sought help from the manager, who called the Military Police. The hotel provided assistance to the employee and handed over the security footage to the Civil Police. With the court's decision at the custody hearing, the politician will remain in custody while investigations continue."
+    },
+    {
+      "id": "af83a2b157e4",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Cleitinho é diplomado governador de Minas Gerais pelo TRE e articula conciliação",
+      "resumo": "Cleitinho foi diplomado governador de Minas Gerais pelo Tribunal Regional Eleitoral (TRE), conforme divulgado em 17 de dezembro de 2026.\n\nApós a diplomação, o novo governador ensaia uma conciliação política para enfrentar os desafios de sua futura gestão no estado.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHk1a213cEhpQmZVWWkyQzc3LS03Sl9yby10WnU2aTRQTFpWWUZsUEFsUGZRenUxamNLbGlNN0I4MW1DVnAtbnBpU0U3YXdWYW94UmhVcUpGeldoTzBDa2F1RkdKbFNBXzdLYnNfNGNHMm9iX1FNTmViWDVlbVpRYlNZVVVYSDJWeENCNDJfcFNLNWxLcjhVOWN1ZXk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHk1a213cEhpQmZVWWkyQzc3LS03Sl9yby10WnU2aTRQTFpWWUZsUEFsUGZRenUxamNLbGlNN0I4MW1DVnAtbnBpU0U3YXdWYW94UmhVcUpGeldoTzBDa2F1RkdKbFNBXzdLYnNfNGNHMm9iX1FNTmViWDVlbVpRYlNZVVVYSDJWeENCNDJfcFNLNWxLcjhVOWN1ZXk?oc=5",
+          "imagem_url": "",
+          "titulo": "Cleitinho é diplomado governador de Minas Gerais pelo TRE",
+          "publicado": "2026-12-17T23:18:49+00:00"
+        },
+        {
+          "nome": "Jornal de Brasília",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR1R5LUdaSXppa1hDV205czFZQjVFTXhWM0JhSlM4Z0lRNU5YbHZ4RHpSV3c0TjRXWXdlWmhkbkh1ZmZBS3U4N3NxUVFTR0J4Wk1SSDgtelFza0x5QlM4MFNyaWhXMVZoM0oya0gtc0xCbktMLVZvZFI5bXowQ0EtejlYTldtNEtTeVBWci1FZ0pianJYWDBCdEx6RU5YN01Ba00xQlhrblNjZEp1LXExWUxYYUp2bl9VLXRBb3dfRFNRMFdlNmMzRWpHNzJERDQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR1R5LUdaSXppa1hDV205czFZQjVFTXhWM0JhSlM4Z0lRNU5YbHZ4RHpSV3c0TjRXWXdlWmhkbkh1ZmZBS3U4N3NxUVFTR0J4Wk1SSDgtelFza0x5QlM4MFNyaWhXMVZoM0oya0gtc0xCbktMLVZvZFI5bXowQ0EtejlYTldtNEtTeVBWci1FZ0pianJYWDBCdEx6RU5YN01Ba00xQlhrblNjZEp1LXExWUxYYUp2bl9VLXRBb3dfRFNRMFdlNmMzRWpHNzJERDQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Cleitinho ensaia conciliação política diante de desafios da gestão em Minas",
+          "publicado": "2026-12-17T15:25:36+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "Cleitinho is certified as governor of Minas Gerais by TRE and orchestrates conciliation",
+      "resumo_en": "Cleitinho was certified as governor of Minas Gerais by the Regional Electoral Court (TRE), as reported on December 17, 2026.\n\nFollowing the certification, the new governor is attempting political conciliation to address the challenges of his upcoming administration in the state."
+    },
+    {
+      "id": "d76273792ce2",
+      "gerado_em": "2026-12-18T01:31:38.833610+00:00",
+      "nicho": "Politics",
+      "relevancia": 7.0,
+      "titulo": "Congresso derruba veto de Lula e libera reajustes a servidores",
+      "resumo": "O Congresso derrubou o veto do presidente Lula e liberou reajustes para servidores públicos, segundo informação publicada em 18 de dezembro de 2026.",
+      "fontes": [
+        {
+          "nome": "Pleno.News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVXhEcXZVaEZMbUQ5Vm5iNXdCVkprUVBubGtrT2xxRDBQYlBWdnFNeXhXR0ppbWo0WWxweWZFNkVMWXZsa1A0MVcxUndSTERTUE02ZWREZGc4dTAyUFZrVzBkNXh3ZGFzYVhqMzgyYUtWelFqVllnSlBnNl80U0N1S3E2LTdIVzV2ZnZXNkZLYnotXzBKN2hVb0dzSlRBQ0hDdzVYT3hfM0JVOEZ0aEpRSg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVXhEcXZVaEZMbUQ5Vm5iNXdCVkprUVBubGtrT2xxRDBQYlBWdnFNeXhXR0ppbWo0WWxweWZFNkVMWXZsa1A0MVcxUndSTERTUE02ZWREZGc4dTAyUFZrVzBkNXh3ZGFzYVhqMzgyYUtWelFqVllnSlBnNl80U0N1S3E2LTdIVzV2ZnZXNkZLYnotXzBKN2hVb0dzSlRBQ0hDdzVYT3hfM0JVOEZ0aEpRSg?oc=5",
+          "imagem_url": "",
+          "titulo": "Congresso derruba veto de Lula e libera reajustes a servidores",
+          "publicado": "2026-12-18T00:43:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "Congress overrides Lula's veto and approves salary adjustments for civil servants",
+      "resumo_en": "Congress overrode the veto of President Lula and approved salary adjustments for public servants, according to information published on December 18, 2026."
     }
   ]
 }
