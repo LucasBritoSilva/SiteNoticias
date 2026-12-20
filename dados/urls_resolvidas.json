@@ -1,6 +1,50 @@
 {
  "versao": 1,
  "urls": {
+  "3f89a1ad80b85219": {
+   "url": "https://www.brasil247.com/blog/a-esplanada-nao-e-uma-plataforma-de-lancamento/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "96a5a101a1cd8e68": {
+   "url": "https://news.lavx.hu/pt-BR/article/lukas-schwab-argumenta-que-os-usuarios-da-api-claude-pagam-mais-por-tarefa-do-que-os-da-openai",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "27aa38289c4d697e": {
+   "url": "https://gamecentral.com.br/post/epic-games-store-libera-1000xresist-de-graca-para-pc-por-24-horas-resgate-vai-ate-20-de-dezembro",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "7a3c36e702383f79": {
+   "url": "https://diariodoestadogo.com.br/mercado-da-bola-novidades-quentes-do-fim-de-semana/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "e0bae46ff9214fa6": {
+   "url": "https://agenciasertao.com/concursos/noticias/prefeitura-sorocaba-concurso-37-vagas-inscricoes-janeiro-2027/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "88551cedc7d932ed": {
+   "url": "https://www.campograndenews.com.br/cidades/interior/paraguai-pede-corredor-emergencial-por-ms-para-evitar-desabastecimento",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "de91a3c618987ac1": {
+   "url": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "98ade1d903ab7cd3": {
+   "url": "https://agoralitoral.com.br/2026/12/19/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "3ff127ea8dbf6dc6": {
+   "url": "https://dropsdejogos.uai.com.br/post/whop-como-um-estudio-independente-de-games-pode-receber-de-publishers-apoiadores-e-clientes/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "42e9e45c666f5e02": {
+   "url": "https://timesbrasil.com.br/esportes/corinthians-negocia-com-yuri-alberto-para-evitar-prejuizo-de-r-162-milhoes-e-novo-transfer-ban/",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
+  "387936299fa02880": {
+   "url": "https://www.campograndenews.com.br/economia/loterias/veja-as-dezenas-de-hoje-na-lotofacil-quina-timemania-e-mais-19-12-2026",
+   "em": "2026-12-20T01:04:28.456560+00:00"
+  },
   "4a1b8b2ba1f16f1a": {
    "url": "https://www.contrafatos.com.br/inspirado-em-bukele-coordenador-do-mbl-assume-a-subprefeitura-da-vila-mariana/",
    "em": "2026-12-19T01:23:50.388323+00:00"
@@ -488,194 +532,6 @@
   "c073efd510e5a1bf": {
    "url": "https://www.ingresso.com/filme/one-piece-aventura-em-dobro?city=ribeirao-preto&partnership=fortaleza&ing_source=api&ing_medium=link-filme&ing_campaign=fortaleza&ing_content=vingadora",
    "em": "2026-12-17T02:31:19.461242+00:00"
-  },
-  "544b1396c93f4495": {
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-adia-debate-mp-bets-carnaval",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "99221bb57aee0b2b": {
-   "url": "https://www.rtp.pt/noticias/mundo/openai-anthropic-e-meta-unidas-contra-operacao-russa-de-desinformacao_n1785816",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "0c087ef46d5945b0": {
-   "url": "https://www.ensino.eu/ensino-jovem/atualidade/2026/jogar-e-ganhar-na-games-week/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "e1eea0b231651d61": {
-   "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/corinthians-dificulta-saida-de-raniele-apos-investida-do-athletico-pr,a951c5505b928c765cee2bcc716ba0a9wh6j4d7i.html",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "f86cd3f0d105a81f": {
-   "url": "https://www.nsctotal.com.br/loterias/mega-sena-3099-morador-de-cidade-grande-conhecida-por-terra-vermelha-acerta-tudo-e-leva-r-15-milhoes-sozinho",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "334a11ee5cb825a7": {
-   "url": "https://vitorianews.com.br/mega-sena-3099-aposta-de-campo-grande-ganha-r-153-milhoes",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "8cb56da9d55ca1d9": {
-   "url": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "bebe7f97427af15b": {
-   "url": "https://www.santacatarinaempauta.com.br/2026/12/16/alesc-aprova-projeto-que-preve-ensino-de-inteligencia-artificial-nas-escolas-estaduais/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "44cd5d647085bf59": {
-   "url": "https://canoticias.pt/bunnyhop-gratis-epic-ate-31-dezembro/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "3ebd65c6c6256512": {
-   "url": "https://tvsimbrasil.com.br/sp/barueri/esportes/noticia/2026/12/16/palmeiras-ferroviaria-ida-final-paulistao-feminino",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "696555f09694c227": {
-   "url": "https://www.pciconcursos.com.br/provas/formacao-de-docentes-e-informacao-e-comunicacao-abrangente/72",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "6c331c62d61e801d": {
-   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/dos-lambeijos-ao-pos-caca-sequencia-de-imagens-revela-rotina-materna-das-oncas-pintadas-e-filhotes-no-pantanal.ghtml",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "ebe46600d2fbb3b5": {
-   "url": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "d1915fee3a0d7d27": {
-   "url": "https://pasqualepillitteri.it/pt/news/43091/zap-o-que-e-como-usar",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "98c3ab1250e19e58": {
-   "url": "https://criticalhits.com.br/anime/os-10-momentos-de-anime-mais-impactantes-de-2026/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "1b477b67dad38d82": {
-   "url": "https://fatopaulista.com.br/botafogo-define-preco-e-planos-para-negociar-vitinho/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "49a75aa72defcb23": {
-   "url": "https://magistrarcursos.com.br/blog/concurso-tcm-ba/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "c8e9a1e7c37cfad3": {
-   "url": "https://acritica.net/cidades/campo-grande-comite-rede-limpa-de-fios-decreto-16845/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "4d7b8b2b57aa0886": {
-   "url": "https://spdiario.com.br/noticias/esportes/corinthians-obtem-liminar-e-suspende-rescisao-contratual-de-yuri-alberto.html",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "78c31daffa16b316": {
-   "url": "https://tradersunion.com/pt/news/stocks/show/4724120-ai-stocks-rise/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "e55d84d379803a10": {
-   "url": "https://criticalhits.com.br/anime/one-piece-apresenta-nova-forma-nika-mais-seria-para-luffy/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "0b661b0263875a34": {
-   "url": "https://fatopaulista.com.br/corinthians-renova-contrato-lucca-caramico/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "cba624f811d133de": {
-   "url": "https://jrsportal.com.br/artigo-jrs/susep-nomeia-mais-40-servidores-aprovados-em-concurso-publico/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "a07775c157ebe162": {
-   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ivinhema-ms-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "2596f0b9272148b1": {
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-reduz-corte-emendas-108-bi-poupa-individuais",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "73558377ef565421": {
-   "url": "https://pasqualepillitteri.it/pt/news/43115/gpt-6-3-astra-remonta-documentos-picotados-teste",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "f49af5696aecc16a": {
-   "url": "https://criticalhits.com.br/games/jogadores-de-gta-6-perseguem-cabeleireira-por-oculos-raros/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "b09a3477e3ac2a7f": {
-   "url": "https://tmc.com.br/esporte/diretoria-corinthians-valor-ct-base/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "1dab74892467905e": {
-   "url": "https://www.polemicaparaiba.com.br/brasil/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "e348d4dc369809a7": {
-   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/sortudo-de-campo-grande-ganha-sozinho-r-153-milhoes-na-mega-sena.ghtml",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "6f08c4ecb21fe458": {
-   "url": "https://www.cnnbrasil.com.br/politica/lula-retorna-ao-brasil-e-prepara-anuncio-de-nova-esplanada/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "88b7fd7d73a9a870": {
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/cloudflare-fecha-contrato-bilionario-com-empresa-de-tecnologia/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "64540c8b178d085c": {
-   "url": "https://4gnews.pt/este-jogo-da-steam-deixou-de-custar-7-79-e-ficou-gratis-para-sempre/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "e65c9a7f1eef40cd": {
-   "url": "https://oglobo.globo.com/esportes/post/2026/12/cucurella-revela-conversa-com-messi-apos-argentino-pedir-sua-expulsao-na-final-da-copa-do-mundo-voce-nao-faria-isso.ghtml",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "dd4c4ee66c3746ec": {
-   "url": "https://folha.qconcursos.com/n/concurso-ifpa-2026-locais-de-prova-orientacoes",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "ad9620af154a693e": {
-   "url": "https://www.tanamidianavirai.com.br/noticia/66502/falta-de-armazens-desafia-produtores-de-soja-e-milho-em-mato-grosso-do-sul",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "0e1fe34f025a97e0": {
-   "url": "https://www.spacemoney.com.br/tecnologia/epic-games-ia-jogo-gta-6/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "215d9aa8ea2dbd71": {
-   "url": "https://criticalhits.com.br/anime/jump-festa-2027-divulga-horarios-de-naruto-one-piece-e-outros-animes-no-brasil/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "abf5c2914675e9b0": {
-   "url": "https://gamepad.com.br/p/xtkvxy",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "cacdca154f00be96": {
-   "url": "https://www.bnewssaopaulo.com.br/noticias/entretenimento/one-piece-entenda-por-que-o-arco-de-wano-e-tao-importante-para-luffy.html",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "a10068b7d036b64c": {
-   "url": "https://culpadolag.com.br/makoto-shinkai-anuncia-novo-filme-anime-para-1712",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "ae51ddb84fab2c11": {
-   "url": "https://www.meugamer.com/comercio/panini-colecao-cards-de-one-piece-2027/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "f7d0837dec705ec1": {
-   "url": "https://magistrarcursos.com.br/blog/concurso-tcm-ba-projeto-de-lei-preve-criacao-de-27-cargos-efetivos/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "093dda4d82f02349": {
-   "url": "https://noticias.meupreparatorio.com.br/concursos/concurso-ifpa-65-vagas-prova-20-12-horarios-cartao-aocp",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "b754cbea80c4f35e": {
-   "url": "https://concursos.estrategia.com/portal/concurso-camara-de-itaperuna/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "6aff0bf6e8678431": {
-   "url": "https://blog.grancursosonline.com.br/concurso-unificado-maranhao/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
-  },
-  "0628a205b8c6e537": {
-   "url": "https://concursos.estrategia.com/portal/concurso-hospital-gaspar-vianna/",
-   "em": "2026-12-16T09:52:48.731212+00:00"
   }
  }
 }
