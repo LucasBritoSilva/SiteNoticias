@@ -214,6 +214,252 @@
       "base": "manchete",
       "titulo_en": "OpenAI launches Voyager program and GPT-Ada model to design chips and games with AI",
       "resumo_en": "OpenAI has launched the Voyager program and the GPT-Ada model with the goal of designing chips and games using artificial intelligence. The company's new artificial intelligence was able to create two games in two weeks and design a processor from scratch."
+    },
+    {
+      "id": "f294a27eb16a",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Crise no STF se aprofunda com choque entre ministros e impasse sobre Dallagnol",
+      "resumo": "O Supremo Tribunal Federal enfrenta uma grave crise interna marcada por uma \"guerra de liminares\" e por trocas de recados públicos entre ministros, mesmo durante o recesso do Judiciário. A tensão escalou após um impasse envolvendo a diplomação do senador eleito Deltan Dallagnol pelo Paraná, cujo registro foi cassado pelo TSE antes de o julgamento ser interrompido por pedido de vista. Posteriormente, o ministro Luiz Fux derrubou uma decisão do ministro Floriano de Azevedo Marques que havia suspendido a diplomação de Dallagnol, restabelecendo o ato.\n\nNo contexto dessa disputa, Fux rebateu uma proposta apresentada pelo decano Gilmar Mendes para restringir decisões monocráticas na Corte. Em um documento de 55 páginas, Fux classificou a proposta como casuística e afirmou que \"antiguidade é fato do calendário; decanato é conduta\". A analista política Jussara Soares apontou que o presidente do STF, Edson Fachin, tem feito apelos infrutíferos por harmonia e permanecido no cargo durante o recesso para evitar que Alexandre de Moraes assuma interinamente a presidência. O senador eleito Deltan Dallagnol manifestou apoio público a Luiz Fux, elogiando seu voto contra a questão de ordem de Gilmar Mendes.",
+      "fontes": [
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/justica/dallagnol-voto-fux-decisoes-monocraticas-stf-gilmar/",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE1vRzE5SG9rRmU2Vno2RnZ5Mkhpa1MycndNRmgxSlk0cWxybGZDcEljbU8xUS1MNTk0d21qMmZvNTVBMXNtUUZnZXhwdjNJdHoyVlVPT0pZbHlURGh5cnZ3dUQ5TVpucVJzTnZYcWxrN0pyRUtwNTBlNFNLZkw1VUQ5dVdFSW5zZnc?oc=5",
+          "imagem_url": "https://static.ndmais.com.br/2026/12/decisoes-monocraticas-1200x675.jpg",
+          "titulo": "Dallagnol elogia voto de Fux sobre decisões monocráticas",
+          "publicado": "2026-12-22T21:58:43+00:00"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/analise-crise-no-stf-testa-autoridade-de-edson-fachin/",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3VZWHhyRTA0V0c1aVd6cnV6a29GX2I2UTZkazNvZ3l6dV82WkF1VEdHdVVyWkRPOWljMVZHUUI3al9OVUxTR1FTREk5cGV1TWdsU1hVVGVCVFBtWllpQWZYU2g5Mm9EQmcyemZmRDNfS292UXBLVWZhZEhLNU9nM0RURmJkY2pnTk00djB5WWRWNkc1bmdz?oc=5",
+          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/EDSON-FACHIN_STF.jpg?w=1200&h=630&crop=1",
+          "titulo": "Análise: Crise no STF testa autoridade de Edson Fachin",
+          "publicado": "2026-12-23T00:37:39+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Supreme Court crisis deepens with clash between ministers and deadlock over Dallagnol",
+      "resumo_en": "Brazil's Supreme Federal Court is facing a severe internal crisis marked by a \"war of injunctions\" and public exchanges between ministers, even during the judiciary recess. The tension escalated following a standoff over the certification of elected senator Deltan Dallagnol from Paraná, whose registration was annulled by the Superior Electoral Court before the trial was halted by a request for review. Subsequently, Justice Luiz Fux overturned a decision that had suspended Dallagnol's certification, restoring the act until the case concludes.\n\nAmidst this dispute, Fux pushed back against a proposal presented by senior Justice Gilmar Mendes to restrict single-judge decisions in the Court. In a 55-page document, Fux dismissed the proposal as opportunistic and stated that \"seniority is a matter of the calendar; decanate is conduct.\" Political analyst Jussara Soares noted that Supreme Court President Edson Fachin has made unsuccessful appeals for harmony and has remained on duty during the recess to prevent Justice Alexandre de Moraes from taking over the presidency. Elected senator Deltan Dallagnol publicly supported Luiz Fux, praising his vote against Gilmar Mendes' procedural question."
+    },
+    {
+      "id": "4abe0989f67f",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Technology",
+      "relevancia": 8.0,
+      "titulo": "Anthropic publica pesquisas no GitHub sobre criptografia pós-quântica para Bitcoin e Zcash",
+      "resumo": "A Anthropic publicou no GitHub um repositório com notas de trabalho sobre criptografia que examina como as carteiras digitais poderiam resistir à computação quântica. O material inclui a análise do assistente Claude sobre um tipo de saída proposto para o Bitcoin e experimentos com protótipos de registros distribuídos inspirados no Zcash.\n\nA publicação gerou forte reação no mercado financeiro e impulsionou os criptoativos. O Bitcoin disparou cerca de 9% e chegou a ser cotado a US$ 49 mil, enquanto a criptomoeda Zcash registrou alta de até 27% após a divulgação do estudo.\n\nEspecialistas apontam que os traders interpretaram a pesquisa como um laboratório avançado de inteligência artificial tratando a blindagem quântica dessas redes como um trabalho de engenharia em andamento. O movimento ocorre em um contexto de preocupações recentes com a segurança criptográfica diante dos avanços da IA.",
+      "fontes": [
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/pt/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU5DaTBWYmlBZ2hTTDY1cnRQRkZYbUdUUVNmX05xQWRNTmppM0MxRUpudUNjMXRaZGhudS02VEUyRElqaWtGUGEyVnZvLWp1Q1JwVVI4aHNKNGdBRmVUVTJUV3VoMWtqUGlSNkUzNGlLVFh2M1N4ZlNmTW9PX3A3MUJJVjdrekM1N3FXcV9jckc4SnRXb0E?oc=5",
+          "imagem_url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-releases-claudes-post-quantum-notes-bitcoin-zcash.webp",
+          "titulo": "Anthropic publica notas de Claude sobre criptografia pós-quântica para Bitcoin e Zcash",
+          "publicado": "2026-12-23T01:02:05+00:00"
+        },
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/investimentos/bitcoin-dispara-9-com-pesquisas-da-anthropic-sobre-criptografia-pos-quantica/",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORExkRVd4dHNBbVNXb2dnRTd0LWNlZHFvMm12dWhxMVkyajllaDF2emRIUG1XWWhGb2Y0ZmhIa25KRGZmV2hJVmNJTDM0ZWd3WE01TF9fTkpiSFBBdnFVb1Q4aHlMUUlwd2lCdTlqVm55WDVIRVF5MXFtdHViQzF5TkVrNHltQWt5MjltcjdjVXd6bm1oU0U0Q0hsLXh0eWtkdXM5TWdscTBFbVRaSjRhWGFIelNVYXN50gG-AUFVX3lxTE51REZvRWJWOVRtSHkxX05mQVBjbXY3dHVqNFByWUc2TDZOZTVlNTYyT1hWMGxaR1plQ1loS1Y3T0ZfWXVtb2pUM01rMTFpSDVIVlZUZmRTeU9kQUpPMFoxWV9FRm1DaC1tX21jMnJ6TG9YRnhyTHZvTVgycE5xU2I0LUJNUm9YbWJ3bEEyS2pvNEJLX29fR0t1RFpRVVZRQ21oalFrVi1fa3B6eFpTdk5fUlVSWnNHN1IyOVZqV0E?oc=5",
+          "imagem_url": "https://media.investnews.com.br/uploads/2026/01/in-ilustra-cripto-1-1200x630.jpg",
+          "titulo": "Bitcoin dispara 9% com pesquisas da Anthropic sobre criptografia pós-quântica",
+          "publicado": "2026-12-22T22:37:08+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Anthropic publishes research on GitHub about post-quantum cryptography for Bitcoin and Zcash",
+      "resumo_en": "Anthropic published a repository on GitHub containing working notes on cryptography examining how digital wallets could resist quantum computing. The material includes Claude's analysis of a proposed output type for Bitcoin and experiments with distributed ledger prototypes inspired by Zcash.\n\nThe publication triggered a strong reaction in the financial market and boosted crypto assets. Bitcoin surged about 9% and reached US$ 49,000, while the Zcash cryptocurrency recorded an increase of up to 27% following the release of the study.\n\nExperts point out that traders interpreted the research as an advanced AI laboratory treating the quantum shielding of these networks as ongoing engineering work. The movement occurs against a backdrop of recent concerns regarding cryptographic security in light of AI advancements."
+    },
+    {
+      "id": "729d015b2de9",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Entertainment",
+      "relevancia": 8.0,
+      "titulo": "Dungeon Clawler esta disponivel de graca na Epic Games Store",
+      "resumo": "O jogo roguelike Dungeon Clawler esta sendo oferecido gratuitamente na Epic Games Store ate a quarta-feira (23), as 13h. Os usuarios que resgatarem o titulo dentro do prazo poderao mante-lo em suas bibliotecas para sempre.",
+      "fontes": [
+        {
+          "nome": "www.portalviu.com.br",
+          "url": "https://www.portalviu.com.br/geek/dungeon-clawler-gratis-epic-games-store/attachment/foto-destacada-700x350-230",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeURsaWdMMy1KaHFSUm9ZWUYwWjhUNnRCd2YtNXZVMnJjOGdVUzd4aFFSMzdyeUVwcWt5blo2R1BfNDQ3Z09MYlFxeG84MDVUREpiemlac0tSOFJ4UlBvc3lkc1BPTmNZa2Rkd3FzMThqR0tfYV9mRVdjekxQQ0FaX1FKU3ptSmhZeDZwaWQzNEowQjE5T1RWRHhIc0lhRmx1UDA4NFF1M3k4SmUzNjBVMg?oc=5",
+          "imagem_url": "https://www.portalviu.com.br/geek/dungeon-clawler-gratis-epic-games-store/attachment/foto-destacada-700x350-230",
+          "titulo": "Dungeon Clawler grátis na Epic Games Store até quarta-feira (23), às 13h: resgate o roguelike de garra e fique com ele para sempre.",
+          "publicado": "2026-12-23T02:19:48+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "trecho_curto",
+      "titulo_en": "Dungeon Clawler is available for free on the Epic Games Store",
+      "resumo_en": "The roguelike game Dungeon Clawler is being offered for free on the Epic Games Store until Wednesday (23) at 1 PM. Users who redeem the title within the deadline will be able to keep it in their libraries forever."
+    },
+    {
+      "id": "2a56ad301f10",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Sports",
+      "relevancia": 8.0,
+      "titulo": "Corinthians adia reapresentação para 2027 e Seedorf pede renovação de quarteto",
+      "resumo": "O Corinthians adiou a reapresentação do elenco masculino para o dia 2 de janeiro de 2027, inicialmente marcada para 26 de dezembro. A decisão foi tomada após reunião entre o executivo técnico Ricardinho, o gerente Julio Cesar e a comissão do técnico Clarence Seedorf, justificando desgaste físico e emocional devido à luta contra o rebaixamento no Campeonato Brasileiro.\n\nCom a mudança, os jogadores terão uma semana a mais de descanso antes da estreia no Campeonato Paulista contra o Novorizontino, agendada para 9 de janeiro em Itaquera. O período também servirá para a diretoria lidar com pendências financeiras, incluindo salários, férias, premiações e meses de direitos de imagem em aberto.\n\nEm paralelo, o técnico Clarence Seedorf solicitou à diretoria a permanência de quatro jogadores para a próxima temporada: André Ramalho, Fabrizio Angileri, Vitinho e Kaio César. O presidente eleito Sérgio Janikian trabalha para viabilizar os acordos, embora o clube enfrente dificuldades financeiras e concorrência de mercado. André Ramalho tem a situação mais favorável, enquanto Kaio César é um caso mais complexo porque o Corinthians perdeu o prazo da opção de compra.",
+      "fontes": [
+        {
+          "nome": "Super Rádio Tupi",
+          "url": "https://www.tupi.fm/esportes/seedorf-pede-renovacao-de-quatro-jogadores-no-corinthians-e-coloca-kaio-cesar-entre-as-prioridades-para-2027/",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV284TnR0RWFPWms1RjFMSHBZRUY5Q1pnWkRLQ2p1RnRpdHNCemx1WEtob29EUnA3M2ozY2RxZ0NhaV9BWWhyTW1QTlJyMVpxVmZXY2szdVpkcEpvZnpUU2N5VG53eXZRY3c5ZTRHblNJQUR2eDFINmk5UjNEeHVlTHRwWExsZEkwaUZpbHQ3ckZvQ1FfZEVvNEl1STBKQVFxaEpoVEhrRDVjZlRxamdFTWFVaXA4eVFfOVpCa0Npd3k0N05xclFsVXBScU1nN1AzVnFJVA?oc=5",
+          "imagem_url": "https://www.tupi.fm/wp-content/uploads/2026/12/c6l8ebsqhNUgTqNFvOp5aVZIB6Aphwii1xci0EUktD1wtvrF-dYyFeIM7KM3gEXt9koJOL9ZuCo6oow1BItrnQsdBJFCVhx2FZuP.jpg",
+          "titulo": "Seedorf pede renovação de quatro jogadores no Corinthians e coloca Kaio César entre as prioridades para 2027",
+          "publicado": "2026-12-22T21:22:01+00:00"
+        },
+        {
+          "nome": "Jornal Opinião",
+          "url": "https://jornalopiniao.net/corinthians-alega-desgaste-fisico-e-emocional-e-adia-reapresentacao-do-elenco-para-2027/",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVR2M0VXSm5fcjd2S25vYnBVaUNEXzdmcUJOb0dPcENSdTRVMWpNdEFZRE4zdEU1U1J5U0l1V3pGS25LajZEUVAwUHJ6TDlGUFZJUXhBMjZHc05NdzQtMUw5bUdtMVVveGxoM2daX014ck9UNXYxeGZTQ3FBTVZ5T2FQOTNMLWNrS2hxTWxmZ1F4SzRDNXhpZEtkaHZvYU13MkF5YUo3NDF6Q1JNcEVLdGpuNVE?oc=5",
+          "imagem_url": "https://i0.wp.com/jornalopiniao.net/wp-content/uploads/2026/12/corinthians-alega-desgaste-fisico-e-emocional-e-adia.jpg?fit=1920%2C1080&quality=76&ssl=1",
+          "titulo": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
+          "publicado": "2026-12-23T02:01:17+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Corinthians postpones return for 2027 and Seedorf requests renewal of quartet",
+      "resumo_en": "Corinthians has postponed the return of its men's squad to January 2, 2027, originally scheduled for December 26. The decision was made following a meeting between technical executive Ricardinho, manager Julio Cesar, and coach Clarence Seedorf's coaching staff, citing physical and emotional fatigue due to the battle against relegation in the Brazilian Championship.\n\nWith the change, the players will have an extra week of rest before their debut in the Campeonato Paulista against Novorizontino, set for January 9 at Itaquera. The period will also allow the board to address financial pendencies, including unpaid salaries, vacations, bonuses, and image rights.\n\nConcurrently, coach Clarence Seedorf requested the board to keep four players for the upcoming season: André Ramalho, Fabrizio Angileri, Vitinho, and Kaio César. President-elect Sérgio Janikian is working to secure the agreements, although the club faces financial difficulties and market competition. André Ramalho has the most favorable situation, while Kaio César presents a more complex case because Corinthians missed the deadline for his purchase option."
+    },
+    {
+      "id": "c572b5a37182",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "IT public exams",
+      "relevancia": 9.0,
+      "titulo": "ANPD publica primeiro concurso público com 50 vagas e oportunidades em TI",
+      "resumo": "A Agência Nacional de Proteção de Dados (ANPD) publicou o edital de seu primeiro concurso público no Diário Oficial da União, ofertando 50 vagas imediatas e formação de cadastro de reserva para o cargo de Especialista em Regulação de Proteção de Dados. A seleção inclui cinco vagas destinadas especificamente a profissionais com formação superior em Computação, Tecnologia da Informação ou Ciência de Dados, além de vagas para graduados em Direito e em qualquer área de formação.\n\nOrganizado pelo Cebraspe, o certame oferece remuneração inicial de R$ 17.726,42 para jornada de 40 horas semanais. As inscrições começam no dia 28 de dezembro de 2026 e seguem até 25 de janeiro de 2027, exclusivamente pelo site da banca organizadora, com taxa de R$ 160. As provas objetivas e discursivas estão marcadas para 18 de abril de 2027 e serão aplicadas em todas as capitais do país.\n\nO concurso também prevê avaliação de títulos e curso de formação presencial em Brasília (DF). A lotação dos aprovados será em Brasília, na carreira de Regulação e Fiscalização de Proteção de Dados. O certame terá validade de dois anos, podendo ser prorrogado por igual período.",
+      "fontes": [
+        {
+          "nome": "RibeiraoDasNeves.net",
+          "url": "https://ribeiraodasneves.net/blog/12611-anpd-abre-primeiro-concurso-publico-com-50-vagas-e-salario-de-r-17-7-mil",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlZDdDVGSW9SOV9fRnpTNXJ4Mk1QTEhEWDdwSXNadzJCYjhNYzBmRGdQUS1RWHRoMUpEaTZuMVljc2htUGpWMjVRUWl0UWhhc00tSmFjSDExX3VxWkkzZGJkNzdPMWpZR1ZJbnppaExTcGVDR3VZZm9GQU5PNVpBOG5JajB3THVQWHFQMzlVZUFuZGY4Mjk4NGhaQlc2NU95aDI3NjRpWU9UMEV5OGNsQThR?oc=5",
+          "imagem_url": "https://ribeiraodasneves.net/midia/imagens/2026-12/63-provaanpd.jpg",
+          "titulo": "ANPD abre primeiro concurso público com 50 vagas e salário de R$ 17,7 mil",
+          "publicado": "2026-12-22T11:57:24+00:00"
+        },
+        {
+          "nome": "Portal do Holanda",
+          "url": "https://www.portaldoholanda.com.br/concursos/anpd-abre-primeiro-concurso-publico-da-historia-com-50-vagas-e-salario-inicial-de-r-177-mil",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlBfeVJTMWl1OUVTSVVUU2ExUWxwNktXNlhKdHBzRXlkLXltYUxzNGFoaFBaUzdiXzZrUjEyaUIxZnpXWkl4X3R5VTZrRTlXNTNmYURpYVdxV3hKSnpWSS0yc2hWTWJxRE8takZhR1YySHl6M05pNkI2UjdyTm1JOVFzQVhwTHlsWUhfQ2xwVmIxQk9zXy1sZ1FmZFZWR05WWVhmUjFKWFFKSjZfbG5qM2xfa0lJZ3RNWUJ3VWp2VC15YWFEYzlUUF9RWThYaHVLanc?oc=5",
+          "imagem_url": "https://www.portaldoholanda.com.br/content/media/2026/12/3tJ5W2ws0Dl5RpdvZgSciZauVMo9xvdOqxajnAE3.png",
+          "titulo": "ANPD abre primeiro concurso público da história com 50 vagas e salário inicial de R$ 17,7 mil",
+          "publicado": "2026-12-22T20:51:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "ANPD publishes first public competition with 50 vacancies and IT opportunities",
+      "resumo_en": "The National Data Protection Authority (ANPD) published the notice for its first public competition in the Official Gazette of the Union, offering 50 immediate vacancies and a reserve pool for the position of Data Protection Regulation Specialist. The selection includes five vacancies specifically designated for professionals with a higher education degree in Computing, Information Technology, or Data Science, alongside openings for law graduates and any higher education background.\n\nOrganized by Cebraspe, the contest offers an initial salary of R$ 17,726.42 for a 40-hour workweek. Registration opens on December 28, 2026, and runs until January 25, 2027, exclusively through the organizing body's website, with a fee of R$ 160. Objective and essay exams are scheduled for April 18, 2027, and will be held in all state capitals across the country.\n\nThe competition also includes a qualification assessment and an on-site training course in Brasília (DF). Successful candidates will be assigned to Brasília within the Data Protection Regulation and Inspection career. The selection process will be valid for two years, renewable for an equal period."
+    },
+    {
+      "id": "d2056572d2e3",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Regional news",
+      "relevancia": 9.0,
+      "titulo": "União libera recursos e chuvas intensas provocam estragos em mais de 80% das cidades do Mato Grosso do Sul",
+      "resumo": "O governo federal liberou mais R$ 5,2 milhões para socorrer os municípios atingidos pelas chuvas em Mato Grosso do Sul. O temporal provocou estragos em mais de 80% das cidades do estado, deixando duas pessoas desaparecidas.",
+      "fontes": [
+        {
+          "nome": "Campo Grande News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHcyTF9wNEc1RjhJNUtid0xlTHlvemN3UklGRWdXLVhxbVZiTXZWMW5tNzljN2hrcnhvNHBIRUNuY0pFUDNhYnVaTFRDZlB3MTFicklUNncwVDlJUzZLSkNacjk3ajRSRm5IZzNRXzB1UDk3dDc0UnZWU1RUUXE1c1lOajEySF9GUkdaZkF4QnQwOWdZUnk3Mncxd3V6YVJRX185WnlRZzFZTEpycmxsSUZSa2RfRzlUdFRUbg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHcyTF9wNEc1RjhJNUtid0xlTHlvemN3UklGRWdXLVhxbVZiTXZWMW5tNzljN2hrcnhvNHBIRUNuY0pFUDNhYnVaTFRDZlB3MTFicklUNncwVDlJUzZLSkNacjk3ajRSRm5IZzNRXzB1UDk3dDc0UnZWU1RUUXE1c1lOajEySF9GUkdaZkF4QnQwOWdZUnk3Mncxd3V6YVJRX185WnlRZzFZTEpycmxsSUZSa2RfRzlUdFRUbg?oc=5",
+          "imagem_url": "",
+          "titulo": "União libera mais R$ 5,2 milhões para socorrer cidades atingidas pelas chuvas",
+          "publicado": "2026-12-23T01:50:00+00:00"
+        },
+        {
+          "nome": "G1",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUZnTmpVLS1GOTRnUU5BRUU2VzZPd3c2bDE5MFFLcG9WSTlZSHhUQW9MZEtFU0IzY2FibUMwMGN3SWZGa25YVWpyU0lLVmwtdXJPbEt4MjFEakZyZ25PcmktakIwak5iUjZEYkJVdHpiUzB0S1VoV1VQRzNqR1R1ajVWWEV5UTRsVEhXaGNJbHdjbmptczV4aGJiallKeTE2Y2dsZWhmcmNmdjZ0dFJwZkJtb2dmTDlnZEt0SFFMeWd5TFhOeFhvOWFtcjRVa1hsaXV6eTQ0SnhEVFh0VUZGVVV4LUd2ZmJsUDFfX0gxQW5ySmRrdjkyQ0lpb2hBM0IwSlHSAZACQVVfeXFMTllJdGt4R2d6QzJOdF9jNGNFbVo4SkwxSmZzcF9iSGl6Tk1ELVg2bmJ2VGc5NWZsaWxoWjdldld6NmZueDNNeTlidm43UDBvWVpDQkU4WGZTUkdlRjFTZkp2em9RODFEUnNuajIya1M4MnFiTV9yeklOamNINjBXNW5MdDhaODJjOWU1MlFSZ0YxYWJJbWowQnJYcUptTG1CU2VqMmo4aDE0bE9zZXJIcG0walRqenhvQnU5ODhQWWs5QzNpTlRrZzZ3WEloNUw1QnpzU1gtMlU5eExsbGlxQV9HQ1dubG04R0FBaS10VnV0NUFfUzRBZUxqbUwzWEhOSFRCS19BQTZJSHZoVk41X0k?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUZnTmpVLS1GOTRnUU5BRUU2VzZPd3c2bDE5MFFLcG9WSTlZSHhUQW9MZEtFU0IzY2FibUMwMGN3SWZGa25YVWpyU0lLVmwtdXJPbEt4MjFEakZyZ25PcmktakIwak5iUjZEYkJVdHpiUzB0S1VoV1VQRzNqR1R1ajVWWEV5UTRsVEhXaGNJbHdjbmptczV4aGJiallKeTE2Y2dsZWhmcmNmdjZ0dFJwZkJtb2dmTDlnZEt0SFFMeWd5TFhOeFhvOWFtcjRVa1hsaXV6eTQ0SnhEVFh0VUZGVVV4LUd2ZmJsUDFfX0gxQW5ySmRrdjkyQ0lpb2hBM0IwSlHSAZACQVVfeXFMTllJdGt4R2d6QzJOdF9jNGNFbVo4SkwxSmZzcF9iSGl6Tk1ELVg2bmJ2VGc5NWZsaWxoWjdldld6NmZueDNNeTlidm43UDBvWVpDQkU4WGZTUkdlRjFTZkp2em9RODFEUnNuajIya1M4MnFiTV9yeklOamNINjBXNW5MdDhaODJjOWU1MlFSZ0YxYWJJbWowQnJYcUptTG1CU2VqMmo4aDE0bE9zZXJIcG0walRqenhvQnU5ODhQWWs5QzNpTlRrZzZ3WEloNUw1QnpzU1gtMlU5eExsbGlxQV9HQ1dubG04R0FBaS10VnV0NUFfUzRBZUxqbUwzWEhOSFRCS19BQTZJSHZoVk41X0k?oc=5",
+          "imagem_url": "",
+          "titulo": "Chuva provoca estragos em mais de 80% das cidades do Mato Grosso do Sul; duas pessoas estão desaparecidas",
+          "publicado": "2026-12-23T01:16:29+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "Federal government releases funds as heavy rains cause damage in over 80% of Mato Grosso do Sul cities",
+      "resumo_en": "The federal government released more than R$ 5.2 million to assist municipalities affected by the rains in Mato Grosso do Sul. The storms caused damage in over 80% of the state's cities, leaving two people missing."
+    },
+    {
+      "id": "76bbce72e126",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Regional news",
+      "relevancia": 8.0,
+      "titulo": "PMA e Bombeiros resgatam animais ilhados em telhado durante alagamento no Rio Ivinhema",
+      "resumo": "Equipes da Polícia Militar Ambiental e do Corpo de Bombeiros realizaram o resgate de gatos e galinhas que estavam ilhados no telhado de uma residência alagada nas proximidades do Rio Ivinhema.",
+      "fontes": [
+        {
+          "nome": "MS em Foco",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakVOd2NqMHkzb05zeGc4RkhqbVhrQ21QSmtSN1pyaDE3cWF1Nk1xQzk4X2VaY0NiU0t0MkhRZzlHdUF5TVcxbkEyS2ZPZU4yLTV1TUJGazM3bEU3RG9PQjNrd0wzMVpHZkhyOW44QUYzcHowbkROUlJBUkZZRnduQ3V0ME1JUHhwb3c4bENiT0d1cDVralRwbGdIWGVFNVFEUjZNYlRMVEozTV9pRHk2b29wVEF4LUh5aVM1dXlCVV8yNDRRMGF5Mw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakVOd2NqMHkzb05zeGc4RkhqbVhrQ21QSmtSN1pyaDE3cWF1Nk1xQzk4X2VaY0NiU0t0MkhRZzlHdUF5TVcxbkEyS2ZPZU4yLTV1TUJGazM3bEU3RG9PQjNrd0wzMVpHZkhyOW44QUYzcHowbkROUlJBUkZZRnduQ3V0ME1JUHhwb3c4bENiT0d1cDVralRwbGdIWGVFNVFEUjZNYlRMVEozTV9pRHk2b29wVEF4LUh5aVM1dXlCVV8yNDRRMGF5Mw?oc=5",
+          "imagem_url": "",
+          "titulo": "PMA e Bombeiros resgatam gatos e galinhas ilhados em telhado de casa alagada no Rio Ivinhema",
+          "publicado": "2026-12-22T22:10:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "Environmental Police and Fire Department rescue stranded animals on roof during flooding in Ivinhema River",
+      "resumo_en": "Teams from the Military Environmental Police and the Fire Department rescued cats and chickens that were stranded on the roof of a flooded house near the Ivinhema River."
+    },
+    {
+      "id": "cd7e2ca1d903",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Governo americano afirma que Brasil e EUA fecharam acordo sobre vistos de embaixadores",
+      "resumo": "O governo americano informou que os Estados Unidos e o Brasil fecharam um acordo envolvendo os vistos de embaixadores. Segundo o anúncio, os EUA restaurarão o visto de Viotti após o aval do Brasil a Perez.",
+      "fontes": [
+        {
+          "nome": "SBT News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDR4czlscGQwLWZ0amVBRENIa3Uyb1RkQzZFWTczWERUbzRFMF8yWU9mXzlHUjJ2eUUyLXNnSTc3bWY4WGw2bkZpNVIxYVR2NkFzUDdNclU3bHcyb1JJLUMwZTM4cXR5RWtxSUpVcmYwcXRkUlhfNEN1bVlOcDZJUTZXRmNkNTB1bkR4ZzRDV2VXRnFNNFE0VXBKdHNjdWNLUXRZMFZfNGh1TjdWOVpJ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDR4czlscGQwLWZ0amVBRENIa3Uyb1RkQzZFWTczWERUbzRFMF8yWU9mXzlHUjJ2eUUyLXNnSTc3bWY4WGw2bkZpNVIxYVR2NkFzUDdNclU3bHcyb1JJLUMwZTM4cXR5RWtxSUpVcmYwcXRkUlhfNEN1bVlOcDZJUTZXRmNkNTB1bkR4ZzRDV2VXRnFNNFE0VXBKdHNjdWNLUXRZMFZfNGh1TjdWOVpJ?oc=5",
+          "imagem_url": "",
+          "titulo": "EUA restaurarão visto de Viotti após aval do Brasil a Perez",
+          "publicado": "2026-12-22T23:16:19+00:00"
+        },
+        {
+          "nome": "Estado de Minas",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanJtYmhDVHdJM0MzcXEzQU9vYWJ2RWJ5QVVuTW5kWlVJd2V5Z2tFRVlfZVJNc29ZYzh6WXQ0Vzh1UUVacUtpVHNHaGxHYzJsNUt3dllFSHM5SjNEcUIyZGpQR1BYVW9MWnNEeWdoT3JwRVl5LUtHOE4zR3d5WHMwZXB5c245WFI1cENGQmtrVzV2OHcwZ0JKZVg1elloc011OGZ6VTh2ZlBhMjVLM1ZrVGNMTldoRUF3QXJmTkRmVFRhVDRuNzdzddIB4wFBVV95cUxPenozYm44bXpybGhlU0J6SXBKNnotYWdXZnpxbWRxaFpfZENHdHRDdXVxYTBCV2Y4VmJmWmdhZE5ZTkRkRUxoRHowcVl2OFBiMWRQY3VUOUU3cUlWSWFWQlNJN3N5dzRLZ3M5VVh3Qzh3ckUtN1hGYkM0Q2ZubVJ3NTJmbG5mU2ZaOGtZNVB6LXlQYVdITUxiZVBHckt0OWxoanhITTlqMDR6TXE0Sk16eVVEM2lFT2x0LVNlZnVTTUpHQWVpZ3hmdlRmenZ3WVp0cmlURGwydU4yUDZiX3ZQLWVzWQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanJtYmhDVHdJM0MzcXEzQU9vYWJ2RWJ5QVVuTW5kWlVJd2V5Z2tFRVlfZVJNc29ZYzh6WXQ0Vzh1UUVacUtpVHNHaGxHYzJsNUt3dllFSHM5SjNEcUIyZGpQR1BYVW9MWnNEeWdoT3JwRVl5LUtHOE4zR3d5WHMwZXB5c245WFI1cENGQmtrVzV2OHcwZ0JKZVg1elloc011OGZ6VTh2ZlBhMjVLM1ZrVGNMTldoRUF3QXJmTkRmVFRhVDRuNzdzddIB4wFBVV95cUxPenozYm44bXpybGhlU0J6SXBKNnotYWdXZnpxbWRxaFpfZENHdHRDdXVxYTBCV2Y4VmJmWmdhZE5ZTkRkRUxoRHowcVl2OFBiMWRQY3VUOUU3cUlWSWFWQlNJN3N5dzRLZ3M5VVh3Qzh3ckUtN1hGYkM0Q2ZubVJ3NTJmbG5mU2ZaOGtZNVB6LXlQYVdITUxiZVBHckt0OWxoanhITTlqMDR6TXE0Sk16eVVEM2lFT2x0LVNlZnVTTUpHQWVpZ3hmdlRmenZ3WVp0cmlURGwydU4yUDZiX3ZQLWVzWQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Brasil e EUA fecham acordo sobre vistos de embaixadores, diz governo americano",
+          "publicado": "2026-12-22T23:37:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "US government states that Brazil and Russia reached an agreement on ambassador visas",
+      "resumo_en": "The US government reported that the United States and Brazil reached an agreement regarding ambassador visas. According to the announcement, the US will restore Viotti's visa following Brazil's approval of Perez."
+    },
+    {
+      "id": "c2f785eed826",
+      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Kim Kataguiri ironiza descontos em nova alíquota de imposto",
+      "resumo": "O deputado Kim Kataguiri ironizou os descontos que pesam na alíquota do novo imposto, mencionando os casos de orquídea zerada e fralda taxada.",
+      "fontes": [
+        {
+          "nome": "ND Mais",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS10T0lGZzVDOWdONmgtRXF5M2VvYUNTcFpmMHRGM2UwU0FWdl95TV9GakVXbGxyLUxyWnlMcEVydXBZT1pTWS1rUjIyRG9EVGZBTkFiWEtnQXpLb1BoYU83SEl1QmlzeTFFVXl0VHlrX3U5VUFodmxweE5QRUsxNExUZDE1dkFz?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS10T0lGZzVDOWdONmgtRXF5M2VvYUNTcFpmMHRGM2UwU0FWdl95TV9GakVXbGxyLUxyWnlMcEVydXBZT1pTWS1rUjIyRG9EVGZBTkFiWEtnQXpLb1BoYU83SEl1QmlzeTFFVXl0VHlrX3U5VUFodmxweE5QRUsxNExUZDE1dkFz?oc=5",
+          "imagem_url": "",
+          "titulo": "Orquídea zerada, fralda taxada: Kim Kataguiri ironiza descontos que pesam na alíquota de novo imposto",
+          "publicado": "2026-12-22T21:06:48+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "manchete",
+      "titulo_en": "Kim Kataguiri criticizes discounts on new tax rate",
+      "resumo_en": "Congressman Kim Kataguiri criticized the discounts affecting the rate of the new tax, mentioning the cases of zero-rated orchids and taxed diapers."
     }
   ]
 }
