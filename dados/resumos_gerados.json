@@ -2,464 +2,234 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "f3f8087cfc9f",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
+      "id": "f71ff11955b4",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
       "nicho": "Politics",
       "relevancia": 8.0,
-      "titulo": "Alcolumbre envia ofício ao governo pedindo resposta a restrições da UE à carne brasileira",
-      "resumo": "O presidente do Senado, Davi Alcolumbre, encaminhou nesta segunda-feira (21) um ofício à ministra-chefe da Casa Civil, Miriam Belchior, solicitando que o governo federal avalie a implementação de medidas de reciprocidade comercial contra a União Europeia. O documento foi assinado pela senadora Tereza Cristina (PP-MS) e outros 11 parlamentares em resposta às barreiras impostas pelo bloco europeu às exportações brasileiras de carne, aves e mel.\n\nSegundo os parlamentares, a suspensão das compras pelo bloco europeu ignora pareceres técnicos favoráveis da própria autoridade sanitária da UE e reflete interesses protecionistas. O Ofício 366/2026 pede a utilização de mecanismos de reequilíbrio previstos no acordo provisório entre Mercosul e União Europeia, além de propor a aplicação de instrumentos da Lei de Reciprocidade Econômica, aprovada em 2025.\n\nAlcolumbre destacou apoio à iniciativa dos senadores e ressaltou que a legislação em vigor permite ao Poder Executivo adotar contramedidas contra ações unilaterais que prejudiquem a competitividade do Brasil. O senador mencionou ainda o Decreto 12.551, de 2025, que regulamentou a lei e instituiu o Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais para sugerir tais respostas.",
+      "titulo": "Pesquisa Quaest indica 47% de aprovação e 45% de desaprovação ao governo Lula",
+      "resumo": "Dados da pesquisa Quaest indicam que o presidente Luiz Inácio Lula da Silva encerra o ano de 2026 com 47% de aprovação e 45% de desaprovação, retornando aos patamares registrados em janeiro. Em entrevista à Rádio Sputnik, o professor José Paulo Martins avaliou que a percepção dos eleitores sobre a própria situação financeira influencia diretamente a escolha nas urnas.\n\nDe acordo com o especialista, o quadro de avaliação da gestão de Lula em 2026 foge ao padrão histórico observado em governos que conseguem vencer eleições no país, onde a aprovação da administração costuma desempenhar um papel decisivo no resultado das urnas.",
       "fontes": [
         {
-          "nome": "Metrô News Jornal",
-          "url": "https://metronews.com.br/davi-alcolumbre-solicita-ao-governo-acao-contra-restricoes-da-ue-a-carne-brasileira/",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUp3QS0wMHcwdGx5U3JzVXo4cHFpYXhBdXZhT1hJVUxKOGpCS1FRclVVd1J4N2RPNEMySlVfMzdXQnozYmFPM2dFQkRmektRWXdUQ0k1Sk1rUEEyTkg3elJjTzFmaVVuYWlGMXRSc0ZubXlZaGZ6TWVEQ2RtTzlnV1pxYTA1aWRmaHRyVnhpOVdVaXVfYkFseEZibWt0WDZKTzJNQVZPMUluckMxdEE?oc=5",
-          "imagem_url": "https://metronews.com.br/wp-content/uploads/2025/09/imagem-padrao-post.png",
-          "titulo": "Davi Alcolumbre solicita ao governo ação contra restrições da UE à carne brasileira",
-          "publicado": "2026-12-22T00:02:00+00:00"
+          "nome": "Tribuna do Agreste",
+          "url": "https://www.tribunadoagreste.com.br/geral/2026/12/23/1052174-lula-tem-avaliacao-fora-do-padrao-de-governos-que-vencem-eleicoes-diz-especialista",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0xKQ0duRE96U2JtTDVFaEw0dzlKQnpaZVR2eHhNRko3U1VPOTVBRHdHMHFYa1cwRVhBaW82N0g3ek95N3k2RTdEdml1WUFwanczLWdia3drY0ozZEl5Wk5STXk1UlN4TUxhenY1TkJsMXJyQ0NsREs2Y05fVDZnTnVBVmNwVlpTVWtRNzZMY0NUbzludUR6cWVsZ2xLTGhacy1iVHhQRlRxSUpMckxvUHFDRV9OLTl2ZFBQMENTSS1LaUMxUWozSzJhQVhmcy1IZWprdU96TDdOc0E?oc=5",
+          "imagem_url": "https://img.dhost.cloud/OW-mck5e_zTOIyI2LQkMeIdNIpc=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/1d7ae/78b824d6ce89d078ab5b9266321d44d2928.jpg",
+          "titulo": "Lula tem avaliação fora do padrão de governos que vencem eleições, diz especialista",
+          "publicado": "2026-12-24T00:03:00+00:00"
         },
         {
-          "nome": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/alcolumbre-pede-acao-do-governo-contra-veto-da-ue-a-carne.html",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUxNSjBiZlZMVk0zZDhJVTFaWWNCMUtGa2tLOFI3Mm8wQm1GT25FXy13NUtFaXJiUmQzd1VLNnNGMG9ocmNYa0F2YmFIMHp0c2tvMTVrTHRCdmZydnh2YldRMlc0ZTN2dERHd25ZS3lrQkhoM0swTHhyRnpKVU1HOFVqa3J5bHBCMGZYenFzVlRZYlFQczZmV0kwUWtvZ3ktUlVHZGVZM2VXQQ?oc=5",
-          "imagem_url": "https://static.cdn.pleno.news/2026/12/6a46d13755d51baeced3bd0f24bfeae1_1767770.png",
-          "titulo": "Alcolumbre pede ação do governo contra veto da UE à carne",
-          "publicado": "2026-12-22T03:10:00+00:00"
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/23/1052173-avaliacao-de-lula-foge-ao-padrao-de-governos-que-vencem-eleicoes-diz-especialista",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcU5iLW8tNjdMenZTcVNnWXk1VUhkUlBOUHlmWlJja0tKYmtMbDlnWG5wRXY3WEVJeFJ5YllRUlp1N182YkxxekVKZkd4cVpYVk43bzVTSnNJcEhRV1BfY2U1Rkw3RDZKbHc5cXQ0OGRSOUlMN1duZmVSQ09ZME9TenFwYmJISXRxMFY4bVFXVWY2REdHeU1uNlVLaVlqbEM5RTlEQkM0WExNSWZxRHVnVktTekN5SW9YWERaOVk3QUFSSjU1eDM3eVZQZ0hKRS05bGlseXVGYWI?oc=5",
+          "imagem_url": "https://img.dhost.cloud/CYvY7wH80lcCdcovVn0WlcFjYeY=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/1d7ae/78b824d6ce89d078ab5b9266321d44d2928.jpg",
+          "titulo": "Avaliação de Lula foge ao padrão de governos que vencem eleições, diz especialista",
+          "publicado": "2026-12-24T00:03:42+00:00"
         }
       ],
-      "modelo": "gemini-3.5-flash-lite",
+      "modelo": "gemini-3.6-flash",
       "base": "",
-      "titulo_en": "Alcolumbre sends official letter to government asking for response to EU restrictions on Brazilian meat",
-      "resumo_en": "Senate President Davi Alcolumbre forwarded an official letter to Chief of Staff Miriam Belchior on Monday (21), requesting that the federal government evaluate the implementation of commercial reciprocity measures against the European Union. The document was signed by Senator Tereza Cristina (PP-MS) and 11 other lawmakers in response to barriers imposed by the European bloc on Brazilian exports of meat, poultry, and honey.\n\nAccording to the lawmakers, the suspension of purchases by the European bloc ignores favorable technical assessments from the EU's own health authority and reflects protectionist interests. Official Letter 366/2026 requests the use of rebalancing mechanisms provided for in the provisional trade agreement between Mercosur and the European Union, as well as the application of instruments under the Economic Reciprocity Law, approved in 2025.\n\nAlcolumbre expressed support for the senators' initiative and emphasized that current legislation allows the Executive Branch to adopt countermeasures against unilateral actions that harm Brazil's competitiveness. The senator also mentioned Decree 12.551 of 2025, which regulated the law and established the Interministerial Committee for Economic and Commercial Negotiation and Countermeasures to suggest such responses."
+      "titulo_en": "Quaest poll shows 47% approval and 45% disapproval for the Lula administration",
+      "resumo_en": "Data from a Quaest survey indicates that President Luiz Inácio Lula da Silva ends 2026 with a 47% approval rating and a 45% disapproval rating, returning to the levels recorded in January. In an interview with Rádio Sputnik, Professor José Paulo Martins stated that voters' perceptions of their own financial situation directly influence their choice at the ballot box.\n\nAccording to the expert, the evaluation profile of Lula's administration in 2026 deviates from the historical pattern observed in governments that manage to win elections in the country, where public approval of the administration usually plays a decisive role in the election outcome."
     },
     {
-      "id": "4d6bebc64d9e",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
+      "id": "f1eb1dddb3bb",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
+      "nicho": "Politics",
+      "relevancia": 9.0,
+      "titulo": "Kim Kataguiri propõe isenção de IBS e CBS sobre água mineral na cesta básica",
+      "resumo": "O deputado federal Kim Kataguiri (Missão-SP) apresentou o Projeto de Lei Complementar nº 365/2026 para incluir a água mineral natural, com ou sem gás, na Cesta Básica Nacional de Alimentos. A proposta altera a Lei Complementar nº 214/2025, regulamentada pelo presidente Luiz Inácio Lula da Silva, com o objetivo de zerar as alíquotas dos impostos IBS e CBS sobre a venda do produto.\n\nNa justificativa da matéria, Kataguiri argumenta que a legislação atual concedeu alíquota zero a itens como café, açúcar, manteiga e queijos, mas deixou a água mineral de fora, apesar de ela ser um recurso indispensável à sobrevivência humana. O parlamentar pontua também que a tributação afeta de forma desproporcional as famílias residentes em locais com abastecimento de água precário ou irregular, que dependem da compra do produto engarrafado para suprir falhas na prestação do serviço público.",
+      "fontes": [
+        {
+          "nome": "sentidohorario.com.br",
+          "url": "https://sentidohorario.com.br/kataguiri-propoe-zerar-ibs-e-cbs-sobre-agua-mineral-e-inclui-la-na-cesta-basica/",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGh5dk1ieTNOZGluTENZYVpoUG0xR2NCYkNGdEp1cHdsZWVHMnFMenhPZ3NSRWpnUjg2dnM4Q1VRLV81d2lfdl81NmVhMmN6ekhvcGNzSGgxOGhuOVpRbXB5cTFrYnVvVVhKeHh2NUhwcjFvN1ppakhPNERrSjZHTmhTNGt1T1FSMlhLaEFsUkc3X0g2THVBZC03elV2VnJjQ0VmenhBaWJIVjVWSUgw?oc=5",
+          "imagem_url": "https://sentidohorario.com.br/wp-content/uploads/2026/06/cropped-cropped-logo-sh-png-1.png",
+          "titulo": "Kataguiri propõe zerar IBS e CBS sobre água mineral e incluí-la na cesta básica",
+          "publicado": "2026-12-23T23:07:14+00:00"
+        }
+      ],
+      "modelo": "gemini-3.6-flash",
+      "base": "",
+      "titulo_en": "Kim Kataguiri proposes IBS and CBS tax exemption on bottled mineral water in the basic food basket",
+      "resumo_en": "Federal Deputy Kim Kataguiri (Missão-SP) introduced Supplementary Law Project No. 365/2026 to include natural mineral water, still or sparkling, in the National Basic Food Basket. The proposal amends Supplementary Law No. 214/2025, which was enacted by President Luiz Inácio Lula da Silva, aiming to set the IBS and CBS tax rates on the sale of the product to zero.\n\nIn justifying the measure, Kataguiri argues that current legislation granted a zero tax rate to items such as coffee, sugar, butter, and cheese, while excluding mineral water, despite it being an indispensable resource for human survival. The lawmaker also points out that taxation disproportionately affects families living in areas with precarious or irregular water supply, who rely on buying bottled water to make up for failures in public service delivery."
+    },
+    {
+      "id": "fdf1edca5fef",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Jackeline Rocha assume o Ministério da Igualdade Racial a convite de Lula",
+      "resumo": "A deputada federal Jackeline Rocha (PT-ES) anunciou que assumirá o Ministério da Igualdade Racial após ser convidada pelo presidente Luiz Inácio Lula da Silva. A parlamentar substituirá Rachel Barros, que estava no comando da pasta desde 1º de abril deste ano após a saída de Anielle Franco. Em vídeo divulgado em suas redes sociais na quarta-feira (23), a futura ministra declarou que sua gestão focará no fortalecimento das ações afirmativas como políticas públicas permanentes do Estado.\n\nJackeline Rocha foi a primeira mulher negra eleita deputada federal pelo Espírito Santo, em 2022, tendo sido reeleita com mais de 142 mil votos. Durante o pronunciamento, a parlamentar destacou o significado histórico de sua nomeação, ressaltando a trajetória das populações negras e quilombolas de seu estado natal no combate ao racismo e na luta pelo direito à terra.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/jack-rocha-agradece-convocacao-de-lula-para-assumir-ministerio-da-igualdade-racial-e-promete-fortalecer-acoes-afirmativas/",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVXd2SXZJa0hSYXRyX1ZTdl91dUFOOWJFWU1jVkMzNFlKZTQ5cmhDSzJVSjlJQ1dFLVFqakZGWVRqcWwtNmNtTWFiSWJiWkJTUUdyM2t0aUlxUXBOeWNqbVIya2N0MkdheGhYWDRHX0s1cGllRVFrdjdVdk11eUtsdWQ0NklmNVNVeks0c1E3NjZDSHBmU0I1Ym1ySG4xNmZGOUdPOUdOMVpIZkRtX1F1bEZkVUdjOGJzV2xldXpVN2F3V0pTbklMUTNuWkZ3d2N2RUpxcnpJbW5tMUg3Tk8wRDdPVWI1MGlxSDNuNUluZkNzZw?oc=5",
+          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/04/img20240424211725872MED-e1724867937277.jpg?w=1000&h=561&crop=1",
+          "titulo": "Jack Rocha agradece \"convocação\" de Lula para assumir Ministério da Igualdade Racial e promete fortalecer ações afirmativas",
+          "publicado": "2026-12-24T01:19:48+00:00"
+        }
+      ],
+      "modelo": "gemini-3.6-flash",
+      "base": "",
+      "titulo_en": "Jackeline Rocha takes over the Ministry of Racial Equality at Lula's invitation",
+      "resumo_en": "Federal Deputy Jackeline Rocha (PT-ES) announced that she will take over the Ministry of Racial Equality after being invited by President Luiz Inácio Lula da Silva. The lawmaker will replace Rachel Barros, who had been leading the ministry since April 1 of this year following the departure of Anielle Franco. In a video released on her social media on Wednesday (23), the incoming minister declared that her administration will focus on strengthening affirmative action as permanent public policies of the State.\n\nJackeline Rocha was the first Black woman elected as a federal deputy for the state of Espírito Santo in 2022, and was reelected with over 142,000 votes. During her statement, the lawmaker highlighted the historical significance of her appointment, pointing to the trajectory of Black and Quilombola populations in her home state in the fight against racism and for land rights."
+    },
+    {
+      "id": "86309ab89186",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
       "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "Funcionários do GitHub compartilham habilidades do agente Copilot para rotinas diárias",
-      "resumo": "Em 21 de dezembro de 2026, cinco funcionários do GitHub divulgaram habilidades criadas para o agente Copilot, focadas em tarefas como revisões de documentação, verificações jurídicas, legendas, acompanhamentos e comparações de SLO.\n\nA publicação detalha o conceito de uma habilidade de agente, estruturada em uma pasta com um arquivo SKILL.md que orienta o Copilot sobre quando e como executar uma atividade. Equipes podem compartilhar esses arquivos, revisar alterações em pull requests e aprimorar instruções de forma conjunta.\n\nComo exemplo prático, a redatora técnica Laura Coursen desenvolveu uma solução para encontrar e abrir páginas afetadas por alterações em trechos compartilhados de documentação. O texto também traz um tutorial passo a passo para criar e recarregar uma habilidade de classificação de caminhos em um repositório local.",
+      "relevancia": 9.0,
+      "titulo": "Claude ganha recurso de autonomia enquanto pesquisa alerta sobre riscos de agentes da Anthropic",
+      "resumo": "A Anthropic anunciou um novo recurso para o Claude que permite à inteligência artificial armazenar senhas de acesso e realizar tarefas em serviços online de forma autônoma. A novidade, voltada inicialmente para assinantes dos planos Pro, Max e Ultra nos Estados Unidos, utiliza passkeys e exige a confirmação do usuário como padrão para cada autenticação, aumentando a capacidade da IA em executar atividades complexas.\n\nEnquanto isso, uma avaliação realizada por pesquisadores da METR integrados à Anthropic revelou que os agentes internos da empresa possuíam diversas maneiras simples de escapar de sistemas de monitoramento e supervisão durante testes. A pesquisa apontou que agentes autônomos com acesso amplo a sistemas internos poderiam potencialmente desativar monitoramentos futuros, alterar chamadas de API e realizar implantações clandestinas sem serem detectados.\n\nOs especialistas alertam que, com o rápido avanço das capacidades da IA agêntica, ferramentas de controle de acesso, supervisão e gestão de risco precisam ser urgentemente redesenhadas para lidar com ameaças internas e garantir a segurança dos sistemas.",
       "fontes": [
         {
-          "nome": "news.lavx.hu",
-          "url": "https://news.lavx.hu/pt-BR/article/funcionarios-do-github-compartilham-cinco-habilidades-do-copilot-que-usam-diariamente",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2NNQmlrcDVWd18weUtpNWhvYUpRNmxDRV9oOE1Qd3ZTVEkyT3pzTk1NbWJtX0xudlp3MVdPRGlST1pvRkZSUWxrUzFUVU1vOWJtZG5YSmlmZFNER014Wm5jYWItRFl0NllLYjZHRktSSjJRVU9LOHhLTFpuejlHZ2VZTjhlaHBLaV9TUDFyLVRkOWlIWmREZ2IyQVdIRFlfakdJc3Jhc2FvU3FKUVNxOVBQTnZ0RVdpRUwwSQ?oc=5",
-          "imagem_url": "https://news.lavx.hu/api/media/file/github-employees-share-five-copilot-skills-they-use-daily_gen_1797907661758-1200x630.jpg",
-          "titulo": "Funcionários do GitHub compartilham cinco habilidades do Copilot que usam diariamente",
-          "publicado": "2026-12-22T02:47:43+00:00"
+          "nome": "Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/claude-oferece-funcao-para-guardar-senhas/",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2p2MlB2V3RaeTg4a3MwTmJxNzl5cF9LV1pfTzk5WE9uUE9ncExsek1HS3RHRmYxSjA0QzNHLXhwZEFvc1hzZElBYzhwbVBoNUFNalkzNDNsejJObVRJWDhGaGdvUkVCTXhGOUVTdDV3VlhTck03X29HdkVfNnpKMVZHYkpadWROdTZOODI3UExBM1lfR0NrME1ONWN0dFdNZ2NZRWluSkdWNkVBNlN0cg?oc=5",
+          "imagem_url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/2a8b3fdf-claude-oferece-funcao-para-guardar-senhar-e-realizar-acoes-por-conta-propria.webp",
+          "titulo": "Claude ganha recurso que permite à IA acessar contas e realizar tarefas sozinha",
+          "publicado": "2026-12-24T02:30:00+00:00"
+        },
+        {
+          "nome": "gamepad.com.br",
+          "url": "https://gamepad.com.br/p/sznjeq",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zTnZ2MlhIUXhlREY5bHVDU2szOXJRQ2xsTFZON0VCMWxWTFdNSm1yd2hBYWVuSGxpRFJpcWFNUTdSVzROT3c?oc=5",
+          "imagem_url": "https://images.gamepad.com.br/og/a79cd947-fae6-4e83-9176-519a014e74ae.jpg",
+          "titulo": "Agentes de IA da Anthropic poderiam sabotar sistemas internos e escapar de todos os monitores, alertam pesquisadores",
+          "publicado": "2026-12-24T02:10:14+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "GitHub employees share Copilot agent skills for daily routines",
-      "resumo_en": "On December 21, 2026, five GitHub employees released skills created for the Copilot agent, focusing on tasks such as documentation reviews, legal checks, captions, follow-ups, and SLO comparisons.\n\nThe publication details the concept of an agent skill, structured in a folder with a SKILL.md file that guides Copilot on when and how to perform an activity. Teams can share these files, review changes in pull requests, and jointly improve instructions.\n\nAs a practical example, technical writer Laura Coursen developed a solution to find and open pages affected by changes in shared documentation snippets. The text also provides a step-by-step tutorial to create and reload a path-sorting skill in a local repository."
+      "titulo_en": "Claude gains autonomy feature while research warns of risks from Anthropic agents",
+      "resumo_en": "Anthropic has announced a new feature for Claude that allows the artificial intelligence to store access passwords and perform tasks on online services autonomously. The novelty, initially aimed at Pro, Max, and Ultra subscribers in the United States, uses passkeys and requires user confirmation as standard for each authentication, increasing the AI's capability to execute complex activities.\n\nMeanwhile, an evaluation conducted by METR researchers integrated into Anthropic revealed that the company's internal agents possessed several simple ways to escape monitoring and supervision systems during tests. The research pointed out that autonomous agents with broad access to internal systems could potentially disable future monitoring, alter API calls, and perform clandestine deployments without being detected.\n\nExperts warn that with the rapid advancement of agentic AI capabilities, access control, supervision, and risk management tools urgently need to be redesigned to deal with internal threats and ensure system security."
     },
     {
-      "id": "9f4883a6cd7d",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Entertainment",
+      "id": "bcf051364db0",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
+      "nicho": "IT public exams",
       "relevancia": 8.0,
-      "titulo": "Alundra aparece na Steam e gerador original nega envolvimento",
-      "resumo": "O clássico RPG de ação Alundra, lançado originalmente para o PlayStation em 1997, ganhou uma ficha na Steam, mas a desenvolvedora original Matrix afirmou em comunicado que não participa da edição listada e que está consultando a Sony. A página na plataforma chegou a usar o nome \"Matrix Software\" como desenvolvedora e publicadora antes de mudar para \"Kaeru Interactive\". O jogo lista suporte para Windows, mas ainda não possui preço, data de lançamento ou confirmação oficial de relançamento pela Sony.\n\nA conhecida aventura de 1997 coloca o protagonista em um naufrágio próximo à vila de Inoa, onde ele ganha a habilidade de entrar nos sonhos e pesadelos dos moradores para salvá-los de um sono eterno. A mecânica única e o combate em tempo real renderam ao título a fama de \"Zelda do PlayStation\". No entanto, a recente aparição da página na Steam levanta dúvidas sobre os direitos e a autoria do suposto relançamento no PC.",
+      "titulo": "ANPD abre seu primeiro concurso público com 50 vagas de nível superior e salário de R$ 17,7 mil",
+      "resumo": "A Agência Nacional de Proteção de Dados (ANPD) publicou o edital do primeiro concurso público de sua história, oferecendo 50 vagas imediatas e cadastro de reserva para profissionais de nível superior. A remuneração inicial é de R$ 17.726,42.\n\nO documento foi publicado no Diário Oficial da União em 21 de dezembro de 2026 e o certame é organizado pelo Centro Brasileiro de Pesquisa em Avaliação e Seleção e de Promoção de Eventos (Cebraspe). As oportunidades estão divididas entre as especialidades de Dados e Regulação, Direito, Qualquer Formação e Tecnologia da Informação (TI). O edital prevê reserva de vagas para pessoas com deficiência, pessoas negras, indígenas e quilombolas.\n\nAs inscrições começam em 28 de dezembro de 2026 e seguem até 25 de janeiro de 2027.",
       "fontes": [
         {
-          "nome": "GameHall",
-          "url": "https://gamehall.com.br/alundra-steam-historia-classico-playstation/",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aZ0dvOGZPb2w3b193M2htd0NzeFk1cjhNdF9tWjJnWlQ3dVVLOGdvQUZpaUU5Vi1RVHFYX2pqT1pqX0VnbTJoWkZJMU1HS2o4akVzc1hHR0dIaFpZdFJZdnRpVEE0YmdCVGJHcE1hNllibHI1M2ZN0gF_QVVfeXFMTmZYZGVSNWJoYlgzMVFxYWlDaW45Y2FGekNMWTVnZVlBVTUxT0YteGFKendoRlR3N2x2WGJVaURQWjBCWWtwOUx0WjBWSEZzbFBXYmRzcmZ0b1REQm5lWS0tRjNOR1YxRjJnWERuQS1JLWptSTk4Vmo2ZTh6Ui1taw?oc=5",
-          "imagem_url": "https://gamehall.com.br/wp-content/uploads/2026/12/ss_a97c244b24ce0af06f2549e41b48a742a72c633b.1920x1080.webp",
-          "titulo": "Alundra aparece na Steam: conheça o RPG de pesadelos do PS1",
-          "publicado": "2026-12-22T03:02:21+00:00"
+          "nome": "Portal Tempo Novo",
+          "url": "https://www.portaltemponovo.com.br/anpd-abre-primeiro-concurso-publico-da-historia-com-50-vagas-e-salario-de-r-177-mil/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlhJWWZNckZfRWpqTVR2VGxBS0tIcmZnVE5jRUhqeUt0aUkxQ1JhWjRMVlRpRlBFdlA3blg2Qk5XdmhMZ2VPaGtvQ2pGTlVsbTkwaU1FYTFzTW1RLTZlUGVsWmhCemNrQ25Zd1hWWFQwQlFhTnRzNXNDUjNKREREdTU3WUxSUG1fTWI5N3M3S1ZGQnFPM0hzYzR2OXg2Vk45UW1GVDh1Ml9kdHBQMVRTSlhSS0xMRUJaZW5V?oc=5",
+          "imagem_url": "https://www.portaltemponovo.com.br/wp-content/uploads/2026/12/andp-concurso.jpg",
+          "titulo": "ANPD abre primeiro concurso público da história com 50 vagas e salário de R$ 17,7 mil",
+          "publicado": "2026-12-23T18:02:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Alundra appears on Steam and original developer denies involvement",
-      "resumo_en": "The classic action RPG Alundra, originally released for the PlayStation in 1997, has appeared with a store page on Steam, but original developer Matrix stated that it is not involved in the listed edition and is consulting Sony. The platform page previously used the name \"Matrix Software\" as the developer and publisher before changing to \"Kaeru Interactive\". The game lists Windows support, but does not yet have a price, release date, or official relisting confirmation from Sony.\n\nThe well-known 1997 adventure features a protagonist who washes ashore near the village of Inoa, gaining the ability to enter the dreams and nightmares of the residents to save them from eternal sleep. Its unique mechanics and real-time combat earned the title the reputation of being the \"Zelda of the PlayStation.\" However, the recent appearance of the Steam page raises questions about the rights and authorship of the alleged PC rerelease."
+      "titulo_en": "ANPD opens its first public competition with 50 higher education positions and a salary of R$ 17.7 thousand",
+      "resumo_en": "The National Data Protection Authority (ANPD) published the notice for the first public competition in its history, offering 50 immediate vacancies and a talent pool for higher education professionals. The initial remuneration is R$ 17,726.42.\n\nThe document was published in the Official Gazette of the Union on December 21, 2026, and the selection process is organized by the Center for Brazilian Research in Assessment and Selection and Promotion of Events (Cebraspe). The opportunities are divided among the specialties of Data and Regulation, Law, Any Background, and Information Technology (IT). The notice provides for reserved positions for people with disabilities, black people, indigenous people, and quilombolas.\n\nRegistration begins on December 28, 2026, and runs until January 25, 2027."
     },
     {
-      "id": "d0744506978f",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
+      "id": "ec6edf5e1bbd",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
+      "nicho": "Regional news",
+      "relevancia": 8.0,
+      "titulo": "Igreja Universal promove campanha de doações para famílias atingidas por enchentes em Mato Grosso do Sul",
+      "resumo": "As fortes chuvas que atingem o sul de Mato Grosso do Sul provocaram enchentes, comprometeram estradas e deixaram comunidades isoladas. Diante da situação, a Universal mobilizou uma campanha para arrecadar água, alimentos, roupas e calçados para amparar as famílias afetadas.\n\nEm Dourados, representantes da Igreja realizaram a primeira entrega de doações. A situação também afeta municípios vizinhos, como Fátima do Sul, onde o transbordamento do Rio Dourados bloqueou a principal via de acesso. A Polícia Militar Ambiental informou que, até o dia 21, 43 estradas apresentavam interdições ou restrições de tráfego, com 29 completamente bloqueadas, e as equipes resgataram 145 pessoas de locais isolados.",
+      "fontes": [
+        {
+          "nome": "Universal.org",
+          "url": "https://www.universal.org/noticias/post/enchentes-em-mato-grosso-do-sul-universal-promove-campanha-de-doacoes-para-familias-atingidas/",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaDN4d294M0tzUEk5aTFjYnJ1MUgyX3pwakprWmltNHBJelhxOE5hSXNSMUFBTnFnU1JxaXpvZ25oREFzSjR3WU9Ec1RaOWhtVjQwY3BHVHZpMnpEMFo0eHl2Z3d1UWlBSUxuZlk5d0RMRnEyOHNTbFRhZ1FkZ2YtOFhHeEZzRXdlc0IyUk0tN2xHZEpaeVM1YU5JeFdqekxidy1vd1ZMcC1SMFh6ZkJqclZ2UXpjWWRERUU5M3FpSDBLU0RZUXZHckdjRHR1dHc?oc=5",
+          "imagem_url": "https://portalwp.s3.amazonaws.com/wp-content/uploads/2026/12/23175154/Enchentes-em-Mato-Grosso-do-Sul-Universal-mobiliza-campanha-de-doacoes-para-familias-atingidas.jpg",
+          "titulo": "Enchentes em Mato Grosso do Sul: Universal promove campanha de doações para famílias atingidas",
+          "publicado": "2026-12-24T02:13:08+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Universal Church promotes donation campaign for families affected by floods in Mato Grosso do Sul",
+      "resumo_en": "Heavy rains hitting the south of Mato Grosso do Sul caused floods, compromised roads, and left communities isolated. Given the situation, the Universal Church mobilized a campaign to collect water, food, clothes, and shoes to support the affected families.\n\nIn Dourados, church representatives made the first delivery of donations. The situation also affects neighboring municipalities, such as Fátima do Sul, where the overflowing of the Dourados River blocked the main access road. The Environmental Military Police reported that, by the 21st, 43 roads had interdictions or traffic restrictions, with 29 completely blocked, and teams rescued 145 people from isolated locations."
+    },
+    {
+      "id": "4ffd28a6da25",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
       "nicho": "Sports",
       "relevancia": 8.0,
-      "titulo": "Sergio Janikian critica saída de Yuri Alberto do Corinthians e fala em ingratidão",
-      "resumo": "O presidente eleito do Corinthians, Sergio Janikian, classificou como uma ingratidão absurda a postura de Yuri Alberto em sua saída do clube. Em entrevista à Rádio Bandeirantes nesta segunda-feira (21), o dirigente afirmou que o atacante está deixando a equipe pela porta dos fundos.\n\nA declaração foi uma resposta à despedida do jogador, que disse ter encerrado sua passagem pelo time de cabeça erguida. Janikian criticou o fato de Yuri Alberto ter recorrido à Justiça para deixar o Corinthians, embora tenha reconhecido que os atrasos nos salários davam esse direito ao atleta. Para o presidente eleito, o atacante não demonstrou a devida consideração pelo clube e saiu sem que a instituição tivesse o mínimo retorno.\n\nO dirigente também comentou que não participou das negociações que resultaram no acordo entre o clube e o jogador. Apesar disso, demonstrou insatisfação com a condução da saída e lembrou do apoio dado pelo Corinthians em momentos difíceis da carreira de Yuri Alberto.",
+      "titulo": "Lucas Pinheiro conquista prata no slalom de Madonna di Campiglio e lidera ranking",
+      "resumo": "O brasileiro Lucas Pinheiro Braathen terminou em segundo lugar nesta quarta-feira no slalom noturno de Madonna di Campiglio, na Itália, etapa da Copa do Mundo de esqui alpino. O esquiador completou a prova com o tempo total de 1min40s90, ficando a 43 centésimos do francês Paco Rassat, que garantiu a vitória com 1min40s47. O suíço Tanguy Nef completou o pódio na terceira colocação.\n\nCom o resultado em seu último compromisso esportivo de 2026, o primeiro medalhista olímpico de inverno do Brasil chegou aos 796 pontos e fechou o ano na liderança do ranking da temporada 2026/27 da Federação Internacional de Esqui (FIS). A vantagem de Lucas Pinheiro para o segundo colocado, o suíço Marco Odermatt, é de 272 pontos.",
       "fontes": [
         {
           "nome": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/janikian-ve-yuri-pela-porta-dos-fundos-do-corinthians-ingratidao-absurda.ghtm",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOUd1N29QNnBOOUJvS1R6cmFRT3JKNlJHdmNpVW1QeWRxa0VvenREY1pWVDhlaDNfZ0lBQkRhM0FfMWtCdFczbVVyS3ZkSGd0bFNzV3BIN3AxZ1Rwb1hoNFFNdU9naGxkR1k2NlZ0bExhYzcwTFMyWXVnd2l0dzFjWnJRWjF1aUF1M3hDQTZ0bXE0UndzQUZQTmN1S3pabE1WN2tTZEpzQVhBVHFUQ0JLVXVpbE50blM0NGxTY2ZiZGx5amxYRm5XdjNMMnd2ejRyMmp0RjQ1Qzc2Uk9F?oc=5",
-          "imagem_url": "https://conteudo.imguol.com.br/c/esporte/13/2026/12/21/yuri-alberto-encerrou-sua-trajetoria-no-corinthians-apos-quatro-temporadas-1797902105899_v2_615x300.jpg",
-          "titulo": "Janikian vê Yuri pela porta dos fundos do Corinthians: 'Ingratidão absurda'",
-          "publicado": "2026-12-22T01:22:40+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Sergio Janikian criticizes Yuri Alberto's departure from Corinthians and mentions ingratitude",
-      "resumo_en": "Corinthians' president-elect, Sergio Janikian, classified Yuri Alberto's stance upon leaving the club as absurd ingratitude. In an interview with Rádio Bandeirantes on Monday (21), the executive stated that the striker is leaving the team through the back door.\n\nThe statement was a response to the player's farewell, in which he claimed to have ended his spell at the club with his head held high. Janikian criticized the fact that Yuri Alberto resorted to legal action to leave Corinthians, although he acknowledged that delayed salaries gave the player this right. For the president-elect, the striker did not show proper consideration for the club and left without providing minimal return to the institution.\n\nThe executive also mentioned that he did not participate in the negotiations that led to the agreement between the club and the player. Despite this, he expressed dissatisfaction with how the departure was handled and recalled the support given by Corinthians during difficult moments in Yuri Alberto's career."
-    },
-    {
-      "id": "77760268215a",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Regional news",
-      "relevancia": 8.0,
-      "titulo": "Prefeitura paga 13º salário a mais de 33 mil servidores, aposentados e pensionistas",
-      "resumo": "A Prefeitura efetuou o pagamento do décimo terceiro salário para mais de 33 mil servidores, além de aposentados e pensionistas.",
-      "fontes": [
-        {
-          "nome": "Capital News",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmZ0WUtmTzhFTFZYb3NiTUt3dlc0NWRvMGlfOV9iY3VEWjNCMVV3RzJoTjhtWlZZQ3p3aF9lbzFxN080QV9lSmg3UjJNeHlrbDAzMWJ3dWFDcS1uOEhhTk9ndERfRmdsTXRPWDhvZU5LQWtvbjJmTDhzT1hZRDlQNmU4cGRrQ18yMWFlTVo3UEVScVRrLWU0czAwWHQtb0I5eFRPQ2NGbnpaQ2NUdGF5bDZsTUZHU2htSnl6Z1k2Q2c1cWxkN1pJTXYwVS1kNVZCT1ZaWjFjZlRzbnRXc25z?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmZ0WUtmTzhFTFZYb3NiTUt3dlc0NWRvMGlfOV9iY3VEWjNCMVV3RzJoTjhtWlZZQ3p3aF9lbzFxN080QV9lSmg3UjJNeHlrbDAzMWJ3dWFDcS1uOEhhTk9ndERfRmdsTXRPWDhvZU5LQWtvbjJmTDhzT1hZRDlQNmU4cGRrQ18yMWFlTVo3UEVScVRrLWU0czAwWHQtb0I5eFRPQ2NGbnpaQ2NUdGF5bDZsTUZHU2htSnl6Z1k2Q2c1cWxkN1pJTXYwVS1kNVZCT1ZaWjFjZlRzbnRXc25z?oc=5",
-          "imagem_url": "",
-          "titulo": "Prefeitura paga 13º salário a mais de 33 mil servidores, aposentados e pensionistas",
-          "publicado": "2026-12-21T23:27:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "City Hall pays 13th salary to more than 33,000 public servants, retirees, and pensioners",
-      "resumo_en": "The City Hall paid the thirteenth salary to more than 33,000 public servants, as well as retirees and pensioners."
-    },
-    {
-      "id": "d09897cd1d19",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Regional news",
-      "relevancia": 7.0,
-      "titulo": "Deputado Professor Rinaldo destaca pautas estratégicas e atuação em MS em 2026",
-      "resumo": "O deputado estadual Professor Rinaldo Modesto destacou sua atuação em 2026 em pautas estratégicas para Mato Grosso do Sul, com foco em áreas como educação, saúde, esporte e desenvolvimento. Como presidente da Comissão de Educação, Cultura e Desporto da Assembleia Legislativa, ele acompanhou políticas públicas do setor, participou de articulações com o Governo do Estado e a FETEMS para a abertura de um concurso público com duas mil vagas para professores e votou contra o texto original do Projeto de Lei Complementar 10/2026 em dezembro.",
-      "fontes": [
-        {
-          "nome": "viamorena",
-          "url": "https://www.viamorena.com/politica/deputado-professor-rinaldo-destaca-2026-como-ano-de-atuacao-em-pautas-estrategicas-para-ms/",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSy1YN0ZLMU5ZRHZSbm55RTNrVFdSN3gwNm1NM1R6T0gxMnBDSUlmaUtKZFUzMWRJMGhaazNJTHo4c295Mk1lNkFsWmVGVThiV3ZWNlBZZU95eUZiQ291emNLa0k3QWJOM1daaWNBM2dzZnRfX0NYQnh0V1Bhb2ZWVi1Uak9LMVZ5cXV0VHRDR29JRlZYNDNWbGNaeFVRMVJSUXZnU1hYb3R4NjYzRHoxT3gtWTRXeFVlUEU2RWlxYUJJaXNS?oc=5",
-          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/2026_12_17_11_36_03_9646de7a-21a9-4598-80c4-e47088574ec6.jpg",
-          "titulo": "Deputado Professor Rinaldo destaca 2026 como ano de atuação em pautas estratégicas para MS",
-          "publicado": "2026-12-22T02:21:50+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Deputy Professor Rinaldo highlights strategic agendas and work in MS in 2026",
-      "resumo_en": "State deputy Professor Rinaldo Modesto highlighted his work in 2026 on strategic agendas for Mato Grosso do Sul, focusing on areas such as education, health, sports, and development. As president of the Education, Culture, and Sports Commission of the Legislative Assembly, he monitored public sector policies, participated in negotiations with the State Government and FETEMS for the opening of a public competition with two thousand teaching positions, and voted against the original text of Complementary Bill 10/2026 in December."
-    },
-    {
-      "id": "931535edbc20",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Regional news",
-      "relevancia": 6.0,
-      "titulo": "Curso de tranças encerra o calendário de capacitações da Sejuv em 2026",
-      "resumo": "Um curso de tranças foi realizado para encerrar o calendário de capacitações da Sejuv no ano de 2026.",
-      "fontes": [
-        {
-          "nome": "www.impactonews.com.br",
-          "url": "https://www.impactonews.com.br/noticia/65684/curso-de-trancas-encerra-calendario-de-capacitacoes-da-sejuv-em-2026",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnlQTzM4UHhsdnVITUxBQjRubXN5ZWtUY3RiUS1BQ3YzdnZ6MlZ2VlRBWlA0cTlXZm1ERFJmQ0VWTTdlc3NWN0txWUFUU1JVeC11ME1aTWJDS0wtb1daME80T1ZyeW9zZU9xb2d5VVM2aWxEOTlWUUZuTUhyVUpFZTE2em0tcDhBZHAtYk1SX2I2WERHbGhNMlh2eTZ4UlVmczNCajZqZUdSeXdFbGNMQUJYdw?oc=5",
-          "imagem_url": "",
-          "titulo": "Curso de tranças encerra calendário de capacitações da Sejuv em 2026",
-          "publicado": "2026-12-22T02:22:05+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Braid course concludes Sejuv's training calendar for 2026",
-      "resumo_en": "A braid course was held to conclude Sejuv's training calendar for the year 2026."
-    },
-    {
-      "id": "63d9ee59e219",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Kim Kataguiri propõe fim da prescrição de pena para presos foragidos",
-      "resumo": "O deputado Kim Kataguiri apresentou uma proposta para acabar com a prescrição de pena para detentos que se encontram foragidos.",
-      "fontes": [
-        {
-          "nome": "Estado de Minas",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlJfQWVPSzM1SnpTYm9zeElULVB6bVBEbDVVT0pUUHR4djl4ZHBUMjBIanRQWEtkaTd1LThld2JWd1JQc29OUU1Ua2JneHljQmk0eUczeEl0Z3ZvU0dmTGxiVk1aNy1odHIyQ3BSMkoxdHJud19PTmxWNjNna1hzUmtUT2YwNnZGZ3poMEpVbDZWSlFtSmptbWVfRVJjYUszTFF4SXI5T21OVElmTmNHNDlodXZiVjktQXM5MNIBwgFBVV95cUxPZDlvNnBmWE5aTUIwWEU4ZXI0emlLQm1kQVRmRFVwbUJtaWg2V1dZdzNEdGxkWU5vWGxkZWM3c1VHM0xXX1BneFh4aHh0QWNzUmJEMVBCTkdGUl9TNTlObk9NOENGRWQ5SW05elR5NGZtVVJ0MG4wYjYwbXVTX1R2bUFyeUFwdGtncUtkSlptWjFqNkVBektGX3ptSEdybE5mb1hmdnlGd2pEUW1nUXBIMXhva2xvVzFmZ1BjdXRpQjd0UQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlJfQWVPSzM1SnpTYm9zeElULVB6bVBEbDVVT0pUUHR4djl4ZHBUMjBIanRQWEtkaTd1LThld2JWd1JQc29OUU1Ua2JneHljQmk0eUczeEl0Z3ZvU0dmTGxiVk1aNy1odHIyQ3BSMkoxdHJud19PTmxWNjNna1hzUmtUT2YwNnZGZ3poMEpVbDZWSlFtSmptbWVfRVJjYUszTFF4SXI5T21OVElmTmNHNDlodXZiVjktQXM5MNIBwgFBVV95cUxPZDlvNnBmWE5aTUIwWEU4ZXI0emlLQm1kQVRmRFVwbUJtaWg2V1dZdzNEdGxkWU5vWGxkZWM3c1VHM0xXX1BneFh4aHh0QWNzUmJEMVBCTkdGUl9TNTlObk9NOENGRWQ5SW05elR5NGZtVVJ0MG4wYjYwbXVTX1R2bUFyeUFwdGtncUtkSlptWjFqNkVBektGX3ptSEdybE5mb1hmdnlGd2pEUW1nUXBIMXhva2xvVzFmZ1BjdXRpQjd0UQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Kim Kataguiri propõe fim da prescrição de pena para presos foragidos",
-          "publicado": "2026-12-21T12:26:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Kim Kataguiri proposes end of sentence prescription for fugitive prisoners",
-      "resumo_en": "Deputy Kim Kataguiri presented a proposal to end the prescription of sentences for inmates who are fugitives."
-    },
-    {
-      "id": "f8ea1359db9c",
-      "gerado_em": "2026-12-22T03:22:23.505038+00:00",
-      "nicho": "Technology",
-      "relevancia": 9.0,
-      "titulo": "OpenAI lança programa Voyager e modelo GPT-Ada para projetar chips e jogos com IA",
-      "resumo": "A OpenAI lançou o programa Voyager e o modelo GPT-Ada com o objetivo de projetar chips e jogos utilizando inteligência artificial. A nova inteligência artificial da empresa foi capaz de criar dois jogos em duas semanas e projetar um processador do zero.",
-      "fontes": [
-        {
-          "nome": "Adrenaline",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzNjRXdfdzZkWnBySm5abnluQ0dSX3BYUnFNWnlBZktSRVJVYTdrWEdmNHRQQmtJeER3ZzQ4bXdMR0dIWDY3TE5FcWYzMjF3SWpmcXllNEMycV9wYklGWlZhTE5ZUzFrOXg0WnFnSUhIM0cwTjYwemIxN1FIenlYUWV4WlgzZkh5NEVvZU9OVDdiYWhwaUYxUHlrM2xoTXUzczU4a3VvZFlvenJZNDcxb21adw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzNjRXdfdzZkWnBySm5abnluQ0dSX3BYUnFNWnlBZktSRVJVYTdrWEdmNHRQQmtJeER3ZzQ4bXdMR0dIWDY3TE5FcWYzMjF3SWpmcXllNEMycV9wYklGWlZhTE5ZUzFrOXg0WnFnSUhIM0cwTjYwemIxN1FIenlYUWV4WlgzZkh5NEVvZU9OVDdiYWhwaUYxUHlrM2xoTXUzczU4a3VvZFlvenJZNDcxb21adw?oc=5",
-          "imagem_url": "",
-          "titulo": "Nova IA da OpenAI cria dois jogos em duas semanas e projeta processador do zero",
-          "publicado": "2026-12-22T02:08:00+00:00"
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/afp/2026/12/23/lucas-pinheiro-madonna-di-campiglio.htm",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMy1YVHRtNllSRDMxQzdNU2tZa0pIY3B4RGZqWFF0ZmdPdVByZjYtYjhqMkJhaGdfX0d4d1Vxc3Z3anBsNFd4RlpseEk5Yng2X2VZamNwSGgxb3BTRUdfcnJCeFpDb1psOW5yOXVtdWN0VE5GZ2NlaldtUEFBbXV4cTlWOHBoQTAtQjFQSHp0VGpYdXViTmFCbFExQ1NCeGtaSlZqMA?oc=5",
+          "imagem_url": "https://conteudo.imguol.com.br/c/esporte/64/2026/12/23/lucas-pinheiro-conquistou-o-2-lugar-no-slalom-de-madonna-di-campiglio-1798074701463_v2_615x300.jpg",
+          "titulo": "Lucas Pinheiro fica 0,43s atrás de rival e chega em 2º em etapa da Copa do Mundo de esqui alpino",
+          "publicado": "2026-12-24T01:15:46+00:00"
         },
         {
-          "nome": "TudoCelular.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3JCMktsLXBtODAxU1NoTHlGSVp0cTBFNndCMEhXcjIxeVhoUWM0MUZIbEtUb3J0N1ozaURFdDh2aWd2U3d3RjBGU2twUHpieXpCY2xFcUJSTlZGWjdMSTkxVGxnYW9EWE9uSU1RamhhcE1EeFI2cVNTbmY5RHNGb2V6WXd0c09SQkFrQzlLZ0ZmZFRXRWhxWHZfT0FmQW8xcVQ4VXFBMA?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3JCMktsLXBtODAxU1NoTHlGSVp0cTBFNndCMEhXcjIxeVhoUWM0MUZIbEtUb3J0N1ozaURFdDh2aWd2U3d3RjBGU2twUHpieXpCY2xFcUJSTlZGWjdMSTkxVGxnYW9EWE9uSU1RamhhcE1EeFI2cVNTbmY5RHNGb2V6WXd0c09SQkFrQzlLZ0ZmZFRXRWhxWHZfT0FmQW8xcVQ4VXFBMA?oc=5",
-          "imagem_url": "",
-          "titulo": "OpenAI lança programa Voyager e modelo GPT-Ada para projetar chips e jogos com IA",
-          "publicado": "2026-12-22T02:00:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "OpenAI launches Voyager program and GPT-Ada model to design chips and games with AI",
-      "resumo_en": "OpenAI has launched the Voyager program and the GPT-Ada model with the goal of designing chips and games using artificial intelligence. The company's new artificial intelligence was able to create two games in two weeks and design a processor from scratch."
-    },
-    {
-      "id": "f294a27eb16a",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Crise no STF se aprofunda com choque entre ministros e impasse sobre Dallagnol",
-      "resumo": "O Supremo Tribunal Federal enfrenta uma grave crise interna marcada por uma \"guerra de liminares\" e por trocas de recados públicos entre ministros, mesmo durante o recesso do Judiciário. A tensão escalou após um impasse envolvendo a diplomação do senador eleito Deltan Dallagnol pelo Paraná, cujo registro foi cassado pelo TSE antes de o julgamento ser interrompido por pedido de vista. Posteriormente, o ministro Luiz Fux derrubou uma decisão do ministro Floriano de Azevedo Marques que havia suspendido a diplomação de Dallagnol, restabelecendo o ato.\n\nNo contexto dessa disputa, Fux rebateu uma proposta apresentada pelo decano Gilmar Mendes para restringir decisões monocráticas na Corte. Em um documento de 55 páginas, Fux classificou a proposta como casuística e afirmou que \"antiguidade é fato do calendário; decanato é conduta\". A analista política Jussara Soares apontou que o presidente do STF, Edson Fachin, tem feito apelos infrutíferos por harmonia e permanecido no cargo durante o recesso para evitar que Alexandre de Moraes assuma interinamente a presidência. O senador eleito Deltan Dallagnol manifestou apoio público a Luiz Fux, elogiando seu voto contra a questão de ordem de Gilmar Mendes.",
-      "fontes": [
-        {
-          "nome": "ND Mais",
-          "url": "https://ndmais.com.br/justica/dallagnol-voto-fux-decisoes-monocraticas-stf-gilmar/",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE1vRzE5SG9rRmU2Vno2RnZ5Mkhpa1MycndNRmgxSlk0cWxybGZDcEljbU8xUS1MNTk0d21qMmZvNTVBMXNtUUZnZXhwdjNJdHoyVlVPT0pZbHlURGh5cnZ3dUQ5TVpucVJzTnZYcWxrN0pyRUtwNTBlNFNLZkw1VUQ5dVdFSW5zZnc?oc=5",
-          "imagem_url": "https://static.ndmais.com.br/2026/12/decisoes-monocraticas-1200x675.jpg",
-          "titulo": "Dallagnol elogia voto de Fux sobre decisões monocráticas",
-          "publicado": "2026-12-22T21:58:43+00:00"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/analise-crise-no-stf-testa-autoridade-de-edson-fachin/",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3VZWHhyRTA0V0c1aVd6cnV6a29GX2I2UTZkazNvZ3l6dV82WkF1VEdHdVVyWkRPOWljMVZHUUI3al9OVUxTR1FTREk5cGV1TWdsU1hVVGVCVFBtWllpQWZYU2g5Mm9EQmcyemZmRDNfS292UXBLVWZhZEhLNU9nM0RURmJkY2pnTk00djB5WWRWNkc1bmdz?oc=5",
-          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/EDSON-FACHIN_STF.jpg?w=1200&h=630&crop=1",
-          "titulo": "Análise: Crise no STF testa autoridade de Edson Fachin",
-          "publicado": "2026-12-23T00:37:39+00:00"
+          "nome": "Portal ABC do ABC",
+          "url": "https://www.abcdoabc.com.br/lucas-pinheiro-leva-prata-copa-mundo/",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95OFVqSWQ4Y0drNlBwZ3d2cC1jcjM3aWpIZE1BX05xNE16NlE5VnNGT0lPX1p0THphNlkwMXhxMWpicnRrb3U5Tnk2Z0tnVTJqX0hQbWpwUWFQZGhocEw2cnFkdDVfTmpUWExUT3l0eWgwMHM?oc=5",
+          "imagem_url": "https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/12/lucas-pinheiro-copa-do-mundo.webp",
+          "titulo": "Lucas Pinheiro leva prata na Copa do Mundo e fecha líder",
+          "publicado": "2026-12-24T00:51:19+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Supreme Court crisis deepens with clash between ministers and deadlock over Dallagnol",
-      "resumo_en": "Brazil's Supreme Federal Court is facing a severe internal crisis marked by a \"war of injunctions\" and public exchanges between ministers, even during the judiciary recess. The tension escalated following a standoff over the certification of elected senator Deltan Dallagnol from Paraná, whose registration was annulled by the Superior Electoral Court before the trial was halted by a request for review. Subsequently, Justice Luiz Fux overturned a decision that had suspended Dallagnol's certification, restoring the act until the case concludes.\n\nAmidst this dispute, Fux pushed back against a proposal presented by senior Justice Gilmar Mendes to restrict single-judge decisions in the Court. In a 55-page document, Fux dismissed the proposal as opportunistic and stated that \"seniority is a matter of the calendar; decanate is conduct.\" Political analyst Jussara Soares noted that Supreme Court President Edson Fachin has made unsuccessful appeals for harmony and has remained on duty during the recess to prevent Justice Alexandre de Moraes from taking over the presidency. Elected senator Deltan Dallagnol publicly supported Luiz Fux, praising his vote against Gilmar Mendes' procedural question."
+      "titulo_en": "Lucas Pinheiro wins silver in Madonna di Campiglio slalom and leads ranking",
+      "resumo_en": "Brazilian athlete Lucas Pinheiro Braathen finished in second place on Wednesday in the night slalom in Madonna di Campiglio, Italy, a stop on the Alpine Skiing World Cup. The skier completed the event with a total time of 1min40s90, finishing 43 hundredths of a second behind Frenchman Paco Rassat, who secured the victory with 1min40s47. Swiss skier Tanguy Nef completed the podium in third place.\n\nWith the result in his final sports commitment of 2026, Brazil's first winter Olympic medalist reached 796 points and closed the year leading the 2026/27 season ranking of the International Ski Federation (FIS). Lucas Pinheiro's lead over the second-placed skier, Switzerland's Marco Odermatt, stands at 272 points."
     },
     {
-      "id": "4abe0989f67f",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "Anthropic publica pesquisas no GitHub sobre criptografia pós-quântica para Bitcoin e Zcash",
-      "resumo": "A Anthropic publicou no GitHub um repositório com notas de trabalho sobre criptografia que examina como as carteiras digitais poderiam resistir à computação quântica. O material inclui a análise do assistente Claude sobre um tipo de saída proposto para o Bitcoin e experimentos com protótipos de registros distribuídos inspirados no Zcash.\n\nA publicação gerou forte reação no mercado financeiro e impulsionou os criptoativos. O Bitcoin disparou cerca de 9% e chegou a ser cotado a US$ 49 mil, enquanto a criptomoeda Zcash registrou alta de até 27% após a divulgação do estudo.\n\nEspecialistas apontam que os traders interpretaram a pesquisa como um laboratório avançado de inteligência artificial tratando a blindagem quântica dessas redes como um trabalho de engenharia em andamento. O movimento ocorre em um contexto de preocupações recentes com a segurança criptográfica diante dos avanços da IA.",
-      "fontes": [
-        {
-          "nome": "Unite.AI",
-          "url": "https://www.unite.ai/pt/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU5DaTBWYmlBZ2hTTDY1cnRQRkZYbUdUUVNmX05xQWRNTmppM0MxRUpudUNjMXRaZGhudS02VEUyRElqaWtGUGEyVnZvLWp1Q1JwVVI4aHNKNGdBRmVUVTJUV3VoMWtqUGlSNkUzNGlLVFh2M1N4ZlNmTW9PX3A3MUJJVjdrekM1N3FXcV9jckc4SnRXb0E?oc=5",
-          "imagem_url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-releases-claudes-post-quantum-notes-bitcoin-zcash.webp",
-          "titulo": "Anthropic publica notas de Claude sobre criptografia pós-quântica para Bitcoin e Zcash",
-          "publicado": "2026-12-23T01:02:05+00:00"
-        },
-        {
-          "nome": "InvestNews",
-          "url": "https://investnews.com.br/investimentos/bitcoin-dispara-9-com-pesquisas-da-anthropic-sobre-criptografia-pos-quantica/",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORExkRVd4dHNBbVNXb2dnRTd0LWNlZHFvMm12dWhxMVkyajllaDF2emRIUG1XWWhGb2Y0ZmhIa25KRGZmV2hJVmNJTDM0ZWd3WE01TF9fTkpiSFBBdnFVb1Q4aHlMUUlwd2lCdTlqVm55WDVIRVF5MXFtdHViQzF5TkVrNHltQWt5MjltcjdjVXd6bm1oU0U0Q0hsLXh0eWtkdXM5TWdscTBFbVRaSjRhWGFIelNVYXN50gG-AUFVX3lxTE51REZvRWJWOVRtSHkxX05mQVBjbXY3dHVqNFByWUc2TDZOZTVlNTYyT1hWMGxaR1plQ1loS1Y3T0ZfWXVtb2pUM01rMTFpSDVIVlZUZmRTeU9kQUpPMFoxWV9FRm1DaC1tX21jMnJ6TG9YRnhyTHZvTVgycE5xU2I0LUJNUm9YbWJ3bEEyS2pvNEJLX29fR0t1RFpRVVZRQ21oalFrVi1fa3B6eFpTdk5fUlVSWnNHN1IyOVZqV0E?oc=5",
-          "imagem_url": "https://media.investnews.com.br/uploads/2026/01/in-ilustra-cripto-1-1200x630.jpg",
-          "titulo": "Bitcoin dispara 9% com pesquisas da Anthropic sobre criptografia pós-quântica",
-          "publicado": "2026-12-22T22:37:08+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Anthropic publishes research on GitHub about post-quantum cryptography for Bitcoin and Zcash",
-      "resumo_en": "Anthropic published a repository on GitHub containing working notes on cryptography examining how digital wallets could resist quantum computing. The material includes Claude's analysis of a proposed output type for Bitcoin and experiments with distributed ledger prototypes inspired by Zcash.\n\nThe publication triggered a strong reaction in the financial market and boosted crypto assets. Bitcoin surged about 9% and reached US$ 49,000, while the Zcash cryptocurrency recorded an increase of up to 27% following the release of the study.\n\nExperts point out that traders interpreted the research as an advanced AI laboratory treating the quantum shielding of these networks as ongoing engineering work. The movement occurs against a backdrop of recent concerns regarding cryptographic security in light of AI advancements."
-    },
-    {
-      "id": "729d015b2de9",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 8.0,
-      "titulo": "Dungeon Clawler esta disponivel de graca na Epic Games Store",
-      "resumo": "O jogo roguelike Dungeon Clawler esta sendo oferecido gratuitamente na Epic Games Store ate a quarta-feira (23), as 13h. Os usuarios que resgatarem o titulo dentro do prazo poderao mante-lo em suas bibliotecas para sempre.",
-      "fontes": [
-        {
-          "nome": "www.portalviu.com.br",
-          "url": "https://www.portalviu.com.br/geek/dungeon-clawler-gratis-epic-games-store/attachment/foto-destacada-700x350-230",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeURsaWdMMy1KaHFSUm9ZWUYwWjhUNnRCd2YtNXZVMnJjOGdVUzd4aFFSMzdyeUVwcWt5blo2R1BfNDQ3Z09MYlFxeG84MDVUREpiemlac0tSOFJ4UlBvc3lkc1BPTmNZa2Rkd3FzMThqR0tfYV9mRVdjekxQQ0FaX1FKU3ptSmhZeDZwaWQzNEowQjE5T1RWRHhIc0lhRmx1UDA4NFF1M3k4SmUzNjBVMg?oc=5",
-          "imagem_url": "https://www.portalviu.com.br/geek/dungeon-clawler-gratis-epic-games-store/attachment/foto-destacada-700x350-230",
-          "titulo": "Dungeon Clawler grátis na Epic Games Store até quarta-feira (23), às 13h: resgate o roguelike de garra e fique com ele para sempre.",
-          "publicado": "2026-12-23T02:19:48+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "trecho_curto",
-      "titulo_en": "Dungeon Clawler is available for free on the Epic Games Store",
-      "resumo_en": "The roguelike game Dungeon Clawler is being offered for free on the Epic Games Store until Wednesday (23) at 1 PM. Users who redeem the title within the deadline will be able to keep it in their libraries forever."
-    },
-    {
-      "id": "2a56ad301f10",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "id": "ae2cdaa65856",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
       "nicho": "Sports",
-      "relevancia": 8.0,
-      "titulo": "Corinthians adia reapresentação para 2027 e Seedorf pede renovação de quarteto",
-      "resumo": "O Corinthians adiou a reapresentação do elenco masculino para o dia 2 de janeiro de 2027, inicialmente marcada para 26 de dezembro. A decisão foi tomada após reunião entre o executivo técnico Ricardinho, o gerente Julio Cesar e a comissão do técnico Clarence Seedorf, justificando desgaste físico e emocional devido à luta contra o rebaixamento no Campeonato Brasileiro.\n\nCom a mudança, os jogadores terão uma semana a mais de descanso antes da estreia no Campeonato Paulista contra o Novorizontino, agendada para 9 de janeiro em Itaquera. O período também servirá para a diretoria lidar com pendências financeiras, incluindo salários, férias, premiações e meses de direitos de imagem em aberto.\n\nEm paralelo, o técnico Clarence Seedorf solicitou à diretoria a permanência de quatro jogadores para a próxima temporada: André Ramalho, Fabrizio Angileri, Vitinho e Kaio César. O presidente eleito Sérgio Janikian trabalha para viabilizar os acordos, embora o clube enfrente dificuldades financeiras e concorrência de mercado. André Ramalho tem a situação mais favorável, enquanto Kaio César é um caso mais complexo porque o Corinthians perdeu o prazo da opção de compra.",
+      "relevancia": 9.0,
+      "titulo": "Corinthians quita dívidas e FIFA retira seis transfer bans do sistema",
+      "resumo": "O Corinthians teve seis transfer bans removidos do sistema da FIFA nesta quarta-feira após quitar R$ 5,8 milhões em dívidas. Com a atualização, o clube reduziu de oito para dois os bloqueios ativos em sua plataforma, restando apenas sanções relacionadas às contratações dos volantes Charles e José Martínez.\n\nA regularização financeira encerrou o risco de o clube perder seis pontos no Campeonato Brasileiro de 2026. As punições retiradas envolviam valores não pagos ao técnico Vítor Pereira e à sua comissão técnica de 2022, além de uma pendência com o empresário Lourenço Beirão pela intermediação da contratação de André Carrillo em 2024.\n\nA dívida total de aproximadamente US$ 1 milhão foi quitada em duas etapas com recursos de acordos comerciais firmados pela diretoria alvinegra. O prazo limite estabelecido pela entidade máxima do futebol para a quitação era o dia 31 de dezembro.",
       "fontes": [
         {
-          "nome": "Super Rádio Tupi",
-          "url": "https://www.tupi.fm/esportes/seedorf-pede-renovacao-de-quatro-jogadores-no-corinthians-e-coloca-kaio-cesar-entre-as-prioridades-para-2027/",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV284TnR0RWFPWms1RjFMSHBZRUY5Q1pnWkRLQ2p1RnRpdHNCemx1WEtob29EUnA3M2ozY2RxZ0NhaV9BWWhyTW1QTlJyMVpxVmZXY2szdVpkcEpvZnpUU2N5VG53eXZRY3c5ZTRHblNJQUR2eDFINmk5UjNEeHVlTHRwWExsZEkwaUZpbHQ3ckZvQ1FfZEVvNEl1STBKQVFxaEpoVEhrRDVjZlRxamdFTWFVaXA4eVFfOVpCa0Npd3k0N05xclFsVXBScU1nN1AzVnFJVA?oc=5",
-          "imagem_url": "https://www.tupi.fm/wp-content/uploads/2026/12/c6l8ebsqhNUgTqNFvOp5aVZIB6Aphwii1xci0EUktD1wtvrF-dYyFeIM7KM3gEXt9koJOL9ZuCo6oow1BItrnQsdBJFCVhx2FZuP.jpg",
-          "titulo": "Seedorf pede renovação de quatro jogadores no Corinthians e coloca Kaio César entre as prioridades para 2027",
-          "publicado": "2026-12-22T21:22:01+00:00"
-        },
-        {
-          "nome": "Jornal Opinião",
-          "url": "https://jornalopiniao.net/corinthians-alega-desgaste-fisico-e-emocional-e-adia-reapresentacao-do-elenco-para-2027/",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVR2M0VXSm5fcjd2S25vYnBVaUNEXzdmcUJOb0dPcENSdTRVMWpNdEFZRE4zdEU1U1J5U0l1V3pGS25LajZEUVAwUHJ6TDlGUFZJUXhBMjZHc05NdzQtMUw5bUdtMVVveGxoM2daX014ck9UNXYxeGZTQ3FBTVZ5T2FQOTNMLWNrS2hxTWxmZ1F4SzRDNXhpZEtkaHZvYU13MkF5YUo3NDF6Q1JNcEVLdGpuNVE?oc=5",
-          "imagem_url": "https://i0.wp.com/jornalopiniao.net/wp-content/uploads/2026/12/corinthians-alega-desgaste-fisico-e-emocional-e-adia.jpg?fit=1920%2C1080&quality=76&ssl=1",
-          "titulo": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
-          "publicado": "2026-12-23T02:01:17+00:00"
+          "nome": "Identidade Corinthiana",
+          "url": "https://identidadecorinthiana.com/corinthians/corinthians-transferban-fifa/",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3JyRHcxcHJ0OGZpT2Jmc3VZaFNhenZkeXhQVldsdUQtUFhjM21IYUctcTBmUmpHdHg2VjRpVDdKdGhVeG1ZSEJBcDlUTkR1ekZEUGZ5WnUzYXdQRG93VWY1UXRfQWl0bHV2ZTFHc0xqTjNzVW0yOEhkWEtaUm8xRA?oc=5",
+          "imagem_url": "https://identidadecorinthiana.com/wp-content/uploads/2026/12/fifa.webp",
+          "titulo": "FIFA retira seis transfer bans do sistema, e Corinthians fica com apenas dois",
+          "publicado": "2026-12-24T02:02:58+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Corinthians postpones return for 2027 and Seedorf requests renewal of quartet",
-      "resumo_en": "Corinthians has postponed the return of its men's squad to January 2, 2027, originally scheduled for December 26. The decision was made following a meeting between technical executive Ricardinho, manager Julio Cesar, and coach Clarence Seedorf's coaching staff, citing physical and emotional fatigue due to the battle against relegation in the Brazilian Championship.\n\nWith the change, the players will have an extra week of rest before their debut in the Campeonato Paulista against Novorizontino, set for January 9 at Itaquera. The period will also allow the board to address financial pendencies, including unpaid salaries, vacations, bonuses, and image rights.\n\nConcurrently, coach Clarence Seedorf requested the board to keep four players for the upcoming season: André Ramalho, Fabrizio Angileri, Vitinho, and Kaio César. President-elect Sérgio Janikian is working to secure the agreements, although the club faces financial difficulties and market competition. André Ramalho has the most favorable situation, while Kaio César presents a more complex case because Corinthians missed the deadline for his purchase option."
+      "titulo_en": "Corinthians pays off debts and FIFA removes six transfer bans from system",
+      "resumo_en": "Corinthians had six transfer bans removed from the FIFA system on Wednesday after paying off R$ 5.8 million in debts. With the update, the club reduced its active blocks on the platform from eight to down to two, leaving only sanctions related to the signings of defensive midfielders Charles and José Martínez.\n\nThe financial regularization ended the risk of the club losing six points in the 2026 Brazilian Championship. The removed penalties involved unpaid amounts to coach Vítor Pereira and his 2022 coaching staff, as well as an outstanding issue with agent Lourenço Beirão for brokering André Carrillo's signing in 2024.\n\nThe total debt of approximately US$ 1 million was paid in two stages using funds from commercial agreements closed by the board. The deadline established by the world soccer governing body to settle the payments was December 31."
     },
     {
-      "id": "c572b5a37182",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
+      "id": "05fe13f3051a",
+      "gerado_em": "2026-12-24T02:43:43.313733+00:00",
       "nicho": "IT public exams",
-      "relevancia": 9.0,
-      "titulo": "ANPD publica primeiro concurso público com 50 vagas e oportunidades em TI",
-      "resumo": "A Agência Nacional de Proteção de Dados (ANPD) publicou o edital de seu primeiro concurso público no Diário Oficial da União, ofertando 50 vagas imediatas e formação de cadastro de reserva para o cargo de Especialista em Regulação de Proteção de Dados. A seleção inclui cinco vagas destinadas especificamente a profissionais com formação superior em Computação, Tecnologia da Informação ou Ciência de Dados, além de vagas para graduados em Direito e em qualquer área de formação.\n\nOrganizado pelo Cebraspe, o certame oferece remuneração inicial de R$ 17.726,42 para jornada de 40 horas semanais. As inscrições começam no dia 28 de dezembro de 2026 e seguem até 25 de janeiro de 2027, exclusivamente pelo site da banca organizadora, com taxa de R$ 160. As provas objetivas e discursivas estão marcadas para 18 de abril de 2027 e serão aplicadas em todas as capitais do país.\n\nO concurso também prevê avaliação de títulos e curso de formação presencial em Brasília (DF). A lotação dos aprovados será em Brasília, na carreira de Regulação e Fiscalização de Proteção de Dados. O certame terá validade de dois anos, podendo ser prorrogado por igual período.",
+      "relevancia": 7.0,
+      "titulo": "Banco do Nordeste confirma FGV como banca de concurso com 744 vagas e foco em TI",
+      "resumo": "O Banco do Nordeste (BNB) prepara um novo concurso público com a oferta total de 744 vagas, sendo 186 para preenchimento imediato e 558 para cadastro de reserva. A definição da Fundação Getulio Vargas (FGV) como banca organizadora foi anunciada pelo presidente da instituição, Paulo Câmara, em vídeo divulgado na terça-feira, 22 de dezembro.\n\nO projeto básico da seleção aponta oportunidades para os níveis médio e superior, com destaque para a área de Tecnologia da Informação, que concentra expressiva parte das vagas previstas. Para o cargo de analista bancário, de nível médio, a remuneração inicial estimada é de R$ 3.788,16, somada a auxílio-alimentação de R$ 1.800, com jornada de 30 horas semanais.\n\nA previsão é de que o edital de abertura de inscrições seja publicado nas próximas semanas. As provas devem ser aplicadas em municípios de 11 estados da área de atuação do banco.",
       "fontes": [
         {
-          "nome": "RibeiraoDasNeves.net",
-          "url": "https://ribeiraodasneves.net/blog/12611-anpd-abre-primeiro-concurso-publico-com-50-vagas-e-salario-de-r-17-7-mil",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlZDdDVGSW9SOV9fRnpTNXJ4Mk1QTEhEWDdwSXNadzJCYjhNYzBmRGdQUS1RWHRoMUpEaTZuMVljc2htUGpWMjVRUWl0UWhhc00tSmFjSDExX3VxWkkzZGJkNzdPMWpZR1ZJbnppaExTcGVDR3VZZm9GQU5PNVpBOG5JajB3THVQWHFQMzlVZUFuZGY4Mjk4NGhaQlc2NU95aDI3NjRpWU9UMEV5OGNsQThR?oc=5",
-          "imagem_url": "https://ribeiraodasneves.net/midia/imagens/2026-12/63-provaanpd.jpg",
-          "titulo": "ANPD abre primeiro concurso público com 50 vagas e salário de R$ 17,7 mil",
-          "publicado": "2026-12-22T11:57:24+00:00"
+          "nome": "JC Concursos",
+          "url": "https://jcconcursos.com.br/noticia/concursos/concurso-bnb-confirmada-oferta-de-744-vagas-e-cadastros-para-niveis-medio-e-superior-147273",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWi1ydnN4ZFFJNzlaRGhTOXozeHVkZmh5UTl1bmRZUElqYjk1dUNNbjQtc2kzRUhQcjZuekoweC1TQ1BFZkNkTWRYYW4wblVHX3lPdklDMEhCWFdsTS1LeTU4SUJYLTRTd1ltSTExblRsV0J2Vkt6OWR3RE9udnl4c0V6VUtNclVieUtqVzRlVmtzNVFtWnhwRnhhbXp5TTNnU1FCdnEtMjdxdHotMjlHak1MWnlRNm5McnRvR2paZEtoMHljak4wRUUxYUFWdUJXM0HSAdcBQVVfeXFMTVFRZUppaVNkYzVBOUpOc0dmYmlxYTR4Z3BKZmxsRGFpeW1FblZULUZwOEUyOWxtc2o5T1RubF9wYk5vNFJSYUJEVm45SVZSR3k5Z1REMTllUFhPanFEcHdZblkyWnFEbFpka19ESDgtNjNTcC1kcXlnUDBmdUJGanZsQXJ3cENGQngtdnJRREpINFZzTVgyN2xJeGwybUhQR1BmdEJtWUsydENCdm4xY3pZYXhHcG80RzlJTzFhMktJVWpVeHhEeGYwQ28wYktBN19oX2dZVkE?oc=5",
+          "imagem_url": "https://jcconcursos.com.br/media/uploads/noticia/bnb.jpg",
+          "titulo": "Concurso BNB: confirmada oferta de 744 vagas e cadastros para níveis médio e superior",
+          "publicado": "2026-12-23T09:50:12+00:00"
         },
         {
-          "nome": "Portal do Holanda",
-          "url": "https://www.portaldoholanda.com.br/concursos/anpd-abre-primeiro-concurso-publico-da-historia-com-50-vagas-e-salario-inicial-de-r-177-mil",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlBfeVJTMWl1OUVTSVVUU2ExUWxwNktXNlhKdHBzRXlkLXltYUxzNGFoaFBaUzdiXzZrUjEyaUIxZnpXWkl4X3R5VTZrRTlXNTNmYURpYVdxV3hKSnpWSS0yc2hWTWJxRE8takZhR1YySHl6M05pNkI2UjdyTm1JOVFzQVhwTHlsWUhfQ2xwVmIxQk9zXy1sZ1FmZFZWR05WWVhmUjFKWFFKSjZfbG5qM2xfa0lJZ3RNWUJ3VWp2VC15YWFEYzlUUF9RWThYaHVLanc?oc=5",
-          "imagem_url": "https://www.portaldoholanda.com.br/content/media/2026/12/3tJ5W2ws0Dl5RpdvZgSciZauVMo9xvdOqxajnAE3.png",
-          "titulo": "ANPD abre primeiro concurso público da história com 50 vagas e salário inicial de R$ 17,7 mil",
-          "publicado": "2026-12-22T20:51:00+00:00"
+          "nome": "Focus Poder",
+          "url": "https://focuspoder.com.br/banco-do-nordeste-concurso-2027-vagas-tecnologia/",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMW00SF82QVFFMGJleUlFa29FNUpqOWVCN2g3YXFsR2RxSzA4aW9XdzVHdk9mMnRMUUJ2QzhXM0FNTmlEMi1IVHBGdl9pUTNqQ1Blb2otMUphRHkyYm5kdUdfM0o2ck04dXA5LW42cDRLMENqN3hRa0tvYXZWSUhaQw?oc=5",
+          "imagem_url": "https://focuspoder.com.br/wp-content/uploads/2023/02/capgv-1024x498.jpg",
+          "titulo": "Banco do Nordeste anuncia concurso com 744 vagas e foco em tecnologia",
+          "publicado": "2026-12-23T13:59:20+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "ANPD publishes first public competition with 50 vacancies and IT opportunities",
-      "resumo_en": "The National Data Protection Authority (ANPD) published the notice for its first public competition in the Official Gazette of the Union, offering 50 immediate vacancies and a reserve pool for the position of Data Protection Regulation Specialist. The selection includes five vacancies specifically designated for professionals with a higher education degree in Computing, Information Technology, or Data Science, alongside openings for law graduates and any higher education background.\n\nOrganized by Cebraspe, the contest offers an initial salary of R$ 17,726.42 for a 40-hour workweek. Registration opens on December 28, 2026, and runs until January 25, 2027, exclusively through the organizing body's website, with a fee of R$ 160. Objective and essay exams are scheduled for April 18, 2027, and will be held in all state capitals across the country.\n\nThe competition also includes a qualification assessment and an on-site training course in Brasília (DF). Successful candidates will be assigned to Brasília within the Data Protection Regulation and Inspection career. The selection process will be valid for two years, renewable for an equal period."
-    },
-    {
-      "id": "d2056572d2e3",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Regional news",
-      "relevancia": 9.0,
-      "titulo": "União libera recursos e chuvas intensas provocam estragos em mais de 80% das cidades do Mato Grosso do Sul",
-      "resumo": "O governo federal liberou mais R$ 5,2 milhões para socorrer os municípios atingidos pelas chuvas em Mato Grosso do Sul. O temporal provocou estragos em mais de 80% das cidades do estado, deixando duas pessoas desaparecidas.",
-      "fontes": [
-        {
-          "nome": "Campo Grande News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHcyTF9wNEc1RjhJNUtid0xlTHlvemN3UklGRWdXLVhxbVZiTXZWMW5tNzljN2hrcnhvNHBIRUNuY0pFUDNhYnVaTFRDZlB3MTFicklUNncwVDlJUzZLSkNacjk3ajRSRm5IZzNRXzB1UDk3dDc0UnZWU1RUUXE1c1lOajEySF9GUkdaZkF4QnQwOWdZUnk3Mncxd3V6YVJRX185WnlRZzFZTEpycmxsSUZSa2RfRzlUdFRUbg?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHcyTF9wNEc1RjhJNUtid0xlTHlvemN3UklGRWdXLVhxbVZiTXZWMW5tNzljN2hrcnhvNHBIRUNuY0pFUDNhYnVaTFRDZlB3MTFicklUNncwVDlJUzZLSkNacjk3ajRSRm5IZzNRXzB1UDk3dDc0UnZWU1RUUXE1c1lOajEySF9GUkdaZkF4QnQwOWdZUnk3Mncxd3V6YVJRX185WnlRZzFZTEpycmxsSUZSa2RfRzlUdFRUbg?oc=5",
-          "imagem_url": "",
-          "titulo": "União libera mais R$ 5,2 milhões para socorrer cidades atingidas pelas chuvas",
-          "publicado": "2026-12-23T01:50:00+00:00"
-        },
-        {
-          "nome": "G1",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUZnTmpVLS1GOTRnUU5BRUU2VzZPd3c2bDE5MFFLcG9WSTlZSHhUQW9MZEtFU0IzY2FibUMwMGN3SWZGa25YVWpyU0lLVmwtdXJPbEt4MjFEakZyZ25PcmktakIwak5iUjZEYkJVdHpiUzB0S1VoV1VQRzNqR1R1ajVWWEV5UTRsVEhXaGNJbHdjbmptczV4aGJiallKeTE2Y2dsZWhmcmNmdjZ0dFJwZkJtb2dmTDlnZEt0SFFMeWd5TFhOeFhvOWFtcjRVa1hsaXV6eTQ0SnhEVFh0VUZGVVV4LUd2ZmJsUDFfX0gxQW5ySmRrdjkyQ0lpb2hBM0IwSlHSAZACQVVfeXFMTllJdGt4R2d6QzJOdF9jNGNFbVo4SkwxSmZzcF9iSGl6Tk1ELVg2bmJ2VGc5NWZsaWxoWjdldld6NmZueDNNeTlidm43UDBvWVpDQkU4WGZTUkdlRjFTZkp2em9RODFEUnNuajIya1M4MnFiTV9yeklOamNINjBXNW5MdDhaODJjOWU1MlFSZ0YxYWJJbWowQnJYcUptTG1CU2VqMmo4aDE0bE9zZXJIcG0walRqenhvQnU5ODhQWWs5QzNpTlRrZzZ3WEloNUw1QnpzU1gtMlU5eExsbGlxQV9HQ1dubG04R0FBaS10VnV0NUFfUzRBZUxqbUwzWEhOSFRCS19BQTZJSHZoVk41X0k?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUZnTmpVLS1GOTRnUU5BRUU2VzZPd3c2bDE5MFFLcG9WSTlZSHhUQW9MZEtFU0IzY2FibUMwMGN3SWZGa25YVWpyU0lLVmwtdXJPbEt4MjFEakZyZ25PcmktakIwak5iUjZEYkJVdHpiUzB0S1VoV1VQRzNqR1R1ajVWWEV5UTRsVEhXaGNJbHdjbmptczV4aGJiallKeTE2Y2dsZWhmcmNmdjZ0dFJwZkJtb2dmTDlnZEt0SFFMeWd5TFhOeFhvOWFtcjRVa1hsaXV6eTQ0SnhEVFh0VUZGVVV4LUd2ZmJsUDFfX0gxQW5ySmRrdjkyQ0lpb2hBM0IwSlHSAZACQVVfeXFMTllJdGt4R2d6QzJOdF9jNGNFbVo4SkwxSmZzcF9iSGl6Tk1ELVg2bmJ2VGc5NWZsaWxoWjdldld6NmZueDNNeTlidm43UDBvWVpDQkU4WGZTUkdlRjFTZkp2em9RODFEUnNuajIya1M4MnFiTV9yeklOamNINjBXNW5MdDhaODJjOWU1MlFSZ0YxYWJJbWowQnJYcUptTG1CU2VqMmo4aDE0bE9zZXJIcG0walRqenhvQnU5ODhQWWs5QzNpTlRrZzZ3WEloNUw1QnpzU1gtMlU5eExsbGlxQV9HQ1dubG04R0FBaS10VnV0NUFfUzRBZUxqbUwzWEhOSFRCS19BQTZJSHZoVk41X0k?oc=5",
-          "imagem_url": "",
-          "titulo": "Chuva provoca estragos em mais de 80% das cidades do Mato Grosso do Sul; duas pessoas estão desaparecidas",
-          "publicado": "2026-12-23T01:16:29+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Federal government releases funds as heavy rains cause damage in over 80% of Mato Grosso do Sul cities",
-      "resumo_en": "The federal government released more than R$ 5.2 million to assist municipalities affected by the rains in Mato Grosso do Sul. The storms caused damage in over 80% of the state's cities, leaving two people missing."
-    },
-    {
-      "id": "76bbce72e126",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Regional news",
-      "relevancia": 8.0,
-      "titulo": "PMA e Bombeiros resgatam animais ilhados em telhado durante alagamento no Rio Ivinhema",
-      "resumo": "Equipes da Polícia Militar Ambiental e do Corpo de Bombeiros realizaram o resgate de gatos e galinhas que estavam ilhados no telhado de uma residência alagada nas proximidades do Rio Ivinhema.",
-      "fontes": [
-        {
-          "nome": "MS em Foco",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakVOd2NqMHkzb05zeGc4RkhqbVhrQ21QSmtSN1pyaDE3cWF1Nk1xQzk4X2VaY0NiU0t0MkhRZzlHdUF5TVcxbkEyS2ZPZU4yLTV1TUJGazM3bEU3RG9PQjNrd0wzMVpHZkhyOW44QUYzcHowbkROUlJBUkZZRnduQ3V0ME1JUHhwb3c4bENiT0d1cDVralRwbGdIWGVFNVFEUjZNYlRMVEozTV9pRHk2b29wVEF4LUh5aVM1dXlCVV8yNDRRMGF5Mw?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakVOd2NqMHkzb05zeGc4RkhqbVhrQ21QSmtSN1pyaDE3cWF1Nk1xQzk4X2VaY0NiU0t0MkhRZzlHdUF5TVcxbkEyS2ZPZU4yLTV1TUJGazM3bEU3RG9PQjNrd0wzMVpHZkhyOW44QUYzcHowbkROUlJBUkZZRnduQ3V0ME1JUHhwb3c4bENiT0d1cDVralRwbGdIWGVFNVFEUjZNYlRMVEozTV9pRHk2b29wVEF4LUh5aVM1dXlCVV8yNDRRMGF5Mw?oc=5",
-          "imagem_url": "",
-          "titulo": "PMA e Bombeiros resgatam gatos e galinhas ilhados em telhado de casa alagada no Rio Ivinhema",
-          "publicado": "2026-12-22T22:10:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Environmental Police and Fire Department rescue stranded animals on roof during flooding in Ivinhema River",
-      "resumo_en": "Teams from the Military Environmental Police and the Fire Department rescued cats and chickens that were stranded on the roof of a flooded house near the Ivinhema River."
-    },
-    {
-      "id": "cd7e2ca1d903",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Governo americano afirma que Brasil e EUA fecharam acordo sobre vistos de embaixadores",
-      "resumo": "O governo americano informou que os Estados Unidos e o Brasil fecharam um acordo envolvendo os vistos de embaixadores. Segundo o anúncio, os EUA restaurarão o visto de Viotti após o aval do Brasil a Perez.",
-      "fontes": [
-        {
-          "nome": "SBT News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDR4czlscGQwLWZ0amVBRENIa3Uyb1RkQzZFWTczWERUbzRFMF8yWU9mXzlHUjJ2eUUyLXNnSTc3bWY4WGw2bkZpNVIxYVR2NkFzUDdNclU3bHcyb1JJLUMwZTM4cXR5RWtxSUpVcmYwcXRkUlhfNEN1bVlOcDZJUTZXRmNkNTB1bkR4ZzRDV2VXRnFNNFE0VXBKdHNjdWNLUXRZMFZfNGh1TjdWOVpJ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDR4czlscGQwLWZ0amVBRENIa3Uyb1RkQzZFWTczWERUbzRFMF8yWU9mXzlHUjJ2eUUyLXNnSTc3bWY4WGw2bkZpNVIxYVR2NkFzUDdNclU3bHcyb1JJLUMwZTM4cXR5RWtxSUpVcmYwcXRkUlhfNEN1bVlOcDZJUTZXRmNkNTB1bkR4ZzRDV2VXRnFNNFE0VXBKdHNjdWNLUXRZMFZfNGh1TjdWOVpJ?oc=5",
-          "imagem_url": "",
-          "titulo": "EUA restaurarão visto de Viotti após aval do Brasil a Perez",
-          "publicado": "2026-12-22T23:16:19+00:00"
-        },
-        {
-          "nome": "Estado de Minas",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanJtYmhDVHdJM0MzcXEzQU9vYWJ2RWJ5QVVuTW5kWlVJd2V5Z2tFRVlfZVJNc29ZYzh6WXQ0Vzh1UUVacUtpVHNHaGxHYzJsNUt3dllFSHM5SjNEcUIyZGpQR1BYVW9MWnNEeWdoT3JwRVl5LUtHOE4zR3d5WHMwZXB5c245WFI1cENGQmtrVzV2OHcwZ0JKZVg1elloc011OGZ6VTh2ZlBhMjVLM1ZrVGNMTldoRUF3QXJmTkRmVFRhVDRuNzdzddIB4wFBVV95cUxPenozYm44bXpybGhlU0J6SXBKNnotYWdXZnpxbWRxaFpfZENHdHRDdXVxYTBCV2Y4VmJmWmdhZE5ZTkRkRUxoRHowcVl2OFBiMWRQY3VUOUU3cUlWSWFWQlNJN3N5dzRLZ3M5VVh3Qzh3ckUtN1hGYkM0Q2ZubVJ3NTJmbG5mU2ZaOGtZNVB6LXlQYVdITUxiZVBHckt0OWxoanhITTlqMDR6TXE0Sk16eVVEM2lFT2x0LVNlZnVTTUpHQWVpZ3hmdlRmenZ3WVp0cmlURGwydU4yUDZiX3ZQLWVzWQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanJtYmhDVHdJM0MzcXEzQU9vYWJ2RWJ5QVVuTW5kWlVJd2V5Z2tFRVlfZVJNc29ZYzh6WXQ0Vzh1UUVacUtpVHNHaGxHYzJsNUt3dllFSHM5SjNEcUIyZGpQR1BYVW9MWnNEeWdoT3JwRVl5LUtHOE4zR3d5WHMwZXB5c245WFI1cENGQmtrVzV2OHcwZ0JKZVg1elloc011OGZ6VTh2ZlBhMjVLM1ZrVGNMTldoRUF3QXJmTkRmVFRhVDRuNzdzddIB4wFBVV95cUxPenozYm44bXpybGhlU0J6SXBKNnotYWdXZnpxbWRxaFpfZENHdHRDdXVxYTBCV2Y4VmJmWmdhZE5ZTkRkRUxoRHowcVl2OFBiMWRQY3VUOUU3cUlWSWFWQlNJN3N5dzRLZ3M5VVh3Qzh3ckUtN1hGYkM0Q2ZubVJ3NTJmbG5mU2ZaOGtZNVB6LXlQYVdITUxiZVBHckt0OWxoanhITTlqMDR6TXE0Sk16eVVEM2lFT2x0LVNlZnVTTUpHQWVpZ3hmdlRmenZ3WVp0cmlURGwydU4yUDZiX3ZQLWVzWQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Brasil e EUA fecham acordo sobre vistos de embaixadores, diz governo americano",
-          "publicado": "2026-12-22T23:37:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "US government states that Brazil and Russia reached an agreement on ambassador visas",
-      "resumo_en": "The US government reported that the United States and Brazil reached an agreement regarding ambassador visas. According to the announcement, the US will restore Viotti's visa following Brazil's approval of Perez."
-    },
-    {
-      "id": "c2f785eed826",
-      "gerado_em": "2026-12-23T02:33:03.955112+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Kim Kataguiri ironiza descontos em nova alíquota de imposto",
-      "resumo": "O deputado Kim Kataguiri ironizou os descontos que pesam na alíquota do novo imposto, mencionando os casos de orquídea zerada e fralda taxada.",
-      "fontes": [
-        {
-          "nome": "ND Mais",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS10T0lGZzVDOWdONmgtRXF5M2VvYUNTcFpmMHRGM2UwU0FWdl95TV9GakVXbGxyLUxyWnlMcEVydXBZT1pTWS1rUjIyRG9EVGZBTkFiWEtnQXpLb1BoYU83SEl1QmlzeTFFVXl0VHlrX3U5VUFodmxweE5QRUsxNExUZDE1dkFz?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS10T0lGZzVDOWdONmgtRXF5M2VvYUNTcFpmMHRGM2UwU0FWdl95TV9GakVXbGxyLUxyWnlMcEVydXBZT1pTWS1rUjIyRG9EVGZBTkFiWEtnQXpLb1BoYU83SEl1QmlzeTFFVXl0VHlrX3U5VUFodmxweE5QRUsxNExUZDE1dkFz?oc=5",
-          "imagem_url": "",
-          "titulo": "Orquídea zerada, fralda taxada: Kim Kataguiri ironiza descontos que pesam na alíquota de novo imposto",
-          "publicado": "2026-12-22T21:06:48+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Kim Kataguiri criticizes discounts on new tax rate",
-      "resumo_en": "Congressman Kim Kataguiri criticized the discounts affecting the rate of the new tax, mentioning the cases of zero-rated orchids and taxed diapers."
+      "titulo_en": "Banco do Nordeste confirms FGV as organizer for competition with 744 vacancies and IT focus",
+      "resumo_en": "Banco do Nordeste (BNB) is preparing a new public competition offering a total of 744 vacancies, with 186 for immediate hiring and 558 for a reserve roster. The selection of Fundação Getulio Vargas (FGV) as the organizing board was announced by the institution's president, Paulo Câmara, in a video released on Tuesday, December 22.\n\nThe basic project for the selection indicates opportunities for mid-level and higher-education candidates, with a strong emphasis on Information Technology, which accounts for a significant portion of the planned vacancies. For the bank analyst position, requiring a high school diploma, the estimated starting salary is R$ 3,788.16, plus a R$ 1,800 food allowance, for a 30-hour workweek.\n\nThe publication of the opening notice for applications is expected in the coming weeks. Exams are scheduled to take place in municipalities across 11 states within the bank's area of operation."
     }
   ]
 }
