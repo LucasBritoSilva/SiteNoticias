@@ -50,18 +50,6 @@
       ]
     },
     {
-      "nome": "IT public exams",
-      "consultas": [
-        "concurso \"Campo Grande\" (TI OR informática OR tecnologia)",
-        "concurso \"tecnologia da informação\"",
-        "concurso (\"analista de sistemas\" OR \"analista de TI\")",
-        "concurso (\"técnico de informática\" OR \"técnico de TI\" OR \"ciência de dados\" OR \"segurança da informação\")"
-      ],
-      "criterios": "Selecionar exclusivamente concursos de TI, incluindo desenvolvimento de software, análise de sistemas, infraestrutura, redes, segurança da informação, suporte técnico, bancos de dados e ciência de dados. Aceitar níveis médio, técnico e superior em TI. Incluir somente oportunidades com lotação em Campo Grande, MS, ou concursos nacionais que contemplem a cidade. Quando as localidades ainda não estiverem definidas, aceitar concursos com possibilidade fundamentada de vagas em Campo Grande, indicando a incerteza. Excluir concursos exclusivos de outras cidades. Não confundir local de prova com local de lotação. Priorizar previsões fundamentadas, publicação de editais e abertura de inscrições.",
-      "excluir": [],
-      "janela_dias": 3
-    },
-    {
       "nome": "Regional news",
       "consultas": [
         "\"Campo Grande\" \"Mato Grosso do Sul\"",

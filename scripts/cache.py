@@ -20,7 +20,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from coleta import Artigo, normalizar_link
-from resumos import Grupo, chave_nicho, escolher_com_cobertura
+from resumos import Grupo, chave_nicho
 
 log = logging.getLogger(__name__)
 
@@ -138,20 +138,17 @@ def salvar(caminho: Path, entradas: list[Entrada], agora: datetime) -> None:
     tmp.replace(caminho)
 
 
-def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int,
+def planejar(entradas: list[Entrada], artigos: list[Artigo], por_nicho: int,
              nichos_sem_feed: list[str] | None = None, nichos: list[str] | None = None
              ) -> tuple[list[Entrada], list[Artigo]]:
     """Decide o que reaproveitar e o que ainda precisa ir ao Gemini.
 
     Devolve (reaproveitadas, novos_artigos):
-    - reaproveitadas: até `total` entradas do cache que ainda têm alguma fonte no feed atual
-      (as mais relevantes primeiro, com pelo menos uma de cada nicho presente no cache);
-      entradas de um nicho cujo feed FALHOU nesta execução também valem (ainda dentro das 24 h
-      de validade): os dados anteriores do nicho são preservados, com a data original;
+    - reaproveitadas: até `por_nicho` entradas do cache em cada nicho que ainda têm alguma fonte no
+      feed atual (as mais relevantes primeiro); entradas de um nicho cujo feed FALHOU nesta execução
+      também valem (ainda dentro das 24 h de validade): os dados anteriores do nicho são
+      preservados, com a data original;
     - novos_artigos: artigos do feed cujas fontes NÃO aparecem em nenhum resumo recente.
-
-    Cada nicho que tem notícia nova mas nenhuma entrada reaproveitável fica com uma vaga livre,
-    para que a chamada ao Gemini possa cobri-lo (pelo menos uma notícia de cada nicho).
 
     Com `nichos` (os de nichos.json), entradas de nichos removidos ou renomeados são ignoradas e
     suas matérias podem ser resumidas de novo no nicho atual.
@@ -165,8 +162,11 @@ def planejar(entradas: list[Entrada], artigos: list[Artigo], total: int,
     vivas = [e for e in entradas if e.links() & no_feed or chave_nicho(e.nicho) in sem_feed]
     vivas.sort(key=lambda e: (len(e.fontes) < 2, -e.relevancia))
     novos = [a for a in artigos if normalizar_link(a.link) not in ja_resumidos]
-
-    nichos_cache = list(dict.fromkeys(e.nicho for e in vivas))
-    sem_grupo = {chave_nicho(a.nicho) for a in novos} - {chave_nicho(n) for n in nichos_cache}
-    limite = max(total - len(sem_grupo), min(total, len(nichos_cache)))
-    return escolher_com_cobertura(vivas, limite, lambda e: e.nicho, nichos_cache), novos
+    contagem: dict[str, int] = {}
+    escolhidas: list[Entrada] = []
+    for e in vivas:
+        chave = chave_nicho(e.nicho)
+        if contagem.get(chave, 0) < por_nicho:
+            contagem[chave] = contagem.get(chave, 0) + 1
+            escolhidas.append(e)
+    return escolhidas, novos

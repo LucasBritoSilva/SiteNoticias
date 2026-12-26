@@ -109,7 +109,15 @@ def enriquecer(artigos, *a, **k):
 requests.Session.post = post_simulado
 main.coleta.coletar_detalhado = coletar
 main.paginas.enriquecer_artigos = enriquecer
-main.paginas.imagem_do_grupo = lambda *a, **k: None
+
+
+def imagem_simulada(artigos, pasta, nome, robots=None, sessao=None, motivos=None):
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / f"{nome}.jpg").write_bytes(b"jpg")
+    return f"{nome}.jpg"
+
+
+main.paginas.imagem_do_grupo = imagem_simulada
 gemini.time.sleep = lambda s: anotar("esperas", f"{s:g}")
 if "falha_apos_publicar" in especiais:  # docs/ já foi trocado quando a gravação de dados/ falha
     substituir = os.replace

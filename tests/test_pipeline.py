@@ -2,6 +2,7 @@
 import copy
 import json
 import re
+from collections import Counter
 from datetime import timedelta
 
 import pytest
@@ -9,7 +10,7 @@ import pytest
 import cache
 import main
 import site_builder
-from coleta import Artigo, normalizar_link
+from coleta import Artigo, id_artigo, normalizar_link
 from conftest import AGORA, NICHO_EXEMPLO, artigos_do_exemplo, config_teste, ids_do_prompt, resumidor_falso, rodar
 from gemini import GeminiAutenticacao, GeminiIndisponivel, RespostaInvalida
 from relatorio import Estado
@@ -49,12 +50,12 @@ def test_1_fluxo_normal_publica_com_ia_em_lotes_por_nicho(amb):
     r, cliente, _, _ = resumidor_falso()
     met = rodar(amb, r)
     assert met.estado is Estado.SUCESSO_COMPLETO and met.estado.codigo_saida == 0
-    assert len(cliente.chamadas) == 4 == met.lotes_ia                # um lote por nicho
+    assert len(cliente.chamadas) == met.lotes_ia >= 4                # pelo menos um lote por nicho
     assert all(len(ids_do_prompt(p)) <= 6 for p in cliente.prompts)  # lotes pequenos
-    # 9 vagas; o mesmo fato (regras do MEC) caiu em dois nichos e aparece uma vez só, e a folga
-    # de vagas completa o lugar que ele deixaria vazio
-    assert met.publicados_ia == cartoes(amb) == 9 and met.publicados_local == 0
-    assert set(nichos_dos_cartoes(amb)) == set(NICHOS4)                # todos os nichos representados
+    por_nicho = Counter(nichos_dos_cartoes(amb))
+    # no máximo 6 por nicho; o mesmo fato (regras do MEC) caiu em dois nichos e aparece uma vez só
+    assert max(por_nicho.values()) <= 6 and met.publicados_ia == cartoes(amb) == sum(por_nicho.values())
+    assert met.publicados_local == 0 and set(por_nicho) == set(NICHOS4)  # todos os nichos representados
     index = amb.index()
     assert "No AI summary" not in index and not (amb.raiz / ".staging").exists()
     site_builder.verificar_site(amb.docs, amb.docs)
@@ -69,7 +70,7 @@ def test_integracao_todos_os_modelos_com_503_publica_em_modo_de_contingencia(amb
     assert met.estado is Estado.MODO_CONTINGENCIA and met.estado.codigo_saida == 0
     assert len(cliente.chamadas) == 9                                # 3 modelos × 3 tentativas, depois circuitos abertos
     assert esperas == [5.0, 15.0] * 3 and not orq.disponivel()
-    assert met.lotes_locais == 4 and met.publicados_local == cartoes(amb) and met.publicados_ia == 0
+    assert met.lotes_locais == met.lotes_total >= 4 and met.publicados_local == cartoes(amb) and met.publicados_ia == 0
     index = amb.index()
     assert "VERSAO ANTERIOR" not in index and index.count('class="selo"') == cartoes(amb) > 0
     titulos_originais = {a.titulo for a in artigos_quatro_nichos()}
@@ -104,10 +105,10 @@ def test_13_falha_em_um_lote_so_ele_vai_para_o_modo_local(amb):
         return gerar(prompt, modelo, **kw)
     cliente.gerar = gerar_com_prompt
     met = rodar(amb, r)
-    assert met.estado is Estado.SUCESSO_PARCIAL and met.lotes_ia == 3 and met.lotes_locais == 1
+    assert met.estado is Estado.SUCESSO_PARCIAL and met.lotes_ia >= 3 and met.lotes_locais >= 1
     assert any("Universo Geek" in f for f in met.lotes_falhas)
     index = amb.index()
-    blocos = index.split('<article class="cartao">')[1:]
+    blocos = index.split("</main>")[0].split('<article class="cartao">')[1:]   # sem o rodapé
     assert all(("No AI summary" in b) == ("Universo Geek" in b) for b in blocos)
 
 
@@ -135,7 +136,7 @@ def test_23_publicacao_parcial_valida_quando_o_gemini_cai_no_meio(amb):
     r, cliente, _, _ = resumidor_falso(lambda m, n: "ok" if n <= 2 else GeminiIndisponivel("HTTP 503", 503))
     met = rodar(amb, r)
     assert met.estado is Estado.SUCESSO_PARCIAL
-    assert met.lotes_ia == 2 and met.lotes_locais == 2
+    assert met.lotes_ia == 2 and met.lotes_locais == met.lotes_total - 2 > 0
     assert met.publicados_ia > 0 and met.publicados_local > 0 and cartoes(amb) == met.publicados
     # só os lotes da IA foram para o cache; os locais serão resumidos numa próxima execução
     guardados = cache.carregar(amb.cache, AGORA)
@@ -200,10 +201,14 @@ def test_26_execucao_repetida_nao_duplica_noticias_nem_chama_o_gemini(amb):
     r, cliente, _, _ = resumidor_falso()
     met = rodar(amb, r, agora=AGORA + timedelta(hours=2))
     segunda = amb.index()
-    assert cliente.chamadas == [] and met.estado is Estado.SUCESSO_COMPLETO
+    assert met.estado is Estado.SUCESSO_COMPLETO
+    # nichos com menos de 6 podem pedir à IA só as matérias que ainda não foram resumidas
+    cached = {id_artigo(a) for a in artigos_quatro_nichos() if normalizar_link(a.link) in
+              set().union(*(e.links() for e in cache.carregar(amb.cache, AGORA)))}
+    assert not any(i in cached for p in cliente.prompts for i in ids_do_prompt(p))
     h2 = re.findall(r"<h2>(.*?)</h2>", segunda)
     assert len(h2) == len(set(h2)) == cartoes(amb)                    # nenhuma notícia repetida
-    assert sorted(h2) == sorted(re.findall(r"<h2>(.*?)</h2>", primeira))
+    assert set(re.findall(r"<h2>(.*?)</h2>", primeira)) <= set(h2)    # o que já estava no ar continua
     ids = [e.id for e in cache.carregar(amb.cache, AGORA + timedelta(hours=2))]
     assert len(ids) == len(set(ids))
 

@@ -1,8 +1,9 @@
 """Acesso às páginas originais das matérias: URL real, trecho de texto e imagem (og:image).
 
 Respeita o robots.txt: se o site proíbe a coleta (ou responde 401/403), não pegamos nada dele
-e o cartão usa a imagem genérica. Nenhum bloqueio, paywall ou limite é contornado: uma página
-que não pode ser lida fica só com os metadados do feed.
+e a notícia fica sem imagem (e, portanto, fora do site: só se publica notícia com imagem). Nenhum
+bloqueio, paywall ou limite é contornado: uma página que não pode ser lida fica só com os
+metadados do feed.
 """
 from __future__ import annotations
 
@@ -32,6 +33,10 @@ USER_AGENT = f"{AGENTE}/1.0"
 TIMEOUT = (5, 15)  # (conexão, leitura)
 MAX_HTML = 2_000_000
 MAX_IMAGEM = 5_000_000
+MIN_IMAGEM = 3_000  # abaixo disso costuma ser pixel de rastreio, ícone ou logotipo
+# Endereços que quase sempre são logotipo, ícone ou imagem padrão do site, e não a foto da matéria.
+IMAGEM_GENERICA = re.compile(r"(?:^|[/_.\-])(?:logo|favicon|sprite|placeholder|default[-_]?(?:image|share|og)?|"
+                             r"no[-_]?image|avatar)(?:[/_.\-]|$)", re.I)
 MAX_TRECHO = 2500
 TRABALHADORES = 6  # leituras de página em paralelo
 TIPOS_IMAGEM = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif"}
@@ -299,6 +304,49 @@ def _ler_limitado(resp, limite: int) -> bytes:
     return b"".join(partes)[:limite]
 
 
+def _imagem_valida(url: str) -> bool:
+    return url.startswith(("http://", "https://")) and not IMAGEM_GENERICA.search(urlsplit(url).path)
+
+
+def _imagem_do_json_ld(sopa: BeautifulSoup) -> str:
+    """Campo `image` do JSON-LD (NewsArticle etc.): a foto que o próprio veículo declara para a matéria."""
+    for tag in sopa.find_all("script", attrs={"type": "application/ld+json"}):
+        try:
+            dados = json.loads(tag.string or "")
+        except ValueError:
+            continue
+        pilha = dados if isinstance(dados, list) else [dados]
+        while pilha:
+            item = pilha.pop(0)
+            if isinstance(item, list):
+                pilha += item
+            elif isinstance(item, dict):
+                pilha += [v for k, v in item.items() if k == "@graph" and isinstance(v, list)]
+                imagem = item.get("image") or item.get("thumbnailUrl")
+                while isinstance(imagem, (list, dict)):
+                    imagem = (imagem[0] if imagem else "") if isinstance(imagem, list) else imagem.get("url", "")
+                if isinstance(imagem, str) and imagem.strip():
+                    return imagem.strip()
+    return ""
+
+
+def _imagem_da_materia(sopa: BeautifulSoup, meta, url_base: str) -> str:
+    """A imagem da própria matéria, da mais confiável para a menos: og:image/twitter:image, JSON-LD,
+    link rel=image_src e a primeira foto dentro de <article>. Logotipos e imagens padrão são recusados."""
+    candidatas = [meta("og:image", "og:image:url", "og:image:secure_url", "twitter:image", "twitter:image:src"),
+                  _imagem_do_json_ld(sopa)]
+    elo = sopa.find("link", attrs={"rel": "image_src"})
+    candidatas.append((elo.get("href") or "").strip() if elo else "")
+    corpo = sopa.find("article")
+    foto = corpo.find("img", src=True) if corpo else None
+    candidatas.append((foto.get("data-src") or foto["src"]).strip() if foto else "")
+    for c in candidatas:
+        url = urljoin(url_base, c) if c else ""
+        if _imagem_valida(url):
+            return url
+    return ""
+
+
 def extrair_pagina(html: bytes | str, url_base: str) -> Pagina:
     sopa = BeautifulSoup(html, "html.parser")
 
@@ -309,9 +357,7 @@ def extrair_pagina(html: bytes | str, url_base: str) -> Pagina:
                 return tag["content"].strip()
         return ""
 
-    imagem = meta("og:image", "og:image:url", "twitter:image")
-    if imagem:
-        imagem = urljoin(url_base, imagem)
+    imagem = _imagem_da_materia(sopa, meta, url_base)
     descricao = " ".join(meta("og:description", "description", "twitter:description").split())
     paragrafos = []
     for p in sopa.find_all("p"):
@@ -371,6 +417,8 @@ def baixar_imagem(
 
     if not imagem_url:
         return None
+    if not _imagem_valida(imagem_url):
+        return falhou("imagem padrão ou logotipo do site")
     if not robots.permitido(imagem_url):
         return falhou("imagem bloqueada pelo robots.txt")
     http = sessao or requests
@@ -385,8 +433,8 @@ def baixar_imagem(
     except Exception as exc:  # noqa: BLE001
         log.info("Falha ao baixar imagem %s: %s", imagem_url, exc)
         return falhou("download da imagem: erro de rede ou timeout")
-    if not 500 < len(dados) <= MAX_IMAGEM:
-        return falhou("imagem pequena ou grande demais")
+    if not MIN_IMAGEM <= len(dados) <= MAX_IMAGEM:
+        return falhou("imagem pequena (provável logotipo ou ícone) ou grande demais")
     arquivo = f"{nome}.{TIPOS_IMAGEM[tipo]}"
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / arquivo).write_bytes(dados)

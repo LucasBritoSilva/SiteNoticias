@@ -118,11 +118,11 @@ def test_planejar_separa_reaproveitadas_e_novos():
     e2 = cache.entrada_de_grupo(grupo_exemplo(2, 3, rel=4), AGORA)
     fora = Artigo("x", "https://news.google.com/rss/articles/FORA", "Z", "", "", "ia", url="u")
     e3 = cache.entrada_de_grupo(Grupo("ia", 10, [fora, fora], "T", "R"), AGORA)   # nenhuma fonte no feed
-    reaproveitadas, novos = cache.planejar([e2, e3, e1], arts, total=9)
+    reaproveitadas, novos = cache.planejar([e2, e3, e1], arts, 6)
     assert [e.id for e in reaproveitadas] == [e1.id, e2.id]       # por relevância; e3 fora do feed
     assert {a.link for a in novos}.isdisjoint({a.link for a in arts[:4]})
     assert len(novos) == len(arts) - 4
-    assert len(cache.planejar([e1, e2], arts, total=1)[0]) == 1
+    assert len(cache.planejar([e1, e2], arts, 1)[0]) == 1
 
 
 def test_validade_de_24h_na_leitura(tmp_path):
@@ -149,26 +149,24 @@ def test_cache_nao_guarda_segredos(tmp_path, amb):
     assert not (tmp_path / "c.json").exists()
 
 
-def test_planejar_reserva_vaga_para_nicho_sem_resumo_no_cache():
+def test_planejar_reaproveita_no_maximo_seis_por_nicho():
     arts = artigos_do_exemplo()
     nicho = arts[0].nicho
-    entradas = [cache.entrada_de_grupo(Grupo(nicho, 9 - k, [arts[2 * k], arts[2 * k + 1]], f"T{k}", "R"), AGORA)
-                for k in range(9)]
+    entradas = [cache.entrada_de_grupo(Grupo(nicho, 9 - k, [arts[2 * k], arts[2 * k + 1]], f"T{k}", "R",
+                                             titulo_en="T", resumo_en="R"), AGORA) for k in range(9)]
     outro = Artigo("Fóssil novo", "https://news.google.com/rss/articles/FOSSIL", "Y", "", arts[0].publicado,
                    "paleontologia")
-    reaproveitadas, novos = cache.planejar(entradas, arts + [outro], total=9)
-    assert len(reaproveitadas) == 8                       # uma vaga fica para paleontologia
+    reaproveitadas, novos = cache.planejar(entradas, arts + [outro], 6)
+    assert [e.relevancia for e in reaproveitadas] == [9, 8, 7, 6, 5, 4]    # as 6 mais relevantes do nicho
     assert outro in novos
-    # sem nicho descoberto, o cache pode ocupar as 9 vagas
-    assert len(cache.planejar(entradas, arts, total=9)[0]) == 9
 
 
 def test_14_planejar_preserva_entradas_do_nicho_cujo_feed_falhou():
     arts = artigos_do_exemplo()
     fora = Artigo("x", "https://news.google.com/rss/articles/FORA", "Z", "", "", "geek", url="u")
     e = cache.entrada_de_grupo(Grupo("geek", 7, [fora], "T", "R"), AGORA)
-    assert cache.planejar([e], arts, 9)[0] == []                       # sem falha: fora do feed, não vale
-    assert cache.planejar([e], arts, 9, nichos_sem_feed=["Geek"])[0] == [e]
+    assert cache.planejar([e], arts, 6)[0] == []                       # sem falha: fora do feed, não vale
+    assert cache.planejar([e], arts, 6, nichos_sem_feed=["Geek"])[0] == [e]
 
 
 def test_cache_sem_versao_em_ingles_nao_e_reaproveitado(tmp_path):

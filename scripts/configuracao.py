@@ -32,9 +32,9 @@ class Config:
     backoff_fator: float = 3.0
     espera_maxima: float = 60.0             # Retry-After maior que isso: passa ao próximo modelo
     falhas_para_abrir_circuito: int = 3     # falhas temporárias seguidas que desligam um modelo
-    max_chamadas: int = 16                  # requisições ao Gemini por execução, somando tudo
-    orcamento_segundos: float = 600.0       # tempo total gasto com o Gemini por execução
-    max_tokens_execucao: int = 300_000      # soma de tokens informada pela API (entrada + saída)
+    max_chamadas: int = 24                  # requisições ao Gemini por execução, somando tudo
+    orcamento_segundos: float = 900.0       # tempo total gasto com o Gemini por execução
+    max_tokens_execucao: int = 450_000      # soma de tokens informada pela API (entrada + saída)
     intervalo_minimo: float = 4.0           # entre duas requisições (respeita o limite por minuto)
     # --- geração
     max_tokens_saida: int = 12288

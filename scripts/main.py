@@ -4,9 +4,10 @@ Fluxo:
   nichos -> RSS (falha isolada por nicho) -> deduplicação -> cache de resumos (24 h)
   -> lotes por nicho -> leitura das matérias (URL original, texto, imagem)
   -> para cada lote: Gemini (retentativas + fallback entre modelos) OU modo local sem IA
-  -> se faltar para a meta: resumos em cache que sobraram e uma reposição (só IA, candidatas
-     ainda não avaliadas, no máximo um lote por nicho)
-  -> escolha final (sem duplicados, todos os nichos) -> site em pasta temporária
+  -> imagem de cada grupo candidato (sem imagem válida, o grupo não é publicado)
+  -> nicho com menos de 6 notícias com imagem: uma reposição (só IA, candidatas ainda não avaliadas,
+     no máximo um lote por nicho)
+  -> escolha final (até 6 por nicho, sem duplicados) -> site em pasta temporária
   -> validação -> troca de docs/ -> cache.
 
 Saída: 0 quando há uma publicação válida (com IA, parcial ou em modo de contingência) ou quando
@@ -22,6 +23,7 @@ import shutil
 import sys
 import time
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from itertools import zip_longest
 from pathlib import Path
@@ -53,11 +55,6 @@ def _data(iso: str) -> datetime | None:
         return datetime.fromisoformat(iso) if iso else None
     except ValueError:
         return None
-
-
-def _ordenar(grupos: list[Grupo]) -> list[Grupo]:
-    """Resumos da IA primeiro; dentro deles, 2+ fontes e mais relevantes primeiro."""
-    return sorted(grupos, key=lambda g: (g.origem == "local", len(g.artigos) < 2, -g.relevancia))
 
 
 def processar_lotes(lotes: list[resumos.Lote], resumidor, met: Metricas,
@@ -103,30 +100,96 @@ def processar_lotes(lotes: list[resumos.Lote], resumidor, met: Metricas,
     return novos_ia, locais
 
 
-def repor(novos: list, avaliados: set[str], atuais: list[Grupo], nichos: list[str], config_nichos: dict,
-          resumidor, met: Metricas, enriquecer, tamanho_lote: int) -> list[Grupo]:
-    """Uma única passada para completar a meta com candidatas que a IA ainda não viu.
+class Imagens:
+    """A imagem de cada grupo candidato, baixada uma única vez (em paralelo, quando se prepara
+    uma lista). Grupo sem imagem válida fica registrado com o motivo e não é publicado."""
 
-    No máximo um lote por nicho (nichos sem notícia primeiro), parando assim que a meta é atingida.
-    Os limites de chamadas, tempo e tokens do Gemini continuam valendo. Sem modo local.
-    """
+    def __init__(self, pasta: Path, robots, sessao=None):
+        self.pasta, self.robots, self.sessao = pasta, robots, sessao
+        self._arquivo: dict[int, str | None] = {}
+        self.falhas: dict[int, tuple[Grupo, str]] = {}
+
+    @staticmethod
+    def _nome(g: Grupo) -> str:
+        return cache.id_do_grupo([a.link for a in g.artigos])
+
+    def _baixar(self, g: Grupo) -> None:
+        motivos: list[str] = []
+        arquivo = paginas.imagem_do_grupo(g.artigos, self.pasta, self._nome(g), self.robots, self.sessao,
+                                          motivos=motivos)
+        self._arquivo[id(g)] = arquivo
+        if not arquivo:
+            motivos += [a.motivo_sem_imagem for a in g.artigos if a.motivo_sem_imagem]
+            if not motivos and any("news.google.com" in (a.url or a.link) for a in g.artigos):
+                motivos = ["link do Google Notícias não resolvido"]
+            self.falhas[id(g)] = (g, motivos[0] if motivos else "nenhuma fonte informou imagem")
+
+    def preparar(self, grupos: list[Grupo]) -> None:
+        novos = [g for g in grupos if id(g) not in self._arquivo]
+        with ThreadPoolExecutor(max_workers=paginas.TRABALHADORES) as pool:
+            list(pool.map(self._baixar, novos))
+
+    def __call__(self, g: Grupo) -> str | None:
+        if id(g) not in self._arquivo:
+            self._baixar(g)
+        return self._arquivo[id(g)]
+
+    def contabilizar(self, met: Metricas) -> None:
+        for g, motivo in self.falhas.values():
+            met.nicho(g.nicho)["sem_imagem"] += 1
+            met.sem_imagem[motivo] += 1
+
+
+def selecionar(candidatos: list[Grupo], nichos: list[str], imagens: Imagens,
+               por_nicho: int = resumos.GRUPOS_POR_NICHO) -> list[Grupo]:
+    """Até `por_nicho` grupos em cada nicho (na ordem de nichos.json), só com imagem válida.
+
+    Dentro do nicho valem a relevância e a data (`resumos.prioridade`); um grupo sem imagem, ou que
+    repete um fato já escolhido, é pulado e o seguinte da fila ocupa a vaga."""
+    ordenados = sorted(candidatos, key=resumos.prioridade)
+    imagens.preparar([g for n in nichos for g in [x for x in ordenados if resumos.chave_nicho(x.nicho)
+                                                  == resumos.chave_nicho(n)][:por_nicho + 2]])
+    escolhidos: list[Grupo] = []
+    for nicho in nichos:
+        quantos = 0
+        for g in ordenados:
+            if quantos >= por_nicho:
+                break
+            if resumos.chave_nicho(g.nicho) != resumos.chave_nicho(nicho):
+                continue
+            if len(resumos.remover_duplicados(escolhidos + [g])) == len(escolhidos) or not imagens(g):
+                continue
+            escolhidos.append(g)
+            quantos += 1
+    return escolhidos
+
+
+def repor(novos: list, avaliados: set[str], escolhidos: list[Grupo], nichos: list[str], config_nichos: dict,
+          resumidor, met: Metricas, enriquecer, tamanho_lote: int,
+          por_nicho: int = resumos.GRUPOS_POR_NICHO) -> list[Grupo]:
+    """Uma única passada para completar os nichos com menos de `por_nicho` notícias (com imagem),
+    usando candidatas que a IA ainda não viu.
+
+    No máximo um lote por nicho, os mais desfalcados primeiro. Os limites de chamadas, tempo e
+    tokens do Gemini continuam valendo. Sem modo local: não se publica a mais sem a IA."""
     if resumidor is None:
         return []
     extras: list[Grupo] = []
-    quantos = Counter(resumos.chave_nicho(g.nicho) for g in atuais)
+    quantos = Counter(resumos.chave_nicho(g.nicho) for g in escolhidos)
     for nome in sorted(nichos, key=lambda n: quantos[resumos.chave_nicho(n)]):
-        publicaveis = resumos.remover_duplicados(atuais + extras)
-        faltam = resumos.TOTAL_GRUPOS - len(publicaveis)
-        if faltam <= 0 or not resumidor.disponivel():
+        faltam = por_nicho - quantos[resumos.chave_nicho(nome)]
+        if faltam <= 0:
+            continue
+        if not resumidor.disponivel():
             break
         candidatas = [a for a in novos if resumos.chave_nicho(a.nicho) == resumos.chave_nicho(nome)
-                      and a.link not in avaliados and not resumos.ja_coberto(a, publicaveis)]
+                      and a.link not in avaliados and not resumos.ja_coberto(a, escolhidos + extras)]
         if not candidatas:
             continue
         pool = resumos.selecionar_pool(candidatas, max(2, tamanho_lote))
         n = config_nichos[resumos.chave_nicho(nome)]
-        # uma vaga a mais que o necessário, para o caso de um grupo repetir um fato já publicado
-        vagas = min(faltam + 1, resumos.MAX_VAGAS_REPOSICAO, len(pool))
+        # com folga: um grupo pode ficar sem imagem ou repetir um fato já escolhido
+        vagas = min(len(pool), faltam + math.ceil(faltam * resumos.FOLGA_VAGAS))
         lote = resumos.Lote(nome, vagas, pool, n.criterios, n.excluir)
         avaliados.update(a.link for a in pool)
         met.lotes_reposicao += 1
@@ -146,6 +209,8 @@ def _motivo_sem_publicacao(d: dict) -> str:
         return "feed vazio na janela do nicho" + parcial
     if not d["candidatas"]:
         return "nenhuma candidata depois dos filtros (janela, idioma, exclusões, duplicadas)" + parcial
+    if d["sem_imagem"] and d["sem_imagem"] >= d["grupos"]:
+        return f"sem imagem válida em nenhum dos {d['sem_imagem']} grupos candidatos (só se publica notícia com imagem)"
     if d["grupos"]:
         return "descartado depois: repetia fato de outro grupo ou ficou fora do corte final"
     if d["falha_ia"]:
@@ -198,7 +263,7 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     met.consultas = list(resultado.consultas)
     met.coletadas, met.duplicadas, met.mantidas = resultado.coletadas, resultado.duplicadas, len(artigos)
     met.descartes.update(resultado.descartes)
-    met.meta = resumos.TOTAL_GRUPOS
+    met.meta = resumos.GRUPOS_POR_NICHO * len(nichos)
     for nome in nichos:
         d = met.nicho(nome)
         linhas = [c for c in met.consultas if c["nicho"] == nome]
@@ -209,15 +274,9 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
 
     # 1) Resumos da IA das últimas 24 h não vão de novo ao Gemini.
     entradas = cache.carregar(arquivo_cache, agora)
-    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.TOTAL_GRUPOS, met.nichos_com_falha,
-                                                   nichos)
+    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.GRUPOS_POR_NICHO,
+                                                   met.nichos_com_falha, nichos)
     met.reaproveitados_cache = len(reaproveitadas)
-    # Resumos ainda válidos que ficaram fora (vaga guardada para um nicho com notícia nova): só
-    # entram se a vaga sobrar. Não custam chamadas.
-    # (o total inclui uma folga por nicho para planejar() não descontar a vaga guardada)
-    todas, _ = cache.planejar(entradas, artigos, len(entradas) + len(nichos), met.nichos_com_falha, nichos)
-    escolhidas = {e.id for e in reaproveitadas}
-    reserva = [cache.grupo_de_entrada(e) for e in todas if e.id not in escolhidas]
     for a in novos_artigos:
         met.nicho(a.nicho)["novas"] += 1
     if not artigos and not reaproveitadas:
@@ -225,7 +284,6 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
         met.encerrar(Estado.SEM_NOVIDADES, "nenhuma notícia nas últimas 24 h; o site anterior foi mantido")
         return met
     grupos_cache = [cache.grupo_de_entrada(e) for e in reaproveitadas]
-    faltam = resumos.TOTAL_GRUPOS - len(reaproveitadas)
 
     # 2) Lotes por nicho só com o que falta; cada lote vai ao Gemini ou ao modo local.
     robots = paginas.Robots(sessao)
@@ -240,15 +298,13 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     def enriquecer(lista: list) -> None:
         paginas.enriquecer_artigos(lista, robots, sessao, resolvedor, limitador, met.paginas)
 
-    if faltam > 0 and novos_artigos:
-        cobertos = {resumos.chave_nicho(g.nicho) for g in grupos_cache}
-        vagas = resumos.distribuir_vagas(novos_artigos, nichos, faltam, cobertos)
+    tem = Counter(resumos.chave_nicho(g.nicho) for g in grupos_cache)
+    vagas = resumos.vagas_por_nicho(novos_artigos, nichos, tem)
+    if vagas:
         lotes = resumos.montar_lotes(novos_artigos, vagas, cfg.lote_max_noticias)
-        # Cada lote pode devolver um pouco mais do que falta (sem novas chamadas ao Gemini): nichos
-        # que voltarem vazios ou com menos grupos são compensados pelos outros; a escolha final
-        # (passo 3) corta em TOTAL_GRUPOS.
-        pedidos = faltam + math.ceil(faltam * resumos.FOLGA_VAGAS)
-        resumos.acrescentar_folga(lotes, resumos.distribuir_vagas(novos_artigos, nichos, pedidos, cobertos))
+        # Cada lote pode devolver um pouco mais do que falta: grupos sem imagem válida ou repetidos
+        # são trocados pelos extras na escolha final, sem novas chamadas ao Gemini.
+        resumos.acrescentar_folga(lotes, {n: v + math.ceil(v * resumos.FOLGA_VAGAS) for n, v in vagas.items()})
         for lote in lotes:
             if (n := por_nome.get(resumos.chave_nicho(lote.nicho))) is not None:
                 lote.criterios, lote.excluir = n.criterios, n.excluir
@@ -258,18 +314,25 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
         enriquecer([a for rodada in zip_longest(*(l.artigos for l in lotes)) for a in rodada if a is not None])
         avaliados.update(a.link for l in lotes for a in l.artigos)
         novos_ia, locais = processar_lotes(lotes, resumidor, met)
+    # Resumos em cache que ficaram sem imagem: tenta ler as páginas de novo (por último, para não
+    # gastar o limite do Google antes das matérias novas).
+    enriquecer([a for g in grupos_cache for a in g.artigos if not a.imagem_url])
 
-    # 3) Meta não atingida: primeiro o que sobrou do cache, depois uma reposição com a IA.
-    atuais = grupos_cache + _ordenar(novos_ia) + _ordenar(locais) + _ordenar(reserva)
-    reposicao = repor(novos_artigos, avaliados, atuais, nichos, por_nome, resumidor, met, enriquecer,
-                      cfg.lote_max_noticias)
-    novos_ia += reposicao
-
-    # 4) Escolha final: sem fatos repetidos entre lotes e com pelo menos um grupo de cada nicho.
-    unicos = resumos.remover_duplicados(
-        _ordenar(grupos_cache) + _ordenar(novos_ia) + _ordenar(locais) + _ordenar(reserva))
-    grupos = _ordenar(resumos.escolher_com_cobertura(unicos, resumos.TOTAL_GRUPOS, lambda g: g.nicho, nichos))
+    # 3) Só se publica notícia com imagem: até 6 por nicho, as mais relevantes e recentes.
+    imagens = Imagens(staging / "img", robots, sessao)
+    candidatos = grupos_cache + novos_ia + locais
+    grupos = selecionar(candidatos, nichos, imagens)
+    extras = repor(novos_artigos, avaliados, grupos, nichos, por_nome, resumidor, met, enriquecer,
+                   cfg.lote_max_noticias)
+    if extras:  # nichos com menos de 6: uma reposição com candidatas ainda não avaliadas
+        novos_ia += extras
+        candidatos += extras
+        grupos = selecionar(candidatos, nichos, imagens)
+    imagens.contabilizar(met)
     diagnosticar_nichos(met, grupos)
+    if not grupos and candidatos:
+        met.encerrar(Estado.SEM_NOVIDADES, "nenhuma notícia com imagem válida; o site anterior foi mantido")
+        return met
     if not grupos and met.lotes_sem_relevantes and not met.lotes_falhas:
         met.encerrar(Estado.SEM_NOVIDADES, "a IA não achou notícias relevantes pelos critérios dos nichos; "
                                            "o site anterior foi mantido")
@@ -291,20 +354,18 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
             resumo_en=grupo.resumo_en,
         )
         slug = f"{posicao:02d}-{site_builder.slugify(resumo.titulo_en or resumo.titulo)}"
-        motivos: list[str] = []
-        imagem = paginas.imagem_do_grupo(grupo.artigos, staging / "img", slug, robots, sessao, motivos=motivos)
-        if not imagem:
-            motivos += [a.motivo_sem_imagem for a in grupo.artigos if a.motivo_sem_imagem]
-            if not motivos and any("news.google.com" in (a.url or a.link) for a in grupo.artigos):
-                motivos = ["link do Google Notícias não resolvido"]
-            met.imagens_genericas[motivos[0] if motivos else "nenhuma fonte informou imagem"] += 1
         if grupo.base:
             met.resumos_limitados += 1
         log.info("[%02d] %s%s (%d fontes, imagem: %s)", posicao, "[LOCAL] " if local else "", resumo.titulo,
-                 len(grupo.artigos), imagem or "genérica")
-        itens.append(Item(slug=slug, nicho=grupo.nicho, resumo=resumo, imagem=imagem, data=_data(grupo.gerado_em)))
+                 len(grupo.artigos), imagens(grupo))
+        itens.append(Item(slug=slug, nicho=grupo.nicho, resumo=resumo, imagem=imagens(grupo),
+                          data=_data(grupo.gerado_em)))
+    usadas = {it.imagem for it in itens}
+    for arquivo in (staging / "img").glob("*"):  # imagens de grupos que não foram publicados
+        if arquivo.name not in usadas:
+            arquivo.unlink()
 
-    # 5) Tudo é preparado e validado em .staging; só então docs/ e dados/ são trocados.
+    # 4) Tudo é preparado e validado em .staging; só então docs/ e dados/ são trocados.
     site_builder.gerar_site(itens, nichos, staging, agora)
     novo_cache = staging / "dados" / "resumos_gerados.json"
     # Só os grupos publicados vão ao cache: os extras da folga voltam a concorrer na próxima execução.
@@ -320,7 +381,7 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
 
     met.publicados_ia = sum(1 for g in grupos if g.origem != "local")
     met.publicados_local = len(grupos) - met.publicados_ia
-    do_cache = {id(g) for g in grupos_cache + reserva}
+    do_cache = {id(g) for g in grupos_cache}
     met.publicados_cache = sum(1 for g in grupos if id(g) in do_cache)
     log.info("Site publicado em %s com %d notícias (IA: %d, modo local: %d).", docs, len(itens),
              met.publicados_ia, met.publicados_local)

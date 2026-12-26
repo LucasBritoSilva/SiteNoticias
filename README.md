@@ -89,7 +89,7 @@ Como funciona:
   passou de 8192 para 12288. O número de chamadas não muda, e os limites de chamadas, tempo e tokens
   da execução continuam valendo.
 - **Nomes dos nichos.** Aparecem como estão em `nichos.json`; por isso os nichos padrão foram
-  renomeados para `Politics`, `Technology`, `Entertainment`, `Sports`, `IT public exams` e
+  renomeados para `Politics`, `Technology`, `Entertainment`, `Sports` e
   `Regional news`. As consultas e os critérios continuam em português, pois orientam a busca e o
   Gemini sobre fontes em português. Renomear um nicho descarta o cache dos resumos dele.
 
@@ -98,7 +98,7 @@ Como funciona:
 ```text
 nichos.json -> Google Notícias (RSS, consultas em rodadas entre os nichos, espaçadas; falha isolada por consulta)
             -> filtros: janela do nicho, termos excluídos, só português, sem vídeos/redes sociais
-            -> remoção de duplicadas; até 3 notícias por consulta (rodízio entre as consultas)
+            -> remoção de duplicadas; até 5 notícias por consulta (rodízio entre as consultas)
             -> cache de resumos (24 h): o que já foi resumido não volta ao Gemini
             -> lotes por nicho (até 6 notícias cada; cada lote pode devolver uns 50% a mais de grupos)
             -> leitura das matérias (URL original, trecho, imagem; respeita robots.txt)
@@ -106,9 +106,9 @@ nichos.json -> Google Notícias (RSS, consultas em rodadas entre os nichos, espa
                  Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
                    └── continua falhando ──> próximo modelo da lista
                          └── todos falharam ──> modo local (sem IA) só para aquele lote
-            -> abaixo de 9: resumos em cache que sobraram e uma reposição (só IA, candidatas não avaliadas)
-            -> escolha final (9 notícias, sem fatos repetidos, todos os nichos; os extras cobrem
-               nichos que vierem vazios)
+            -> só entra notícia com imagem válida (og:image, JSON-LD, <img> da matéria; logotipos são recusados)
+            -> nicho com menos de 6: uma reposição (só IA, candidatas não avaliadas)
+            -> escolha final (até 6 por nicho, por relevância e data, sem fatos repetidos)
             -> site em pasta temporária -> validação -> troca de docs/ e dados/
 ```
 
@@ -156,7 +156,7 @@ Limites: 10 nichos, 5 consultas por nicho e 30 consultas no total (as buscas sã
 3 s; o Google Notícias passa a recusar com HTTP 429 depois de umas 30 buscas seguidas). Uma entrada
 inválida é ignorada com aviso no log; as outras continuam valendo.
 
-- Cada nicho guarda até 3 notícias por consulta (entre 10 e 20 no total), em rodízio entre as
+- Cada nicho guarda até 5 notícias por consulta (entre 10 e 20 no total), em rodízio entre as
   consultas, para uma busca muito movimentada não ocupar todas as vagas.
 - Manchetes em inglês são descartadas (o feed já é pedido em português do Brasil).
 - Se o Gemini concluir, pelos critérios, que nada de um lote é relevante, o lote fica sem notícia
@@ -165,10 +165,13 @@ inválida é ignorada com aviso no log; as outras continuam valendo.
   falharem. As consultas são feitas em rodadas (a 1ª de cada nicho, depois a 2ª...), para que uma
   interrupção não deixe nichos inteiros sem notícia. Depois de 3 respostas 429 seguidas, a coleta
   pausa 60 s e repete as consultas recusadas (até 2 vezes); depois disso, ou passados 7 minutos, para.
-- A meta é de 9 notícias, sem garantia. Se faltar depois dos lotes, entram os resumos ainda válidos do
-  cache e há **uma** reposição: no máximo um lote por nicho, com candidatas que a IA ainda não viu,
-  parando ao atingir a meta e dentro dos mesmos limites de chamadas, tempo e tokens. A reposição não
-  usa o modo local, e os critérios editoriais são os mesmos.
+- São publicadas até 6 notícias por nicho, priorizando as mais relevantes e recentes, sem garantia.
+  **Toda notícia publicada tem imagem**: a imagem vem da matéria (og:image, twitter:image, JSON-LD,
+  `image_src` ou a primeira `<img>` do artigo); logotipos, ícones e imagens padrão são recusados. Se
+  um grupo não tem imagem válida, a vaga passa para o seguinte do mesmo nicho. Se faltar notícia em um
+  nicho depois dos lotes, há **uma** reposição: no máximo um lote por nicho, com candidatas que a IA
+  ainda não viu, dentro dos mesmos limites de chamadas, tempo e tokens. A reposição não usa o modo
+  local. Se nenhuma notícia tiver imagem, o site anterior é mantido.
 - O tamanho do resumo acompanha o texto lido. Com só manchetes ou trechos curtos (menos de 1000
   caracteres no grupo), o resumo pode ser de 1 ou 2 frases e a página avisa "Limited information" (e "Informação limitada" no bloco em português).
 - Só os resumos publicados vão para o cache: os extras que sobraram voltam a concorrer na próxima
@@ -203,7 +206,7 @@ Regras de nova tentativa, todas em `scripts/gemini.py` (o workflow não repete n
 | Resposta bloqueada pelo filtro de segurança | Aquele lote vai para o modo local |
 
 Um modelo com 3 falhas temporárias seguidas é desligado até o fim da execução (circuit breaker).
-Há limites por execução: 16 chamadas, 600 s gastos com o Gemini e 300 mil tokens. Ao atingir
+Há limites por execução: 24 chamadas, 900 s gastos com o Gemini e 450 mil tokens. Ao atingir
 qualquer um, o restante vai para o modo local.
 
 ### Modo de contingência (sem IA)
@@ -233,7 +236,7 @@ de resumos: na próxima execução com o Gemini disponível, essas notícias pod
 O resumo de cada execução aparece no fim do log e no **Job Summary** da execução no GitHub Actions:
 duração, meta e total publicado, contagens por nicho (e o motivo de um nicho ficar sem notícia: coleta,
 feed vazio, falta de candidatas, rejeição editorial, falha da IA ou corte posterior), resumos novos,
-do cache e do modo local, imagens genéricas por causa, notícias coletadas, duplicadas e descartadas, lotes, chamadas e códigos HTTP por modelo,
+do cache e do modo local, notícias descartadas por falta de imagem válida, por causa, notícias coletadas, duplicadas e descartadas, lotes, chamadas e códigos HTTP por modelo,
 retentativas, fallbacks, tokens e notícias publicadas. Chaves e tokens nunca são registrados.
 
 ### Proteção do site publicado
@@ -261,9 +264,9 @@ variáveis do repositório. Valores inválidos são ignorados e o padrão vale.
 | `GEMINI_BACKOFF_BASE` / `GEMINI_BACKOFF_FATOR` | 5 / 3 | Esperas ≈5 s, ≈15 s |
 | `GEMINI_ESPERA_MAXIMA` | 60 | Espera maior que isso: próximo modelo |
 | `GEMINI_FALHAS_PARA_ABRIR_CIRCUITO` | 3 | Falhas seguidas que desligam um modelo |
-| `GEMINI_MAX_CHAMADAS` | 16 | Por execução |
-| `GEMINI_ORCAMENTO_SEGUNDOS` | 600 | Tempo total com o Gemini por execução |
-| `GEMINI_MAX_TOKENS_EXECUCAO` | 300000 | Tokens por execução (conforme informado pela API) |
+| `GEMINI_MAX_CHAMADAS` | 24 | Por execução |
+| `GEMINI_ORCAMENTO_SEGUNDOS` | 900 | Tempo total com o Gemini por execução |
+| `GEMINI_MAX_TOKENS_EXECUCAO` | 450000 | Tokens por execução (conforme informado pela API) |
 | `GEMINI_INTERVALO_MINIMO` | 4 | Segundos entre duas chamadas |
 | `GEMINI_MAX_TOKENS_SAIDA` | 12288 | Por resposta (inclui as duas versões do texto) |
 | `GEMINI_NIVEL_RACIOCINIO` | `minimal` | `off` para não enviar `thinkingConfig` |

@@ -96,7 +96,7 @@ def test_obter_pagina_ok_bloqueada_e_com_erro():
 
 
 def test_baixar_imagem(tmp_path):
-    png = b"\x89PNG" + b"0" * 2000
+    png = b"\x89PNG" + b"0" * 4000
     s = Sessao({
         "https://i.com/robots.txt": Resp(404),
         "https://i.com/boa.png": Resp(200, png, {"Content-Type": "image/png"}),
@@ -113,7 +113,7 @@ def test_baixar_imagem(tmp_path):
 
 
 def test_imagem_do_grupo_usa_a_primeira_fonte_que_funcionar(tmp_path):
-    png = b"\x89PNG" + b"0" * 2000
+    png = b"\x89PNG" + b"0" * 4000
     s = Sessao({
         "https://i.com/robots.txt": Resp(404),
         "https://i.com/403.png": Resp(403),
@@ -237,3 +237,37 @@ def test_erro_inesperado_em_uma_materia_nao_derruba_as_outras(monkeypatch):
     est = paginas.enriquecer_artigos([ruim, boa], Robots(s), s)
     assert est["erro_inesperado"] == 1 and ruim.url == ruim.link
     assert boa.trecho.startswith("Descrição da matéria")
+
+
+# ------------------------------------------------------------ imagem relacionada à matéria
+
+def test_imagem_da_materia_vem_do_og_image_do_json_ld_ou_do_corpo_da_matriz():
+    html = '<html><head>{}</head><body>{}</body></html>'
+    og = paginas.extrair_pagina(html.format('<meta property="og:image" content="/fotos/a.jpg">', ""), "https://v.com/n/1")
+    assert og.imagem_url == "https://v.com/fotos/a.jpg"
+    ld = '<script type="application/ld+json">{"@graph":[{"@type":"NewsArticle","image":[{"url":"https://v.com/b.jpg"}]}]}</script>'
+    assert paginas.extrair_pagina(html.format(ld, ""), "https://v.com/n/1").imagem_url == "https://v.com/b.jpg"
+    corpo = '<article><img src="/c.jpg"><p>texto</p></article>'
+    assert paginas.extrair_pagina(html.format("", corpo), "https://v.com/n/1").imagem_url == "https://v.com/c.jpg"
+    # a ordem de confiança: og:image antes do JSON-LD
+    assert paginas.extrair_pagina(html.format('<meta property="og:image" content="/a.jpg">' + ld, ""),
+                                  "https://v.com/n/1").imagem_url == "https://v.com/a.jpg"
+
+
+def test_logotipo_e_imagem_padrao_nao_servem_de_imagem_da_noticia():
+    html = '<html><head><meta property="og:image" content="https://v.com/static/logo-site.png">' \
+           '<script type="application/ld+json">{"image":"https://v.com/2026/12/foto-do-fato.jpg"}</script></head></html>'
+    assert paginas.extrair_pagina(html, "https://v.com/n").imagem_url == "https://v.com/2026/12/foto-do-fato.jpg"
+    for ruim in ("https://v.com/img/default-image.jpg", "https://v.com/favicon.ico", "https://v.com/x/placeholder.png"):
+        assert not paginas._imagem_valida(ruim)
+    assert paginas._imagem_valida("https://v.com/catalogo/foto.jpg")
+
+
+def test_icone_minusculo_nao_vira_imagem(tmp_path):
+    s = Sessao({"https://i.com/robots.txt": Resp(404),
+                "https://i.com/p.png": Resp(200, b"\x89PNG" + b"0" * 1000, {"Content-Type": "image/png"}),
+                "https://i.com/logo.png": Resp(200, b"x", {"Content-Type": "image/png"})})
+    motivos: list[str] = []
+    assert paginas.baixar_imagem("https://i.com/p.png", tmp_path, "g", Robots(s), s, motivos) is None
+    assert paginas.baixar_imagem("https://i.com/logo.png", tmp_path, "g", Robots(s), s, motivos) is None
+    assert "logotipo" in motivos[0] and "logotipo" in motivos[1]

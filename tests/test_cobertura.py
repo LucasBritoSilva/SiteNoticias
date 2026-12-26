@@ -17,14 +17,14 @@ ASSUNTOS = ["Bolsa fecha estável hoje", "Chuvas atingem litoral", "Eleição mu
             "Greve dos metroviários termina", "Vacina contra dengue aprovada", "Ponte reaberta na cidade",
             "Museu inaugura exposição", "Festival divulga atrações"]
 VAZIO = json.dumps({"grupos": []})
-CONCURSOS = "Concursos públicos"
-# com 3 nichos e 9 vagas, a 1ª rodada lê 6 matérias de cada um: sobram 6 por nicho para a reposição
+CONCURSOS = "Rejected niche"
+# com 18 matérias por nicho, a 1ª rodada lê 12 (dois lotes): sobram 6 por nicho para a reposição
 TRES = ["Tecnologia", "Esportes", "Política"]
 
 
 def artigos(nicho: str, quantos: int, inicio: int = 0) -> list[Artigo]:
-    return [Artigo(titulo=f"{ASSUNTOS[i]} alfa{i}{nicho} beta{i}{nicho} gama{i}{nicho}", link=f"https://news.google.com/rss/articles/{nicho}-{i}",
-                   fonte=f"Veículo {nicho} {i}", fonte_url="", publicado=f"2026-11-11T0{6 - i // 6}:{59 - i:02d}:00+00:00",
+    return [Artigo(titulo=f"{ASSUNTOS[i % len(ASSUNTOS)]} alfa{i}{nicho} beta{i}{nicho} gama{i}{nicho}", link=f"https://news.google.com/rss/articles/{nicho}-{i}",
+                   fonte=f"Veículo {nicho} {i}", fonte_url="", publicado=f"2026-11-11T0{6 - i // 12}:{59 - i % 60:02d}:00+00:00",
                    nicho=nicho)
             for i in range(inicio, inicio + quantos)]
 
@@ -62,7 +62,7 @@ class Roteiro:
 
 def tres_nichos(amb, nichos=TRES):
     amb.nichos = list(nichos)
-    amb.artigos = [a for n in nichos for a in artigos(n, 12)]
+    amb.artigos = [a for n in nichos for a in artigos(n, 18)]
 
 
 def test_reposicao_avalia_candidatas_restantes_uma_unica_vez(amb):
@@ -70,40 +70,44 @@ def test_reposicao_avalia_candidatas_restantes_uma_unica_vez(amb):
     r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]))      # sempre um grupo só
     met = rodar(amb, r.resumidor)
     for nicho in TRES:
-        primeira, segunda = (ids for n, ids in r.enviados if n == nicho)
-        assert not set(primeira) & set(segunda)                     # só o que a IA ainda não tinha visto
-    assert met.lotes_reposicao == 3 and len(r.enviados) == 6        # sem terceira rodada
-    assert cartoes(amb) == 6 and met.estado.value == "SUCESSO_COMPLETO"
+        *_, ultimo = (ids for n, ids in r.enviados if n == nicho)
+        antes = [i for n, ids in r.enviados[:-1] if n == nicho for i in ids]
+        assert len([1 for n, _ in r.enviados if n == nicho]) == 3   # 2 lotes + 1 reposição, nunca uma 4ª vez
+    por_nicho = {n: [ids for m, ids in r.enviados if m == n] for n in TRES}
+    for lotes in por_nicho.values():
+        vistos = [i for ids in lotes for i in ids]
+        assert len(vistos) == len(set(vistos)) == 18                # a reposição só lê o que a IA ainda não viu
+    assert met.lotes_reposicao == 3 and len(r.enviados) == 9
+    assert cartoes(amb) == 9 and met.estado.value == "SUCESSO_COMPLETO"
     assert "abaixo da meta" in met.cobertura
 
 
-def test_reposicao_para_ao_atingir_a_meta(amb):
-    tres_nichos(amb)
-    r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]) if vez == 1 else um_grupo_por_materia(ids))
-    met = rodar(amb, r.resumidor)
-    assert cartoes(amb) == 9 and met.lotes_reposicao == 2 and len(r.enviados) == 5
-
-
-def test_reposicao_nao_acontece_com_a_meta_atingida(amb):
+def test_nicho_completo_nao_pede_reposicao_e_fica_em_seis(amb):
     tres_nichos(amb)
     r = Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids))
     met = rodar(amb, r.resumidor)
-    assert cartoes(amb) == 9 and met.lotes_reposicao == 0 and len(r.enviados) == 3
+    assert cartoes(amb) == 18 and met.lotes_reposicao == 0 and len(r.enviados) == 6
+    assert Counter(nichos_dos_cartoes(amb)) == {n: 6 for n in TRES}   # nunca mais de 6 por nicho
+    assert "meta atingida" in met.cobertura
 
 
-def test_rejeicao_editorial_de_concursos_nao_e_preenchida_nem_vira_falha(amb, tmp_path):
-    tres_nichos(amb, ["Tecnologia", "Esportes", CONCURSOS])
-    r = Roteiro(lambda nicho, vez, ids: VAZIO if nicho == CONCURSOS
-                else texto_grupos(ids[:2]) if vez == 1 else um_grupo_por_materia(ids))
+def nichos_dos_cartoes(amb) -> list[str]:
+    import re
+    return re.findall(r'<p class="nicho">(.*?)</p>', amb.index())
+
+
+def test_rejeicao_editorial_de_um_nicho_nao_e_preenchida_nem_vira_falha(amb, tmp_path):
+    tres_nichos(amb, ["Technology", "Sports", CONCURSOS])
+    r = Roteiro(lambda nicho, vez, ids: VAZIO if nicho == CONCURSOS else um_grupo_por_materia(ids))
     met = rodar(amb, r.resumidor)
     assert f'<p class="nicho">{CONCURSOS}</p>' not in amb.index()
     motivo = met.por_nicho[CONCURSOS]["motivo"]
-    assert motivo.startswith("rejeição editorial") and "12 candidatas" in motivo
-    assert met.estado.value == "SUCESSO_COMPLETO" and r.vistos[CONCURSOS] == 2
+    assert motivo.startswith("rejeição editorial") and "18 candidatas" in motivo
+    assert met.estado.value == "SUCESSO_COMPLETO" and r.vistos[CONCURSOS] == 3     # 2 lotes + 1 reposição
     resumo = tmp_path / "summary.md"
     met.escrever_job_summary(str(resumo))
     texto = resumo.read_text(encoding="utf-8")
-    for esperado in ("Cobertura editorial", "de 9", "rejeição editorial", "do cache", "Imagens genéricas",
+    for esperado in ("Cobertura editorial", "rejeição editorial", "do cache", "Descartadas por falta de imagem",
                      "lotes de reposição"):
         assert esperado in texto, esperado
 
@@ -111,36 +115,59 @@ def test_rejeicao_editorial_de_concursos_nao_e_preenchida_nem_vira_falha(amb, tm
 def test_429_na_reposicao_nao_publica_no_modo_local(amb):
     tres_nichos(amb)
     limite = GeminiCotaErro("cota", status=429, esgotada=True)
-    r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]) if vez == 1 else limite)
+    r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]) if vez <= 2 else limite)
     met = rodar(amb, r.resumidor)
-    assert cartoes(amb) == 3 and met.publicados_local == 0
+    assert cartoes(amb) == 6 and met.publicados_local == 0          # 2 por nicho, da 1ª rodada
     assert "No AI summary" not in amb.index() and met.estado.value == "SUCESSO_PARCIAL"
-    assert len(r.enviados) == 6                                     # 3 lotes + os 3 modelos, sem repetir
+    assert len(r.enviados) == 9                                     # 6 lotes + os 3 modelos, sem repetir
 
 
+# ------------------------------------------------------------ imagem obrigatória
+
+def test_grupo_sem_imagem_cede_a_vaga_ao_seguinte(amb):
+    tres_nichos(amb, ["Technology"])
+    sem = {a.titulo for a in amb.artigos[:4]}
+    amb.sem_imagem = lambda arts: any(a.titulo in sem for a in arts)
+    r = Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids))
+    met = rodar(amb, r.resumidor)
+    index = amb.index()
+    assert cartoes(amb) == 6                                        # as vagas dos sem imagem foram para outros
+    assert "generica" not in index and index.count("<img ") == 6
+    assert sum(met.sem_imagem.values()) >= 1 and met.por_nicho["Technology"]["sem_imagem"] >= 1
+    assert "sem imagem (simulado)" in met.sem_imagem
+
+
+def test_nenhuma_noticia_com_imagem_mantem_o_site_anterior_sem_falha_critica(amb):
+    tres_nichos(amb)
+    amb.sem_imagem = lambda arts: True
+    met = rodar(amb, Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids)).resumidor)
+    assert met.estado.value == "SEM_NOVIDADES" and met.estado.codigo_saida == 0
+    assert "imagem" in met.motivo and amb.index() == "VERSAO ANTERIOR" and not amb.cache.exists()
+    assert met.por_nicho[TRES[0]]["motivo"].startswith("sem imagem válida")
+
+
+def test_cartoes_seguem_a_ordem_dos_nichos_e_dentro_do_nicho_relevancia_e_data():
+    from datetime import datetime
+    from resumos import Grupo
+    velha, nova = artigos("x", 2)
+    velha.publicado, nova.publicado = "2026-11-10T01:00:00+00:00", "2026-11-11T01:00:00+00:00"
+    pouco = Grupo("x", 5, [velha], "t", "r")
+    muito = Grupo("x", 9, [velha], "t", "r")
+    recente = Grupo("x", 5, [nova], "t", "r")
+    local = Grupo("x", 10, [nova], "t", "r", origem="local")
+    ordem = sorted([pouco, local, recente, muito], key=resumos.prioridade)
+    assert ordem == [muito, recente, pouco, local]                  # relevância, depois a mais recente; local por último
 def test_motivos_distinguem_feed_vazio_coleta_e_candidatas(amb):
     base = {"consultas": 4, "consultas_falhas": 0, "no_feed": 40, "candidatas": 12, "novas": 12,
-            "avaliadas_ia": 0, "grupos": 0, "falha_ia": ""}
+            "avaliadas_ia": 0, "grupos": 0, "sem_imagem": 0, "falha_ia": ""}
     motivo = lambda **kw: main._motivo_sem_publicacao({**base, **kw})
     assert motivo(consultas_falhas=4).startswith("falha de coleta")
     assert motivo(no_feed=0).startswith("feed vazio")
     assert motivo(candidatas=0).startswith("nenhuma candidata depois dos filtros")
     assert motivo(grupos=2).startswith("descartado depois")
+    assert motivo(grupos=2, sem_imagem=2).startswith("sem imagem válida")
     assert motivo(falha_ia="RESPOSTA INVÁLIDA").startswith("falha da IA")
     assert motivo(novas=0).startswith("nenhuma candidata nova")
-
-
-def test_resumo_em_cache_retido_completa_a_vaga_que_sobrou(amb):
-    amb.nichos = ["Tecnologia", CONCURSOS]
-    amb.artigos = artigos("Tecnologia", 12)
-    rodar(amb, Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids)).resumidor)
-    assert cartoes(amb) == 9
-    resumidos = {f["link"] for g in json.loads(amb.cache.read_text(encoding="utf-8"))["grupos"] for f in g["fontes"]}
-    amb.artigos = [x for x in amb.artigos if x.link in resumidos] + artigos(CONCURSOS, 3)                          # nicho novo: guarda uma vaga para ele
-    r = Roteiro(lambda nicho, vez, ids: VAZIO if nicho == CONCURSOS else um_grupo_por_materia(ids))
-    met = rodar(amb, r.resumidor)
-    assert met.reaproveitados_cache == 8                          # um ficou retido pela vaga de Concursos
-    assert cartoes(amb) == 9 and met.publicados_cache == 9
 
 
 # ------------------------------------------------------------ evidência limitada
@@ -251,7 +278,7 @@ def test_resumo_sem_versao_em_ingles_aparece_em_portugues_com_aviso():
     from datetime import datetime, timezone
     from resumos import Resumo
     from site_builder import Item, pagina_index, pagina_resumo
-    it = Item("01-x", "Politics", Resumo("Título só em português", "Texto em português.", [{"nome": "G1", "url": "https://g1.com/x"}]), None)
+    it = Item("01-x", "Politics", Resumo("Título só em português", "Texto em português.", [{"nome": "G1", "url": "https://g1.com/x"}]), "f.jpg")
     quando = datetime(2026, 11, 11, tzinfo=timezone.utc)
     assert 'lang="pt-BR"' in pagina_index([it], ["Politics"], quando) and "Portuguese only" in pagina_index([it], ["Politics"], quando)
     assert "(Portuguese only)" in pagina_resumo(it, quando) and "Ler em português" not in pagina_resumo(it, quando)

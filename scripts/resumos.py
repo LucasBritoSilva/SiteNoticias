@@ -12,12 +12,10 @@ from coleta import Artigo, normalizar_titulo
 
 MAX_FONTES_POR_GRUPO = 3
 MIN_FONTES_POR_GRUPO = 2
-TOTAL_GRUPOS = 9
-# Vagas extras pedidas à IA (fração do que falta): se um nicho vier vazio ou com menos grupos,
-# os extras dos outros nichos completam o site; a escolha final continua limitada a TOTAL_GRUPOS.
+GRUPOS_POR_NICHO = 6  # máximo de notícias exibidas por nicho
+# Vagas extras pedidas à IA (fração do que falta): grupos que ficarem sem imagem válida ou que
+# repetirem um fato são trocados pelos extras; a escolha final continua limitada a GRUPOS_POR_NICHO.
 FOLGA_VAGAS = 0.5
-# Reposição (uma única passada, no máximo um lote por nicho): teto de vagas pedidas por lote.
-MAX_VAGAS_REPOSICAO = 3
 TAMANHO_POOL = 6  # padrão de matérias por lote (o pipeline usa Config.lote_max_noticias)
 LIMIAR_SIMILARIDADE = 0.3
 MAX_POR_ASSUNTO_NO_POOL = 3
@@ -135,7 +133,7 @@ def selecionar_pool(artigos: list[Artigo], tamanho: int = TAMANHO_POOL) -> list[
 
 
 def montar_grupos(
-    brutos: list[dict], candidatos: list[Artigo], total: int = TOTAL_GRUPOS, garantir: list[str] | None = None
+    brutos: list[dict], candidatos: list[Artigo], total: int = GRUPOS_POR_NICHO, garantir: list[str] | None = None
 ) -> list[Grupo]:
     """Aplica as regras sobre os grupos propostos pelo provedor e devolve até `total`.
 
@@ -204,29 +202,31 @@ class Lote:
     excluir: tuple[str, ...] = ()
 
 
-def distribuir_vagas(artigos: list[Artigo], nichos: list[str], total: int, ja_cobertos: set[str] | None = None
-                     ) -> dict[str, int]:
-    """Reparte `total` vagas entre os nichos que têm notícia nova.
+def vagas_por_nicho(artigos: list[Artigo], nichos: list[str], ja_tem: dict[str, int],
+                    por_nicho: int = GRUPOS_POR_NICHO) -> dict[str, int]:
+    """Quantos grupos ainda faltam em cada nicho (`ja_tem`: grupos já garantidos, por `chave_nicho`),
+    sem passar do número de notícias novas do nicho. Nichos sem falta ou sem notícia nova não entram."""
+    vagas: dict[str, int] = {}
+    for n in nichos:
+        disponiveis = sum(1 for a in artigos if chave_nicho(a.nicho) == chave_nicho(n))
+        falta = min(disponiveis, por_nicho - ja_tem.get(chave_nicho(n), 0))
+        if falta > 0:
+            vagas[n] = falta
+    return vagas
 
-    Primeiro uma vaga para cada nicho ainda sem grupo (na ordem de nichos.json), depois em
-    rodízio, sem passar do número de notícias disponíveis do nicho.
-    """
-    disponiveis = {n: sum(1 for a in artigos if chave_nicho(a.nicho) == chave_nicho(n)) for n in nichos}
-    cobertos = ja_cobertos or set()
-    ordem = [n for n in nichos if disponiveis[n] and chave_nicho(n) not in cobertos]
-    ordem += [n for n in nichos if disponiveis[n] and chave_nicho(n) in cobertos]
-    vagas = {n: 0 for n in ordem}
-    restante = total
-    while restante > 0 and ordem:
-        avancou = False
-        for n in ordem:
-            if restante and vagas[n] < disponiveis[n]:
-                vagas[n] += 1
-                restante -= 1
-                avancou = True
-        if not avancou:
-            break
-    return {n: v for n, v in vagas.items() if v}
+
+def prioridade(g: Grupo) -> tuple:
+    """Ordem de preferência dentro de um nicho: resumos da IA, 2+ fontes, mais relevantes e, no
+    empate, a notícia mais recente."""
+    return (g.origem == "local", len(g.artigos) < 2, -g.relevancia, -max((ordem_cronologica(a) for a in g.artigos), default=0.0))
+
+
+def ordem_cronologica(a: Artigo) -> float:
+    from datetime import datetime
+    try:
+        return datetime.fromisoformat(a.publicado).timestamp()
+    except ValueError:
+        return 0.0
 
 
 MAX_LOTES_POR_NICHO = 3
@@ -249,7 +249,7 @@ def montar_lotes(artigos: list[Artigo], vagas: dict[str, int], tamanho_max: int)
         partes = _dividir_sem_separar_assuntos(pool, tamanho_max)
         base, sobra = divmod(n, len(partes))
         for i, parte in enumerate(partes):
-            lotes.append(Lote(nicho, max(1, base + (1 if i < sobra else 0)), parte))
+            lotes.append(Lote(nicho, min(len(parte), max(1, base + (1 if i < sobra else 0))), parte))
     return lotes
 
 

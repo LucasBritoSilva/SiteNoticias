@@ -158,11 +158,11 @@ def test_resumidor_cumpre_o_contrato_do_pipeline():
 
 # ------------------------------------------------------------ lotes e vagas
 
-def test_distribuir_vagas_cobre_nichos_e_respeita_o_disponivel():
+def test_vagas_por_nicho_completam_seis_e_respeitam_o_disponivel():
     arts = [art(i, nicho="a") for i in range(8)] + [art(20, nicho="b")] + [art(30 + i, nicho="c") for i in range(3)]
-    vagas = resumos.distribuir_vagas(arts, ["a", "b", "c", "d"], 9)
-    assert vagas == {"a": 5, "b": 1, "c": 3}                       # "d" sem notícia não recebe vaga
-    assert resumos.distribuir_vagas(arts, ["a", "b", "c"], 2, ja_cobertos={"a"}) == {"b": 1, "c": 1}
+    vagas = resumos.vagas_por_nicho(arts, ["a", "b", "c", "d"], {})
+    assert vagas == {"a": 6, "b": 1, "c": 3}                       # no máximo 6; "d" sem notícia não recebe vaga
+    assert resumos.vagas_por_nicho(arts, ["a", "b", "c"], {"a": 2, "b": 1, "c": 6}) == {"a": 4, "b": 1}   # só o que falta e há
 
 
 def test_montar_lotes_respeita_o_tamanho_maximo_por_lote():

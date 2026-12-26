@@ -9,7 +9,7 @@ from resumos import Resumo
 from site_builder import Item
 
 
-def item(i, imagem=None, titulo=None):
+def item(i, imagem="foto.jpg", titulo=None):
     return Item(
         slug=f"{i:02d}-titulo-{i}", nicho="economia",
         resumo=Resumo(titulo or f"Título <b>{i}</b> & cia", "Primeiro parágrafo.\n\nSegundo <script>x</script>.",
@@ -24,7 +24,6 @@ def item(i, imagem=None, titulo=None):
 def docs(tmp_path):
     d = tmp_path / "docs"
     (d / "img").mkdir(parents=True)
-    (d / "img" / "generica.svg").write_text("<svg/>")
     (d / "style.css").write_text("body{}")
     (d / "editar.html").write_text("<html></html>")
     return d
@@ -38,7 +37,7 @@ def test_slugify():
 def test_index_tem_cartoes_com_imagem_titulo_e_botao():
     html = site_builder.pagina_index([item(1, "a.jpg"), item(2)], ["economia"], AGORA)
     assert html.count('class="cartao"') == 2
-    assert 'src="img/a.jpg"' in html and 'src="img/generica.svg"' in html     # fallback genérico
+    assert 'src="img/a.jpg"' in html and 'src="img/foto.jpg"' in html
     assert 'href="resumos/01-titulo-1.html"' in html and "Read summary" in html
     assert "<b>1</b>" not in html and "&lt;b&gt;1&lt;/b&gt;" in html          # escapado
     assert 'name="viewport"' in html
@@ -59,7 +58,7 @@ def test_pagina_de_resumo_lista_fontes_e_escapa():
     assert 'href="https://g1.globo.com/a?x=1&amp;y=2"' in html
     assert 'rel="noopener noreferrer"' in html
     assert 'href="#"' in html and "javascript:" not in html                    # esquema perigoso barrado
-    assert 'src="../img/generica.svg"' in html and 'href="../style.css"' in html
+    assert 'src="../img/foto.jpg"' in html and 'href="../style.css"' in html
 
 
 def test_publicar_troca_apenas_o_conteudo_gerado(docs, tmp_path):
@@ -77,7 +76,7 @@ def test_publicar_troca_apenas_o_conteudo_gerado(docs, tmp_path):
     assert not (docs / "resumos" / "velho.html").exists() and not (docs / "img" / "velha.jpg").exists()
     assert (docs / "resumos" / "01-titulo-1.html").exists() and (docs / "img" / "01-titulo-1.jpg").exists()
     # arquivos fixos preservados
-    for f in ("style.css", "editar.html", "img/generica.svg"):
+    for f in ("style.css", "editar.html"):
         assert (docs / f).exists()
 
 
@@ -100,7 +99,7 @@ def item_local(i):
              "publicado": "2026-11-11T05:30:00+00:00", "trecho": "Trecho publicado pelo <b>veículo</b>."},
             {"nome": "UOL", "url": "https://uol.com.br/y", "titulo": "Outra manchete", "publicado": "", "trecho": ""},
         ], origem="local"),
-        imagem=None,
+        imagem="local.jpg",
     )
 
 
@@ -130,6 +129,8 @@ def test_24_publicar_recusa_pagina_corrompida_ou_vazia(docs, tmp_path):
     (docs / "index.html").write_text("ANTIGO")
     staging = tmp_path / ".staging"
     site_builder.gerar_site([item(1), item(2)], ["economia"], staging, AGORA)
+    (staging / "img").mkdir()
+    (staging / "img" / "foto.jpg").write_bytes(b"jpg")
     pagina = staging / "resumos" / "02-titulo-2.html"
     pagina.write_text(pagina.read_text(encoding="utf-8")[:300], encoding="utf-8")   # truncada
     with pytest.raises(RuntimeError, match="incompleta ou corrompida"):
@@ -147,3 +148,9 @@ def test_publicar_recusa_site_sem_noticias(docs, tmp_path):
     with pytest.raises(RuntimeError):
         site_builder.publicar(staging, docs)
     assert (docs / "index.html").read_text() == "ANTIGO"
+
+
+def test_noticia_sem_imagem_nao_e_gerada_sem_imagem_generica():
+    with pytest.raises(ValueError, match="só se publica notícia com imagem"):
+        site_builder.pagina_index([item(1, imagem=None)], ["economia"], AGORA)
+    assert not hasattr(site_builder, "IMAGEM_GENERICA")

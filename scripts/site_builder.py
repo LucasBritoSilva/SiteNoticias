@@ -1,6 +1,6 @@
 """Geração do site estático e publicação segura em docs/.
 
-Arquivos fixos (versionados à mão): docs/style.css, docs/editar.html, docs/img/generica.svg.
+Arquivos fixos (versionados à mão): docs/style.css e docs/editar.html.
 Arquivos gerados a cada execução: docs/index.html, docs/resumos/*.html e docs/img/<grupo>.<ext>.
 """
 from __future__ import annotations
@@ -21,7 +21,6 @@ BRASILIA = timezone(timedelta(hours=-3), "Brasília")  # UTC-3 o ano todo, sem h
 # tests/test_workflow.py confere que estes valores batem com o cron.
 HORARIOS_ATUALIZACAO = ("19:17",)
 TITULO_SITE = "News by niche"
-IMAGEM_GENERICA = "generica.svg"
 AVISOS_DE_BASE = {  # inglês: idioma principal do site
     "manchete": "Limited information: only the headlines were available because the text of the stories "
                 "could not be read. Check the original sources.",
@@ -42,7 +41,7 @@ def _lista_horarios(horarios: tuple[str, ...]) -> str:
     if len(horarios) == 1:
         return horarios[0]
     return f"{', '.join(horarios[:-1])} e {horarios[-1]}"
-GERADOS = ("index.html", "resumos")  # além de img/* (exceto a genérica)
+GERADOS = ("index.html", "resumos")  # além de img/*
 
 
 @dataclass
@@ -50,7 +49,7 @@ class Item:
     slug: str
     nicho: str
     resumo: Resumo
-    imagem: str | None  # nome do arquivo em img/, ou None para usar a genérica
+    imagem: str  # nome do arquivo em img/ (toda notícia publicada tem imagem)
     data: datetime | None = None  # quando o resumo foi gerado (None = nesta atualização)
 
     @property
@@ -126,7 +125,9 @@ def _pagina(titulo: str, corpo: str, prefixo: str, descricao: str) -> str:
 
 
 def _caminho_imagem(item: Item, prefixo: str) -> str:
-    return f"{prefixo}img/{esc(item.imagem or IMAGEM_GENERICA)}"
+    if not item.imagem:
+        raise ValueError(f"A notícia '{item.slug}' não tem imagem: só se publica notícia com imagem.")
+    return f"{prefixo}img/{esc(item.imagem)}"
 
 
 # ---------------------------------------------------------------- páginas
@@ -303,7 +304,7 @@ def publicar(staging: Path, docs: Path) -> None:
     antigos = [docs / n for n in GERADOS if (docs / n).exists()]
     img_docs = docs / "img"
     if img_docs.exists():
-        antigos += [p for p in img_docs.iterdir() if p.name != IMAGEM_GENERICA]
+        antigos += list(img_docs.iterdir())
     movidos: list[tuple[Path, Path]] = []
     try:
         for p in antigos:
@@ -327,8 +328,7 @@ def publicar(staging: Path, docs: Path) -> None:
             elif alvo.exists():
                 alvo.unlink()
         for p in img_docs.iterdir() if img_docs.exists() else []:
-            if p.name != IMAGEM_GENERICA:
-                p.unlink()
+            p.unlink()
         for original, guardado in movidos:
             original.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(guardado), str(original))

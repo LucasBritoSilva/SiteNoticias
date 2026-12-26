@@ -11,10 +11,8 @@ modelo está disponível. Só Python, nada inventado:
 from __future__ import annotations
 
 import logging
-from datetime import datetime
-
 from coleta import Artigo, normalizar_titulo
-from resumos import Grupo, chave_nicho
+from resumos import Grupo, chave_nicho, ordem_cronologica
 
 log = logging.getLogger(__name__)
 
@@ -62,7 +60,7 @@ def organizar(artigos: list[Artigo], nicho: str, quantidade: int) -> list[Grupo]
     """Até `quantidade` grupos do nicho: mais fontes primeiro, depois os mais recentes."""
     do_nicho = [a for a in artigos if chave_nicho(a.nicho) == chave_nicho(nicho)] or artigos
     grupos = agrupar_semelhantes(do_nicho)
-    grupos.sort(key=lambda g: (-len(g), -_ordem(g[0])))
+    grupos.sort(key=lambda g: (-len(g), -ordem_cronologica(g[0])))
     escolhidos = []
     for g in grupos[:max(0, quantidade)]:
         lider = g[0]
@@ -79,9 +77,3 @@ def organizar(artigos: list[Artigo], nicho: str, quantidade: int) -> list[Grupo]
              len(escolhidos), sum(1 for g in escolhidos if len(g.artigos) > 1))
     return escolhidos
 
-
-def _ordem(a: Artigo) -> float:
-    try:
-        return datetime.fromisoformat(a.publicado).timestamp()
-    except ValueError:
-        return 0.0

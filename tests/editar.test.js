@@ -63,8 +63,6 @@ teste("nichos.json do projeto: carrega e grava sem mudar nada", () => {
   const lista = Nichos.extrairLista(raw);
   Nichos.validarLista(lista);
   assert.equal(Nichos.serializar(lista), raw);
-  const concursos = lista.find((x) => x.nome === "Concursos públicos");
-  assert.equal(concursos.janela_dias, 3);
   assert.ok(lista.every((x) => x.consultas.length && x.criterios));
 });
 

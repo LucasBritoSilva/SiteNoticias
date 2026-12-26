@@ -23,7 +23,7 @@ RSS_URL = "https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-41
 USER_AGENT = "Mozilla/5.0 (compatible; SiteNoticias/1.0)"
 JANELA_HORAS = 24
 LIMITE_POR_NICHO = 10  # só as mais recentes de cada nicho seguem para a leitura e o Gemini
-LIMITE_MAXIMO_POR_NICHO = 20  # nichos com várias consultas guardam até 3 por consulta, sem passar disto
+LIMITE_MAXIMO_POR_NICHO = 20  # nichos com várias consultas guardam até 5 por consulta, sem passar disto
 # Limites de nichos.json (os mesmos de docs/editar.js).
 MAX_NICHOS = 10
 MAX_CONSULTAS_POR_NICHO = 5
@@ -105,8 +105,8 @@ class Nicho:
 
     @property
     def limite(self) -> int:
-        """Quantas notícias do nicho seguem para a leitura: 3 por consulta, entre 10 e 20."""
-        return min(LIMITE_MAXIMO_POR_NICHO, max(LIMITE_POR_NICHO, 3 * len(self.consultas)))
+        """Quantas notícias do nicho seguem para a leitura: 5 por consulta, entre 10 e 20."""
+        return min(LIMITE_MAXIMO_POR_NICHO, max(LIMITE_POR_NICHO, 5 * len(self.consultas)))
 
 
 def _texto(valor) -> str:

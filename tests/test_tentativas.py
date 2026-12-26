@@ -67,7 +67,7 @@ class Ambiente:
         self.base = base
         self.registro.mkdir()
         (self.repo / "docs" / "img").mkdir(parents=True)
-        for nome, texto in [("img/generica.svg", "<svg/>"), ("style.css", "x"), ("index.html", "VERSAO ANTERIOR\n")]:
+        for nome, texto in [("style.css", "x"), ("index.html", "VERSAO ANTERIOR\n")]:
             (self.repo / "docs" / nome).write_text(texto, encoding="utf-8")
         (self.repo / "dados").mkdir()
         (self.repo / "dados" / "resumos_gerados.json").write_text('{"versao": 1, "grupos": []}\n', encoding="utf-8")
@@ -227,8 +227,8 @@ def test_segunda_execucao_no_mesmo_dia_reaproveita_o_cache(amb):
     antes = len(amb.ler("requisicoes"))
     r = amb.ciclo("200")
     assert r.returncode == 0, r.saida
-    # A 1ª execução já completa as 9 (a reposição cobre o fato repetido que sai): a 2ª reaproveita
-    # todas e não chama o Gemini.
-    assert "Cache: 9 resumo(s) reaproveitado(s)" in r.saida, r.saida
+    # O nicho do cenário tem 25 matérias e a 1ª execução publica 6 (o máximo por nicho): a 2ª
+    # reaproveita todas do cache e não chama o Gemini.
+    assert "Cache: 6 resumo(s) reaproveitado(s)" in r.saida, r.saida
     assert len(amb.ler("requisicoes")) == antes, r.saida
-    assert "com 9 notícias" in r.saida
+    assert "com 6 notícias" in r.saida

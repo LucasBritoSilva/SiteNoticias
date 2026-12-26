@@ -25,12 +25,11 @@ def escrever(tmp_path, nichos):
 def test_nichos_json_do_projeto_e_valido():
     nichos = coleta.carregar_nichos(RAIZ / "nichos.json")
     bruto = json.loads((RAIZ / "nichos.json").read_text(encoding="utf-8"))["nichos"]
-    assert len(nichos) == len(bruto) == 6                       # nenhum nicho ignorado
+    assert len(nichos) == len(bruto) == 5                       # nenhum nicho ignorado
     assert all(not n.legado and n.consultas and n.criterios for n in nichos)
     assert sum(len(n.consultas) for n in nichos) <= coleta.MAX_CONSULTAS_TOTAL
-    concursos = next(n for n in nichos if n.nome == "IT public exams")
-    assert concursos.janela_dias == 3 and concursos.horas == 72
-    assert all(n.horas == 24 for n in nichos if n is not concursos)
+    assert not any("exam" in n.nome.lower() or "concurso" in n.nome.lower() for n in nichos)   # nicho removido
+    assert all(n.horas == 24 for n in nichos)
 
 
 def test_formato_novo_e_antigo_misturados(tmp_path):
@@ -94,8 +93,8 @@ def test_consulta_movimentada_nao_ocupa_todas_as_vagas():
     feeds = {"a": feed_xml(itens("a", 15)), "b": feed_xml(itens("b", 2, horas=5)), "c": feed_xml(itens("c", 1, horas=9))}
     r = coleta.coletar_detalhado([nicho()], AGORA, lambda q: feeds[q])
     por_consulta = {q: sum(a.consulta == q for a in r.artigos) for q in "abc"}
-    assert len(r.artigos) == nicho().limite == 10
-    assert por_consulta == {"a": 7, "b": 2, "c": 1}               # rodízio: as pequenas entram inteiras
+    assert len(r.artigos) == nicho().limite == 15
+    assert por_consulta == {"a": 12, "b": 2, "c": 1}              # rodízio: as pequenas entram inteiras
 
 
 def test_falha_parcial_de_consulta_nao_derruba_o_nicho():

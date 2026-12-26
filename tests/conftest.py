@@ -99,7 +99,6 @@ def amb(tmp_path, monkeypatch):
     """
     docs = tmp_path / "docs"
     (docs / "img").mkdir(parents=True)
-    (docs / "img" / "generica.svg").write_text("<svg/>")
     (docs / "style.css").write_text("x")
     (docs / "editar.html").write_text("x")
     (docs / "index.html").write_text("VERSAO ANTERIOR")
@@ -119,7 +118,18 @@ def amb(tmp_path, monkeypatch):
 
     monkeypatch.setattr(main.coleta, "coletar_detalhado", coletar)
     monkeypatch.setattr(main.paginas, "enriquecer_artigos", enriquecer_simulado)
-    monkeypatch.setattr(main.paginas, "imagem_do_grupo", lambda *a, **k: None)
+    estado.sem_imagem = lambda artigos: False  # o teste pode marcar grupos sem imagem válida
+
+    def imagem_simulada(artigos, pasta, nome, robots=None, sessao=None, motivos=None):
+        if estado.sem_imagem(artigos):
+            if motivos is not None:
+                motivos.append("sem imagem (simulado)")
+            return None
+        pasta.mkdir(parents=True, exist_ok=True)
+        (pasta / f"{nome}.jpg").write_bytes(b"jpg")
+        return f"{nome}.jpg"
+
+    monkeypatch.setattr(main.paginas, "imagem_do_grupo", imagem_simulada)
     estado.escrever_nichos = escrever_nichos
     estado.docs = docs
     estado.index = lambda: (docs / "index.html").read_text(encoding="utf-8")
