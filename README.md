@@ -100,15 +100,15 @@ nichos.json -> Google Notícias (RSS, consultas em rodadas entre os nichos, espa
             -> filtros: janela do nicho, termos excluídos, só português, sem vídeos/redes sociais
             -> remoção de duplicadas; até 5 notícias por consulta (rodízio entre as consultas)
             -> cache de resumos (24 h): o que já foi resumido não volta ao Gemini
-            -> lotes por nicho (até 6 notícias cada; cada lote pode devolver uns 50% a mais de grupos)
+            -> lotes por nicho (só o que falta para o limite do nicho; cada lote pode devolver uns 50% a mais de grupos)
             -> leitura das matérias (URL original, trecho, imagem; respeita robots.txt)
             -> para cada lote (com os critérios editoriais do nicho):
                  Gemini, modelo principal ── falha temporária ──> nova tentativa (≈5 s, ≈15 s)
                    └── continua falhando ──> próximo modelo da lista
                          └── todos falharam ──> modo local (sem IA) só para aquele lote
             -> só entra notícia com imagem válida (og:image, JSON-LD, <img> da matéria; logotipos são recusados)
-            -> nicho com menos de 6: uma reposição (só IA, candidatas não avaliadas)
-            -> escolha final (até 6 por nicho, por relevância e data, sem fatos repetidos)
+            -> site com menos de 6: uma reposição (só IA, candidatas não avaliadas)
+            -> escolha final (6 no site, no máximo 2 por nicho com 5 nichos, por relevância e data, sem fatos repetidos)
             -> site em pasta temporária -> validação -> troca de docs/ e dados/
 ```
 
@@ -165,7 +165,10 @@ inválida é ignorada com aviso no log; as outras continuam valendo.
   falharem. As consultas são feitas em rodadas (a 1ª de cada nicho, depois a 2ª...), para que uma
   interrupção não deixe nichos inteiros sem notícia. Depois de 3 respostas 429 seguidas, a coleta
   pausa 60 s e repete as consultas recusadas (até 2 vezes); depois disso, ou passados 7 minutos, para.
-- São publicadas até 6 notícias por nicho, priorizando as mais relevantes e recentes, sem garantia.
+- O site mostra **6 notícias no total**, priorizando as mais relevantes e recentes, sem garantia. Para
+  nenhum nicho ocupar tudo, cada um tem um limite (o total dividido pelos nichos, no mínimo 2: com 5
+  nichos, 2 cada). Primeiro entra a melhor de cada nicho; as vagas que sobram vão para as melhores
+  restantes. Isso também reduz as chamadas ao Gemini.
   **Toda notícia publicada tem imagem**: a imagem vem da matéria (og:image, twitter:image, JSON-LD,
   `image_src` ou a primeira `<img>` do artigo); logotipos, ícones e imagens padrão são recusados. Se
   um grupo não tem imagem válida, a vaga passa para o seguinte do mesmo nicho. Se faltar notícia em um

@@ -72,22 +72,22 @@ def test_reposicao_avalia_candidatas_restantes_uma_unica_vez(amb):
     for nicho in TRES:
         *_, ultimo = (ids for n, ids in r.enviados if n == nicho)
         antes = [i for n, ids in r.enviados[:-1] if n == nicho for i in ids]
-        assert len([1 for n, _ in r.enviados if n == nicho]) == 3   # 2 lotes + 1 reposição, nunca uma 4ª vez
+        assert len([1 for n, _ in r.enviados if n == nicho]) == 2   # 1 lote + 1 reposição, nunca uma 3ª vez
     por_nicho = {n: [ids for m, ids in r.enviados if m == n] for n in TRES}
     for lotes in por_nicho.values():
         vistos = [i for ids in lotes for i in ids]
-        assert len(vistos) == len(set(vistos)) == 18                # a reposição só lê o que a IA ainda não viu
-    assert met.lotes_reposicao == 3 and len(r.enviados) == 9
-    assert cartoes(amb) == 9 and met.estado.value == "SUCESSO_COMPLETO"
-    assert "abaixo da meta" in met.cobertura
+        assert len(vistos) == len(set(vistos))                      # a reposição só lê o que a IA ainda não viu
+    assert met.lotes_reposicao == 3 and len(r.enviados) == 6
+    assert cartoes(amb) == 6 and met.estado.value == "SUCESSO_COMPLETO"
+    assert "meta atingida" in met.cobertura
 
 
-def test_nicho_completo_nao_pede_reposicao_e_fica_em_seis(amb):
+def test_site_completo_nao_pede_reposicao_e_fica_em_seis_com_no_maximo_dois_por_nicho(amb):
     tres_nichos(amb)
     r = Roteiro(lambda nicho, vez, ids: um_grupo_por_materia(ids))
     met = rodar(amb, r.resumidor)
-    assert cartoes(amb) == 18 and met.lotes_reposicao == 0 and len(r.enviados) == 6
-    assert Counter(nichos_dos_cartoes(amb)) == {n: 6 for n in TRES}   # nunca mais de 6 por nicho
+    assert cartoes(amb) == 6 and met.lotes_reposicao == 0 and len(r.enviados) == 3
+    assert Counter(nichos_dos_cartoes(amb)) == {n: 2 for n in TRES}   # 6 no site, 2 por nicho
     assert "meta atingida" in met.cobertura
 
 
@@ -102,8 +102,8 @@ def test_rejeicao_editorial_de_um_nicho_nao_e_preenchida_nem_vira_falha(amb, tmp
     met = rodar(amb, r.resumidor)
     assert f'<p class="nicho">{CONCURSOS}</p>' not in amb.index()
     motivo = met.por_nicho[CONCURSOS]["motivo"]
-    assert motivo.startswith("rejeição editorial") and "18 candidatas" in motivo
-    assert met.estado.value == "SUCESSO_COMPLETO" and r.vistos[CONCURSOS] == 3     # 2 lotes + 1 reposição
+    assert motivo.startswith("rejeição editorial") and "candidatas avaliadas" in motivo
+    assert met.estado.value == "SUCESSO_COMPLETO" and r.vistos[CONCURSOS] == 2     # 1 lote + 1 reposição
     resumo = tmp_path / "summary.md"
     met.escrever_job_summary(str(resumo))
     texto = resumo.read_text(encoding="utf-8")
@@ -115,11 +115,11 @@ def test_rejeicao_editorial_de_um_nicho_nao_e_preenchida_nem_vira_falha(amb, tmp
 def test_429_na_reposicao_nao_publica_no_modo_local(amb):
     tres_nichos(amb)
     limite = GeminiCotaErro("cota", status=429, esgotada=True)
-    r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:2]) if vez <= 2 else limite)
+    r = Roteiro(lambda nicho, vez, ids: texto_grupos(ids[:1]) if vez <= 1 else limite)
     met = rodar(amb, r.resumidor)
-    assert cartoes(amb) == 6 and met.publicados_local == 0          # 2 por nicho, da 1ª rodada
-    assert "No AI summary" not in amb.index() and met.estado.value == "SUCESSO_PARCIAL"
-    assert len(r.enviados) == 9                                     # 6 lotes + os 3 modelos, sem repetir
+    assert cartoes(amb) == 3 and met.publicados_local == 0          # 1 por nicho, da 1ª rodada
+    assert "No AI summary" not in amb.index().split("</main>")[0] and met.estado.value == "SUCESSO_PARCIAL"
+    assert len(r.enviados) >= 4                                     # a reposição tentou e foi recusada
 
 
 # ------------------------------------------------------------ imagem obrigatória

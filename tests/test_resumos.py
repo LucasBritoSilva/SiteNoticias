@@ -158,11 +158,11 @@ def test_resumidor_cumpre_o_contrato_do_pipeline():
 
 # ------------------------------------------------------------ lotes e vagas
 
-def test_vagas_por_nicho_completam_seis_e_respeitam_o_disponivel():
+def test_vagas_por_nicho_respeitam_o_maximo_e_o_disponivel():
     arts = [art(i, nicho="a") for i in range(8)] + [art(20, nicho="b")] + [art(30 + i, nicho="c") for i in range(3)]
     vagas = resumos.vagas_por_nicho(arts, ["a", "b", "c", "d"], {})
-    assert vagas == {"a": 6, "b": 1, "c": 3}                       # no máximo 6; "d" sem notícia não recebe vaga
-    assert resumos.vagas_por_nicho(arts, ["a", "b", "c"], {"a": 2, "b": 1, "c": 6}) == {"a": 4, "b": 1}   # só o que falta e há
+    assert vagas == {"a": 2, "b": 1, "c": 2}  # no máximo 2 por nicho; "d" sem notícia não recebe vaga
+    assert resumos.vagas_por_nicho(arts, ["a", "b", "c"], {"a": 2, "b": 1, "c": 6}) == {"b": 1}   # só o que falta e há
 
 
 def test_montar_lotes_respeita_o_tamanho_maximo_por_lote():
@@ -258,3 +258,7 @@ def test_folga_sobe_as_vagas_sem_criar_lotes():
     resumos.acrescentar_folga(lotes, {"A": 9, "B": 3, "C": 2})
     assert [l.vagas for l in lotes] == [3, 2, 1]                  # nunca mais vagas que matérias no lote
     assert len(lotes) == 3                                        # nichos sem lote não ganham lote novo
+
+
+def test_limite_por_nicho_divide_o_total_entre_os_nichos():
+    assert [resumos.limite_por_nicho(n) for n in (1, 2, 3, 5, 10)] == [6, 3, 2, 2, 2]

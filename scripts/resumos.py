@@ -12,9 +12,9 @@ from coleta import Artigo, normalizar_titulo
 
 MAX_FONTES_POR_GRUPO = 3
 MIN_FONTES_POR_GRUPO = 2
-GRUPOS_POR_NICHO = 6  # máximo de notícias exibidas por nicho
+TOTAL_GRUPOS = 6  # notícias exibidas no site inteiro
 # Vagas extras pedidas à IA (fração do que falta): grupos que ficarem sem imagem válida ou que
-# repetirem um fato são trocados pelos extras; a escolha final continua limitada a GRUPOS_POR_NICHO.
+# repetirem um fato são trocados pelos extras; a escolha final continua limitada a TOTAL_GRUPOS.
 FOLGA_VAGAS = 0.5
 TAMANHO_POOL = 6  # padrão de matérias por lote (o pipeline usa Config.lote_max_noticias)
 LIMIAR_SIMILARIDADE = 0.3
@@ -133,7 +133,7 @@ def selecionar_pool(artigos: list[Artigo], tamanho: int = TAMANHO_POOL) -> list[
 
 
 def montar_grupos(
-    brutos: list[dict], candidatos: list[Artigo], total: int = GRUPOS_POR_NICHO, garantir: list[str] | None = None
+    brutos: list[dict], candidatos: list[Artigo], total: int = TOTAL_GRUPOS, garantir: list[str] | None = None
 ) -> list[Grupo]:
     """Aplica as regras sobre os grupos propostos pelo provedor e devolve até `total`.
 
@@ -202,10 +202,17 @@ class Lote:
     excluir: tuple[str, ...] = ()
 
 
+def limite_por_nicho(quantos_nichos: int, total: int = TOTAL_GRUPOS) -> int:
+    """Máximo de notícias de um mesmo nicho: a parte de cada um no total (pelo menos 2), para que
+    nenhum nicho ocupe o site todo. Com 5 nichos e 6 notícias, 2 por nicho."""
+    return max(2, -(-total // max(1, quantos_nichos)))
+
+
 def vagas_por_nicho(artigos: list[Artigo], nichos: list[str], ja_tem: dict[str, int],
-                    por_nicho: int = GRUPOS_POR_NICHO) -> dict[str, int]:
+                    por_nicho: int | None = None) -> dict[str, int]:
     """Quantos grupos ainda faltam em cada nicho (`ja_tem`: grupos já garantidos, por `chave_nicho`),
     sem passar do número de notícias novas do nicho. Nichos sem falta ou sem notícia nova não entram."""
+    por_nicho = por_nicho or limite_por_nicho(len(nichos))
     vagas: dict[str, int] = {}
     for n in nichos:
         disponiveis = sum(1 for a in artigos if chave_nicho(a.nicho) == chave_nicho(n))

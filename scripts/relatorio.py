@@ -72,7 +72,7 @@ class Metricas:
         if not self.meta:
             return ""
         sem = [n for n, d in self.por_nicho.items() if not d["publicadas"]]
-        texto = f"{self.publicados} de {self.meta} possíveis (até 6 por nicho)" + (
+        texto = f"{self.publicados} de {self.meta} possíveis" + (
             " (meta atingida)" if self.publicados >= self.meta else " (abaixo da meta)")
         return texto + (f"; sem publicação: {', '.join(sem)}" if sem else "; todos os nichos com publicação")
 

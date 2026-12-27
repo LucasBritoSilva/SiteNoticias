@@ -25,12 +25,12 @@
     {
       "nome": "Entertainment",
       "consultas": [
-        "Steam OR \"Epic Games\" OR \"jogos gratuitos\"",
-        "\"jogos de PC\" OR \"jogos indie\" OR games",
-        "anime OR animes OR mangás",
-        "\"One Piece\""
+        "Pokémon OR Pokemon",
+        "\"One Piece\"",
+        "\"Attack on Titan\" OR \"Shingeki no Kyojin\"",
+        "\"Dan Da Dan\" OR Dandadan"
       ],
-      "criterios": "Manter equilíbrio aproximado entre games e animes ou mangás. Priorizar jogos de PC, Steam, Epic Games, jogos gratuitos, promoções relevantes, jogos independentes, anúncios de jogos e notícias da indústria. Considerar RPG, estratégia, ação e aventura, sobrevivência, soulslike, multiplayer competitivo, futebol, FPS, simulação e mundo aberto. Em animes e mangás, destacar One Piece, novos capítulos, anúncios de temporadas, recomendações, autores, estúdios e cultura geek. Considerar shonen, seinen, isekai, ação, mistério e suspense. Permitir spoilers com aviso explícito antes da revelação, sem spoilers nos títulos.",
+      "criterios": "Cobrir somente Pokémon, One Piece, Attack on Titan (Shingeki no Kyojin) e Dan Da Dan, com equilíbrio aproximado entre eles. Priorizar anúncios de anime e temporadas, novos capítulos de mangá, filmes, jogos e cartas oficiais da franquia, lançamentos, autores, estúdios e eventos. Descartar notícias sobre jogos em geral, Steam, Epic Games e outros animes ou franquias. Permitir spoilers com aviso explícito antes da revelação, sem spoilers nos títulos.",
       "excluir": []
     },
     {

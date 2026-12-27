@@ -141,40 +141,55 @@ class Imagens:
 
 
 def selecionar(candidatos: list[Grupo], nichos: list[str], imagens: Imagens,
-               por_nicho: int = resumos.GRUPOS_POR_NICHO) -> list[Grupo]:
-    """Até `por_nicho` grupos em cada nicho (na ordem de nichos.json), só com imagem válida.
+               total: int = resumos.TOTAL_GRUPOS, por_nicho: int | None = None) -> list[Grupo]:
+    """Até `total` grupos no site, só com imagem válida e no máximo `por_nicho` em cada nicho.
 
-    Dentro do nicho valem a relevância e a data (`resumos.prioridade`); um grupo sem imagem, ou que
-    repete um fato já escolhido, é pulado e o seguinte da fila ocupa a vaga."""
+    Primeiro a melhor de cada nicho (na ordem de nichos.json); as vagas que sobram vão para as
+    melhores restantes, de qualquer nicho. Vale `resumos.prioridade` (relevância e data). Um grupo sem
+    imagem, ou que repete um fato já escolhido, é pulado. O resultado sai agrupado por nicho."""
+    por_nicho = por_nicho or resumos.limite_por_nicho(len(nichos), total)
     ordenados = sorted(candidatos, key=resumos.prioridade)
-    imagens.preparar([g for n in nichos for g in [x for x in ordenados if resumos.chave_nicho(x.nicho)
-                                                  == resumos.chave_nicho(n)][:por_nicho + 2]])
+    por = {resumos.chave_nicho(n): [g for g in ordenados if resumos.chave_nicho(g.nicho) == resumos.chave_nicho(n)]
+           for n in nichos}
+    imagens.preparar([g for fila in por.values() for g in fila[:por_nicho + 2]])
     escolhidos: list[Grupo] = []
-    for nicho in nichos:
-        quantos = 0
-        for g in ordenados:
-            if quantos >= por_nicho:
+    quantos: Counter = Counter()
+
+    def tentar(g: Grupo) -> None:
+        chave = resumos.chave_nicho(g.nicho)
+        if len(escolhidos) >= total or quantos[chave] >= por_nicho or g in escolhidos:
+            return
+        if len(resumos.remover_duplicados(escolhidos + [g])) == len(escolhidos) or not imagens(g):
+            return
+        escolhidos.append(g)
+        quantos[chave] += 1
+
+    for n in nichos:  # 1ª passada: a melhor de cada nicho (a próxima da fila se faltar imagem)
+        for g in por[resumos.chave_nicho(n)]:
+            tentar(g)
+            if quantos[resumos.chave_nicho(n)]:
                 break
-            if resumos.chave_nicho(g.nicho) != resumos.chave_nicho(nicho):
-                continue
-            if len(resumos.remover_duplicados(escolhidos + [g])) == len(escolhidos) or not imagens(g):
-                continue
-            escolhidos.append(g)
-            quantos += 1
-    return escolhidos
+    for g in ordenados:  # 2ª passada: as vagas que sobraram, pelas melhores restantes
+        tentar(g)
+    ordem = {resumos.chave_nicho(n): i for i, n in enumerate(nichos)}
+    return sorted(escolhidos, key=lambda g: (ordem.get(resumos.chave_nicho(g.nicho), len(ordem)),
+                                             resumos.prioridade(g)))
 
 
 def repor(novos: list, avaliados: set[str], escolhidos: list[Grupo], nichos: list[str], config_nichos: dict,
           resumidor, met: Metricas, enriquecer, tamanho_lote: int,
-          por_nicho: int = resumos.GRUPOS_POR_NICHO) -> list[Grupo]:
-    """Uma única passada para completar os nichos com menos de `por_nicho` notícias (com imagem),
-    usando candidatas que a IA ainda não viu.
+          por_nicho: int | None = None, total: int = resumos.TOTAL_GRUPOS) -> list[Grupo]:
+    """Uma única passada, só se o site tem menos de `total` notícias: completa os nichos com menos de
+    `por_nicho` (com imagem), usando candidatas que a IA ainda não viu.
 
     No máximo um lote por nicho, os mais desfalcados primeiro. Os limites de chamadas, tempo e
     tokens do Gemini continuam valendo. Sem modo local: não se publica a mais sem a IA."""
     if resumidor is None:
         return []
     extras: list[Grupo] = []
+    if len(escolhidos) >= total:
+        return extras
+    por_nicho = por_nicho or resumos.limite_por_nicho(len(nichos), total)
     quantos = Counter(resumos.chave_nicho(g.nicho) for g in escolhidos)
     for nome in sorted(nichos, key=lambda n: quantos[resumos.chave_nicho(n)]):
         faltam = por_nicho - quantos[resumos.chave_nicho(nome)]
@@ -263,7 +278,7 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     met.consultas = list(resultado.consultas)
     met.coletadas, met.duplicadas, met.mantidas = resultado.coletadas, resultado.duplicadas, len(artigos)
     met.descartes.update(resultado.descartes)
-    met.meta = resumos.GRUPOS_POR_NICHO * len(nichos)
+    met.meta = resumos.TOTAL_GRUPOS
     for nome in nichos:
         d = met.nicho(nome)
         linhas = [c for c in met.consultas if c["nicho"] == nome]
@@ -274,7 +289,7 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
 
     # 1) Resumos da IA das últimas 24 h não vão de novo ao Gemini.
     entradas = cache.carregar(arquivo_cache, agora)
-    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.GRUPOS_POR_NICHO,
+    reaproveitadas, novos_artigos = cache.planejar(entradas, artigos, resumos.limite_por_nicho(len(nichos)),
                                                    met.nichos_com_falha, nichos)
     met.reaproveitados_cache = len(reaproveitadas)
     for a in novos_artigos:
@@ -318,13 +333,13 @@ def _executar(raiz, resumidor, sessao, agora, cfg, met, docs, staging, arquivo_c
     # gastar o limite do Google antes das matérias novas).
     enriquecer([a for g in grupos_cache for a in g.artigos if not a.imagem_url])
 
-    # 3) Só se publica notícia com imagem: até 6 por nicho, as mais relevantes e recentes.
+    # 3) Só se publica notícia com imagem: 6 no total, as mais relevantes e recentes.
     imagens = Imagens(staging / "img", robots, sessao)
     candidatos = grupos_cache + novos_ia + locais
     grupos = selecionar(candidatos, nichos, imagens)
     extras = repor(novos_artigos, avaliados, grupos, nichos, por_nome, resumidor, met, enriquecer,
                    cfg.lote_max_noticias)
-    if extras:  # nichos com menos de 6: uma reposição com candidatas ainda não avaliadas
+    if extras:  # menos de 6 no site: uma reposição com candidatas ainda não avaliadas
         novos_ia += extras
         candidatos += extras
         grupos = selecionar(candidatos, nichos, imagens)

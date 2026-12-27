@@ -208,7 +208,7 @@ def test_26_execucao_repetida_nao_duplica_noticias_nem_chama_o_gemini(amb):
     assert not any(i in cached for p in cliente.prompts for i in ids_do_prompt(p))
     h2 = re.findall(r"<h2>(.*?)</h2>", segunda)
     assert len(h2) == len(set(h2)) == cartoes(amb)                    # nenhuma notícia repetida
-    assert set(re.findall(r"<h2>(.*?)</h2>", primeira)) <= set(h2)    # o que já estava no ar continua
+    assert len(h2) == 6 == len(re.findall(r"<h2>(.*?)</h2>", primeira))  # 6 no site; as mais relevantes/recentes podem trocar
     ids = [e.id for e in cache.carregar(amb.cache, AGORA + timedelta(hours=2))]
     assert len(ids) == len(set(ids))
 
