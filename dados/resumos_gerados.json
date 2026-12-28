@@ -2,738 +2,108 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "e5ee3e8be7ce",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Kim Kataguiri protocola projeto para proibir split payment no varejo",
-      "resumo": "O deputado federal Kim Kataguiri (Missão-SP) protocolou um projeto de lei complementar para proibir o mecanismo de split payment em compras realizadas por consumidores finais. A proposta altera a regulamentação da reforma tributária sobre o consumo, sancionada em janeiro de 2025, sem modificar alíquotas ou instituir isenções.\n\nDe acordo com o parlamentar, o recolhimento automático de impostos no momento da liquidação financeira retira recursos essenciais do capital de giro dos fornecedores. Kataguiri argumenta que a falta desse caixa temporário forçará empresários a buscarem crédito ou a anteciparem recebíveis, o que pode impactar a margem para descontos e resultar em aumento de preços, com maior vulnerabilidade para o varejo e para as micro e pequenas empresas.",
-      "fontes": [
-        {
-          "nome": "Claudio Dantas",
-          "url": "https://claudiodantas.com.br/kim-kataguiri-apresenta-projeto-para-barrar-split-payment-no-varejo/",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEpfMk42SjdJUTRsVUFQNmozUldSVEdvbjhsSWhSUU5mVHVfc1dfSWx4ejV2XzM0SGRQLTBrY3FKOTR1TjZTQ0JsM2I3QkxXNVZOUnlLVnBuZ0JvdExOV1ZXQ0Z1NzJmSjRWWHRmZVdkTXlJUUJ6b3RDZVdnZkdZcC0zUFMwb3NtWjQ5SDFQa2ZRMk9xQU41RUtGSTZiZw?oc=5",
-          "imagem_url": "https://claudiodantas.com.br/wp-content/uploads/2025/03/IMG_2339.webp",
-          "titulo": "Kim Kataguiri apresenta projeto para barrar split payment no varejo",
-          "publicado": "2026-12-25T23:23:46+00:00"
-        },
-        {
-          "nome": "Portal da Câmara dos Deputados",
-          "url": "https://www.camara.leg.br/deputados/204536",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ScWhvWlhORjJDeUcwR3NFU0E3blRmMXA4QW5xblE2YTZVWjhYREFNR2VpRzZtWktjeEh4QnJlSVNPdVdpSUczT2FjTnJRSEpJenRyNg?oc=5",
-          "imagem_url": "https://www.camara.leg.br/internet/deputado/bandep/pagina_do_deputado/204536.jpg",
-          "titulo": "Deputado Federal Kim Kataguiri",
-          "publicado": "2026-12-25T18:21:59+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Kim Kataguiri files bill to ban split payment in retail",
-      "resumo_en": "Federal deputy Kim Kataguiri (Missão-SP) has filed a complementary bill to ban the split payment mechanism in purchases made by final consumers. The proposal alters the regulation of the consumption tax reform enacted in January 2025 without modifying tax rates or establishing exemptions.\n\nAccording to the congressman, the automatic tax collection at the moment of financial settlement drains essential working capital from suppliers. Kataguiri argues that the absence of this temporary cash flow will force business owners to seek credit or anticipate receivables, which could impact profit margins for discounts and lead to price increases, posing greater vulnerability to retail and micro and small businesses."
-    },
-    {
-      "id": "b3e1074230c1",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "IT public exams",
-      "relevancia": 8.0,
-      "titulo": "Banco do Nordeste anuncia concurso público para 2027 com vagas de nível superior em TI",
-      "resumo": "O Banco do Nordeste anunciou a realização de um novo concurso público para 2027, com a oferta total de 744 oportunidades, entre vagas imediatas e formação de cadastro de reserva. O anúncio foi feito pelo presidente da instituição, Paulo Câmara, através das redes sociais.\n\nDo total de vagas, 186 serão para contratação imediata e 558 para cadastro de reserva. Entre os cargos previstos, há oportunidades para analista bancário (nível médio) e para especialista técnico (nível superior), sendo esta última categoria contemplando vagas para a área de análise de sistemas, além de outras especialidades como medicina do trabalho, serviço social, engenharia de segurança do trabalho, engenharia ambiental e advocacia.\n\nA organização do certame ficará sob a responsabilidade da Fundação Getulio Vargas (FGV). Até o momento, o Banco do Nordeste não divulgou a data de publicação do edital, nem o cronograma detalhado de inscrições e de aplicação das provas.",
-      "fontes": [
-        {
-          "nome": "Repórter Ceará",
-          "url": "https://reporterceara.com.br/2026/12/25/banco-do-nordeste-anuncia-concurso-publico-para-2027-com-744-oportunidades-veja-cargos-e-salarios/",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS1VrMko4d1BKRGZSaUh0anVfeTRxdVVpZ0g3VEpJWjhxQjRueTFKYl84c05YWGpoOFFqN2ZkdmtuTGRIQmYyTEJzeVZIYlJiLTlCQ3U4UFpuekVJT1M5MXpTQWt0aTlEUlI4OHJlb3czdjlpSnRCcmwwd2ZUU09xaDFlWVVHYnpqQjhvd09OaElfYVNVRmF6WXNHWTN0QlN3aVNzOHA4OFBCSGhNdGNvRDhtajNwRGV4S29oM1pJOU5ESFBRTnpHa3dpV2VOSVI2WUs0dtIB1AFBVV95cUxOS1VrMko4d1BKRGZSaUh0anVfeTRxdVVpZ0g3VEpJWjhxQjRueTFKYl84c05YWGpoOFFqN2ZkdmtuTGRIQmYyTEJzeVZIYlJiLTlCQ3U4UFpuekVJT1M5MXpTQWt0aTlEUlI4OHJlb3czdjlpSnRCcmwwd2ZUU09xaDFlWVVHYnpqQjhvd09OaElfYVNVRmF6WXNHWTN0QlN3aVNzOHA4OFBCSGhNdGNvRDhtajNwRGV4S29oM1pJOU5ESFBRTnpHa3dpV2VOSVI2WUs0dg?oc=5",
-          "imagem_url": "https://reporterceara.com.br/wp-content/uploads/2026/11/UMA-IMAGEM-2026-11-26T175712.781.jpg",
-          "titulo": "Banco do Nordeste anuncia concurso público para 2027 com 744 oportunidades; veja cargos e salários",
-          "publicado": "2026-12-25T14:06:35+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Banco do Nordeste announces public exam for 2027 with IT higher education positions",
-      "resumo_en": "Banco do Nordeste announced a new public examination for 2027, offering a total of 744 opportunities, including immediate vacancies and a reserve pool. The announcement was made by the institution's president, Paulo Câmara, via social media.\n\nOut of the total vacancies, 186 will be for immediate hiring and 558 for the reserve pool. Among the planned positions, there are opportunities for bank analyst (mid-level) and technical specialist (higher education), the latter category including vacancies for systems analysis, as well as other specialties such as occupational medicine, social work, occupational safety engineering, environmental engineering, and law.\n\nThe organization of the competition will be the responsibility of Fundação Getulio Vargas (FGV). To date, Banco do Nordeste has not released the publication date of the notice, nor the detailed schedule for registration and test application."
-    },
-    {
-      "id": "203ecc570558",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "Anthropic consolida liderança em IA corporativa com Claude 5.6 e automação interna",
-      "resumo": "A Anthropic consolidou sua liderança no setor de inteligência artificial corporativa com o lançamento dos modelos Claude 5.6 e novas soluções de automação interna.",
-      "fontes": [
-        {
-          "nome": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlY2anhaYlc2eVplM0o3bkRaX2FEVnJFT2ZDenBUbFNZYkhxWWVxaHVLQ2w5UTZhRzRvUzFyUVdRVHQtRGVIQVdPaVgtUlFfZGRTLTdBM1pwYVFTeE12eV9EaU0wb3p0QXl1X0FqVy1DblU2bGluaU9ZNEc3SVJ3eUpLYm94LXJHWHFxWUpObFFLOEI1cFozZmh0MGhwcjlxanBuLXRSR3FjRUM4R0VqWUdHbXRYdkJTRnQ0ZTBB?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlY2anhaYlc2eVplM0o3bkRaX2FEVnJFT2ZDenBUbFNZYkhxWWVxaHVLQ2w5UTZhRzRvUzFyUVdRVHQtRGVIQVdPaVgtUlFfZGRTLTdBM1pwYVFTeE12eV9EaU0wb3p0QXl1X0FqVy1DblU2bGluaU9ZNEc3SVJ3eUpLYm94LXJHWHFxWUpObFFLOEI1cFozZmh0MGhwcjlxanBuLXRSR3FjRUM4R0VqWUdHbXRYdkJTRnQ0ZTBB?oc=5",
-          "imagem_url": "",
-          "titulo": "Anthropic consolida liderança em IA corporativa com modelos Claude 5.6 e automação interna",
-          "publicado": "2026-12-26T00:47:15+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Anthropic solidifies corporate AI leadership with Claude 5.6 models and internal automation",
-      "resumo_en": "Anthropic has solidified its leadership in the corporate artificial intelligence sector with the launch of the Claude 5.6 models and new internal automation solutions."
-    },
-    {
-      "id": "8c61d92fcc4d",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 8.0,
-      "titulo": "Deathloop fica disponível gratuitamente na Epic Games Store por 24 horas",
-      "resumo": "O jogo Deathloop está sendo oferecido de graça na Epic Games Store por um período de 24 horas.",
-      "fontes": [
-        {
-          "nome": "culpadolag.com.br",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zZDRaNmltSjhkeXExTmM4LU9NSnNWRWhnRTVoMXI3c1NXdDRSU196NWx2enpacUw2MEpQbXctR0kxbzNNdk9JdTY4YXpLMTBsUFBub24wZ3gzZktBZjR4Q1R3T2pBaHpKVFdiMXQ5NklzZU40U09KeTln?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zZDRaNmltSjhkeXExTmM4LU9NSnNWRWhnRTVoMXI3c1NXdDRSU196NWx2enpacUw2MEpQbXctR0kxbzNNdk9JdTY4YXpLMTBsUFBub24wZ3gzZktBZjR4Q1R3T2pBaHpKVFdiMXQ5NklzZU40U09KeTln?oc=5",
-          "imagem_url": "",
-          "titulo": "Deathloop grátis na Epic Games Store por 24h",
-          "publicado": "2026-12-26T00:25:15+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Deathloop is available for free on the Epic Games Store for 24 hours",
-      "resumo_en": "The game Deathloop is being offered for free on the Epic Games Store for a 24-hour period."
-    },
-    {
-      "id": "3ca1bb7a6623",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 8.0,
-      "titulo": "Segunda temporada do anime Firefly Wedding é anunciada",
-      "resumo": "Foi anunciada a produção da segunda temporada do anime Firefly Wedding.",
-      "fontes": [
-        {
-          "nome": "AnimeNew",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOXhKWlBWY2hDbVYyTWQ2bjR5bnNmaWFJTWhwcFNabUd6cV80VEwzT3c4UXh4cTl5MUdZcy1Ka3R6WDlIYms3eGgxRlNwS3dlRUZfVmxTTlVGbGhwdGdqNE1fX1RrQkt1UmxaNGVJWQ?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOXhKWlBWY2hDbVYyTWQ2bjR5bnNmaWFJTWhwcFNabUd6cV80VEwzT3c4UXh4cTl5MUdZcy1Ka3R6WDlIYms3eGgxRlNwS3dlRUZfVmxTTlVGbGhwdGdqNE1fX1RrQkt1UmxaNGVJWQ?oc=5",
-          "imagem_url": "",
-          "titulo": "Firefly Wedding: Anunciada 2ª temporada do anime",
-          "publicado": "2026-12-26T00:23:38+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Second season of Firefly Wedding anime announced",
-      "resumo_en": "The production of the second season of the Firefly Wedding anime has been announced."
-    },
-    {
-      "id": "3091b25cb527",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Sports",
-      "relevancia": 8.0,
-      "titulo": "Ricardinho ganha aval e inicia reformulação no futebol do Corinthians",
-      "resumo": "Ricardinho recebeu aval para iniciar o processo de reformulação no futebol do Corinthians.",
-      "fontes": [
-        {
-          "nome": "UOL",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmZaWDJ2WDYyajh3U1dTOGZyMkEtUEF3RXBtNjVxY1YyWmUxY0VSZ1lvYjJwdU5rOWtPNm1PZnYzMEc2OUtvV2xLc1puQ1o1QVRCX2lkSUk3OEdiNk5sT2JVVV9ENkQzUlB4Ykx0enptWkZ5Z2FobTk2Ni1oSlVaMzk1VnBlTWZzOHpuT3d5Y2FvMnpVdmtWT1ZuR3pRc1lWQ1JzMzV6SU50UU5DdXBVLWI1Vk13SkNqcW9jZkRtTEVLbHRtaGpVajFuNWRYcFNHVEpMcnJ1Njg?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmZaWDJ2WDYyajh3U1dTOGZyMkEtUEF3RXBtNjVxY1YyWmUxY0VSZ1lvYjJwdU5rOWtPNm1PZnYzMEc2OUtvV2xLc1puQ1o1QVRCX2lkSUk3OEdiNk5sT2JVVV9ENkQzUlB4Ykx0enptWkZ5Z2FobTk2Ni1oSlVaMzk1VnBlTWZzOHpuT3d5Y2FvMnpVdmtWT1ZuR3pRc1lWQ1JzMzV6SU50UU5DdXBVLWI1Vk13SkNqcW9jZkRtTEVLbHRtaGpVajFuNWRYcFNHVEpMcnJ1Njg?oc=5",
-          "imagem_url": "",
-          "titulo": "Ricardinho ganha aval e inicia reformulação no futebol do Corinthians",
-          "publicado": "2026-12-26T00:11:30+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Ricardinho gets approval and begins overhaul in Corinthians' football",
-      "resumo_en": "Ricardinho received approval to begin the overhaul process in Corinthians' football department."
-    },
-    {
-      "id": "9d11d1f3c99a",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "Regional news",
-      "relevancia": 8.0,
-      "titulo": "Mato Grosso do Sul deve registrar temperaturas de até 40°C entre quinta e sexta-feira",
-      "resumo": "O estado de Mato Grosso do Sul deve registrar temperaturas máximas de até 40°C entre quinta-feira (31) e sexta-feira (1).",
-      "fontes": [
-        {
-          "nome": "Canal Rural",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmxFMG5TWm4yeDlrbzU3TkR6WjZCaU10d3hhbzlJSnRNTXh1dG9OOVZIV1h6RXJuOWNNVGgyZW8xdTB1em0zenRkaldoS1NyZGt2YzRxVnNsTklycmdQZVpHMUtINVJvQkJLRUtmUkhMbXFVUkdza1F0QnMxckF4Q2ZqRC1vekdZRThacGtYN19sVVJNOU5rNDBzZm9WcnljVkx3dDJpQjczdlVtakZvdFpRd0EzdnVZNjhRZkJiMTRnRzZRSDVydGJNQi02NWxBSXc?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmxFMG5TWm4yeDlrbzU3TkR6WjZCaU10d3hhbzlJSnRNTXh1dG9OOVZIV1h6RXJuOWNNVGgyZW8xdTB1em0zenRkaldoS1NyZGt2YzRxVnNsTklycmdQZVpHMUtINVJvQkJLRUtmUkhMbXFVUkdza1F0QnMxckF4Q2ZqRC1vekdZRThacGtYN19sVVJNOU5rNDBzZm9WcnljVkx3dDJpQjczdlVtakZvdFpRd0EzdnVZNjhRZkJiMTRnRzZRSDVydGJNQi02NWxBSXc?oc=5",
-          "imagem_url": "",
-          "titulo": "Mato Grosso do Sul deve ter máximas de até 40°C entre quinta-feira (31) e sexta-feira (1)",
-          "publicado": "2026-12-26T01:08:09+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "manchete",
-      "titulo_en": "Mato Grosso do Sul is expected to record temperatures of up to 40°C between Thursday and Friday",
-      "resumo_en": "The state of Mato Grosso do Sul is expected to record maximum temperatures of up to 40°C between Thursday (31) and Friday (1)."
-    },
-    {
-      "id": "97ef37a32c9e",
-      "gerado_em": "2026-12-26T02:24:11.786535+00:00",
-      "nicho": "IT public exams",
-      "relevancia": 7.0,
-      "titulo": "Concurso IFSP encerra inscrições com vagas para tecnologia da informação",
-      "resumo": "O Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP) está na última semana de inscrições para o seu concurso público voltado a cargos técnico-administrativos. O prazo para participar se encerra no dia 4 de janeiro. Entre as oportunidades, há vagas para funções de tecnologia, como Técnico de Laboratório em Informática e Analista de Tecnologia da Informação com foco em Ciência de Dados.\n\nPara o cargo de Técnico de Laboratório em Informática, que exige nível técnico, são oferecidas três vagas com salário inicial de R$ 3.181,39. Já para Analista de Tecnologia da Informação na área de Ciência de Dados, que exige ensino superior, há uma vaga com vencimento de R$ 5.215,39. Os servidores também contam com benefícios como auxílio-alimentação de R$ 1.192, auxílio-transporte, auxílio pré-escolar e auxílio para saúde suplementar.\n\nAs inscrições devem ser realizadas no site do próprio IFSP, com taxas de R$ 120 para nível técnico e R$ 150 para superior, com pagamento permitido até o dia 5 de janeiro. O processo seletivo consistirá em uma única etapa de prova objetiva, composta por 50 questões de múltipla escolha. A aplicação está prevista para o dia 31 de janeiro de 2027 na cidade de São Paulo.",
-      "fontes": [
-        {
-          "nome": "JC Concursos",
-          "url": "https://jcconcursos.com.br/noticia/concursos/concurso-ifsp-ultima-semana-de-inscricao-para-cargos-tecnico-administrativos-147295",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVElUc2ZSX0diTjNMOGhfVlJ2cGxRYzJvU19yaE4xVFB3c054bjFMT1N4X3ZDZnRoMVhMeDZtQTlYbXpTUGlhLXVzc3NYdVhyVkdXNW8tSHhxV0JtY0dDX21lREJ2X1FHdkpqNGg4eTktekp1bXQyRFNHNlFSSE9ibFBtdTE3SU45NGx2YnJKNUUwVmJSN2dBQ1BpbDRYMlVTVUVMTDF2YjVWSHF5c1R6dU1QNWxBcHNlR1FBb0hmMFRwZnlNN3lZ0gHMAUFVX3lxTE1MVzI4WFIxcWpQRG04bmRYVW42ak4yMWwwZVBwVkxpSE5kU3cxdjM1dnpyUmZ2VU5NQXNkdFV4NXZBVVI3MXJsRjQwZU1YdzIzYW53RTd2YXQ1N1FQcE5jVlZlX1hOMDJQbThTLTBWOHdVZHdJQ0p4NmlyMGVoWkU4bzduUE1TZ2lFR19ndzNsT2U1SEJ2cEg0WXVQRFpwbEVBZ2kzc0FoampYNF84SHNIME9OUHhLUFZCNFdYVUFrRWZ6ajNwLXJ3WWJCTQ?oc=5",
-          "imagem_url": "https://jcconcursos.com.br/media/uploads/noticia/concurso-ifsp-foto-divulgacao-3.jpg",
-          "titulo": "Concurso IFSP: última semana de inscrição para cargos técnico-administrativos",
-          "publicado": "2026-12-23T16:30:15+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "IFSP opens final week of registration for public competition with IT positions",
-      "resumo_en": "The Federal Institute of Education, Science and Technology of São Paulo (IFSP) is in its final week of registration for a public competition aimed at administrative-technical positions. The deadline to apply ends on January 4. The opportunities include technology positions such as Computer Laboratory Technician and Information Technology Analyst specializing in Data Science.\n\nFor the Computer Laboratory Technician position, which requires technical-level education, three vacancies are offered with an initial salary of R$ 3,181.39. For the Information Technology Analyst position in Data Science, which requires higher education, there is one vacancy with a salary of R$ 5,215.39. Employees also receive benefits such as a R$ 1,192 meal allowance, transportation assistance, preschool assistance, and supplemental health care assistance.\n\nRegistration must be completed on the official IFSP website, with fees of R$ 120 for the technical level and R$ 150 for the higher education level, and payment allowed until January 5. The selection process will consist of a single objective exam stage composed of 50 multiple-choice questions. The test is scheduled to take place on January 31, 2027, in the city of São Paulo."
-    },
-    {
-      "id": "0df3e6138c3c",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Politics",
-      "relevancia": 9.0,
-      "titulo": "Polícia Federal prende advogado em Minas Gerais por incitar atentado contra Lula",
-      "resumo": "A Força Integrada de Combate ao Crime Organizado em Minas Gerais (FICCO/MG) prendeu neste sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva, apoiadores e militantes do PT. A abordagem foi realizada pela Polícia Rodoviária Federal (PRF).\n\nO inquérito foi aberto na última terça-feira (22) a pedido de deputados do PT, após a circulação de um vídeo publicado no Instagram em que Sathler convoca seguidores a praticar atos violentos e sugere um ataque contra o presidente no dia da posse, marcada para 5 de janeiro. Nas redes sociais, o investigado se identifica como apoiador do senador Flávio Bolsonaro (PL-RJ).\n\nSegundo apuração do SBT News, a prisão foi impulsionada por um novo vídeo divulgado pelo advogado em um perfil recém-criado, no qual ele estimulava atos de violência ainda mais explícitos, sugerindo que as pessoas desfilem com a cabeça de Lula. Após a detenção, o suspeito foi encaminhado à Delegacia de Polícia Federal em Uberlândia (MG), e as investigações prosseguem.",
-      "fontes": [
-        {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkZNVTBrUkRfS2dJT1JBc1lJZVBnRXV2S2x4LVppSjB2V29PSFJyNFpLVjNOS3FqRDdNYkVxNm1KQksxcVZpUHJjdEo2TmRybVpCekF3ZTZubjQ4ZVc4T2dMQl9Oa3dFLW5scThzbXlnZmRyNVBkYmlzNUpvcURMZjFZanNsT3NJMEEwT0U2TjZGdlNGbHQ0RGtKMTl3djZaTXdvZ1RDMW1qbGM?oc=5",
-          "imagem_url": "https://sbtnews.sbt.com.br/imagens/Agente_da_Policia_Federal_Divulgacao_PF_97bfcfb67c.jpg",
-          "titulo": "PF prende advogado investigado por incentivar atentado contra Lula",
-          "publicado": "2026-12-26T22:47:55+00:00"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/pf-prende-advogado-que-ameacou-matar-lula-e-apoiadores/",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEswSEVhQXZXTFp4UUdKd1E4S1ZOa3V5QmdaRDVhSldwTmpZR3pwWS1CQllqbEZFSVB1dDVmNW41U3dOajBHSzFyM2VJNjhVdWRMTEY2SlloVk9VSE5ER1VEa01iYlo2RlFPUFNRQnNsSFlEQmtVSHFTV2JjQzhka2Zac0RPaTF4b2hpeU9ja1RKRGp4ZHNNVw?oc=5",
-          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/PF.webp?w=768&h=432&crop=1",
-          "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores",
-          "publicado": "2026-12-26T21:20:09+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Federal Police arrest lawyer in Minas Gerais for inciting attack against Lula",
-      "resumo_en": "The Integrated Force for Combating Organized Crime in Minas Gerais (FICCO/MG) arrested lawyer Matheus Diniz Sathler Garcia on Saturday (26). He is under investigation for inciting an attack against President Luiz Inácio Lula da Silva, supporters, and PT militants. The approach was carried out by the Federal Highway Police (PRF).\n\nThe inquiry was opened on Tuesday (22) at the request of PT deputies following the circulation of an Instagram video in which Sathler calls on followers to engage in violent acts and suggests an attack against the president on inauguration day, scheduled for January 5. On social media, the suspect identifies himself as a supporter of Senator Flávio Bolsonaro (PL-RJ).\n\nAccording to reporting by SBT News, the arrest was driven by a new video posted by the lawyer on a newly created profile, in which he stimulated even more explicit acts of violence and suggested parading with Lula's head. Following the detention, the suspect was forwarded to the Federal Police Station in Uberlândia (MG), and investigations are ongoing."
-    },
-    {
-      "id": "b7a7e68cda86",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Lula anuncia governadora Fátima Bezerra como a nova ministra das Mulheres",
-      "resumo": "O presidente Luiz Inácio Lula da Silva anunciou, neste sábado (26), a governadora do Rio Grande do Norte, Fátima Bezerra (PT), de 71 anos, como a nova ministra das Mulheres. O anúncio foi feito durante uma transmissão ao vivo com o deputado federal Janones e marcou a definição da composição ministerial para o novo mandato que começa em janeiro de 2027. Ela substituirá a atual ministra, Márcia Lopes, que já foi comunicada da mudança.\n\nDurante a live, Lula elogiou a trajetória e o papel político de Fátima Bezerra nas eleições de 2026, destacando que ela abriu mão de disputar uma vaga no Senado para apoiar a eleição do novo governador do estado, Cadu Xavier. Fátima encerra seu segundo mandato consecutivo à frente do governo potiguar, onde administrava um orçamento de R$ 25,67 bilhões, e passará a comandar a pasta federal, cujo orçamento estimado para 2027 é de R$ 447,5 milhões.\n\nFiliada ao PT desde 1981, Fátima Bezerra é formada em Pedagogia pela UFRN e iniciou sua vida pública no movimento sindical da educação. Ao longo de sua carreira, atuou como deputada estadual, deputada federal e senadora, além de governadora por oito anos, retornando agora ao primeiro escalão do governo federal.",
-      "fontes": [
-        {
-          "nome": "MT Esporte",
-          "url": "https://mtesporte.com.br/poltica/lula-escolhe-fatima-bezerra-como-nova-ministra-das-mulheres/",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVpyX0pSZVplV2dZWjJ1U1FMMmhDWk9QZUVUeEludUJObDk3MzU1TURNU01wZ0FTYlBWUERKbkI4OUs1LXZYSkxxeU9MZWtleWtFYU1PdUxyNWtsdURQQnZFMmVuUXk4TUdhX1A3U1JIREhGRXVxU1BFZXkwall1NEJwaW5jRmNSWlRmTTlkSlRCZzZRSWlDdQ?oc=5",
-          "imagem_url": "https://mtesporte.com.br/wp-content/uploads/2026/12/lula.jpg",
-          "titulo": "Lula escolhe Fátima Bezerra como nova ministra das Mulheres",
-          "publicado": "2026-12-26T22:14:30+00:00"
-        },
-        {
-          "nome": "Mossoró Hoje",
-          "url": "https://mossorohoje.com.br/noticias/57808-lula-anuncia-governadora-fatima-bezerra-ministra-das-mulheres-do-brasil",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkxoSGlRWnR4X29nVlAwYXV4UVdXYTdDUU5Uc2NMMUxxWDkyU3lkSEFfZG94MV9rRTIta05xc3VMU005SGhyWWt3X2t3RW1mN2ZYWHNxX1JSSW5MRC1UbjIxZUphWmRINWNvTmsybGdORV8wb2NnVVBxTjBNODJSZWpWU2F2YVRLSkNjckt3U1dKUjExQ3RQWndWMkY0R3dEMGRKMjZILWlrMTBWZVJmSU1mVQ?oc=5",
-          "imagem_url": "https://mossorohoje.com.br/uploads/materia/imagem1/57808/lula_e_fatima_futura_ministra_do_governo_lula.jpg",
-          "titulo": "Lula anuncia governadora Fátima Bezerra ministra das Mulheres do Brasil",
-          "publicado": "2026-12-26T22:07:47+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Lula announces Governor Fátima Bezerra as the new Minister of Women",
-      "resumo_en": "President Luiz Inácio Lula da Silva announced on Saturday (26) the Governor of Rio Grande do Norte, Fátima Bezerra (PT), 71, as the new Minister of Women. The announcement was made during a live broadcast with federal deputy Janones and marked the definition of the ministerial composition for the new term starting in January 2027. She will replace current minister Márcia Lopes, who has already been notified of the change.\n\nDuring the live stream, Lula praised Fátima Bezerra's political trajectory and role in the 2026 elections, highlighting that she gave up running for a Senate seat to support the election of the state's new governor, Cadu Xavier. Fátima is ending her second consecutive term leading the state government, where she managed a budget of R$ 25.67 billion, and will now lead the federal portfolio, whose estimated budget for 2027 is R$ 447.5 million.\n\nA member of the PT since 1981, Fátima Bezerra holds a degree in Pedagogy from UFRN and began her public life in the education union movement. Throughout her career, she has served as a state deputy, federal deputy, and senator, in addition to serving as governor for eight years, now returning to the top tier of the federal government."
-    },
-    {
-      "id": "9d8798203364",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
+      "id": "b611171867ba",
+      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
       "nicho": "Politics",
       "relevancia": 6.0,
-      "titulo": "Guto Zacarias lidera faltas sem justificativa na Alesp, aponta levantamento",
-      "resumo": "O deputado estadual Guto Zacarias (Missão-SP), coordenador nacional do Movimento Brasil Livre (MBL), é o parlamentar com o maior número de ausências sem justificativa nas sessões deliberativas da Assembleia Legislativa de São Paulo (Alesp) desde março de 2023, conforme levantamento divulgado com base em dados do Estadão. Do total de 166 faltas registradas pelo parlamentar no período, 49 não foram justificadas.\n\nNo ranking geral de ausências nas discussões e votações da Casa, Zacarias ocupa a segunda posição. O primeiro lugar é de Márcio Nakashima (PSD-SP), com 168 faltas no total, sendo 137 justificadas e 31 sem justificativa. Mônica Seixas (PSOL-SP) aparece na terceira colocação, com 140 faltas. O levantamento desconsiderou licenças médicas, afastamentos particulares e missões oficiais de representação.\n\nEm nota, Márcio Nakashima justificou que suas ausências decorreram de atestados médicos devido a problemas de saúde e explicou que as faltas sem justificativa ocorreram por ter acompanhado sua irmã no tratamento contra o câncer, sendo seu principal apoio no período.",
+      "titulo": "Professor de química Radomir Saicic vence eleições presidenciais na Sérvia no primeiro turno",
+      "resumo": "O professor de química Radomir Saicic, de 65 anos e sem experiência política prévia, venceu as eleições presidenciais na Sérvia realizadas neste domingo (27). Ele obteve 86,6% dos votos válidos no primeiro turno, contando com o apoio maciço de movimentos estudantis.\n\nSaicic derrotou o veterano Ivica Dacic, que ficou com 9% dos votos, e o empresário Bogoljub Karić. A disputa contou com apenas três candidatos e ocorreu após a Lista Estudantil conquistar a maioria das cadeiras no Parlamento em outubro, encerrando 14 anos de domínio do partido nacionalista SNS e do ex-presidente Aleksandar Vucic, cuja legenda optou por não lançar candidato. A campanha teve menor participação dos eleitores e foi marcada pela suspensão na reta final devido ao luto nacional de 20 mortos na explosão de uma fábrica de armamentos em Baric no dia 12 de dezembro.\n\nEm seu primeiro discurso como presidente eleito, Saicic prometeu igualdade perante a lei para todos os cidadãos e afirmou que governará para todos. Na política externa, ele defendeu reformas para a entrada da Sérvia na União Europeia, mas se opôs a sanções contra a Rússia, indicando o economista Dejan Soskic para o cargo de primeiro-ministro.",
       "fontes": [
         {
-          "nome": "Diário do Centro do Mundo",
-          "url": "https://www.diariodocentrodomundo.com.br/deputado-do-mbl-e-campeao-de-faltas-injustificadas-na-alesp-saiba-quem/",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXEzbUlvWFloOUMxcWRkUl83cGh3dE5PTzZJY1BCdUtja0NIZ0NZek45SkJOOEZ3U3hEZ2QyMWZwaTk2MHA2bndaLXNuSkI3Nkh2eU12SmQwbDM3Q2NQUE9pSVNKMjRpdC1XbXlyYm02Z0o5WER5VTBFR0NzcmVNbi1wTkZfZElzemdWNUI3WmpDZUk1SEozYVcyWURxenNacEdyUGllaEZhV0RIanRSNVhn?oc=5",
-          "imagem_url": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-marcio-nakashima-lidera-faltas-alesp-guto-zacarias-z5bk44jhdnnq7hhmuq6u4hskse.jpg",
-          "titulo": "Márcio Nakashima lidera faltas na Alesp; Guto Zacarias tem mais ausências sem justificativa",
-          "publicado": "2026-12-26T21:56:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Guto Zacarias leads unjustified absences at Alesp, survey shows",
-      "resumo_en": "State deputy Guto Zacarias (Missão-SP), national coordinator of the Free Brazil Movement (MBL), is the lawmaker with the highest number of unjustified absences from deliberative sessions at the Legislative Assembly of São Paulo (Alesp) since March 2023, according to a survey based on data from Estadão. Out of a total of 166 absences registered by the lawmaker during the period, 49 were unjustified.\n\nIn the overall ranking of absences in the House's discussions and votes, Zacarias occupies the second position. The first place belongs to Márcio Nakashima (PSD-SP), with 168 total absences, 137 of which were justified and 31 unjustified. Mônica Seixas (PSOL-SP) appears in third place with 140 absences. The survey disregarded medical leaves, private leaves, and official representation missions.\n\nIn a statement, Márcio Nakashima explained that his justified absences resulted from medical certificates due to health issues and stated that his unjustified absences occurred because he accompanied his sister during her cancer treatment, serving as her main support during that period."
-    },
-    {
-      "id": "f4af9230c944",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Lula anuncia novos ministros e PF prende advogado por ameaças ao presidente",
-      "resumo": "O presidente Luiz Inácio Lula da Silva confirmou, em live realizada neste sábado (26), mais dois nomes para a composição da Esplanada dos Ministérios para o seu quarto mandato, totalizando 20 titulares definidos. Os novos anunciados foram Gilberto Kassab para o Ministério das Cidades e Fátima Bezerra para o Ministério do Meio Ambiente e das Mulheres.\n\nEm paralelo, a Polícia Federal e as autoridades de segurança atuaram em um caso de ameaça contra o chefe do Executivo. Matheus Diniz Sathler, que se apresenta como advogado e apoiador do bolsonarismo, foi preso neste sábado após criar um novo perfil nas redes sociais e divulgar um vídeo estimulando atos de violência e defendendo que as pessoas desfilem com a cabeça de Lula. O novo conteúdo foi determinante para a decretação da prisão.",
-      "fontes": [
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0p2ZjU3TEVsandDU0docnJfNV9VaTM5aUpSYlhqaVhlNWxYSDVPVEM2bUs2UzBiR21aWWwwMW95eW1hWGZoQ0xGRnI5WEtSRnJvVkl2WTJnLW1ENW9rTXBpMGJYaFlKTXhfOF9QR2FqbE1RNWJTbjQ5anpQRmpGc25VcHZTY1B3dktfQlplWDhFSV8t?oc=5",
-          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/ESPLANADA-DOS-MINISTERIOS-03-10-25.jpg?w=1200&h=630&crop=1",
-          "titulo": "Veja os ministros confirmados para o governo Lula 4",
-          "publicado": "2026-12-27T00:40:49+00:00"
-        },
-        {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/novo-video-de-advogado-na-internet-com-ataques-a-lula-determinou-prisao",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2tWOTJYUE5YUE50TmtpUDZoMjFWZnJqSDNkMk1vTUpFSFVoRUtXcW04eXJQcDBvYS1BNnhoTHprSXNpNTRkeWg3MnBFTFdiTFhYeGRHMHNRUjYyUTBsVlZYd1dNZEhoS0tfWU9nSEQ0Q2FNZVVrdTAzTXFhcXMyS1JlVU5SSC1leGZUUmlTSzNFSTVydUQ3U1pBLTZjQWZCR3k1ZHJpUEhzZzF5cGZPRnRKU2hqZw?oc=5",
-          "imagem_url": "https://sbtnews.sbt.com.br/imagens/Agente_da_PF_Divulgacao_Policia_Federal_6a108e4df8.jpg",
-          "titulo": "Novo vídeo com ataques a Lula determinou prisão de advogado",
-          "publicado": "2026-12-26T23:27:43+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Lula announces new ministers and Federal Police arrest lawyer for threats against the president",
-      "resumo_en": "President Luiz Inácio Lula da Silva confirmed, during a live broadcast on Saturday (26), two more names for the composition of the ministries for his fourth term, bringing the total of defined cabinet members to 20. The newly announced officials are Gilberto Kassab for the Ministry of Cities and Fátima Bezerra for the Ministry of Women.\n\nConcurrently, the Federal Police and security authorities acted in a threat case against the chief executive. Matheus Diniz Sathler, who presents himself as a lawyer and supporter of bolsonarism, was arrested on Saturday after creating a new profile on social media and publishing a video encouraging acts of violence and defending that people parade with Lula's head. The new content was decisive for his arrest."
-    },
-    {
-      "id": "5873f04ca77d",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "NVIDIA planeja criar modelos de IA abertos para competir com Claude e ChatGPT",
-      "resumo": "A NVIDIA tem a intenção de desenvolver modelos de inteligência artificial de fronteira abertos para impulsionar novos concorrentes e ampliar a demanda por seus chips, segundo declarações de Jensen Huang em entrevista ao podcast No Priors em 22 de dezembro. A estratégia busca fornecer sistemas avançados para que outras empresas criem suas próprias soluções, colocando a fabricante no centro do mercado de IA.\n\nNas redes sociais, a movimentação foi interpretada por alguns como uma revanche contra Dario Amodei, CEO da Anthropic, criadora do Claude. O debate foi alimentado por memes e por críticas feitas por Amodei em entrevista ao canal Cleo Abram em dezembro, nas quais questionou a indispensabilidade de certos fundadores. No entanto, não há evidência pública de relação de causa e efeito entre os episódios.",
-      "fontes": [
-        {
-          "nome": "Mundo Conectado",
-          "url": "https://www.mundoconectado.com.br/inteligencia-artificial/nvidia-modelos-ia-nemotron-openai-google-ces-2027/",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGtjbzhQQlZCWEs2YS1QamdIR2M1Z3U4X3RJckFndTk2N0lrREZ4clRvaXZlZ0dqWDRrUUxLbFVtQ053MEdZOUx3ZmsydkpVcTZUNm8weFFVaEVRNjREVWZRMmIxUTdmeE9hVlp4Z3VwUXJoU0VUWExvY1lqQUlTVUxYZ3djeE5BbWtiQVhQWlRoYTV6U1lJY2dET1M0Yzk5QTdQdzVaajZDeFRF?oc=5",
-          "imagem_url": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/nvidia-jensen-huang-rubin-ces-2026.jpg",
-          "titulo": "NVIDIA quer criar os próximos rivais do Claude e do ChatGPT",
-          "publicado": "2026-12-27T01:09:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "NVIDIA plans to create open AI models to compete with Claude and ChatGPT",
-      "resumo_en": "NVIDIA intends to develop open frontier artificial intelligence models to drive new competitors and expand demand for its chips, according to statements by Jensen Huang in a December 22 interview on the No Priors podcast. The strategy aims to provide advanced systems for other companies to create their own solutions, placing the manufacturer at the center of the AI market.\n\nOn social media, the move was interpreted by some as retaliation against Dario Amodei, CEO of Anthropic, the creator of Claude. The debate was fueled by memes and criticisms made by Amodei in a December interview with the Cleo Abram channel, in which he questioned the indispensability of certain founders. However, there is no public evidence of a cause-and-effect relationship between the episodes."
-    },
-    {
-      "id": "5698ec2a449f",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Technology",
-      "relevancia": 9.0,
-      "titulo": "Disputa entre Nvidia e Anthropic acirra mercado de IA e gera crescentes críticas de concentração de poder",
-      "resumo": "Em Santa Clara, nos Estados Unidos, a Nvidia estruturou uma estratégia de três frentes contra a Anthropic, combinando a locação de infraestrutura computacional, o desenvolvimento de modelos abertos e um financiamento de US$ 500 bilhões para acelerar a disputa por domínio na inteligência artificial. O movimento ocorre no início de 2026, um mês após o retorno de Jensen Huang à liderança executiva e em meio a divergências públicas com Dario Amodei sobre segurança e governança.\n\nA estratégia da Nvidia inclui um modelo de locação de hardware onde a empresa mantém a propriedade vitalícia dos chips e retém os primeiros US$ 5 por hora cobrados no aluguel. Além disso, a companhia destinou US$ 26 bilhões para modelos abertos, apoiando rivais como Mistral, Perplexity e Cognition, e montou uma estrutura de capital que reúne US$ 10 bilhões em participação acionária na Anthropic e uma plataforma de financiamento de US$ 500 bilhões, iniciada com um empréstimo de US$ 17 bilhões.\n\nParalelamente, cresce o boicote ao Claude e lideranças do setor de inteligência artificial acusam a Anthropic de concentrar poder no mercado de tecnologia, evidenciando o acirramento das tensões em torno da governança e do controle de ecossistemas de IA.",
-      "fontes": [
-        {
-          "nome": "Brasil Inovador",
-          "url": "https://brasilinovador.com.br/nvidia-e-anthropic-disputam-o-mercado-de-ia-apos-tres-ofensivas-de-us-500-bilhoes/",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWZoODBJa09ndFQydjVrUGQ4SHEwUWQyTWgwRXlZWVhLX1RCcDI0NjlST1Z4YUtMN2VPTUswR1pjcFZ3V0liVS1jNFdPMEVudF9RbzJTQlNzRTdpY2hHLVUwdG1jVjNQOHpabzl5SXA2TV9oa3JZY0hSWncwQWI1M3M2djZrcHpzZlB6UVpQeFRBZTFSaUlMd3A2eFFoYnJVYXJvX3J5S3pTQ0R1b2ZxZmN3?oc=5",
-          "imagem_url": "https://brasilinovador.com.br/wp-content/uploads/2026/12/brasil-inovador-2026-3.jpg",
-          "titulo": "Nvidia e Anthropic disputam o mercado de IA após três ofensivas de US$ 500 bilhões",
-          "publicado": "2026-12-26T20:55:42+00:00"
+          "nome": "Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/mundo/apoiado-por-estudantes-professor-de-quimica-vence-eleicoes-presidenciais-na-servia/",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmx1bDQ2NUxKRkpISlQ0eFRKREx5Zk5xZEY5SWI3MGVSNWpkMGJ5LU9lMWNrZVo5bVZuY3ZUOENiaXg5OVBYMTlHTUJ2MWVocG5OVEtnZXhlVVgwcUVLUDcxeGlGRWpwbDV1bVpxeXFlZHRVeThJWmt2UVZTZnhFNTFiVVptcWxPVzhXYXRZeEtWQno0OTAyN3RuYWJtQmZ4NkhNNUxmTFNMM1hPTFg3Ykp1ZXlWcndZ?oc=5",
+          "imagem_url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/SERVIA.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+          "titulo": "Apoiado por estudantes, professor de química vence eleições presidenciais na Sérvia",
+          "publicado": "2026-12-28T00:12:38+00:00"
         },
         {
           "nome": "Estadão",
-          "url": "https://www.estadao.com.br/em-alta/brasil/macaco-eletrico/boicote-ao-claude-cresce-e-liderancas-da-ia-acusam-anthropic-de-concentrar-poder/",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0RZRFlfOEZWeTZxNllzQ2RzWkVSNDI5M0dZSl94UTNZTjVJOWV3eHJzRUU4dkpOS1VfeEZCakJYQV90dnlPUUVNTFdCV0FmOFR1MHh6c3JUQS1idkdVMGtmVk1Yd2haQkRncHh5WUpjSHBaVVlOUkRBSVl1MGFrbU85bkhRWEVUTWcxelhELVVUMTk0UVQ4bE4zOVEyeHVPMXZHOTNycUFoNFB3WkFjTjRpUzdQb3VxcGctajlUemtEYUNHem5iY3NMZlZZMmZaZTloc3RR?oc=5",
-          "imagem_url": "https://www.estadao.com.br/resizer/v2/OPHT5KP3YRK4RNLPXC2ZBD233I.jpg?quality=80&auth=d1ad2797fe2dc7258cb9d1df6d1d050101f316b0da52fe30e9ece340b4087af6&width=1200&height=630&smart=true",
-          "titulo": "Opinião | Boicote ao Claude cresce e lideranças da IA acusam Anthropic de concentrar poder",
-          "publicado": "2026-12-26T20:48:53+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pGM25GeGYyT0NrUURYN29zSFBhWWJSSy1yTE9EODlTYUZKcXRXeGJaV25Sa1Nhejkyb0w2Zjd5Z1AtaEpNTTBsRDg5ci05MlNtTno2d3VzWjdTOUIwbkxYTzRnVExZaUd0NmxyNmtzb2VxS3F1T3hIVlUzU25zN2NuRlZuQ240OXktd09aQWFPejNJVU1IMGxaODZ0eXVBZXVkcXAzVGtXQdIBrwFBVV95cUxPTDluTGJ3QUZxZ1AyM2FPVFpMeUw3N2FVdi1ZZnBrU3lCR3NaS0ZoZE05NHRfZm9pX25kZXVxdnZuN2hZUUlPSlF1WlNWV0RJU2ZCUHFzTmt0cFNxeDgwYlVQdkRKUjBGajNISllqRDM4dHhYQmtaUExxS0lhTFktNzhKX1cyb3FpOW1iNkROZUVlWlpkS2JBcUdRMnpDdU5lWUFsTjlGVDgxMnZDcF9N?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pGM25GeGYyT0NrUURYN29zSFBhWWJSSy1yTE9EODlTYUZKcXRXeGJaV25Sa1Nhejkyb0w2Zjd5Z1AtaEpNTTBsRDg5ci05MlNtTno2d3VzWjdTOUIwbkxYTzRnVExZaUd0NmxyNmtzb2VxS3F1T3hIVlUzU25zN2NuRlZuQ240OXktd09aQWFPejNJVU1IMGxaODZ0eXVBZXVkcXAzVGtXQdIBrwFBVV95cUxPTDluTGJ3QUZxZ1AyM2FPVFpMeUw3N2FVdi1ZZnBrU3lCR3NaS0ZoZE05NHRfZm9pX25kZXVxdnZuN2hZUUlPSlF1WlNWV0RJU2ZCUHFzTmt0cFNxeDgwYlVQdkRKUjBGajNISllqRDM4dHhYQmtaUExxS0lhTFktNzhKX1cyb3FpOW1iNkROZUVlWlpkS2JBcUdRMnpDdU5lWUFsTjlGVDgxMnZDcF9N?oc=5",
+          "imagem_url": "",
+          "titulo": "Sérvia: professor de Química apoiado por estudantes vence eleições presidenciais",
+          "publicado": "2026-12-28T00:01:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Nvidia and Anthropic dispute intensifies as AI market faces growing criticism over power concentration",
-      "resumo_en": "In Santa Clara, United States, Nvidia has structured a three-pronged strategy against Anthropic, combining computational infrastructure leasing, open model development, and $500 billion in financing to accelerate the race for dominance in artificial intelligence. The move takes place at the beginning of 2026, a month after Jensen Huang's return to executive leadership and amid public disagreements with Dario Amodei over safety and governance.\n\nNvidia's strategy includes a hardware leasing model where the company retains lifetime ownership of the chips and keeps the first $5 per hour charged on rentals. Additionally, the company allocated $26 billion to open models, supporting rivals such as Mistral, Perplexity, and Cognition, and assembled a capital structure featuring a $10 billion equity stake in Anthropic alongside a $500-billion financing platform kicked off by a $17 billion loan.\n\nAt the same time, boycotts against Claude are growing and artificial intelligence leaders are accusing Anthropic of concentrating power in the technology market, highlighting rising tensions surrounding governance and the control of AI ecosystems."
+      "titulo_en": "Chemistry professor Radomir Saicic wins presidential elections in Serbia in the first round",
+      "resumo_en": "Chemistry professor Radomir Saicic, 65, with no prior political experience, won the presidential election in Serbia held this Sunday (27). He secured 86.6% of the valid votes in the first round, backed heavily by student movements.\n\nSaicic defeated veteran Ivica Dacic, who took 9% of the votes, and businessman Bogoljub Karić. The race featured only three candidates and followed the Student List winning a majority in the Serbian Parliament in October, ending 14 years of dominance by the nationalist SNS party and former president Aleksandar Vucic, whose party chose not to field a candidate. Voter turnout was lower, and the campaign was suspended in its final stretch due to national mourning over the deaths of 20 people in an arms factory explosion in Baric on December 12.\n\nIn his first speech as president-elect, Saicic promised equality before the law for all citizens and stated he would govern for everyone. In foreign policy, he advocated for reforms to bring Serbia into the European Union while opposing sanctions against Russia, and indicated economist Dejan Soskic as prime minister."
     },
     {
-      "id": "c70a17b36ee4",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "OpenAI e Anthropic competem no mercado de inteligência artificial com novas linhas GPT-6 Astra e Claude 5.6",
-      "resumo": "O recorte competitivo da inteligência artificial generativa em São Francisco, nos Estados Unidos, concentra-se na disputa entre a família GPT-6 Astra, da OpenAI, e a linha Claude 5.6, da Anthropic, após o encerramento de 2026. A OpenAI disponibilizou o GPT-6.3 Astra em 11 de dezembro de 2026, apresentando uma janela de contexto de 1.050.000 tokens e saída máxima de 128.000 tokens, com tarifas de US$ 8 por milhão de tokens de entrada e US$ 40 por milhão de tokens de saída. Por sua vez, a Anthropic lançou o Claude Opus 5.6 em 21 de dezembro de 2026, com janela de 1 milhão de tokens e preços de US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de tokens de saída.\n\nAvaliações independentes da Artificial Analysis indicam menor custo por tarefa concluída para o modelo da OpenAI em razão do volume de saída, embora o GPT-6.3 Astra opere com tarifas nominais superiores às do Claude Opus 5.6. O sistema da OpenAI incorpora processamento nativo de áudio, ferramentas de vídeo e modo persistente de até 24 horas em ambientes como Codex e Responses API. Enquanto isso, projeções sobre a chegada do GPT-6.4 Astra em janeiro de 2027 permanecem sem confirmação oficial, assim como informações sobre uma interrupção no sistema experimental interno EIM-1 da OpenAI ocorrida em dezembro.",
-      "fontes": [
-        {
-          "nome": "Brasil Inovador",
-          "url": "https://brasilinovador.com.br/o-recorte-competitivo-entre-a-familia-gpt-6-astra-da-openai-e-a-linha-claude-5-6-da-anthropic/",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGNORHdnVVY1cHJ3VmlybDg2V2o1TXo5UGNEMUJzQzVXeWNLU2Y2NHBpQWxWSEUtSE1wckQtN0N5ZXIyUFpwa2NaUHRSc3owSzBWM0czMHZsRkJYZzhOWWx6TC01VEllanZWSnNRbHZWY2MzNEloSnRidFppTE9NQWpHTU5UVHdTWVVCT2hhQUF3M0VWQVJwajdWcGNTUmZiekJ6bC1RT0pkaU1tSVVEck1RYlQ4eDFlSmxUUHl2Y0tLQQ?oc=5",
-          "imagem_url": "https://brasilinovador.com.br/wp-content/uploads/2026/12/brasil-inovador-2026-3.jpg",
-          "titulo": "O recorte competitivo entre a família GPT-6 Astra, da OpenAI, e a linha Claude 5.6, da Anthropic",
-          "publicado": "2026-12-26T23:56:01+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "OpenAI and Anthropic compete in the artificial intelligence market with new GPT-6 Astra and Claude 5.6 lines",
-      "resumo_en": "The competitive landscape of generative artificial intelligence in San Francisco, United States, centers on the rivalry between OpenAI's GPT-6 Astra family and Anthropic's Claude 5.6 line following the close of 2026. OpenAI released GPT-6.3 Astra on December 11, 2026, featuring a context window of 1,050,000 tokens and a maximum output of 128,000 tokens, with pricing at $8 per million input tokens and $40 per million output tokens. Meanwhile, Anthropic launched Claude Opus 5.6 on December 21, 2026, featuring a 1-million-token window and pricing of $4 per million input tokens and $20 per million output tokens.\n\nIndependent evaluations by Artificial Analysis indicate a lower cost per completed task for OpenAI's model due to output volume, even though GPT-6.3 Astra operates with higher nominal rates than Claude Opus 5.6. OpenAI's system incorporates native audio processing, video tools, and a persistent mode of up to 24 hours in environments like Codex and Responses API. Meanwhile, projections regarding the arrival of GPT-6.4 Astra in January 2027 remain unconfirmed by official developer statements, alongside reports of an outage in OpenAI's internal experimental EIM-1 system in December."
-    },
-    {
-      "id": "7a7f523786eb",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Technology",
+      "id": "ac10c22a490e",
+      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
+      "nicho": "Entertainment",
       "relevancia": 7.0,
-      "titulo": "Israel fecha contrato de US$ 780 milhões com a Nebius para ampliar infraestrutura de inteligência artificial",
-      "resumo": "Israel fechou um acordo de seis anos com a empresa de tecnologia Nebius para fornecer infraestrutura e capacidade computacional, ampliando o acesso a recursos de inteligência artificial no país sem a necessidade de construir toda a estrutura do zero. O contrato tem o valor de 2,6 bilhões de shekels, cerca de US$ 780 milhões.\n\nA Nebius fornecerá serviços de infraestrutura e capacidade de processamento para diferentes setores da economia israelense. A empresa faz parte do grupo de companhias que devem instalar mais de 200 mil unidades de processamento gráfico (GPUs) da Nvidia, além de equipamentos de rede e programas voltados a estruturas de IA que entrarão em operação em Israel até 2030.",
+      "titulo": "Encontro Pokéroom em Belém reúne fãs de Pokémon e movimenta R$ 190 mil",
+      "resumo": "A 20ª edição do Encontro Pokéroom foi realizada neste domingo (27) no Terminal Hidroviário de Belém, reunindo colecionadores, jogadores, crianças e famílias para celebrar o universo Pokémon. Com entrada gratuita das 10h às 15h, o evento encerrou o calendário anual do grupo com batalhas de cartas do Pokémon TCG, trocas, mesas de jogos, exposição de produtos e videogames liberados.\n\nA expectativa da organização é de que até R$ 190 mil tenham circulado em negociações e vendas de cartas colecionáveis durante o evento. O encontro atraiu diferentes gerações, incluindo pais que aproveitaram para apresentar a franquia aos filhos, além de contar com uma comemoração de Réveillon antecipado inspirada no filme \"As Branquelas\".",
       "fontes": [
         {
-          "nome": "Times Brasil | CNBC",
-          "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/israel-fecha-contrato-de-us-780-milhoes-para-ampliar-infraestrutura-de-inteligencia-artificial/",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc0psamRsQlhMa0o0MTFBMXhBSFlZNVBZMVNVVDMzVmNUd0h1WnZtbnY2LWVEdXo3a2xlanc1c0c5azhVUVJOR1dldnNtelVHN21QZE4tbkdadjliZEVVZ2M2SmpfRTQtc3Q2NzBmU3VyYkx0VTRvRUdGSDFIN3ExNWJDR1k5aUptZGwtZWc3NjQwNzkyOG81amxXMXlEOEV1VkJrSklfU2VXZHJiaVV5a1dOcHdGR0JfSHBaODQxY2tvSGhlOEN1eUpmRy1yY1pJcXBxQjFOVnpONHREMHFWVzlEMnhLNEE5Qm1kblNKeDZDY0NUeHgw?oc=5",
-          "imagem_url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/5fabeecc-ia-israel.webp",
-          "titulo": "Israel fecha contrato de US$ 780 milhões para ampliar infraestrutura de inteligência artificial",
-          "publicado": "2026-12-27T00:00:00+00:00"
+          "nome": "Diário do Pará",
+          "url": "https://diariodopara.com.br/belem/fas-de-pokemon-invadem-terminal-de-belem-em-encontro-que-promete-movimentar-quase-r-200-mil/",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHdzQ082TjVfWnZ1c3RUaFdqQ05yUk1BVTBEQVFaX2RMell0TDY5X2JyMUhHV2p1aFJ0WS1sUHN2cnBPS1ZNYnVvWWIwcDlqbEIxVHFVOGFUOC1RWmhuWjlKWVhOdi1OQlhnbjlQNEptNHFXZVptaHB4Q0EzaU1UU21LX1FnVWNmNWJyR2FtYW5vZ0QxTTJWLS02R2hzTlg4Q19HUWR1MFFzeW15OUtLSWJ1U3l4eTFhV2lpSnVZMmV1cWZq?oc=5",
+          "imagem_url": "https://uploads.diariodopara.com.br/imagens/2026/12/20261227185433-GC00081322-F00329792.webp",
+          "titulo": "Fãs de Pokémon lotam Terminal Hidroviário de Belém em encontro que deve movimentar R$ 190 mil",
+          "publicado": "2026-12-28T00:47:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Israel signs $780 million contract with Nebius to expand artificial intelligence infrastructure",
-      "resumo_en": "Israel has signed a six-year agreement with technology company Nebius to provide infrastructure and computing capacity, expanding access to artificial intelligence resources in the country without needing to build the entire structure from scratch. The contract is valued at 2.6 billion shekels, approximately $780 million.\n\nNebius will provide infrastructure services and processing capacity for various sectors of the Israeli economy. The company is among those expected to install more than 200,000 Nvidia graphics processing units (GPUs), alongside networking equipment and software used in AI frameworks that are scheduled to enter operation in Israel by 2030."
+      "titulo_en": "Pokéroom meeting in Belém gathers Pokémon fans and moves R$ 190 thousand",
+      "resumo_en": "The 20th edition of the Pokéroom meeting was held this Sunday (27) at the Belém Waterway Terminal, gathering collectors, players, children, and families to celebrate the Pokémon universe. With free admission from 10 am to 3 pm, the event concluded the group's annual calendar with Pokémon TCG card battles, trades, game tables, product exhibitions, and free-to-play video games.\n\nThe organization expects that up to R$ 190,000 circulated in negotiations and sales of collectible cards during the event. The gathering attracted different generations, including parents who took the opportunity to introduce the franchise to their children, and also featured an early New Year's Eve celebration inspired by the movie \"White Chicks\"."
     },
     {
-      "id": "a10a26357253",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 9.0,
-      "titulo": "Netflix anuncia o retorno de 19 séries para 2027, incluindo Wandinha e One Piece",
-      "resumo": "A Netflix confirmou o retorno de 19 séries para o ano de 2027. O anúncio foi feito por meio de um vídeo promocional exibido durante a transmissão da rodada de Natal da NFL.\n\nEntre os destaques confirmados para 2027 estão as novas temporadas de produções populares como \"Wandinha\" e \"One Piece\". No caso de \"Wandinha\", a terceira temporada chegará dois anos após o lançamento da segunda, ocorrido em 2025, com gravações encerradas em setembro de 2026 e adições no elenco como Eva Green, Winona Ryder e Lena Headey. Já a adaptação live-action de \"One Piece\" continuará acompanhando a jornada de Luffy e dos Chapéus de Palha no arco de Alabasta.\n\nOutras produções também tiveram datas e previsões divulgadas, como o retorno de \"Bridgerton\" para 13 de maio e de \"Ginny & Georgia\" para 21 de janeiro, além da quarta e última temporada de \"O Agente Noturno\".",
-      "fontes": [
-        {
-          "nome": "Ver-o-Fato",
-          "url": "https://ver-o-fato.com.br/netflix-anuncia-o-retorno-de-19-series-para-2027-incluindo-wandinha-e-one-piece/",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUxOZmp2Mms5Szkzcy1Pazg1UnhiNkgwZVRyU1JnTWhNZVFlcnEyN042UHlFTjU4TXUwSzNSWkFJWW02UFVqMmc2RV8wNTB1Uk9kTzFtZEhuN2xVUjkxS0VQWW1kczB1dFhHQnpjZ1BqcHZDYk51S2pvOWpUU2RRVHdlVTFmd3ZCMEhyVkNCYjdNTXBQRjZHSDZ3bndEd2VMLVE2aXFEZS1pQQ?oc=5",
-          "imagem_url": "https://ver-o-fato.com.br/wp-content/uploads/imagens-sociais/261929-be3dc53bde.jpg",
-          "titulo": "Netflix anuncia o retorno de 19 séries para 2027, incluindo “Wandinha” e “One Piece”",
-          "publicado": "2026-12-26T17:00:47+00:00"
-        },
-        {
-          "nome": "Cromossomo Nerd",
-          "url": "https://cromossomonerd.com.br/filmes-series-tv/netflix-series-retornam-2027-wandinha-one-piece/",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmo0VXYxaUFWdEVYOU9aZE5RaDlNQnZGcm56UUNmekZWZHhGTEpUdGNyQ3hQdjE1VTBUc1FqU0tpYnptcFAxLUFORkhZZGlLUm1TVUJ0TS1yclkzckJvdmpPYVdZXzVqSjNWZUpVZFMzUjlDU3BlZ2ZkR2Y2TE95ZG5CLU5Hb3R4QXhOS0NRcGJncjNNWGNvZzdCWQ?oc=5",
-          "imagem_url": "https://cromossomonerd.com.br/wp-content/uploads/2026/12/wednesday-season-3-wraps-filming-sooner-than-expected.jpeg",
-          "titulo": "Netflix | Séries que retornam em 2027: Wandinha e mais",
-          "publicado": "2026-12-26T13:02:33+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Netflix announces the return of 19 series for 2027, including Wednesday and One Piece",
-      "resumo_en": "Netflix has confirmed the return of 19 series for the year 2027. The announcement was made through a promotional video aired during the NFL Christmas Day broadcast.\n\nAmong the highlights confirmed for 2027 are new seasons of popular productions such as \"Wednesday\" and \"One Piece\". For \"Wednesday\", the third season will arrive two years after the second season's release in 2025, with filming having wrapped in September 2026 and cast additions including Eva Green, Winona Ryder, and Lena Headey. Meanwhile, the live-action adaptation of \"One Piece\" will continue following Luffy and the Straw Hat Pirates' journey into the Alabasta arc.\n\nOther productions also had dates and forecasts released, such as the return of \"Bridgerton\" on May 13 and \"Ginny & Georgia\" on January 21, alongside the fourth and final season of \"The Night Agent\"."
-    },
-    {
-      "id": "7267b31dd1fd",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 8.0,
-      "titulo": "Escape from Tarkov: Arena recebe patch com modo GunGame e mapa Ground Zero",
-      "resumo": "O jogo Escape from Tarkov: Arena recebeu uma atualização em 26 de dezembro de 2026 que introduz o modo GunGame para seis jogadores, além do mapa tático Ground Zero gratuito e ajustes no arsenal. A novidade do GunGame estreia no Floor 52 em uma disputa de todos contra todos por tempo limitado.\n\nNa nova modalidade, todos os participantes começam com a mesma arma e avançam por uma sequência de 15 etapas a cada dois abates, culminando em uma final disputada com espada para definir o vencedor. O patch também adiciona três fuzis da Temporada 2 ao arsenal de todos os modos e traz restrições para carregadores das submetralhadoras UZI PRO e MP9-N, além de reduzir o Metascore de itens de proteção como a DevTac Ronin Face Armor e a Team Wendy EXFIL Ballistic Mandible.",
-      "fontes": [
-        {
-          "nome": "games.gg",
-          "url": "https://games.gg/pt-BR/news/escape-from-tarkov-arena-recebe-patch-com-gungame-para-seis-jogadores/",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnJ6NHQ2Z1lqcVljQy1WVG1IOXlrV0d6MHNXZ1JhTFdycEduQ1dvMmRHdE1hM0tvUFEzV0w4QWRUWi0ydjJsQ055TGRqNm9vbHAwdVFmN3RHLXVBclRERU1aYnZwQ0lpbnA3cjdDcWJZc1ZkbG10MFdHb1UwSUxCR25ZcGpudUNFZFJOTWdVNnZxbmpkdXJUekFPbEFwZDg?oc=5",
-          "imagem_url": "https://games.gg/api/og/content/?kind=news&key=escape-from-tarkov-arena-recebe-patch-com-gungame-para-seis-jogadores&lang=pt-BR&u=tqocm7&v=3",
-          "titulo": "Escape from Tarkov: Arena: patch traz GunGame para seis",
-          "publicado": "2026-12-26T22:44:11+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Escape from Tarkov: Arena gets patch with GunGame mode and Ground Zero map",
-      "resumo_en": "The game Escape from Tarkov: Arena received an update on December 26, 2026, introducing the GunGame mode for six players, alongside the free Ground Zero tactical map and weapon adjustments. The new GunGame novelty debuts on Floor 52 in a limited-time free-for-all match.\n\nIn the new mode, all participants start with the same weapon and progress through a 15-stage sequence every two kills, culminating in a final sword match to determine the winner. The patch also adds three Season 2 rifles to the arsenal across all modes and places restrictions on magazines for the UZI PRO and MP9-N submachine guns, while reducing the Metascore for protective items such as the DevTac Ronin Face Armor and the Team Wendy EXFIL Ballistic Mandible."
-    },
-    {
-      "id": "bcf4c19387bd",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
+      "id": "fa3b3f951d11",
+      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
       "nicho": "Sports",
       "relevancia": 8.0,
-      "titulo": "Corinthians encerra 2026 como o terceiro clube mais valioso do Brasil em estudo",
-      "resumo": "O Corinthians encerrou o ano de 2026 na terceira colocação entre os clubes mais valiosos do futebol brasileiro, de acordo com um levantamento realizado pela consultoria Sports Value. O clube do Parque São Jorge foi avaliado em R$ 4,762 bilhões.\n\nO estudo considera cinco pilares para calcular o valor econômico das equipes, incluindo ativos circulantes e imobilizados, valor da marca, elenco profissional, investimentos nas categorias de base e receitas garantidas pela participação em competições. A força da marca é apontada como um dos principais componentes da avaliação corinthiana, com estimativa de R$ 1,593 bilhão.\n\nÀ frente do Timão no ranking geral aparecem apenas Flamengo e Palmeiras, que lideram a lista com avaliações de R$ 6,229 bilhões e R$ 5,162 bilhões, respectivamente. Com esses números, o Corinthians registra uma diferença de R$ 1,467 bilhão para o rival alviverde e de R$ 1,705 bilhão para a equipe carioca, ficando posicionado à frente de outras tradicionais equipes da Série A, como São Paulo, Atlético-MG e Cruzeiro.",
+      "titulo": "Ex-volante Cristian negocia retorno para trabalhar nas categorias de base do Corinthians",
+      "resumo": "O ex-volante Cristian negocia um possível retorno ao Corinthians para assumir um cargo nas categorias de base do clube. Em declarações divulgadas no domingo, 27, o ex-jogador confirmou contatos com o executivo de futebol Ricardinho e demonstrou entusiasmo em colaborar com o departamento de formação.\n\nAs conversas também envolvem o presidente eleito Sérgio Janikian e o dirigente Fernando Alba. Cristian destacou sua relação histórica com a instituição e afirmou que não pretende recusar o convite, embora as atribuições específicas ainda precisem ser definidas em um novo alinhamento.\n\nCom duas passagens anteriores pelo Parque São Jorge, o ex-atleta soma 100 partidas, dez gols e conquistas importantes como a Série B de 2008, o Campeonato Paulista e a Copa do Brasil de 2009. Atualmente pai de um jogador das divisões menores, ele acompanha a rotina juvenil e aponta que pretende ajudar no projeto.",
       "fontes": [
         {
-          "nome": "Meu Timão",
-          "url": "https://www.meutimao.com.br/noticias-do-corinthians/546613/corinthians-aparece-entre-os-tres-clubes-mais-valiosos-do-brasil-em-2026-veja-avaliacao",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHRmZGRmSTQ4M1VfZmlFcVdsS0t1VGJhaC1YOHcwNG5SeDlBWjNVenNpSTVXb25RenJYS2J3alZRMWJ5QTVrS0pEV2ROVG1QX1pIZEFvMzFtb0hmRmh5SDZNWnJzeUhsckNkT25jWlFMUzU1TU82R3g4dFN4U2RVd0I3S1F4NkhNZjlZcUhvcUxGNmZQTHp2a25oejR4M09qN2xmQ0Y4MmFDMjFFRXlhaTloQ3QtQnp5VWlhWU5hWlNCdDNXdWlrTVNwVUhjV1RINlBueG1xc19la182Q0NJ?oc=5",
-          "imagem_url": "https://www.meutimao.com.br/fotos-do-corinthians/w941/2026/07/23/elenco_titular_do_corinthians_diante_do_remo_gfz1.jpg",
-          "titulo": "Corinthians aparece entre os três clubes mais valiosos do Brasil em 2026; veja avaliação",
-          "publicado": "2026-12-27T01:00:00+00:00"
+          "nome": "Revista PLACAR",
+          "url": "https://placar.com.br/mercado-da-bola/ex-volante-negocia-volta-para-trabalhar-na-base-do-corinthians/",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaV9yRnNNOHo0SkFtLTV2UVZHNjFtMzVfb2hrQV9nRF9LLTUxX0tOX1VubHdBc3I4OW1TOFBsTVVISk04TUU4Q3hVaXJTc1FnLW13cU1sZWpZR0lmS0cwX0dzOTFPUHJTV2t2V1hOVEpiSzJQNjdEa1ZodkttMjJSekt4czJwRDY4Mi1wZDEtOWR5WXU3YlBoYmhXLUE3Y3BzcmM0?oc=5",
+          "imagem_url": "https://placar.com.br/wp-content/uploads/2026/12/wp-foto-card-586.jpg",
+          "titulo": "Ex-volante negocia volta para trabalhar na base do Corinthians",
+          "publicado": "2026-12-28T01:00:50+00:00"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NR3B6N2I0X3BjNFE2RXRiUi1XeGM1WFlWSnVOQmoxeUJnQmZzU1p0b254OVh1Mk1pSlotRERVUVNqajRFR01BU1JMTnFuNmxEM0xFXzFPTnptZHZ0eU80aE8tSVNPV1hmZUZTdnlMMENpcWM?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NR3B6N2I0X3BjNFE2RXRiUi1XeGM1WFlWSnVOQmoxeUJnQmZzU1p0b254OVh1Mk1pSlotRERVUVNqajRFR01BU1JMTnFuNmxEM0xFXzFPTnptZHZ0eU80aE8tSVNPV1hmZUZTdnlMMENpcWM?oc=5",
+          "imagem_url": "",
+          "titulo": "Cristian diz ter contato para cargo na base do Corinthians",
+          "publicado": "2026-12-28T01:29:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Corinthians ends 2026 as the third most valuable club in Brazil in a study",
-      "resumo_en": "Corinthians ended the year 2026 in third place among the most valuable clubs in Brazilian football, according to a survey conducted by the Sports Value consulting firm. The club from Parque São Jorge was valued at R$ 4.762 billion.\n\nThe study considers five pillars to calculate the economic value of the teams, including current and fixed assets, brand value, professional squad, investments in youth categories, and guaranteed revenues from participation in competitions. Brand strength is highlighted as one of the main components of Corinthians' evaluation, estimated at R$ 1.593 billion.\n\nAhead of Timão in the overall ranking are only Flamengo and Palmeiras, which lead the list with valuations of R$ 6.229 billion and R$ 5.162 billion, respectively. With these figures, Corinthians registers a difference of R$ 1.467 billion compared to its rival Palmeiras and R$ 1.705 billion compared to the Rio de Janeiro team, positioning itself ahead of other traditional Serie A teams such as São Paulo, Atlético-MG, and Cruzeiro."
+      "titulo_en": "Former defensive midfielder Cristian negotiates return to work in Corinthians youth categories",
+      "resumo_en": "Former defensive midfielder Cristian is negotiating a potential return to Corinthians to take on a role in the club's youth categories. In statements released on Sunday, 27, the former player confirmed contacts with football executive Ricardinho and showed enthusiasm for collaborating with the youth development department.\n\nThe talks also involve president-elect Sérgio Janikian and director Fernando Alba. Cristian highlighted his historical relationship with the institution and stated that he does not intend to turn down the invitation, although specific responsibilities still need to be defined in a future alignment.\n\nWith two previous stints at Parque São Jorge, the former athlete has 100 matches, ten goals, and major achievements such as the 2008 Série B, the Campeonato Paulista, and the 2009 Copa do Brasil. Currently the father of a player in the minor divisions, he closely follows the youth routine and stated he intends to help with the project."
     },
     {
-      "id": "0e9cce70fd6f",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Sports",
-      "relevancia": 9.0,
-      "titulo": "Corinthians faz balanço das categorias de base e detalha desempenho do Sub-17 e Sub-20 em 2026",
-      "resumo": "O Corinthians encerrou a temporada de 2026 com destaques positivos na categoria Sub-17, que conquistou o Campeonato Brasileiro e a Supercopa do Brasil. Sob o comando do técnico Guilherme Nascimento, a equipe disputou 50 partidas, obteve 31 vitórias e marcou 141 gols, tendo Miguel Moscardo e Lucca Caramico como os artilheiros do ano, com 22 gols cada.\n\nJá a equipe Sub-20 passou por um ano de mudanças profundas e reconstrução após uma eliminação precoce na Copinha para o Guarani. Com a reformulação do elenco liderada pelo técnico William Batista, o grupo alcançou a oitava colocação na primeira fase do Campeonato Brasileiro e acabou eliminado pelo Palmeiras nas quartas de final, além de encerrar o ano com o vice-campeonato do Campeonato Paulista.",
-      "fontes": [
-        {
-          "nome": "LogotipoO Futbolero Brasil",
-          "url": "https://www.ofutebolero.com.br/seriea/corinthians-sub-17-fecha-2026-com-dois-titulos-nacionais-equipe-marcou-141-gols-em-50-jogos-20261227.html",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWx2ajlFMzhtQXFlRDlIMkd2WWs0cEdnblU2ZnRrWFMteVVBNGd4Z3kyT2ctdGlYM2d0d0JVXzhzbTVQdWNIeGpYSlh3dXlRdmhZdFVpQ19BSE9OemJvYUxwYnNSZ0hHSjctNE85VWJndTBfQzBWSHoxNXdwSDhXVmtrQjJNVFpEWFdoeXFwR09wQW9idEdBRXQzUmVUdFdibDNRZlQwXzdqTWY4ZURvR200SjBIdkxWQUlNNk9OTFdxVHFGZjdmNzYxd3VXRlhuaFd2SGkwX2VsOGs?oc=5",
-          "imagem_url": "https://www.ofutebolero.com.br/o-futbolero/images/v04676de1/seriea-corinthians-sub-17-fecha-2026-com-dois-titulos-nacionais-equipe-marcou-141-gols-em-50-jogos-20261227/seriea-corinthians-sub-17-fecha-2026-com-dois-titulos-nacionais-equipe-marcou-141-gols-em-50-jogos-20261227-1200x630.jpg",
-          "titulo": "Corinthians Sub-17 fecha 2026 com dois títulos nacionais: equipe marcou 141 gols em 50 jogos",
-          "publicado": "2026-12-26T19:30:00+00:00"
-        },
-        {
-          "nome": "Meu Timão",
-          "url": "https://www.meutimao.com.br/noticias-do-corinthians/546609/frustracoes-e-reconstrucao-relembre-a-temporada-do-sub-20-do-corinthians-em-2026",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlYtR010dkh0ejBvdTVXRktmMWVzZFJyNXlGbV9lbGFQb3lLaThUNm9aRWljNU5XcWNDZWhIaE4zdHJqTFM3UlBaZXhaWHRnRkRCMU1VNWJ2eGJsOFBaX0pWV2RpSGZ3c1lja2syaGdGMWs2c3UwczBNUFZIVVhyS2pzanJPSXczd2RiNjFNMUZWak1mVURTaEFZT2xlT2FwYmpNOXJBWms4S0xUek5NZGJySWVLaXlrZklEX0hYVmNuenFqSGJ2MWctLV9VMENXaGIwQXFn?oc=5",
-          "imagem_url": "https://www.meutimao.com.br/fotos-do-corinthians/w941/2026/12/01/corinthians_fica_com_vice-campeonato_do_paulista_3xcw.jpg",
-          "titulo": "Frustrações e reconstrução: relembre a temporada do Sub-20 do Corinthians em 2026",
-          "publicado": "2026-12-27T00:07:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Corinthians reviews youth categories and details Sub-17 and Sub-20 performance in 2026",
-      "resumo_en": "Corinthians ended the 2026 season with positive highlights in the Sub-17 category, which won the Brazilian Championship and the Supercopa do Brasil. Under coach Guilherme Nascimento, the team played 50 matches, secured 31 victories, and scored 141 goals, with Miguel Moscardo and Lucca Caramico as the year's top scorers with 22 goals each.\n\nMeanwhile, the Sub-20 team went through a year of deep changes and reconstruction following an early elimination in the Copinha by Guarani. With squad restructuring led by coach William Batista, the group reached eighth place in the first phase of the Brazilian Championship and was eliminated by Palmeiras in the quarterfinals, besides ending the year as runner-up in the Campeonato Paulista."
-    },
-    {
-      "id": "a17e9675d00c",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Regional news",
-      "relevancia": 10.0,
-      "titulo": "Enchentes em Mato Grosso do Sul deixam 45 municípios em emergência e afetam rodovias",
-      "resumo": "As fortes chuvas que atingiram mais de 80% dos municípios de Mato Grosso do Sul deixaram 45 cidades em situação de emergência. A cheia dos rios e as tempestades causaram estragos generalizados, destruindo residências, arrastando veículos como caminhões e carretas, e obrigando moradores a deixarem suas casas, como na área rural de Deodápolis, onde dezenas de moradias ficaram alagadas e produtores precisaram resgatar animais de barco.\n\nUm balanço divulgado pela Operação El Niño aponta que o estado soma 35 trechos de rodovias com interdições ou restrições de tráfego, sendo 31 estaduais e quatro federais, devido a alagamentos, erosões e danos a pontes. Na região de Naviraí e Dourados, diversos trechos apresentam bloqueios totais ou sistemas de pare e siga, a exemplo de interdições na MS-141, MS-145 e em rodovias federais como a BR-376 e a BR-487, enquanto rotas alternativas e liberações parciais tentam normalizar o tráfego afetado pelas cheias.",
-      "fontes": [
-        {
-          "nome": "Fronteira News",
-          "url": "http://fronteiranews.com/ms-ainda-tem-35-trechos-de-rodovias-interditadas/",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DejZkZTRSZGdqY09tbDE0OXdQbEJuWkcwMEtXV0p3RTdfSl9qcFlzcWRWLXlDZ2piYWxob3hjYmpQbFFrcFBaZjh3aE1DRjF3cmhYR05FY0JaRjJPUllYb1Nsc3g4ZGZ5OUxOcFBRa2FUNF9kQTdZVDd5MGs5Q0U?oc=5",
-          "imagem_url": "http://fronteiranews.com/wp-content/uploads/2026/12/l-1.jpg",
-          "titulo": "MS ainda tem 35 trechos de rodovias interditadas",
-          "publicado": "2026-12-26T15:14:17+00:00"
-        },
-        {
-          "nome": "TáNaMídia Naviraí",
-          "url": "https://tanamidianavirai.com.br/noticia/66615/ms-ainda-tem-35-trechos-de-rodovias-interditadas-neste-sabado-veja-a-situacao-na-regiao-de-navirai",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYW9OR3ptcGJZc3Y2NW9oU3hDeXdyQzFmZWRST0hIQkhua3dRbWZhcXVoam1NRjkwNHVaMTJRSWZMOVdCR09vektHZTVkbl96ZG8xY3Q5b2MwdkU3clh5dW5FSnpTVGF2TVIwMDB1aXoyZDZGN2JjTEZhVTdvdDVjZ1dxaWROU2ZyakpqZnNWUVU1U2U5U3AtdWc0SFo2VTF2Mnd5bTNGRFd1b3RpdEhSUk5aLTJrdnE1Q0prRS1TWnN2ZTNEb18tUGtkVUVNVUVZT1J6YjhNMEdSZngz?oc=5",
-          "imagem_url": "https://tanamidianavirai.com.br/images/imgs/capa_498994c884c26d53392940c6bf9dfae4.jpg",
-          "titulo": "MS ainda tem 35 trechos de rodovias interditadas neste sábado; veja a situação na região de Naviraí",
-          "publicado": "2026-12-26T14:40:00+00:00"
-        },
-        {
-          "nome": "G1",
-          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-ms-45-municipios-estao-em-situacao-de-emergencia-por-causa-das-enchentes.ghtml",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmthSk5RbWxvTk45QUZneEF4SDBfWHhZeUhGYVZyVlFrbFAwSHZ1YWFPYzdqODY2SDd1NTBiUWl4SS1IMC1Rb1pSZ296WGNuRU9ma0h0QWlaZVdZekZiSnhNd3IzbEQ4NTd0SlFJdVhOS3pzQlg5eEd5UDBfMlljeUZwNXozTnFRWTFCeV9fZ1JMcmlRQmJkdVpxcE9zd2VmdVlya1NpRmFQRHBfSkpfZzdrNVc1TjFkaklJTTlHbWxYdVFjSm5lbHAzbGVHVHFwSmJZ0gHiAUFVX3lxTE9FX3dNRkpaZjZXdHNkVW5RUU0yalluQ25ud0tsUFlJZGtyOFB6Y0R0N3c0YjlDN3R5enZiZ0xKbDhSVmR1Sk5jV0E4NGptbENGeUUtTnltTGFqaGxFM3pCc1dxNE84Q21LNkhvcDB6enJOeUxEVUE4U3ZKRVNTbjBvaEx3NjFrWE9nd3c0ZjBTWjd0RzFfQVFsSzJoMGJwOHhfVFg2YVNLT0ZWOW1leG43YlBzODQtT2N3T044bS0zcWVrNVFOYzlBZ0xfdjNkZ1AzeFlyNUZ5bnJXcS01dDcxdWc?oc=5",
-          "imagem_url": "https://s2-g1.glbimg.com/XvwZE_wkU3pPEgUJYxCgmQS978k=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/G/cQak5VQCiUeRt78PFmBA/globo-canal-4-20261226-2000-frame-100981.jpeg",
-          "titulo": "Em MS, 45 municípios estão em situação de emergência por causa das enchentes",
-          "publicado": "2026-12-27T00:42:16+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Floods in Mato Grosso do Sul leave 45 municipalities in emergency status and affect highways",
-      "resumo_en": "Heavy rains affecting over 80% of the municipalities in Mato Grosso do Sul have left 45 cities in a state of emergency. The swelling of rivers and severe storms caused widespread damage, destroying homes, washing away vehicles such as trucks and trailers, and forcing residents to leave their properties, such as in the rural area of Deodápolis, where dozens of houses flooded and producers had to rescue animals by boat.\n\nA report released by Operation El Niño indicates that the state has 35 road sections with closures or traffic restrictions, including 31 state and four federal highways, due to flooding, erosion, and bridge damage. In the Naviraí and Dourados region, several sections show total blocks or stop-and-go systems, such as closures on MS-141, MS-145, and federal highways like BR-376 and BR-487, while alternative routes and partial clearances attempt to normalize traffic impacted by the floods."
-    },
-    {
-      "id": "1a7731ac91c3",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
+      "id": "ad26dd3b24f4",
+      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
       "nicho": "Regional news",
       "relevancia": 7.0,
-      "titulo": "Detran-MS regulamenta guarda monitorada para veículos apreendidos",
-      "resumo": "O Departamento Estadual de Trânsito de Mato Grosso do Sul (Detran-MS) publicou a Portaria nº 220, que regulamenta a guarda monitorada de veículos como uma modalidade alternativa à medida administrativa de remoção. Com a autorização do órgão, o proprietário poderá manter o veículo apreendido em um local indicado e monitorado por dispositivo eletrônico enquanto regulariza suas pendências, evitando o envio para o pátio físico.\n\nA medida visa reduzir custos operacionais e mitigar o risco de avarias decorrentes do transporte e da estadia nos pátios. Simulações indicam economias significativas nas taxas de guincho e diárias. A modalidade tem origem em resolução do Contran e coloca o estado em fase de implantação dos critérios de habilitação e funcionamento.",
-      "fontes": [
-        {
-          "nome": "viamorena",
-          "url": "https://www.viamorena.com/geral/em-ms-guarda-monitorada-permite-que-proprietario-mantenha-posse-de-veiculo-apreendido/",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGNhdGhmc082TXpnQVp4RGstQlMxLV82SGxnNnhmNndXS2Q2ZldlUXdKYkVHUDZEYVI4ZHlEdjFRRHQzSDJjZGRzaXI1dWhINGxseFVxZFJaenhzeER6UlJrZU1SbURqTXgzRjJtVEpaZzZzNWZDcnBHbjEyTzRRQ2VpdHFINFl4VHRHMk1TdWxGRTNDY0E1d2tFcXdaV0RweDVNZVVfYXlrRE45NFBFUWtnYkpkdEx6Mnc?oc=5",
-          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2026/12/Transito-de-CG-Afonso-Pena-Foto-Saul-Schramm-768x512-1.jpg",
-          "titulo": "Em MS, Guarda Monitorada permite que proprietário mantenha posse de veículo apreendido",
-          "publicado": "2026-12-27T01:38:13+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Detran-MS regulates monitored custody for impounded vehicles",
-      "resumo_en": "The State Traffic Department of Mato Grosso do Sul (Detran-MS) published Ordinance No. 220, which regulates the monitored custody of vehicles as an alternative modality to the administrative removal measure. With the agency's authorization, the owner can keep the impounded vehicle in a designated location monitored by an electronic device while regularizing pending issues, avoiding transfer to the physical impound lot.\n\nThe measure aims to reduce operational costs and mitigate the risk of damage resulting from transport and storage in lots. Simulations indicate significant savings on towing and daily fees. The modality originates from a Contran resolution and places the state in the implementation phase for qualification and operational criteria."
-    },
-    {
-      "id": "13cfd7d9520d",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Regional news",
-      "relevancia": 6.0,
-      "titulo": "UFMS abre mais de mil vagas em cursos de artes para comunidade",
-      "resumo": "A Universidade Federal de Mato Grosso do Sul (UFMS) está com inscrições abertas até 31 de janeiro para 1.039 vagas em sua Escola de Artes, voltadas a estudantes e à comunidade externa no primeiro semestre de 2027. São oferecidas oportunidades nas áreas de música, dança, artes visuais e teatro, atendendo diferentes faixas etárias com aulas de instrumentos, canto, balé, cerâmica, pintura e artes digitais.\n\nA matrícula custa R$ 300 por semestre, com desconto de R$ 20 para pagamentos realizados até 31 de dezembro. Do total de vagas, 184 são destinadas à isenção de taxa para alunos da Rede Municipal de Ensino (Reme) de Campo Grande e para estudantes da própria UFMS que atendam aos critérios de renda familiar de até um salário mínimo por pessoa, com prazo de solicitação da gratuidade encerrando em 17 de janeiro.",
-      "fontes": [
-        {
-          "nome": "Campo Grande News",
-          "url": "https://www.campograndenews.com.br/educacao-e-tecnologia/ufms-abre-vagas-para-quem-quer-aprender-teatro-musica-ou-pintura",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORUJEcThCQy02YUdhMU85bVg2R092WkVJTHZKTDBiWTMwakNUd2t4SWlZTGRDYmJ0LUx5aFExbmhwSS04YUlna19EWGVVLXRtTXpQaGlwekVZZnBkOXR5VnRqTk4yV1RSY1ZJTEpnNmktSFVzWmIzb0s2VnNycUI0dzJMT24wWnBpTlV6eEpzc3FwSG96bFl0TGRxNWJxUXFvV1FZUnZmZTZqVll6bjdQRmVFczJUZGhrZ0hnYlp3?oc=5",
-          "imagem_url": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/26/2oqe04z36bggs.png",
-          "titulo": "UFMS abre vagas para quem quer aprender teatro, música ou pintura",
-          "publicado": "2026-12-27T00:47:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "UFMS opens over a thousand spots in arts courses for the community",
-      "resumo_en": "The Federal University of Mato Grosso do Sul (UFMS) has applications open until January 31 for 1,039 spots in its School of Arts, aimed at students and the external community for the first semester of 2027. Opportunities are offered in music, dance, visual arts, and theater, serving various age groups with classes in instruments, singing, ballet, ceramics, painting, and digital arts.\n\nRegistration costs 300 reais per semester, with a 20-reais discount for payments made by December 31. Out of the total spots, 184 are allocated for fee waivers for students from Campo Grande's Municipal Education Network (Reme) and UFMS students who meet the family income criteria of up to one minimum wage per person, with the deadline to request the waiver ending on January 17."
-    },
-    {
-      "id": "8cf7bc521157",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Regional news",
-      "relevancia": 9.0,
-      "titulo": "Corumbá e Água Clara registram temperaturas próximas a 40°C e entram entre as mais quentes do Brasil no Natal",
-      "resumo": "As cidades de Corumbá e Água Clara figuraram entre as dez mais quentes do Brasil pelo segundo dia consecutivo, registrando máximas de 40,4°C e 39,8°C, respectivamente, durante o feriado de Natal na sexta-feira (25). Os municípios apresentaram as maiores temperaturas da região Centro-Oeste.\n\nO calor extremo faz parte de uma forte onda de calor que atinge Mato Grosso do Sul, com temperaturas pelo menos 5°C acima da média histórica. O Instituto Nacional de Meteorologia (Inmet) mantém um alerta vermelho de grande perigo à saúde para 27 municípios sul-mato-grossenses, com vigência prevista até a noite de segunda-feira (28).\n\nAlém do calor intenso, todo o estado está sob alerta amarelo para o risco de tempestades, com previsão de chuvas intensas, rajadas de vento entre 40 e 60 km/h e eventual queda de granizo. As autoridades recomendam que a população aumente a ingestão de água, evite a exposição prolongada ao sol e redobre os cuidados com crianças e idosos.",
-      "fontes": [
-        {
-          "nome": "Rádio Caçula",
-          "url": "https://www.radiocacula.com.br/agua-clara-registra-quase-40c-e-entra-para-a-lista-das-dez-cidades-mais-quentes-do-brasil-no-natal/",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUVNaGNVeVZmSG50dVZyVDlaNUFVV0FKTzZPRWUtNUsyWDVxa2tMWklPVnZ4SW83RXFPRGZJVS1jTzJaV04yZTZGYy1HajBPeGowc3owWjk4WC1uTTFVM193Z2RadXY1ZTBpQ1hNSjFjYTZweXAyY29DS2tMYldoVTlFRndvSzUwWDFRVVdkSE4xWnlLQnROM0FRTlZYQ0J6NU0xSnpTamlpbDRlZTZlSkp4NzItTUpEMkZ1S1cydXUwQ0dacG1vbFB3?oc=5",
-          "imagem_url": "https://www.radiocacula.com.br/wp-content/uploads/2024/12/calor.jpg",
-          "titulo": "Água Clara registra quase 40°C e entra para a lista das dez cidades mais quentes do Brasil no Natal",
-          "publicado": "2026-12-27T00:10:56+00:00"
-        },
-        {
-          "nome": "Campo Grande News",
-          "url": "https://www.campograndenews.com.br/meio-ambiente/corumba-e-agua-clara-ficam-entre-as-mais-quentes-do-pais-pelo-2o-dia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUlWZHAxa3BHX0plZlhTWlFkZFJPbS1fRk1TSmtKYXZpcWRBQWpNQ2QwMUdrWW01MXZfenVaUkxmczZYUjNFbmJqcVkzNTRZdnpwYVlDZFZfY1JDNEhVYklELVRzaXZOdU1INTAyRGRIZzc4ay1hZk16V0Yxb2hGdkJrZzljRkdJcGlnY1d3TVVfZ2liaDNsQl9WVDBGb1pWbnFiYUxaQ2xWZkp2a09BUEI2UnJJOEJY?oc=5",
-          "imagem_url": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/26/k8dysl7iw9og.png",
-          "titulo": "Corumbá e Água Clara ficam entre as mais quentes do País pelo 2º dia",
-          "publicado": "2026-12-26T23:12:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Corumbá and Água Clara record temperatures near 40°C and rank among the hottest cities in Brazil on Christmas",
-      "resumo_en": "The cities of Corumbá and Água Clara ranked among the ten hottest in Brazil for the second consecutive day, recording highs of 40.4°C and 39.8°C, respectively, during the Christmas holiday on Friday (25). The municipalities registered the highest temperatures in the Central-West region.\n\nThe extreme heat is part of a severe heat wave affecting Mato Grosso do Sul, with temperatures at least 5°C above historical averages. The National Institute of Meteorology (Inmet) maintains a red alert for great health danger across 27 municipalities in the state, valid until Monday evening (28).\n\nIn addition to the intense heat, the entire state is under a yellow alert for potential storms, with forecasts of heavy rain, wind gusts between 40 and 60 km/h, and occasional hail. Authorities recommend that the population increase water intake, avoid prolonged sun exposure, and redouble precautions for children and the elderly."
-    },
-    {
-      "id": "4fdfa19184ff",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 8.0,
-      "titulo": "Hold Your King recebe atualização Odyssey inspirada na mitologia grega",
-      "resumo": "O jogo cooperativo Hold Your King recebeu a atualização Odyssey, que transporta os desafios de física e equilíbrio para cenários inspirados na mitologia grega. O conteúdo traz a missão de ajudar Odisseu a retornar para Ítaca, enfrentando perigos como plataformas móveis, machados gigantes, sereias e Cila, além de exigir coordenação na remada e no transporte do personagem na maca.\n\nLançado pelo Next Big Game Studio, o jogo oferece a expansão com três dificuldades (Relaxado, Padrão e Ironman), placares de tempo, quatro novas conquistas e um final inédito. A atualização está com 30% de desconto na Steam até o dia 4 de janeiro.",
-      "fontes": [
-        {
-          "nome": "GameHall",
-          "url": "https://gamehall.com.br/hold-your-king-odyssey-mapa-mitologia-grega/",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1Z0xQMUR5VDdpUlNOU3A1TVlMVElSc2JFcUlqU3daa01lN3dMQlJpaXVaLWJKTDRwLXowMHJyeFlHSEJfbnMwOHFPTjFNeVdsSnZ5UllrQzczeExlLXc0dWwweTBmX05Jd1FYLXlMWXpNN21oOHg00gF_QVVfeXFMTnM1Wm4yM0dqVTdIS1Q3WEVPcng5aXFKZndkYXRhbUk1M1hSVWwycERORlQ1dkpWSm81dUF0VmpNMWtiUEdRWkd3MVllVU0zMmZjemFjTDNLeE9ZalNkcVB0N0dZRTdOODBmM3pocEdhM3Z0eUpNNjlQOGl6MmhIZw?oc=5",
-          "imagem_url": "https://gamehall.com.br/wp-content/uploads/2026/12/ss_073539e957cbea584001d181bbd49fa9f23750c9.1920x1080.webp",
-          "titulo": "Hold Your King ganha mapa Odyssey inspirado na mitologia grega",
-          "publicado": "2026-12-26T23:38:54+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Hold Your King gets Odyssey update inspired by Greek mythology",
-      "resumo_en": "The cooperative game Hold Your King has received the Odyssey update, bringing physics and balance challenges to settings inspired by Greek mythology. The content features the mission to help Odysseus return to Ithaca, facing dangers such as moving platforms, giant axes, sirens, and Scylla, while requiring coordination in rowing and transporting the character on a stretcher.\n\nReleased by Next Big Game Studio, the game offers the expansion with three difficulty modes (Relaxed, Standard, and Ironman), time leaderboards, four new achievements, and an unprecedented ending. The update is available with a 30% discount on Steam until January 4th."
-    },
-    {
-      "id": "18e412905277",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Technology",
-      "relevancia": 8.0,
-      "titulo": "Pesquisador usa modelo da OpenAI para detectar possível exoplaneta em zona habitável",
-      "resumo": "O pesquisador Emmett Bicker utilizou um modelo da inteligência artificial da OpenAI para identificar uma queda recorrente de brilho no corpo celeste TIC 38515255, apontando para a possível presença de um exoplaneta. O candidato tem cerca de 1,36 a 1,37 raios terrestres e orbita uma anã laranja localizada a 196 anos-luz de distância.\n\nA análise revelou um padrão regular de escurecimento que sugere uma órbita de 142,79 dias a uma distância de aproximadamente 70 milhões de quilômetros. A confirmação do achado depende de novas observações e de um trânsito previsto para 18 de março de 2027.",
-      "fontes": [
-        {
-          "nome": "news.lavx.hu",
-          "url": "https://news.lavx.hu/pt-BR/article/modelo-da-openai-ajuda-pesquisador-a-detectar-possivel-exoplaneta-na-zona-habitavel",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnRLWjMwVDVlMC1LTGwtdDJzZDR4Y0FWc05ocDBvSWFkMXFySjRNZ3ktTllKaWV3SmZaWmVXSXB0SFA2VGk2Yk82dDZJSHZyT1J2WlRhVElTMXZ5OWctbXFOZndDQTZ5TFpmTV92aXRfM3NPVDk1blFBVlZJUmxFUGN5cF9nWXZLX1VTcGxaMGdxWFZXWVgwZU9tbzFnTjhZTlg0QVNKdXhEbWRrWEx5TWtEeVZ5bEJ3aXc?oc=5",
-          "imagem_url": "https://news.lavx.hu/api/media/file/openai-model-helps-researcher-detect-possible-exoplanet-in-habitable-zone_gen_1798326041540-1200x630.jpg",
-          "titulo": "Modelo da OpenAI ajuda pesquisador a detectar possível exoplaneta na zona habitável",
-          "publicado": "2026-12-26T23:00:45+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Researcher uses OpenAI model to detect potential exoplanet in habitable zone",
-      "resumo_en": "Researcher Emmett Bicker used an OpenAI artificial intelligence model to identify a recurrent drop in brightness in the celestial body TIC 38515255, pointing to the possible presence of an exoplanet. The candidate has about 1.36 to 1.37 Earth radii and orbits an orange dwarf located 196 light-years away.\n\nThe analysis revealed a regular dimming pattern that suggests an orbit of 142.79 days at a distance of approximately 70 million kilometers. Confirmation of the finding depends on further observations and a transit scheduled for March 18, 2027."
-    },
-    {
-      "id": "833d5669bd07",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Regional news",
-      "relevancia": 8.0,
-      "titulo": "Chuvas deixam 43 municípios em emergência ou calamidade e enchente ameaça condomínio em Ivinhema",
-      "resumo": "Mato Grosso do Sul tem 43 municípios com decretos vigentes devido aos impactos das chuvas e de eventos climáticos, conforme balanço divulgado pelo governo estadual. São 42 cidades em situação de emergência e uma, Miranda, em estado de calamidade pública. O levantamento aponta mais de 1.063 famílias atingidas, totalizando 3.990 pessoas, com 528 famílias que perderam bens e cerca de 300 pessoas encaminhadas para abrigos ou aluguel social. O Estado acompanha ainda 16 comunidades indígenas e mais de dez comunidades rurais. As forças de segurança resgataram mais de 400 pessoas, e o governo pediu R$ 11 milhões à União para assistência e reconstrução.\n\nEm Ivinhema, a enchente avançou e a água ficou próxima de alcançar o topo dos muros de um condomínio localizado a cerca de 200 metros das margens do Rio Ivinhema. Imagens divulgadas nas redes sociais mostram residências praticamente submersas e o nível da água alcançando a altura das lajes nos pontos mais elevados.",
+      "titulo": "Frete de grãos sobe em 12 das 17 rotas de Mato Grosso do Sul, aponta Conab",
+      "resumo": "O frete rodoviário de grãos em Mato Grosso do Sul ficou mais caro em novembro em 12 das 17 rotas pesquisadas, conforme dados do Boletim Logístico de dezembro da Companhia Nacional de Abastecimento (Conab). Outras quatro rotas registraram queda e uma permaneceu estável na comparação com outubro.\n\nA estatal atribui a alta à busca por caminhões para liberar espaço nos armazéns visando a próxima safra de soja e à comercialização do restante do milho da segunda safra. A maior alta mensal ocorreu no trecho entre Sidrolândia e Maringâ (PR), com avanço de 8,4%.\n\nApesar da reduççao nas exportações estaduais de soja e milho em novembro, o mercado interno, impulsionado por fábricas de ração, esmagadoras e usinas de etanol de milho, compensou parte da retração. A Conab também destacou o impacto das chuvas e de problemas em rodovias sobre os custos.",
       "fontes": [
         {
           "nome": "A Crítica de Campo Grande",
-          "url": "https://acritica.net/meio-ambiente/chuvas-ms-43-municipios-emergencia-calamidade-balanco/",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVY2b2FlRWItRjR2M2lnYURETzNvVko3YmZwWTY3djRTcHhKNzdiTXAwOVhqWEJOanZiWFRxaVJVWF9sVHlvQ0pvcmFQZ3NnZzUtd1RGQjh4ck52MlpjaWEtQU9UZU15WUM4WTk5c3lEaDBacU1fQ1hnQXQ2RndPeTE4OGJaYlFNeTVVdnlhc3ZkMGs?oc=5",
-          "imagem_url": "https://uploads.acritica.net/2026/12/ms-43-municipios-chuvas-balanco-fatima-do-sul.jpg",
-          "titulo": "Chuvas deixam 43 cidades de MS em emergência ou calamidade",
-          "publicado": "2026-12-26T23:50:11+00:00"
-        },
-        {
-          "nome": "Top Mídia News",
-          "url": "https://www.topmidianews.com.br/interior/2026/12/26/enchente-invade-condominio-e-agua-fica-a-poucos-centimetros-do-topo-do-muro-em-ivinhema-video.html",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTTBiNHo5MmtZNERmdTlWRDBSUldWeGZUUFZaS2ZJeVJhamoxSlMxeXQ1bEs2Mks3Y2w2MTBsZVgtLW5zYmhEYkh0YUJpbThfNVFQVWliQ3hleVI3a2Jqb0FiUkFfekVhS0tERHpFc3hhSVlsN0xscllwcjVHeExPNEtPbTdrQVdKbG5YWm9qdGN0R2xHdldmclgtYzg0Y01WY3FyS2cwUlpWaTJKcjJ4dHI1aDRqVUlvVnJ0UDRSMXpnY0pNcExiQU5HMlZHemRiYUdKbnFKNTNmTkhfWS1IaUpYbko?oc=5",
-          "imagem_url": "https://cdn1.topmidianews.com.br/Folder/2026/12/e23ca2b6-6530-478b-a390-b77b20deffee/conversions/whatsapp-image-2026-12-26-at-115647-large.webp",
-          "titulo": "Enchente invade condomínio e água fica a poucos centímetros do topo do muro em Ivinhema (vídeo)",
-          "publicado": "2026-12-26T18:09:00+00:00"
+          "url": "https://acritica.net/economia/frete-graos-ms-sobe-12-das-17-rotas-conab-novembro/",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXJxQ01EVHdLSEJSUlhnRk9XcWp0SFlXT3F1aXVUVjNGYzdXYU9kdFkxc01zcXI2SEhWNXJUUUxDSTg3V1lRX2pKVWljeU5DeTIxSElvVTFudTBaWFpEUUJKTFAyS2lKYnlRZ29VckFyeWVWcFcxRVFJQWFpLTR5T3lRa0V5MlV4?oc=5",
+          "imagem_url": "https://uploads.acritica.net/2026/12/frete-graos-ms-conab-novembro.jpg",
+          "titulo": "Frete de grãos sobe em 12 das 17 rotas de MS, aponta Conab",
+          "publicado": "2026-12-28T02:06:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Rains leave 43 municipalities in emergency or calamity and floods threaten condominium in Ivinhema",
-      "resumo_en": "Mato Grosso do Sul has 43 municipalities with active decrees due to the impacts of rains and weather events, according to a balance sheet released by the state government. There are 42 cities in a state of emergency and one, Miranda, in a state of public calamity. The survey points to more than 1,063 affected families, totaling 3,990 people, with 528 families losing property and about 300 people sent to shelters or social rent. The state is also monitoring 16 indigenous communities and more than ten rural communities. Security forces rescued more than 400 people, and the government requested R$ 11 million from the Union for assistance and reconstruction.\n\nIn Ivinhema, the flood advanced and the water came close to reaching the top of the walls of a condominium located about 200 meters from the banks of the Ivinhema River. Images released on social media show residences practically submerged and the water level reaching the height of the slabs at the highest points."
-    },
-    {
-      "id": "658af0efe01b",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Politics",
-      "relevancia": 9.0,
-      "titulo": "Gilberto Kassab, ex-candidato a vice na chapa de Caiado, é anunciado por Lula como ministro das Cidades",
-      "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26) o presidente nacional do PSD, Gilberto Kassab, como o futuro ministro das Cidades para o seu quarto mandato, que tem início em 5 de janeiro de 2027. O anúncio foi feito durante uma transmissão ao vivo nas redes sociais do petista ao lado do deputado André Janones.\n\nKassab foi vice-presidente na chapa de Ronaldo Caiado nas eleições presidenciais deste ano e atuava como secretário de Governo e Relações Institucionais em São Paulo na gestão de Tarcísio de Freitas, cargo que deixou em março devido a divergências partidárias. O novo ministro já havia comandado a mesma pasta entre 2015 e 2016, no governo de Dilma Rousseff, além de passagens pelas gestões de Michel Temer.\n\nCom a confirmação de Kassab e da governadora do Rio Grande do Norte, Fátima Bezerra, no Ministério das Mulheres, o governo chega a 20 ministros anunciados para a futura gestão. Lula indicou que o PSD deverá receber mais uma pasta e que a escolha poderá vir do Ceará, citando o deputado federal Domingos Neto como um dos cotados para a Agricultura.",
-      "fontes": [
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/futuro-ministro-das-cidades-kassab-vai-de-tarcisio-a-lula-em-menos-de-um-ano/",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0pLa2xFa1JtTlYtNnp3VXJLU2l6NDM3S200eWFZZl9ROHVvWkQ2dHFxWTEtRkJJSmtWcFlTcE5RLTZZRl90S2p0MG5tcVFxN045YklvM1VETDFYV1JUeUItSVhQblBvTWFYNWhyMEN3bk1pY0NWR0lnSk5Nb2EwOFBuWmNnZTc5X3pVN0g2T3F6TTJzT0V0LWZSc180UUZsVlJYSUxveVRBU0JHcTlRMTFwLS1oZw?oc=5",
-          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/MOF20260427009-e1777316456958.jpg?w=1200&h=630&crop=1",
-          "titulo": "Futuro ministro das Cidades, Kassab vai de Tarcísio a Lula em menos de um ano",
-          "publicado": "2026-12-26T20:11:55+00:00"
-        },
-        {
-          "nome": "4oito",
-          "url": "https://www.4oito.com.br/noticia/vice-de-caiado-nas-eleicoes-kassab-e-anunciado-como-ministro-de-lula-90673",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRDFrQm5UYmpzN0RtMjlGNzdwTDZoUnlzQ21iTF9XbG5TMkNIeGdwMU1Zc1E2RUNYbUlvWGFiMHMxLWRLOTBhVk5wV2dfU0d6WURGNS10ci1SWTVPRDJEN3A3ZkZPVkpteHpjRFZ3SG5NMDJmN2tTVmNSOS1DN0MtZ0Z6RDNQM1pwY3N1aEVJM1gwM3IzQXBZWlh0dWhwejhaN1ZCYmtkWURwRm8?oc=5",
-          "imagem_url": "https://www.4oito.com.br/image/emM9MSZxPTk4Jm9ubGx5X2ltYWdlX25hbWU9MSZzcmM9L21lZGlhL25vdGljaWFzL2x1bGEtZS1rYXNzYWJfMTExNTU3LmpwZyZyPTE3OTgzMTUyOTUmdz02MTUmaD0zMDA=/lula-e-kassab_111557.jpg",
-          "titulo": "Vice de Caiado nas eleições, Kassab é anunciado como ministro de Lula",
-          "publicado": "2026-12-26T19:58:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Gilberto Kassab, former vice candidate on Caiado's ticket, is announced by Lula as Cities Minister",
-      "resumo_en": "President Luiz Inácio Lula da Silva announced this Saturday (26) the national president of the PSD, Gilberto Kassab, as the future Minister of the Cities for his fourth term, which begins on January 5, 2027. The announcement was made during a live broadcast on the petista's social media alongside deputy André Janones.\n\nKassab served as vice president on Ronaldo Caiado's presidential ticket this year and worked as Secretary of Government and Institutional Relations in São Paulo under Tarcísio de Freitas, leaving the post in March due to party disagreements. The new minister previously headed the same portfolio between 2015 and 2016 during Dilma Rousseff's administration, in addition to holding positions under Michel Temer.\n\nWith the confirmation of Kassab and Rio Grande do Norte governor Fátima Bezerra at the Ministry of Women, the government reaches 20 announced ministers for the upcoming administration. Lula indicated that the PSD should receive a second portfolio and that the choice may come from Ceará, mentioning federal deputy Domingos Neto as one of the contenders for Agriculture."
-    },
-    {
-      "id": "f75d8e9c392e",
-      "gerado_em": "2026-12-27T01:39:39.032632+00:00",
-      "nicho": "Politics",
-      "relevancia": 8.0,
-      "titulo": "Justiça cobra explicações da EBC em 72 horas sobre show de Roger Waters na posse de Lula",
-      "resumo": "A Justiça Federal de São Paulo determinou que a Empresa Brasil de Comunicação (EBC) preste esclarecimentos, no prazo de 72 horas, sobre a sua participação na estrutura e transmissão do show do músico britânico Roger Waters. A apresentação está agendada para 5 de janeiro de 2027, em Brasília, integrando as festividades da posse do quarto mandato do presidente Luiz Inácio Lula da Silva.\n\nA decisão foi proferida na sexta-feira (25) pela juíza federal Ivana Barba Pacheco durante o plantão judicial, em resposta a uma Ação Civil Pública movida pela Associação Aviva18 contra a União. A entidade judaica questiona o uso de recursos e equipamentos públicos na transmissão para evitar possíveis manifestações discriminatórias ou antissemitas durante o evento. A União apontou a EBC como responsável técnica pelos esclarecimentos, e a ordem judicial exige detalhes sobre quatro pontos operacionais, sem suspender a realização do espetáculo.",
-      "fontes": [
-        {
-          "nome": "40graus.com.br",
-          "url": "https://40graus.com.br/show-roger-waters-posse-lula-justica-ebc/",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pZ0JvaWxBSkpOVl9RTENibDFTc0RzTlFyNVJDLUlVOUZYblI5dWFiTEVNVkFoVnpFcmhRMmZFeFhtNmFiZ3d4SGl0ZVIxNy0wMlJuWmJITmdJc1c5NEhLa01fSkNIc3ktYnhfVGFzU2hBUQ?oc=5",
-          "imagem_url": "https://40graus.com.br/wp-content/uploads/2026/12/lula-roger-waters-posse-justica-ebc.webp",
-          "titulo": "Show de Roger Waters na posse de Lula: Justiça cobra EBC",
-          "publicado": "2026-12-26T22:36:29+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Court demands explanations from EBC within 72 hours regarding Roger Waters' show at Lula's inauguration",
-      "resumo_en": "The Federal Court of São Paulo ordered the Brazil Communication Company (EBC) to provide clarifications within 72 hours regarding its participation in the structure and broadcasting of British musician Roger Waters' concert. The performance is scheduled for January 5, 2027, in Brasília, as part of the inauguration celebrations for President Luiz Inácio Lula da Silva's fourth term.\n\nThe decision was issued on Friday (25) by federal judge Ivana Barba Pacheco during judicial duty, in response to a Public Civil Action filed by the Aviva18 Association against the Union. The Jewish entity questions the use of public resources and equipment for the broadcast to prevent potential discriminatory or antisemitic statements during the event. The Union pointed to EBC as technically responsible for the clarifications, and the court order demands details on four operational points without suspending the show."
+      "titulo_en": "Grain freight rises in 12 of 17 routes in Mato Grosso do Sul, says Conab",
+      "resumo_en": "Road grain freight in Mato Grosso do Sul became more expensive in November across 12 of the 17 researched routes, according to data from the December Logistics Bulletin by the National Supply Company (Conab). Four other routes recorded drops and one remained stable compared to October.\n\nThe state-owned company attributes the increase to the demand for trucks to clear space in warehouses for the upcoming soybean harvest and to sell the remainder of the second-season corn. The largest monthly increase occurred on the route between Sidrolândia and Maringâ (PR), with an 8.4% jump.\n\nDespite the reduction in state soybean and corn exports in November, the domestic market, driven by feed mills, crushing plants, and corn ethanol plants, partially offset the contraction. Conab also highlighted the impact of rains and road problems on costs."
     }
   ]
 }
