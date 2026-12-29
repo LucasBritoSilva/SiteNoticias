@@ -2,108 +2,138 @@
   "versao": 1,
   "grupos": [
     {
-      "id": "b611171867ba",
-      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
+      "id": "4a525825a48f",
+      "gerado_em": "2026-12-29T04:14:34.956970+00:00",
       "nicho": "Politics",
-      "relevancia": 6.0,
-      "titulo": "Professor de química Radomir Saicic vence eleições presidenciais na Sérvia no primeiro turno",
-      "resumo": "O professor de química Radomir Saicic, de 65 anos e sem experiência política prévia, venceu as eleições presidenciais na Sérvia realizadas neste domingo (27). Ele obteve 86,6% dos votos válidos no primeiro turno, contando com o apoio maciço de movimentos estudantis.\n\nSaicic derrotou o veterano Ivica Dacic, que ficou com 9% dos votos, e o empresário Bogoljub Karić. A disputa contou com apenas três candidatos e ocorreu após a Lista Estudantil conquistar a maioria das cadeiras no Parlamento em outubro, encerrando 14 anos de domínio do partido nacionalista SNS e do ex-presidente Aleksandar Vucic, cuja legenda optou por não lançar candidato. A campanha teve menor participação dos eleitores e foi marcada pela suspensão na reta final devido ao luto nacional de 20 mortos na explosão de uma fábrica de armamentos em Baric no dia 12 de dezembro.\n\nEm seu primeiro discurso como presidente eleito, Saicic prometeu igualdade perante a lei para todos os cidadãos e afirmou que governará para todos. Na política externa, ele defendeu reformas para a entrada da Sérvia na União Europeia, mas se opôs a sanções contra a Rússia, indicando o economista Dejan Soskic para o cargo de primeiro-ministro.",
+      "relevancia": 9.0,
+      "titulo": "Cleitinho convida Kim Kataguiri para assumir Controladoria-Geral em Minas Gerais",
+      "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), convidou o deputado federal reeleito Kim Kataguiri (Missão-SP) para comandar a Controladoria-Geral do Estado (CGE-MG), ou para indicar um nome para a função. Até o momento, o parlamentar não confirmou se aceitará o convite e preferiu não se manifestar.\n\nA escolha faz parte da montagem do secretariado para a gestão estadual, que contará com 15 secretarias em linha com o discurso de austeridade. Desde as eleições, Cleitinho tem estreitado relações com o Movimento Brasil Livre (MBL) e com o partido Missão, tendo inclusive visitado o escritório do grupo em São Paulo e recebido o Livro Amarelo com propostas da organização.",
       "fontes": [
         {
-          "nome": "Rádio Itatiaia",
-          "url": "https://www.itatiaia.com.br/mundo/apoiado-por-estudantes-professor-de-quimica-vence-eleicoes-presidenciais-na-servia/",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmx1bDQ2NUxKRkpISlQ0eFRKREx5Zk5xZEY5SWI3MGVSNWpkMGJ5LU9lMWNrZVo5bVZuY3ZUOENiaXg5OVBYMTlHTUJ2MWVocG5OVEtnZXhlVVgwcUVLUDcxeGlGRWpwbDV1bVpxeXFlZHRVeThJWmt2UVZTZnhFNTFiVVptcWxPVzhXYXRZeEtWQno0OTAyN3RuYWJtQmZ4NkhNNUxmTFNMM1hPTFg3Ykp1ZXlWcndZ?oc=5",
-          "imagem_url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/SERVIA.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-          "titulo": "Apoiado por estudantes, professor de química vence eleições presidenciais na Sérvia",
-          "publicado": "2026-12-28T00:12:38+00:00"
+          "nome": "Estado de Minas",
+          "url": "https://www.em.com.br/colunistas/orion-teixeira/2026/12/7560139-cleitinho-convida-ate-kim-kataguiri-para-seu-governo.html",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbldUbHJaNEZrX2NOUnctMnhsRGx5c3lITXhSNW5sdHJzcGgxNkZJR0JhYmk1VFNBQ25wNEtxc0RuSzM1YVIwYWoycEVRWFZHaTBJQm1jZTUyZTNIMi14X2c0OUQ2eVZ2Zi10VjhvTl8tVXdkZEdCZ1BQa3hGQTY5bUc3M24tOUFOcXBhUHdSVzlZWHFiamdYTktQOXlxRjVWbFdYdGZTV2xlMmd6RkdzZVN4WVhBVkpMTzJmNzl30gHDAUFVX3lxTFBkaEt1TFljVGxfVE5jUVo4VGxGajNULWREVFJhNmI5d2J0VzY4UWptdUtHZzB6Nzg3bG5nT04zRDBiLXlQVWV6LWEwODBvbG11bjIzRWlQTzYyenVFWVBnQTZWMWk0SUJKa2c1bWlLUkVMY0Y0engweTl0TVFaU3dLUS0tQlhJR1hDQ1JKSGV3eHF5V0Z0eFhoMEk0VzlPcHpnTXBvZDNrUDcxQUFzNzlfcXBNWWtuaWFGZXJfdU1HT1JKOA?oc=5",
+          "imagem_url": "https://midias.em.com.br/_midias/jpg/2026/12/27/1000x1000/1_cleitinho-governo-68509450.jpg",
+          "titulo": "Cleitinho convida até Kim Kataguiri para seu governo",
+          "publicado": "2026-12-28T06:00:00+00:00"
         },
         {
-          "nome": "Estadão",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pGM25GeGYyT0NrUURYN29zSFBhWWJSSy1yTE9EODlTYUZKcXRXeGJaV25Sa1Nhejkyb0w2Zjd5Z1AtaEpNTTBsRDg5ci05MlNtTno2d3VzWjdTOUIwbkxYTzRnVExZaUd0NmxyNmtzb2VxS3F1T3hIVlUzU25zN2NuRlZuQ240OXktd09aQWFPejNJVU1IMGxaODZ0eXVBZXVkcXAzVGtXQdIBrwFBVV95cUxPTDluTGJ3QUZxZ1AyM2FPVFpMeUw3N2FVdi1ZZnBrU3lCR3NaS0ZoZE05NHRfZm9pX25kZXVxdnZuN2hZUUlPSlF1WlNWV0RJU2ZCUHFzTmt0cFNxeDgwYlVQdkRKUjBGajNISllqRDM4dHhYQmtaUExxS0lhTFktNzhKX1cyb3FpOW1iNkROZUVlWlpkS2JBcUdRMnpDdU5lWUFsTjlGVDgxMnZDcF9N?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pGM25GeGYyT0NrUURYN29zSFBhWWJSSy1yTE9EODlTYUZKcXRXeGJaV25Sa1Nhejkyb0w2Zjd5Z1AtaEpNTTBsRDg5ci05MlNtTno2d3VzWjdTOUIwbkxYTzRnVExZaUd0NmxyNmtzb2VxS3F1T3hIVlUzU25zN2NuRlZuQ240OXktd09aQWFPejNJVU1IMGxaODZ0eXVBZXVkcXAzVGtXQdIBrwFBVV95cUxPTDluTGJ3QUZxZ1AyM2FPVFpMeUw3N2FVdi1ZZnBrU3lCR3NaS0ZoZE05NHRfZm9pX25kZXVxdnZuN2hZUUlPSlF1WlNWV0RJU2ZCUHFzTmt0cFNxeDgwYlVQdkRKUjBGajNISllqRDM4dHhYQmtaUExxS0lhTFktNzhKX1cyb3FpOW1iNkROZUVlWlpkS2JBcUdRMnpDdU5lWUFsTjlGVDgxMnZDcF9N?oc=5",
-          "imagem_url": "",
-          "titulo": "Sérvia: professor de Química apoiado por estudantes vence eleições presidenciais",
-          "publicado": "2026-12-28T00:01:00+00:00"
+          "nome": "Bnews",
+          "url": "https://www.bnews.com.br/noticias/politica/cleitinho-convida-kim-kataguiri-para-comandar-controladoria-geral-em-minas.html",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0FDMmVFbEpJU192Wnl2a3d3THlkUEFJckdCalRzRzFzcGF5d2ZOMmtoTFo0UWQtVzI1RnFtT282S0R5NGpVb1A4YnhDZ201Z0tmR0dTUFNhbVl3YzRJR3JMdXRSbW9kUk5oT0JhQW5pdnljdjBuNXM1TVUtLVhEWDJhU1RWdVhjVnM4TFdlTTVkclJ6X19BOC1KSTBEeFk1SURYYkxOdGlCSjVFMXFaS2JDbnVlejBabXFabFJwSdIBxAFBVV95cUxNTnRQeWc4cFNJeHlCcWdvQTRrWHp0MjZVb2hFZU1RaTdGbnhKOUtUeUF3ekdLMWRLNXBpRnZUeXNuTWxiTk81ZDhiMHBXLTVEd2hzOUp0SDV4YzRvVEdmYWJkX1FaV18zYUFocWZiV2Jxd2lhMlJ1Vlh0dDNRTzNRdWhJRDJCNmY4RmdfSFZkZk9ZMGtFRGY5MGVxcVZTMmpZOXJ4THZRMk5LYlFTc190NnRTbnlmTDlieUx3dHZXZ3l5OW9a?oc=5",
+          "imagem_url": "https://www.bnews.com.br/media/_versions/2026/06/kim_kataguiri_widelg_widelg_widelg_widelg_widexl.jpg",
+          "titulo": "Cleitinho convida Kim Kataguiri para comandar Controladoria-Geral em Minas",
+          "publicado": "2026-12-29T00:27:00+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Chemistry professor Radomir Saicic wins presidential elections in Serbia in the first round",
-      "resumo_en": "Chemistry professor Radomir Saicic, 65, with no prior political experience, won the presidential election in Serbia held this Sunday (27). He secured 86.6% of the valid votes in the first round, backed heavily by student movements.\n\nSaicic defeated veteran Ivica Dacic, who took 9% of the votes, and businessman Bogoljub Karić. The race featured only three candidates and followed the Student List winning a majority in the Serbian Parliament in October, ending 14 years of dominance by the nationalist SNS party and former president Aleksandar Vucic, whose party chose not to field a candidate. Voter turnout was lower, and the campaign was suspended in its final stretch due to national mourning over the deaths of 20 people in an arms factory explosion in Baric on December 12.\n\nIn his first speech as president-elect, Saicic promised equality before the law for all citizens and stated he would govern for everyone. In foreign policy, he advocated for reforms to bring Serbia into the European Union while opposing sanctions against Russia, and indicated economist Dejan Soskic as prime minister."
+      "titulo_en": "Cleitinho invites Kim Kataguiri to take over the General Comptroller's Office in Minas Gerais",
+      "resumo_en": "The elected governor of Minas Gerais, Cleitinho Azevedo (Republicanos), invited re-elected federal deputy Kim Kataguiri (Missão-SP) to head the State Comptroller's Office (CGE-MG), or to indicate a name for the position. To date, the congressman has not confirmed whether he will accept the invitation and chose not to comment.\n\nThe choice is part of forming the secretariat for the state administration, which will feature 15 secretariats in line with an austerity discourse. Since the elections, Cleitinho has been tightening relations with the Free Brazil Movement (MBL) and the Missão party, having even visited the movement's office in São Paulo and received the Yellow Book with the organization's proposals."
     },
     {
-      "id": "ac10c22a490e",
-      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
-      "nicho": "Entertainment",
-      "relevancia": 7.0,
-      "titulo": "Encontro Pokéroom em Belém reúne fãs de Pokémon e movimenta R$ 190 mil",
-      "resumo": "A 20ª edição do Encontro Pokéroom foi realizada neste domingo (27) no Terminal Hidroviário de Belém, reunindo colecionadores, jogadores, crianças e famílias para celebrar o universo Pokémon. Com entrada gratuita das 10h às 15h, o evento encerrou o calendário anual do grupo com batalhas de cartas do Pokémon TCG, trocas, mesas de jogos, exposição de produtos e videogames liberados.\n\nA expectativa da organização é de que até R$ 190 mil tenham circulado em negociações e vendas de cartas colecionáveis durante o evento. O encontro atraiu diferentes gerações, incluindo pais que aproveitaram para apresentar a franquia aos filhos, além de contar com uma comemoração de Réveillon antecipado inspirada no filme \"As Branquelas\".",
-      "fontes": [
-        {
-          "nome": "Diário do Pará",
-          "url": "https://diariodopara.com.br/belem/fas-de-pokemon-invadem-terminal-de-belem-em-encontro-que-promete-movimentar-quase-r-200-mil/",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHdzQ082TjVfWnZ1c3RUaFdqQ05yUk1BVTBEQVFaX2RMell0TDY5X2JyMUhHV2p1aFJ0WS1sUHN2cnBPS1ZNYnVvWWIwcDlqbEIxVHFVOGFUOC1RWmhuWjlKWVhOdi1OQlhnbjlQNEptNHFXZVptaHB4Q0EzaU1UU21LX1FnVWNmNWJyR2FtYW5vZ0QxTTJWLS02R2hzTlg4Q19HUWR1MFFzeW15OUtLSWJ1U3l4eTFhV2lpSnVZMmV1cWZq?oc=5",
-          "imagem_url": "https://uploads.diariodopara.com.br/imagens/2026/12/20261227185433-GC00081322-F00329792.webp",
-          "titulo": "Fãs de Pokémon lotam Terminal Hidroviário de Belém em encontro que deve movimentar R$ 190 mil",
-          "publicado": "2026-12-28T00:47:00+00:00"
-        }
-      ],
-      "modelo": "gemini-3.5-flash-lite",
-      "base": "",
-      "titulo_en": "Pokéroom meeting in Belém gathers Pokémon fans and moves R$ 190 thousand",
-      "resumo_en": "The 20th edition of the Pokéroom meeting was held this Sunday (27) at the Belém Waterway Terminal, gathering collectors, players, children, and families to celebrate the Pokémon universe. With free admission from 10 am to 3 pm, the event concluded the group's annual calendar with Pokémon TCG card battles, trades, game tables, product exhibitions, and free-to-play video games.\n\nThe organization expects that up to R$ 190,000 circulated in negotiations and sales of collectible cards during the event. The gathering attracted different generations, including parents who took the opportunity to introduce the franchise to their children, and also featured an early New Year's Eve celebration inspired by the movie \"White Chicks\"."
-    },
-    {
-      "id": "fa3b3f951d11",
-      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
-      "nicho": "Sports",
+      "id": "0627e6865027",
+      "gerado_em": "2026-12-29T04:14:34.956970+00:00",
+      "nicho": "Politics",
       "relevancia": 8.0,
-      "titulo": "Ex-volante Cristian negocia retorno para trabalhar nas categorias de base do Corinthians",
-      "resumo": "O ex-volante Cristian negocia um possível retorno ao Corinthians para assumir um cargo nas categorias de base do clube. Em declarações divulgadas no domingo, 27, o ex-jogador confirmou contatos com o executivo de futebol Ricardinho e demonstrou entusiasmo em colaborar com o departamento de formação.\n\nAs conversas também envolvem o presidente eleito Sérgio Janikian e o dirigente Fernando Alba. Cristian destacou sua relação histórica com a instituição e afirmou que não pretende recusar o convite, embora as atribuições específicas ainda precisem ser definidas em um novo alinhamento.\n\nCom duas passagens anteriores pelo Parque São Jorge, o ex-atleta soma 100 partidas, dez gols e conquistas importantes como a Série B de 2008, o Campeonato Paulista e a Copa do Brasil de 2009. Atualmente pai de um jogador das divisões menores, ele acompanha a rotina juvenil e aponta que pretende ajudar no projeto.",
+      "titulo": "Governo brasileiro reage a ataques dos EUA contra Cuba em articulação diplomática",
+      "resumo": "A crise em Cuba e a ofensiva dos Estados Unidos contra o país colocaram a diplomacia brasileira no centro das atenções no final de 2026. O futuro ministro das Relações Exteriores, Audo Faleiro, coordenou a reação do Brasil frente aos ataques do governo Donald Trump, em alinhamento com o presidente Luiz Inácio Lula da Silva e com a equipe do atual chanceler, Mauro Vieira.\n\nO governo brasileiro divulgou três comunicados ao longo de uma segunda-feira. Na primeira manifestação, o Itamaraty classificou a operação norte-americana como uma flagrante violação do direito internacional. Em seguida, Lula divulgou uma nota definindo as ações militares como inaceitáveis e criticando a paralisia do Conselho de Segurança da ONU. O Brasil também se manifestou por meio de um comunicado conjunto com México e Canadá, fazendo um apelo por moderação e pelo uso da diplomacia.\n\nA poucos dias de iniciar seu quarto mandato, Lula também enviou uma carta aberta aos membros permanentes do Conselho de Segurança da ONU condenando a ação americana. Segundo apuração, a transição no Itamaraty envolveu reuniões entre Audo Faleiro, Lula e o assessor especial Celso Amorim, enquanto Mauro Vieira permaneceu de férias.",
       "fontes": [
         {
-          "nome": "Revista PLACAR",
-          "url": "https://placar.com.br/mercado-da-bola/ex-volante-negocia-volta-para-trabalhar-na-base-do-corinthians/",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaV9yRnNNOHo0SkFtLTV2UVZHNjFtMzVfb2hrQV9nRF9LLTUxX0tOX1VubHdBc3I4OW1TOFBsTVVISk04TUU4Q3hVaXJTc1FnLW13cU1sZWpZR0lmS0cwX0dzOTFPUHJTV2t2V1hOVEpiSzJQNjdEa1ZodkttMjJSekt4czJwRDY4Mi1wZDEtOWR5WXU3YlBoYmhXLUE3Y3BzcmM0?oc=5",
-          "imagem_url": "https://placar.com.br/wp-content/uploads/2026/12/wp-foto-card-586.jpg",
-          "titulo": "Ex-volante negocia volta para trabalhar na base do Corinthians",
-          "publicado": "2026-12-28T01:00:50+00:00"
+          "nome": "Blog Edmar Lyra",
+          "url": "https://www.edmarlyra.com/coluna-desta-terca-feira-186/",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zZTlnRHNjSUpoZy10dUtCUVdXaGo4MXk5RWI5UXRadkRwN2F4b2ZhZlYxSmM1azZ6VWwxMXRxZGNXUzJoNE1FbzFQUEdwQ2ZiZGFSMTVNWmRkZTAyYnNjMUxtLTh3Zw?oc=5",
+          "imagem_url": "https://www.edmarlyra.com/wp-content/uploads/2026/12/IMG_0073.jpeg",
+          "titulo": "Coluna desta terça-feira",
+          "publicado": "2026-12-29T03:05:31+00:00"
         },
         {
-          "nome": "SpaceMoney",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NR3B6N2I0X3BjNFE2RXRiUi1XeGM1WFlWSnVOQmoxeUJnQmZzU1p0b254OVh1Mk1pSlotRERVUVNqajRFR01BU1JMTnFuNmxEM0xFXzFPTnptZHZ0eU80aE8tSVNPV1hmZUZTdnlMMENpcWM?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NR3B6N2I0X3BjNFE2RXRiUi1XeGM1WFlWSnVOQmoxeUJnQmZzU1p0b254OVh1Mk1pSlotRERVUVNqajRFR01BU1JMTnFuNmxEM0xFXzFPTnptZHZ0eU80aE8tSVNPV1hmZUZTdnlMMENpcWM?oc=5",
-          "imagem_url": "",
-          "titulo": "Cristian diz ter contato para cargo na base do Corinthians",
-          "publicado": "2026-12-28T01:29:00+00:00"
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/com-aval-de-lula-audo-coordenou-posicionamento-do-brasil-sobre-cuba-em-meio-a-transicao-no-itamaraty/",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVVNUcG16S0E5SUI5djRjZmw2c2F6WHZnM1ZwaWcyb0plT3hwX2dIVDY0azNzQ3dQU3E1Qlk4cFByaUdSNk1Xd19jWVhNU21IcHFkNmJDVm1UWVp2Q0tiVm9FTFkzdnd4ejBVWWFrZlRZcFh2SFV2eF84N0xkM1NwYktCTXVSY2M2U1VwUko4V21oYWJQeEplTlFXdk1YN1dMTF9zUElkbnBXbUhRaFdSekQxUWlTOG1YR1FhREk4X2hBTDk5aUp2UUNpbC1KeUVFVk94Z3MzMmNVZFNKZjBHeUw2UW91NnFCX3E5Wk5B?oc=5",
+          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/1-Audo-Faleiro.jpeg?w=1024&h=576&crop=1",
+          "titulo": "Com aval de Lula, Audo coordenou posicionamento do Brasil sobre Cuba em meio a transição no Itamaraty",
+          "publicado": "2026-12-29T01:21:24+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Former defensive midfielder Cristian negotiates return to work in Corinthians youth categories",
-      "resumo_en": "Former defensive midfielder Cristian is negotiating a potential return to Corinthians to take on a role in the club's youth categories. In statements released on Sunday, 27, the former player confirmed contacts with football executive Ricardinho and showed enthusiasm for collaborating with the youth development department.\n\nThe talks also involve president-elect Sérgio Janikian and director Fernando Alba. Cristian highlighted his historical relationship with the institution and stated that he does not intend to turn down the invitation, although specific responsibilities still need to be defined in a future alignment.\n\nWith two previous stints at Parque São Jorge, the former athlete has 100 matches, ten goals, and major achievements such as the 2008 Série B, the Campeonato Paulista, and the 2009 Copa do Brasil. Currently the father of a player in the minor divisions, he closely follows the youth routine and stated he intends to help with the project."
+      "titulo_en": "Brazilian government reacts to US attacks against Cuba in diplomatic articulation",
+      "resumo_en": "The crisis in Cuba and the United States' offensive against the country placed Brazilian diplomacy in the spotlight at the end of 2026. The future Minister of Foreign Affairs, Audo Faleiro, coordinated Brazil's reaction to the attacks by Donald Trump's administration, in alignment with President Luiz Inácio Lula da Silva and the team of current Chancellor Mauro Vieira.\n\nThe Brazilian government released three statements throughout a Monday. In the first manifestation, the Itamaraty classified the North American operation as a blatant violation of international law. Afterwards, Lula released a note defining the military actions as unacceptable and criticizing the paralysis of the UN Security Council. Brazil also manifested through a joint statement with Mexico and Canada, appealing for moderation and the use of diplomacy.\n\nJust days before starting his fourth term, Lula also sent an open letter to the permanent members of the UN Security Council condemning the American action. According to reports, the transition at Itamaraty involved meetings between Audo Faleiro, Lula, and special advisor Celso Amorim, while Mauro Vieira remained on vacation."
     },
     {
-      "id": "ad26dd3b24f4",
-      "gerado_em": "2026-12-28T02:12:59.020377+00:00",
+      "id": "ae4f3c8c792d",
+      "gerado_em": "2026-12-29T04:14:34.956970+00:00",
+      "nicho": "Technology",
+      "relevancia": 8.0,
+      "titulo": "Anthropic remove módulo do Claude Desktop após repercussão sobre coleta de dados",
+      "resumo": "A Anthropic removeu um módulo do Claude Desktop após repercussão negativa em torno de testes de varredura e coleta de dados realizados no computador dos usuários. Addy Osmani, funcionário da empresa que atua no Claude Code, afirmou que considerou o volume de dados coletados excessivo e pediu à companhia a adoção de um padrão mais rigoroso.\n\nSegundo informações divulgadas por pesquisadores, o teste — identificado como Umber Finch — executou dezenas de consultas ao sistema no Windows para mapear identificadores de hardware, configurações de rede, proxy, indicadores de segurança e máquina virtual, além de contabilizar eventos de teclado e mouse por cinco segundos, sem ler o conteúdo digitado. A Anthropic confirmou a execução do teste em contas selecionadas com o objetivo de identificar fazendas de contas e revendedores de acesso, ressaltando que o procedimento não lia conversas e já havia sido desativado.",
+      "fontes": [
+        {
+          "nome": "Seletronic",
+          "url": "https://seletronic.com.br/claude-desktop-varreduras-secretas-pc-umber-finch-anthropic/",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0VUdHZfd1VBVS1mUDRmMWpobWMtSnZaenlSUmlyWUpsNllTMHNianBEdjctdGpINUVBaWFxVjBER05mdzZtRGN5YUtYcWlUaTdtdGt0a3o2WlVKemlzaWpCNmw2U1hQd3pidGpDd1BLaG9vY1FaM2l0MDVJS1haR1IxR0xkdXdNalYxcUVWcw?oc=5",
+          "imagem_url": "",
+          "titulo": "Claude Desktop fazia varreduras secretas no PC dos usuários; Anthropic confirma e remove módulo após repercussão",
+          "publicado": "2026-12-29T01:36:03+00:00"
+        },
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/pt/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNW0wSk9CVGdUd0ozdXpsRjQyWkhNZ1hLWHc5Vmlkb0VQa2lwb3U1ZVRPSlVtdTBuTzNqaGRsZDF4LTgxZWNwM1Z4b2xyMmRiQmJxc0NhZ2xUUnlYOFoxbVRpUThfS0RHbk9tZjFQQXc4Tm1KMWNlRm1tdWhrSlJfbV9wSmtxbnlndVpHN3NtQ3BRLVRx?oc=5",
+          "imagem_url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous.webp",
+          "titulo": "Addy Osmani, da equipe do Claude Code na Anthropic, considera excessivo teste de coleta de dados do Claude Desktop",
+          "publicado": "2026-12-29T01:02:08+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Anthropic removes Claude Desktop module following backlash over data collection",
+      "resumo_en": "Anthropic has removed a module from Claude Desktop following negative backlash surrounding scanning and data collection tests performed on users' computers. Addy Osmani, a company employee working on Claude Code, stated that he considered the volume of data collected excessive and asked the company to adopt a more rigorous standard.\n\nAccording to information released by researchers, the test — identified as Umber Finch — ran dozens of system queries on Windows to map hardware identifiers, network settings, proxies, security indicators, and virtual machines, in addition to counting keyboard and mouse events for five seconds without reading typed content. Anthropic confirmed that the test was run on selected accounts to identify account farms and access resellers, emphasizing that the procedure did not read conversations and had already been disabled."
+    },
+    {
+      "id": "618a3fa8db14",
+      "gerado_em": "2026-12-29T04:14:34.956970+00:00",
+      "nicho": "Entertainment",
+      "relevancia": 8.0,
+      "titulo": "Pokémon Ventos e Ondas lideram lista dos jogos mais aguardados da Famitsu",
+      "resumo": "Os próximos jogos da franquia Pokémon, Pokémon Ventos e Pokémon Ondas, conquistaram a liderança na nova lista dos jogos mais aguardados pelos leitores da revista japonesa Famitsu. Os títulos somaram 784 votos na votação realizada entre 9 e 15 de dezembro de 2026, mantendo uma vantagem expressiva sobre o segundo colocado, Persona 6, que obteve 451 votos. A lista completa de 30 posições da publicação também contou com o retorno de Metroid Ravenous ao top 5 e a estréia de novos títulos.",
+      "fontes": [
+        {
+          "nome": "Nintendo Blast",
+          "url": "https://www.nintendoblast.com.br/2026/12/pokemon-winds-waves-lideram-lista-jogos.html",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2tyRnVSakluLUJNWWNJdG55NG5NX0RQOGNPME1ZbF9RRnB5b0c0RkwwUWFPdGtWcVh4Y29VNG1CQTVJOEowa3VxWTZZR3phLXlVWGV6b3U3X0xib0tTZ3pIMzdGanhSMVpjWi1qV0ZRYUdhRmNaZUplQUFIcWhKTGUwUWcwOTgtaG9XaTVn?oc=5",
+          "imagem_url": "https://lh3.googleusercontent.com/-j7ZH4YQOn4Q/azLb-oa-xMI/AAAAAAAAj1g/ExTjixgIZy4DdorNbn0CFUV61R28AUz9wCNcBGAsYHQ/w1200-h630-p-k-no-nu/pokemon-winds-waves-lideram-lista-jogos.jpg",
+          "titulo": "Pokémon Ventos e Ondas lideram lista dos jogos mais aguardados da Famitsu",
+          "publicado": "2026-12-29T02:27:34+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "trecho_curto",
+      "titulo_en": "Pokemon Winds and Waves top Famitsu's most anticipated games list",
+      "resumo_en": "The upcoming games in the Pokemon franchise, Pokemon Winds and Pokemon Waves, took the lead in the new list of most anticipated games by readers of the Japanese magazine Famitsu. The titles received 784 votes in the poll conducted between December 9 and 15, 2026, maintaining a significant lead over the second-place game, Persona 6, which received 451 votes. The complete 30-position list from the publication also featured the return of Metroid Ravenous to the top 5 and the debut of new titles."
+    },
+    {
+      "id": "eac8342e0207",
+      "gerado_em": "2026-12-29T04:14:34.956970+00:00",
       "nicho": "Regional news",
       "relevancia": 7.0,
-      "titulo": "Frete de grãos sobe em 12 das 17 rotas de Mato Grosso do Sul, aponta Conab",
-      "resumo": "O frete rodoviário de grãos em Mato Grosso do Sul ficou mais caro em novembro em 12 das 17 rotas pesquisadas, conforme dados do Boletim Logístico de dezembro da Companhia Nacional de Abastecimento (Conab). Outras quatro rotas registraram queda e uma permaneceu estável na comparação com outubro.\n\nA estatal atribui a alta à busca por caminhões para liberar espaço nos armazéns visando a próxima safra de soja e à comercialização do restante do milho da segunda safra. A maior alta mensal ocorreu no trecho entre Sidrolândia e Maringâ (PR), com avanço de 8,4%.\n\nApesar da reduççao nas exportações estaduais de soja e milho em novembro, o mercado interno, impulsionado por fábricas de ração, esmagadoras e usinas de etanol de milho, compensou parte da retração. A Conab também destacou o impacto das chuvas e de problemas em rodovias sobre os custos.",
+      "titulo": "Secretaria de Assistência Social destaca balanço de ações e novos atendimentos em Campo Grande em 2026",
+      "resumo": "A Secretaria Municipal de Assistência Social e Cidadania (SAS) apresentou um balanço dos avanços na rede socioassistencial de Campo Grande ao longo de 2026. Entre os marcos estão o primeiro Censo Municipal da População em Situação de Rua, realizado em parceria com a Defensoria Pública, que mapeou 1.476 pessoas, e a inauguração das novas instalações do Centro POP, que passou a registrar cerca de 200 atendimentos diários com oferta de refeições, suporte psicossocial e plantão da Guarda Civil Metropolitana. O Serviço Especializado em Abordagem Social também realizou mais de 4,7 mil intervenções em locais como a Avenida Ernesto Geisel, o córrego Anhanduizinho e a Vila Nhanhá.",
       "fontes": [
         {
-          "nome": "A Crítica de Campo Grande",
-          "url": "https://acritica.net/economia/frete-graos-ms-sobe-12-das-17-rotas-conab-novembro/",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXJxQ01EVHdLSEJSUlhnRk9XcWp0SFlXT3F1aXVUVjNGYzdXYU9kdFkxc01zcXI2SEhWNXJUUUxDSTg3V1lRX2pKVWljeU5DeTIxSElvVTFudTBaWFpEUUJKTFAyS2lKYnlRZ29VckFyeWVWcFcxRVFJQWFpLTR5T3lRa0V5MlV4?oc=5",
-          "imagem_url": "https://uploads.acritica.net/2026/12/frete-graos-ms-conab-novembro.jpg",
-          "titulo": "Frete de grãos sobe em 12 das 17 rotas de MS, aponta Conab",
-          "publicado": "2026-12-28T02:06:00+00:00"
+          "nome": "MRNews",
+          "url": "https://mrnews.com.br/index.php/2026/12/29/campo-grande-avanca-na-assistencia-social-em-2026-com-novas-entregas/",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTc3NnBXeFN2aFJSVmVQYWI2WlM2RGNDamJ1RHFLbDA5dXhMMmVGVVE2a2VFV25RcktmMWd6eXNYQWlxQzNaRTMwZlVBRjdkbjIyci1jQ0tMQUxmUkZMeU5ZWi1fc0VNQkYzNFlXT0JmWXVjbkJlb1BJdmpZNUNkNG5Wem95MzAwSHY4eUItU3dFSkRnLW9wMHp0TVY1aHZrelJITWhQQWJaM1Y2bzVhQVBn?oc=5",
+          "imagem_url": "https://mrnews.com.br/wp-content/uploads/2026/11/card-mato-grosso-do-sul-1200x675.png",
+          "titulo": "Campo Grande avança na assistência social em 2026 com novas entregas",
+          "publicado": "2026-12-29T04:07:34+00:00"
         }
       ],
       "modelo": "gemini-3.5-flash-lite",
       "base": "",
-      "titulo_en": "Grain freight rises in 12 of 17 routes in Mato Grosso do Sul, says Conab",
-      "resumo_en": "Road grain freight in Mato Grosso do Sul became more expensive in November across 12 of the 17 researched routes, according to data from the December Logistics Bulletin by the National Supply Company (Conab). Four other routes recorded drops and one remained stable compared to October.\n\nThe state-owned company attributes the increase to the demand for trucks to clear space in warehouses for the upcoming soybean harvest and to sell the remainder of the second-season corn. The largest monthly increase occurred on the route between Sidrolândia and Maringâ (PR), with an 8.4% jump.\n\nDespite the reduction in state soybean and corn exports in November, the domestic market, driven by feed mills, crushing plants, and corn ethanol plants, partially offset the contraction. Conab also highlighted the impact of rains and road problems on costs."
+      "titulo_en": "Municipal Secretariat of Social Assistance highlights actions and new services in Campo Grande in 2026",
+      "resumo_en": "The Municipal Secretariat of Social Assistance and Citizenship (SAS) presented a summary of advancements in Campo Grande's social assistance network throughout 2026. Key milestones include the first Municipal Census of the Homeless Population, conducted in partnership with the Public Defender's Office, which mapped 1,476 people, and the opening of the new Centro POP facilities, which began recording around 200 daily visits offering meals, psychosocial support, and 24-hour Municipal Civil Guard presence. The Specialized Social Outreach Service also conducted over 4,700 interventions in areas such as Ernesto Geisel Avenue, the Anhanduizinho stream, and Vila Nhanhá."
     }
   ]
 }
