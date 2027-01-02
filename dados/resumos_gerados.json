@@ -74,6 +74,156 @@
       "base": "",
       "titulo_en": "Storm leaves Ivinhema without power on New Year's Eve",
       "resumo_en": "A severe storm with numerous lightning strikes hit Ivinhema on New Year's Eve, leaving the municipality without power and causing the death of a 32-year-old woman, while injuring two other people in a rural area.\n\nAccording to the city hall, a lightning bolt struck the local substation and caused a fire. Energisa reported that it deployed a mobile substation to speed up the restoration of service and keep the city powered while repairs were finalized. To ensure essential services during the blackout, generators were sent to priority locations, including hospitals, health units to keep vaccines and insulin refrigerated, Sanesul, and the police. Power supply began to be restored early in the evening."
+    },
+    {
+      "id": "a1277f8c0df1",
+      "gerado_em": "2027-01-02T02:43:33.403300+00:00",
+      "nicho": "Politics",
+      "relevancia": 8.0,
+      "titulo": "Posse do quarto mandato de Lula em Brasília reúne delegações de 133 países e 37 organismos",
+      "resumo": "A cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva (PT), marcada para a próxima terça-feira (5 de janeiro) em Brasília, já conta com a presença confirmada de representantes de 133 países e 37 organismos internacionais, segundo levantamento divulgado pelo Palácio do Planalto com dados atualizados até 30 de dezembro. No total, são 170 delegações estrangeiras confirmadas, número que ainda pode crescer.\n\nDo total de delegações, 36 serão chefiadas por chefes ou vice-chefes de Estado ou de governo. Estão confirmados presidentes de países sul-americanos como Yamandú Orsi (Uruguai) e Rodrigo Paz (Bolívia), além de líderes de nações como Angola, Cabo Verde, Chile, Moçambique, Panamá e Venezuela, e chefes de governo de Portugal, Marrocos e Guiana. Alemanha, China e Timor-Leste enviarão vice-chefes de governo, e a Rússia será representada pelo presidente da Duma, Vyacheslav Volodin. Os Estados Unidos serão representados pelo secretário de Estado adjunto Juan Pablo Segura e pelo novo embaixador Daniel Pérez, com previsão de chegada para este sábado (2). A Argentina não consta na relação oficial divulgada até 30 de dezembro.\n\nOutras 34 delegações serão lideradas por chanceleres ou dirigentes de organismos internacionais, incluindo representantes da ONU. Os 100 nomes restantes na lista são compostos por embaixadores, encarregados de negócios e enviados especiais.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2027/01/01/posse-lula-confirma-170-delegacoes-133-paises-37-organismos",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmtRQkgyd3JVdktUckFtc0hmTkNSSTZWSWpQRDJqOUlndGpGMTlvRFJ4LXdoUGRqbUxvUkxJQV80SjZqaTJDM1Zaak53TUk0dWgydkQwVXZUbHU2OVRNaUVzb2MxWThsc1VoZlQ5ajZ1eWJPVy1nUnliekVPVEpYSzBkNEYzUGNJN3VhdzYweU1lREZPR0hFVnZKN1Z3QlNBLWR0djFYZkJwNU0zTXNpOHpMaU1LcXgwRHFZcUE2X3V3MHdP?oc=5",
+          "imagem_url": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F92644ad0-4aae-4e5f-9427-a23b73a8470b.webp&w=1200&q=75",
+          "titulo": "Posse de Lula confirma 170 delegações de 133 países e 37 organismos",
+          "publicado": "2027-01-02T02:11:00+00:00"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/posse-lula-presenca-delegacoes-confirmadas/",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREl1MVNNYWxrZVVXZTVuMTdSX2N2bGRPNV9Dc0h2ei0xY3R3eU9Ec2htb2p5YUhTUHBidkVDSmNnTVRvdjktU3VmdVN0bG5Cb3hvZjNLRWpuS0lLR2RKRERpRlRVS3I4WldaVzVwUDkwR2RUWTh6UDFZd0xyeU9PWEZTd2U2WG8w?oc=5",
+          "imagem_url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/55729187108_62b08acf5e_o.jpg?w=1200&h=630&crop=1",
+          "titulo": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
+          "publicado": "2027-01-02T00:46:01+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Lula's fourth term inauguration in Brasília gathers delegations from 133 countries and 37 organizations",
+      "resumo_en": "The inauguration ceremony for President Luiz Inácio Lula da Silva's fourth term, scheduled for next Tuesday (January 5) in Brasília, has already confirmed the presence of representatives from 133 countries and 37 international organizations, according to a list released by the Palácio do Planalto with data updated up to December 30. In total, 170 foreign delegations are confirmed, a number that may still grow.\n\nOf the total delegations, 36 will be headed by heads or deputy heads of State or government. Confirmed attendees include South American presidents such as Yamandú Orsi (Uruguay) and Rodrigo Paz (Bolivia), alongside leaders from nations such as Angola, Cape Verde, Chile, Mozambique, Panama, and Venezuela, and heads of government from Portugal, Morocco, and Guyana. Germany, China, and East Timor will send deputy heads of government, and Russia will be represented by State Duma Chairman Vyacheslav Volodin. The United States will be represented by Deputy Assistant Secretary of State Juan Pablo Segura and the new ambassador Daniel Pérez, with arrival expected this Saturday (2). Argentina does not appear on the official list released as of December 30.\n\nAnother 34 delegations will be led by foreign ministers or heads of international organizations, including representatives of the UN. The remaining 100 names on the list consist of ambassadors, chargés d'affaires, and special envoys."
+    },
+    {
+      "id": "f55ccc10464f",
+      "gerado_em": "2027-01-02T02:43:33.403300+00:00",
+      "nicho": "Technology",
+      "relevancia": 8.0,
+      "titulo": "Polícia investiga homem em Mato Grosso após alerta da OpenAI sobre risco à vida de mulher",
+      "resumo": "Um homem em Mato Grosso passou a ser investigado pela Polícia Civil após receber um alerta da OpenAI gerado por sistemas de segurança de inteligência artificial sobre um suposto risco à vida de uma mulher. A corporação cumpriu um mandado de busca e apreensão na cidade de Alta Floresta para recolher o celular do suspeito, que passará por perícia técnica.\n\nA mulher citada nas mensagens foi localizada e ouvida pelas autoridades, que aplicaram medidas protetivas previstas em lei para resguardá-la. O inquérito tramita sob sigilo de Justiça e o procedimento seguiu diretrizes para o repasse de indícios de crimes identificados por provedores de internet ao poder público.\n\nO delegado responsável pelo caso, André Victor, destacou que a prioridade diante de um aviso de risco à vida é localizar e proteger a vítima. A polícia não divulgou o teor exato das mensagens, a relação entre os envolvidos ou se houve prisões decorrentes da ação.",
+      "fontes": [
+        {
+          "nome": "Ubiratã Online Notícias",
+          "url": "https://ubirataonline.com.br/homem-e-investigado-apos-alerta-da-openai-sobre-risco-para-mulher-em-mt/",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0Q0bklRQ3hJUkxSNnBGVjhZTkNDMl9ld0FpNjJqRk5EUUNMVG95SWRqQjNOOHBpWWtxRnc0ZzNxVENOUEVMMDE0ZmdETTNSRzlNd29Kc2RTRHQ0Vy1qSjVoVHVSUndmZmtaUmtuM2t3M2JOS1MzNHJrZVNzOVZ5ZkVZdEtJN1NhUTRRTnptcDNaSmZaZmh4Ty1meHZFT25FbUJr?oc=5",
+          "imagem_url": "https://ubirataonline.com.br/wp-content/uploads/og-jpg/post-202298-1798854470.jpg",
+          "titulo": "Homem é investigado após alerta da OpenAI sobre risco para mulher em MT",
+          "publicado": "2027-01-02T01:40:47+00:00"
+        },
+        {
+          "nome": "Agora Litoral",
+          "url": "https://agoralitoral.com.br/2027/01/01/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzN6SEg1cTNPRTRKYzJKRWczenQzZEczTzNzbTBQUzF0S0hxbTNOWFdKTEYzV3dpZ1diQ2o1aWJEZXA0SXhVS2VWQ1RGWlFBblFnWFdYNFVGSElmaHJ2LTlNWmpEMlU0WGVjTzEyUTBPd1pJeTgwdDA4YTdnVzRXdTZEQmdHWTUtTV9xVDZCNFJPTHZJZmxiU3A1cDJJNHJBbVBrUkNEaGV1ZmF6S0VIQTJDM1pCNHhoX0pEX1NtanlVX0o4?oc=5",
+          "imagem_url": "https://agoralitoral.com.br/wp-content/uploads/2027/01/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt-1798852635.jpg",
+          "titulo": "Polícia investiga homem em MT após alerta do ChatGPT sobre risco a mulher",
+          "publicado": "2027-01-02T01:19:18+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Police investigate man in Mato Grosso following OpenAI alert regarding risk to woman's life",
+      "resumo_en": "A man in Mato Grosso is under investigation by the Civil Police following an alert issued by OpenAI's artificial intelligence security systems regarding a potential threat to a woman's life. Authorities executed a search and seizure warrant in the city of Alta Floresta to confiscate the suspect's cell phone for forensic analysis.\n\nThe woman mentioned in the messages was located and interviewed by officials, who implemented protective measures under the law to ensure her safety. The investigation remains under judicial secrecy and followed guidelines for reporting evidence of crimes identified by internet providers to public authorities.\n\nLead investigator André Victor stated that the primary priority upon receiving a life-safety warning is to locate and protect the potential victim. Police did not disclose the exact content of the messages, the relationship between the parties, or whether any arrests were made."
+    },
+    {
+      "id": "6d3ae7dd7e5f",
+      "gerado_em": "2027-01-02T02:43:33.403300+00:00",
+      "nicho": "Entertainment",
+      "relevancia": 8.0,
+      "titulo": "Netflix confirma estreia do anime THE ONE PIECE para fevereiro de 2027",
+      "resumo": "A Netflix divulgou seu calendário de produções originais e confirmou a estreia do novo anime THE ONE PIECE para o dia 4 de fevereiro de 2027. O projeto, que reconta o início da história de Eiichiro Oda focando na Saga East Blue com Luffy e os primeiros Chapéus de Palha, contará com uma primeira temporada de sete episódios lançados de uma só vez.\n\nA nova adaptação animada é uma produção do WIT Studio em parceria com a Shueisha, a Fuji Television e a Toei Animation. O anúncio integra a programação inicial da plataforma para o ano de 2027.",
+      "fontes": [
+        {
+          "nome": "Hypando",
+          "url": "https://hypando.com.br/estreias-netflix-2027/",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iMTZDZ3prWTB2RjVNMlZsbG0waDVDYUxQV1VnRHJUSTF0Q3NXSGlkS2tGdEVWYURnRjRIMzJ5WW1HRFJON20ySVFTa2l2UXJrOGozMHZoWFI?oc=5",
+          "imagem_url": "https://i0.wp.com/hypando.com.br/wp-content/uploads/2027/01/IMG_1666.jpeg?fit=1600%2C900&ssl=1",
+          "titulo": "O que estreia na Netflix em 2027? Confira os lançamentos",
+          "publicado": "2027-01-01T23:40:13+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Netflix confirms the premiere of THE ONE PIECE anime for February 2027",
+      "resumo_en": "Netflix has released its original productions calendar and confirmed the premiere of the new anime THE ONE PIECE for February 4, 2027. The project, which retells the beginning of Eiichiro Oda's story focusing on the East Blue Saga with Luffy and the first Straw Hats, will feature a first season consisting of seven episodes released all at once.\n\nThe new animated adaptation is produced by WIT Studio in partnership with Shueisha, Fuji Television, and Toei Animation. The announcement is part of the platform's initial lineup for 2027."
+    },
+    {
+      "id": "0c3a7a50ebcc",
+      "gerado_em": "2027-01-02T02:43:33.403300+00:00",
+      "nicho": "Regional news",
+      "relevancia": 8.0,
+      "titulo": "Inmet emite aviso de perigo para tempestades e tempo instável em Mato Grosso do Sul neste sábado",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de perigo de tempestade para Mato Grosso do Sul neste sábado (2), com previsões indicando tempo instável, pancadas de chuva e ocorrências pontuais de tempestades em todo o estado. \n\nAs temperaturas máximas previstas devem variar entre 29°C e 38°C, dependendo da região, com as mínimas oscilando de 20°C a 26°C. Em Campo Grande, a expectativa é de máxima de 32°C e mínima de 22°C. Os ventos sopram predominantemente do quadrante sul, com velocidades entre 40 e 50 km/h e rajadas que podem alcançar entre 60 e 70 km/h. O alerta abrange municípios como Ivinhema e Angélica.",
+      "fontes": [
+        {
+          "nome": "viamorena",
+          "url": "https://www.viamorena.com/cotidiano/tempo-instavel-sujeito-a-chuvas-intensas-e-tempestades-persiste-em-mato-grosso-do-sul/",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzNvLTJ4WW90TVRSSldJQUJBc3hfcG1VaFZyTWNWZ2RveW0wcmNvUjI3eUoxU19PZ1MxM3llTERRRE1KZVBvU3pNdWRycVo1cWdDVXFpU1QyRG9ocXhPelExM0dnSTkxMVpEX2hQTDNGNDhnMVl6QmhzYUNaTVNIRUNBRGUyWDNGUFB4eUlGMm54Y0I2cV95R2tIVEpjWTNFTGJvUzBabW9nclkzYkNtc2U3UVBacWhoYmptUlhnRQ?oc=5",
+          "imagem_url": "https://www.viamorena.com/wp-content/uploads/2024/06/Clima-tempo-chuva_Alavro-Rezende-IMG_9191-730x480-1.webp",
+          "titulo": "Tempo instável sujeito a chuvas intensas e tempestades persiste em Mato Grosso do Sul",
+          "publicado": "2027-01-02T02:41:43+00:00"
+        },
+        {
+          "nome": "Midiamax",
+          "url": "https://midiamax.com.br/cotidiano/2027/inmet-emite-aviso-perigo-tempestade-ms-neste-sabado/",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2s2dmRKTlh2eVE2dUNMOE1VUGRUUG9vdndXRlVVc0QxQWpXWWJBXzJrSUo2R00xdWw1UDA1ckxiVXVJMDRBSkxGRXhLTm1Laktna1MzR1lUbzk2SUtaOFRVNHFqY29rRWhEWTJpaFNuaGM3M0pweEk5U3ZoelZ2c1l4Y2Q5RlZBRlhiTWtqNjh0WlFkdHc?oc=5",
+          "imagem_url": "",
+          "titulo": "Inmet emite aviso de perigo de tempestade para MS neste sábado",
+          "publicado": "2027-01-02T00:09:00+00:00"
+        },
+        {
+          "nome": "Iviagora",
+          "url": "https://iviagora.com.br/noticia/37484/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-para-ivinhema-e-angelica",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU1HNUZ0WFhKdEhuWW4zRWN4NWQ3U25leE1FMTFISVh1WDYzREhtM1c0c2ljNHBvMkRuemFGMnBEMDdKMldLdm9XVHp2UEJpOU5LbnhvMmhNVnpTVWVhQzg5cVNpVlBPN1lMVnpYSlpScS1CcGQwcDNrQWdJR045eGlMQ2IyTEJZX29NSEhqZmh3bnpOdVhOVmFTUHliQjZpVm5KUlB6RnRVM3dDRHdnclhQYU9TUTJBU21n?oc=5",
+          "imagem_url": "",
+          "titulo": "Inmet emite aviso de perigo para tempestade neste sábado para Ivinhema e Angélica",
+          "publicado": "2027-01-02T00:23:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Inmet issues danger warning for storms and unstable weather in Mato Grosso do Sul this Saturday",
+      "resumo_en": "The National Institute of Meteorology (Inmet) issued a danger warning for storms in Mato Grosso do Sul this Saturday (2), with forecasts indicating unstable weather, rain showers, and isolated storms throughout the state.\n\nExpected maximum temperatures will range between 29°C and 38°C depending on the region, with minimums oscillating from 20°C to 26°C. In Campo Grande, the forecast points to a maximum of 32°C and a minimum of 22°C. Winds will blow predominantly from the southern quadrant at speeds between 40 and 50 km/h, with occasional gusts reaching 60 to 70 km/h. The alert covers municipalities such as Ivinhema and Angélica."
+    },
+    {
+      "id": "414699235c56",
+      "gerado_em": "2027-01-02T02:43:33.403300+00:00",
+      "nicho": "Sports",
+      "relevancia": 8.0,
+      "titulo": "Ex-zagueiro campeão da Libertadores pelo Corinthians estreia como técnico na Copinha de 2027",
+      "resumo": "A Copa São Paulo de Futebol Júnior de 2027 marca a estreia de Leandro Castán como treinador de futebol. Aos 40 anos, o ex-zagueiro com passagens por clubes como Corinthians assume o comando do Real Soccer, equipe de Iperó que disputa a competição pela segunda vez.\n\nO time integra o Grupo 8, sediado em Sorocaba, com partidas no estádio Walter Ribeiro (CIC). Em entrevista, Castán avaliou positivamente o período de preparação da equipe e demonstrou confiança de que os atletas poderão demonstrar em campo o trabalho realizado para o torneio de base.",
+      "fontes": [
+        {
+          "nome": "Jornal Opinião",
+          "url": "https://jornalopiniao.net/campeao-da-libertadores-pelo-corinthians-leandro-castan-fara-estreia-como-tecnico-na-copinha/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXNITFp1X0g1UFlxZTFZMXMtaXFHYTJYaEdaM2thUnB0Wmk4bm9XUWFBLVJYM2J3OXZ2bU5YRGZqeERoVnVMWmVxTFh2cGVOaWpLZG9ENFJSQ2h2YTV3VjFqYlNwZXlYRlVGUnNUQ3NKOV9EWndhZ1ltTk40NXo1RmYzR3kyMHJmWFBhYmZ2QUk4QzZveXJ1YWVrZVFmaWFvbTRXdndNeWhkc1JhUjJZX2gtT2xkNktmazFB?oc=5",
+          "imagem_url": "https://i0.wp.com/jornalopiniao.net/wp-content/uploads/2027/01/campeao-da-libertadores-pelo-corinthians-leandro-castan.jpg?fit=1920%2C1080&quality=76&ssl=1",
+          "titulo": "Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha",
+          "publicado": "2027-01-01T23:06:37+00:00"
+        },
+        {
+          "nome": "Meu Timão",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWkFFVGdiTmQtSWNSYkJCNWpFQmpyaUZ5Q0V5aU1ucUxoQU85RFhPbGtYb2MtZzVCdXNsb3pSZ2F5NUlLTmM1TlRJaVZNZlhJTk9OTUU2NkpYUmxpa0MzM21HVjVHU0NwdDNDeGF6XzJvNm5vRjNoSGZ2SkhsR1RYd0J6eW5pbzAyWS1vZUdjZHUtU19oUU9FSkJNcjBwcEZKaVFIaEkxa0M3Q0Q2NmctUUcweENfbUxsNmRfcGJSazZDUFhHMWhnZEhZTlo1SE4ySy1QaVdpUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWkFFVGdiTmQtSWNSYkJCNWpFQmpyaUZ5Q0V5aU1ucUxoQU85RFhPbGtYb2MtZzVCdXNsb3pSZ2F5NUlLTmM1TlRJaVZNZlhJTk9OTUU2NkpYUmxpa0MzM21HVjVHU0NwdDNDeGF6XzJvNm5vRjNoSGZ2SkhsR1RYd0J6eW5pbzAyWS1vZUdjZHUtU19oUU9FSkJNcjBwcEZKaVFIaEkxa0M3Q0Q2NmctUUcweENfbUxsNmRfcGJSazZDUFhHMWhnZEhZTlo1SE4ySy1QaVdpUQ?oc=5",
+          "imagem_url": "",
+          "titulo": "Zagueiro campeão da Libertadores projeta reencontro contra Corinthians na Copinha",
+          "publicado": "2027-01-02T01:31:00+00:00"
+        }
+      ],
+      "modelo": "gemini-3.5-flash-lite",
+      "base": "",
+      "titulo_en": "Former Corinthians Libertadores champion center-back makes coaching debut in 2027 Copinha",
+      "resumo_en": "The 2027 Copa São Paulo de Futebol Júnior marks Leandro Castán's debut as a football coach. At 40 years old, the former center-back who played for clubs like Corinthians takes charge of Real Soccer, a team from Iperó participating in the competition for the second time in its history.\n\nThe team is part of Group 8, based in Sorocaba, with matches at the Walter Ribeiro stadium (CIC). In an interview, Castán positively evaluated the team's preparation period and expressed confidence that the players will be able to display on the field the work done for the youth tournament."
     }
   ]
 }
